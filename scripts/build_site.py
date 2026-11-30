@@ -21,8 +21,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 e = html.escape
 DAAT = "https://www.daat.ac.il/daat/vl/dorvolume{v}/dorvolume{v}{f}.pdf#page={p}"
-TOK = re.compile(r"\{page:(v(\d)_(\d\d)_(\d\d))\}")
-TOKEN = re.compile(r"\{(v\d_\d\d_\d\d):(\d{1,2}|\*)\}")  # footnote token in the English: {STEM:N}
+TOK = re.compile(r"\{page:(v(\d)_(\d\d)_(\d{2,3}))\}")
+TOKEN = re.compile(r"\{(v\d_\d\d_\d{2,3}):(\d{1,2}|\*)\}")  # footnote token in the English: {STEM:N}
 
 sys.path.insert(0, str(Path(__file__).parent))
 import wtext  # noqa: E402
@@ -130,7 +130,7 @@ def part_page(part):
                     f'<p class="en">{fmt_en(x)}</p><p class="he" lang="he" dir="rtl">{fmt_he(h, None)}</p></div>')
     fnrows = []
     for (stem, n, h), x in zip(notes, fn_en):
-        x = re.sub(r"^(v\d_\d\d_\d\d:)?(\d+|\*)\)\s*", "", x)
+        x = re.sub(r"^(v\d_\d\d_\d{2,3}:)?(\d+|\*)\)\s*", "", x)
         fnrows.append(f'<div class="row fnrow" id="fn-{n}" data-label="note {n} (p. {page_label(stem)})"><a class="ln back" href="#fnref-{n}" title="Back to the text">{n}<span aria-hidden="true"> ↩</span></a>'
                       f'<p class="en">{fmt_en(x)} <a class="fnback" href="#fnref-{n}">↩ back to the text</a></p><p class="he" lang="he" dir="rtl">{e(h, quote=False)}'
                       f' <span class="fnpage">(p. {page_label(stem)})</span></p></div>')
@@ -194,14 +194,14 @@ It is still a standard work, and it has no English translation.</p>
 <table>
 <tr><th>Part</th><th>Contents</th><th>Vol.: pages</th><th>Size</th></tr>
 {rows}
-<tr><td></td><td>Vols. 2–5</td><td></td><td>OCR only, not checked or translated</td></tr>
+<tr><td></td><td>Vols. 3–5</td><td></td><td>OCR only, not checked or translated</td></tr>
 </table>
 </div>
 
 <h2>The Hebrew text</h2>
 <ul>
 <li><b>Base text:</b> the Daat virtual library
-(<a href="https://www.daat.ac.il/daat/vl/tohen.asp?id=349">vol. 1</a>), about 300 dpi. Its title page has no imprint (Daat's stamp stands in its place). It is a later printing, not the first edition of 1871: vol. 1 cites vols. 4 and 5 of the work (1887–91) and a journal of 1889. The hidden text layer of the Daat
+(<a href="https://www.daat.ac.il/daat/vl/tohen.asp?id=349">vol. 1</a>), one PDF per chapter, about 300 dpi. For vol. 2, Daat also has a PDF of the whole volume; pp. 137–157 are taken from it, because no chapter PDF has them. Its title page has no imprint (Daat's stamp stands in its place). It is a later printing, not the first edition of 1871: vol. 1 cites vols. 4 and 5 of the work (1887–91) and a journal of 1889. The hidden text layer of the Daat
 PDFs (an older OCR) is not used: its words are reversed and out of order.</li>
 <li><b>OCR:</b> Kraken with the PP-OCRv6 model, line by line, then checked against the scan by eye.</li>
 <li><b>Other scans:</b> HathiTrust has the first edition (Columbia and California copies) and the Vilna 1904 and Berlin 1923 printings.</li>
@@ -229,7 +229,7 @@ def work_json():
     w = {"schema": 1, "slug": "weiss", "order": 35, "kind": "translation",
          "title": "I. H. Weiss, *Dor Dor ve-Dorshav*", "short_title": "*Dor Dor ve-Dorshav*", "title_he": "דור דור ודורשיו",
          "author": "Isaac Hirsch Weiss (1815–1905)",
-         "status_label": "In progress · vol. 1 of 5 complete",
+         "status_label": "In progress · vols. 1–2 of 5 complete",
          "start": "part-01.html", "start_label": "Book One, chapter 1",
          "summary": "The classic history of the Oral Law, from the Bible to the sixteenth century, with an English translation paragraph by paragraph.",
          "base_edition": {"label": "Daat scan of a printing after 1891 (first edition Vienna 1871–91)", "scan_url": "https://www.daat.ac.il/daat/vl/tohen.asp?id=349"},

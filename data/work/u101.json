@@ -1,0 +1,277 @@
+{
+ "unit": 101,
+ "pages": [
+  "v2_01_01",
+  "v2_01_02",
+  "v2_01_03"
+ ],
+ "rows": [
+  {
+   "start": "v2_01_02:1",
+   "kind": "h",
+   "en": "Dor Dor ve-Dorshav",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_02:2",
+   "kind": "h",
+   "en": "that is, a book of",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_02:3",
+   "kind": "h",
+   "en": "The History of the Oral Torah",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_02:4",
+   "kind": "h",
+   "en": "with the history of its scribes and its books",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_02:5",
+   "kind": "h",
+   "en": "by",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_02:6",
+   "kind": "h",
+   "en": "Isaac Hirsch Weiss",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_02:7",
+   "kind": "h",
+   "en": "Rabbi at the Great Beit ha-Midrash in the city of Vienna.",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_02:8",
+   "kind": "h",
+   "en": "Part Two",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_02:9",
+   "kind": "h",
+   "en": "From the destruction of the Second Temple until after the sealing of the Mishnah.",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:1",
+   "kind": "h",
+   "en": "Table of Contents of the Work.",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:2",
+   "kind": "h",
+   "en": "Book Six.",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:3",
+   "kind": "p",
+   "en": "Chapter One: The parties in Israel, p. 1",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:4",
+   "kind": "p",
+   "en": "Chapter Two: The laws of the nations in relation to the Oral Torah, p. 10",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:5",
+   "kind": "p",
+   "en": "Chapter Three: The laws of the Greeks and the Romans that brought about statutes in the law of conduct⚠1, p. 17",
+   "notes": {
+    "1": {
+     "he": "בתורת ההנהגה",
+     "note": "Last word very unclear in the small type (OCR ההנגרוה); read as ההנהגה, 'conduct'; editor should check against another copy."
+    }
+   }
+  },
+  {
+   "start": "v2_01_03:6",
+   "kind": "p",
+   "en": "Chapter Four: Some opinions of the Greeks and the Romans that entered the Oral Torah, p. 26",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:7",
+   "kind": "h",
+   "en": "Book Seven.",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:8",
+   "kind": "p",
+   "en": "Chapter Five: The court at Yavneh under the presidency of Rabban Yoḥanan ben Zakkai, p. 33",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:9",
+   "kind": "p",
+   "en": "Chapter Six: A new way in midrash, and its consequences, p. 39",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:10",
+   "kind": "p",
+   "en": "Chapter Seven: Rules concerning fences, decrees and enactments, p. 49",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:11",
+   "kind": "h",
+   "en": "Book Eight.",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:12",
+   "kind": "p",
+   "en": "Chapter Eight: Rabban Gamaliel II was Nasi at Yavneh, p. 65",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:13",
+   "kind": "p",
+   "en": "Chapter Nine: R. Eliezer ben Hyrcanus and R. Joshua ben Ḥananiah, p. 74",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:14",
+   "kind": "p",
+   "en": "Chapter Ten: R. Eleazar ben Azariah raised to the presidency, p. 85",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:15",
+   "kind": "p",
+   "en": "Chapter Eleven: R. Ishmael and R. Akiva, p. 91",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:16",
+   "kind": "p",
+   "en": "Chapter Twelve: The colleagues of R. Ishmael and R. Akiva, and their disciples, p. 106",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:17",
+   "kind": "h",
+   "en": "Book Nine.",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:18",
+   "kind": "p",
+   "en": "Chapter Thirteen: The fall of Betar and the persecution of Hadrian, p. 115",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:19",
+   "kind": "p",
+   "en": "Chapter Fourteen: The Messianists [Christians] and the Jews; the Targums; Elisha ben Abuyah, p. 120",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:20",
+   "kind": "p",
+   "en": "Chapter Fifteen: The court at Usha; R. Meir, p. 129",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:21",
+   "kind": "p",
+   "en": "Chapter Sixteen: R. Judah, R. Yose, R. Simeon, p. 137",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:22",
+   "kind": "p",
+   "en": "Chapter Seventeen: The rest of the disciples of R. Akiva and the other sages of this generation, p. 147",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:23",
+   "kind": "p",
+   "en": "Chapter Eighteen: Rabban Simeon ben Gamaliel the Nasi, p. 153",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:24",
+   "kind": "h",
+   "en": "Book Ten.",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:25",
+   "kind": "p",
+   "en": "Chapter Nineteen: Rabbi Judah the Prince, p. 159",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:26",
+   "kind": "p",
+   "en": "Chapter Twenty: The colleagues of Rabbi and his disciples, p. 165",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:27",
+   "kind": "p",
+   "en": "Chapter Twenty-One: Halakhah, midrash, aggadah, p. 173",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:28",
+   "kind": "p",
+   "en": "Chapter Twenty-Two: Mishnah, p. 184",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:29",
+   "kind": "p",
+   "en": "Chapter Twenty-Three: The Tosefta; Avot de-Rabbi Natan, p. 193",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:30",
+   "kind": "p",
+   "en": "Chapter Twenty-Four: Mekhilta, Sifra and Sifre, p. 201",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:31",
+   "kind": "p",
+   "en": "Chapter Twenty-Five: The baraita, p. 212",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:32",
+   "kind": "p",
+   "en": "Chapter Twenty-Five (b): (continuation) Megillat Ta'anit and Seder Olam, p. 226",
+   "notes": {}
+  },
+  {
+   "start": "v2_01_03:33",
+   "kind": "p",
+   "en": "Chapter Twenty-Six: The concluding chapter, p. 230⚠1",
+   "notes": {
+    "1": {
+     "he": "230",
+     "note": "Last digit blurred in the scan; read as 230."
+    }
+   }
+  }
+ ],
+ "footnotes": [],
+ "report": "Pages v2_01_01–v2_01_03 done. v2_01_01 is a spine/cover image with only rotated, unreadable display letters (OCR gave noise), so its Hebrew file is left empty; v2_01_02 (title page) had no OCR lines, so it was transcribed from the image, each line a heading, its row starts numbered by line of my file, and the Daat site stamp at the foot was dropped; v2_01_03 (contents) fixed many OCR errors (נ/ג, ד/ר, ם/ס, ת/ח: המפלגות, ביחוס, שגרמו, ביבנה, ריב\"ז, במדרש, ר\"ג, הורקנוס, לנשיאות, ורדיפת אדריינוס, היהודים, התרגומים, אבויה, מאיר, יהודה, יוסי, שמעון, הזה, גמליאל, אגדה, מגלת, עולם, החתימה). Chapter entries were treated as TOC entries (paragraphs with their start page, only start pages are printed), Book lines as headings; the editor should check the unclear last word of the ch. 3 title (read ההנהגה) and note that ch. 25 appears twice as printed (the second as '(ב)'). Rows: 43; footnotes: 0.",
+ "by": "api claude-opus-5-5",
+ "seconds": 0,
+ "cost": 0.145
+}

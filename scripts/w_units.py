@@ -22,7 +22,8 @@ PER = 5
 
 def page_stems(v):
     """Unique page stems of vol. v in order (repeated first pages of Daat files dropped)."""
-    files = sorted((OCR / f"weiss-v{v}").glob(f"v{v}_*.txt"))
+    # sort by number: a text sort put v2_07_100 before v2_07_11 (vol. 2 file 07 has 243 pages; bug found 30-Nov-2026)
+    files = sorted((OCR / f"weiss-v{v}").glob(f"v{v}_*.txt"), key=lambda f: tuple(int(x.lstrip("v")) for x in f.stem.split("_")))
     out, prev_text = [], None
     for f in files:
         t = f.read_text(encoding="utf-8")
@@ -81,4 +82,4 @@ if __name__ == "__main__":
     if sys.argv[2:] == ["status"]:
         status(vol)
     else:
-        make_units(vol, index_files=("13",) if vol == 1 else ())
+        make_units(vol, index_files={1: ("13",), 2: ("11",)}.get(vol, ()))

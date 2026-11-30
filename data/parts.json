@@ -494,5 +494,521 @@
    "v1_13_08",
    "v1_13_09"
   ]
+ },
+ {
+  "num": 29,
+  "vol": 2,
+  "start": 0,
+  "end": 42,
+  "first_he": "דור דור ודורשיו",
+  "title": "Vol. 2: title page and contents",
+  "subtitle": "Weiss's table of contents for vol. 2",
+  "pages": [
+   "v2_01_02",
+   "v2_01_03"
+  ]
+ },
+ {
+  "num": 30,
+  "vol": 2,
+  "start": 42,
+  "end": 59,
+  "first_he": "ספר ששי",
+  "title": "Chapter One: The Parties in Israel",
+  "subtitle": "Book Six: The parties in Israel; the doctrines of the Gentiles in relation to the Oral Torah; the laws of the Greeks and Romans that gave rise to statutes by way of opposition; some opinions of the Greeks and Romans that entered the Oral Torah",
+  "pages": [
+   "v2_02_01",
+   "v2_02_02",
+   "v2_02_03",
+   "v2_02_04",
+   "v2_02_05",
+   "v2_02_06",
+   "v2_02_07",
+   "v2_02_08",
+   "v2_02_09"
+  ]
+ },
+ {
+  "num": 31,
+  "vol": 2,
+  "start": 59,
+  "end": 70,
+  "first_he": "פרק שני",
+  "title": "Chapter Two: The laws of the nations in relation to the Oral Torah",
+  "subtitle": "",
+  "pages": [
+   "v2_02_10",
+   "v2_02_11",
+   "v2_02_13",
+   "v2_02_14",
+   "v2_02_15",
+   "v2_02_16",
+   "v2_02_17"
+  ]
+ },
+ {
+  "num": 32,
+  "vol": 2,
+  "start": 70,
+  "end": 80,
+  "first_he": "פרק שלישי",
+  "title": "Chapter Three: The laws of the Greeks and the Romans that caused statutes [to be made] by way of opposition",
+  "subtitle": "",
+  "pages": [
+   "v2_02_17",
+   "v2_02_18",
+   "v2_02_19",
+   "v2_02_20",
+   "v2_02_21",
+   "v2_02_22",
+   "v2_02_24"
+  ]
+ },
+ {
+  "num": 33,
+  "vol": 2,
+  "start": 80,
+  "end": 92,
+  "first_he": "פרק רביעי",
+  "title": "Chapter Four: Greek and Roman opinions that entered the Oral Torah",
+  "subtitle": "",
+  "pages": [
+   "v2_02_26",
+   "v2_02_27",
+   "v2_02_28",
+   "v2_02_30",
+   "v2_02_31",
+   "v2_02_32"
+  ]
+ },
+ {
+  "num": 34,
+  "vol": 2,
+  "start": 92,
+  "end": 102,
+  "first_he": "ספר שביעי",
+  "title": "Chapter Five: The court at Yavneh under the presidency of Rabban Yoḥanan ben Zakkai",
+  "subtitle": "Book Seven: The court at Yavneh under the presidency of Rabban Yoḥanan ben Zakkai; a new way in midrash and its consequences; rules concerning fences, decrees and ordinances",
+  "pages": [
+   "v2_02_33",
+   "v2_03_02",
+   "v2_03_04",
+   "v2_03_05",
+   "v2_03_07"
+  ]
+ },
+ {
+  "num": 35,
+  "vol": 2,
+  "start": 102,
+  "end": 114,
+  "first_he": "פרק ששי",
+  "title": "Chapter Six: A new way in midrash, and its consequences",
+  "subtitle": "",
+  "pages": [
+   "v2_03_07",
+   "v2_03_08",
+   "v2_03_09",
+   "v2_03_10",
+   "v2_03_11",
+   "v2_03_12",
+   "v2_03_13",
+   "v2_03_14",
+   "v2_03_16",
+   "v2_03_17"
+  ]
+ },
+ {
+  "num": 36,
+  "vol": 2,
+  "start": 114,
+  "end": 129,
+  "first_he": "פרק שביעי",
+  "title": "Chapter Seven: Rules concerning fences, decrees and enactments",
+  "subtitle": "",
+  "pages": [
+   "v2_03_17",
+   "v2_03_18",
+   "v2_03_20",
+   "v2_03_21",
+   "v2_03_22",
+   "v2_03_23",
+   "v2_03_24",
+   "v2_03_25",
+   "v2_03_29",
+   "v2_03_30",
+   "v2_03_32"
+  ]
+ },
+ {
+  "num": 37,
+  "vol": 2,
+  "start": 129,
+  "end": 142,
+  "first_he": "ספר שמיני",
+  "title": "Chapter Eight: Rabban Gamaliel II was Nasi in Yavneh",
+  "subtitle": "Book Eight: Rabban Gamaliel II was Nasi in Yavneh; the disciples of Rabban Yoḥanan ben Zakkai: R. Eliezer ben Hyrcanus, R. Joshua ben Ḥananiah; R. Eleazar ben Azariah was raised to the office of Nasi in place of Rabban Gamaliel; R. Ishmael and R. Akiva; the colleagues of R. Ishmael and R. Akiva, and their disciples",
+  "pages": [
+   "v2_03_33",
+   "v2_04_02",
+   "v2_04_03",
+   "v2_04_05",
+   "v2_04_07",
+   "v2_04_09"
+  ]
+ },
+ {
+  "num": 38,
+  "vol": 2,
+  "start": 142,
+  "end": 154,
+  "first_he": "פרק תשיעי",
+  "title": "Chapter Nine: R. Eliezer ben Hyrcanus; R. Joshua ben Ḥananiah",
+  "subtitle": "",
+  "pages": [
+   "v2_04_10",
+   "v2_04_11",
+   "v2_04_13",
+   "v2_04_14",
+   "v2_04_15",
+   "v2_04_16",
+   "v2_04_17",
+   "v2_04_18",
+   "v2_04_19",
+   "v2_04_20"
+  ]
+ },
+ {
+  "num": 39,
+  "vol": 2,
+  "start": 154,
+  "end": 162,
+  "first_he": "פרק עשירי",
+  "title": "Chapter Ten: Rabbi Eleazar ben Azariah raised to the patriarchate",
+  "subtitle": "",
+  "pages": [
+   "v2_04_21",
+   "v2_04_22",
+   "v2_04_23",
+   "v2_04_24",
+   "v2_04_26"
+  ]
+ },
+ {
+  "num": 40,
+  "vol": 2,
+  "start": 162,
+  "end": 178,
+  "first_he": "פרק אחד עשר",
+  "title": "Chapter Eleven: R. Ishmael and R. Akiva",
+  "subtitle": "",
+  "pages": [
+   "v2_04_27",
+   "v2_05_02",
+   "v2_05_03",
+   "v2_05_04",
+   "v2_05_05",
+   "v2_05_06",
+   "v2_05_07",
+   "v2_05_08",
+   "v2_05_09",
+   "v2_05_10",
+   "v2_05_11",
+   "v2_05_13",
+   "v2_05_15"
+  ]
+ },
+ {
+  "num": 41,
+  "vol": 2,
+  "start": 178,
+  "end": 186,
+  "first_he": "פרק שנים עשר",
+  "title": "Chapter Twelve: The companions of R. Ishmael and R. Akiva, and their disciples",
+  "subtitle": "",
+  "pages": [
+   "v2_05_16",
+   "v2_05_17",
+   "v2_05_18",
+   "v2_05_21",
+   "v2_05_23",
+   "v2_05_24"
+  ]
+ },
+ {
+  "num": 42,
+  "vol": 2,
+  "start": 186,
+  "end": 196,
+  "first_he": "ספר תשיעי",
+  "title": "Chapter Thirteen: The fall of Betar and the persecution of Hadrian",
+  "subtitle": "Book Nine: The fall of Betar and the persecution of Hadrian; the state of the Jews toward the Messianists [the Christians]; the Targums; Elisha ben Avuyah; the court at Usha; R. Meir; R. Judah; R. Yose; R. Simeon; the other sages of the generation; Rabban Simeon ben Gamaliel the Patriarch",
+  "pages": [
+   "v2_06_01",
+   "v2_06_02",
+   "v2_06_03",
+   "v2_06_04",
+   "v2_06_05",
+   "v2_06_06"
+  ]
+ },
+ {
+  "num": 43,
+  "vol": 2,
+  "start": 196,
+  "end": 206,
+  "first_he": "פרק ארבעה עשר",
+  "title": "Chapter Fourteen: The Messianists and the Jews, the Targums, Elisha ben Avuyah",
+  "subtitle": "",
+  "pages": [
+   "v2_06_07",
+   "v2_06_08",
+   "v2_06_09",
+   "v2_06_11",
+   "v2_06_12",
+   "v2_06_13"
+  ]
+ },
+ {
+  "num": 44,
+  "vol": 2,
+  "start": 206,
+  "end": 214,
+  "first_he": "פרק חמשה עשר",
+  "title": "Chapter Fifteen: The court at Usha; Rabbi Meir",
+  "subtitle": "",
+  "pages": [
+   "v2_06_15",
+   "v2_06_16",
+   "v2_06_17",
+   "v2_06_19",
+   "v2_06_21"
+  ]
+ },
+ {
+  "num": 45,
+  "vol": 2,
+  "start": 214,
+  "end": 226,
+  "first_he": "פרק ששה עשר",
+  "title": "Chapter Sixteen: R. Judah, R. Yose and R. Simeon",
+  "subtitle": "",
+  "pages": [
+   "v2_07_140",
+   "v2_07_143",
+   "v2_07_145",
+   "v2_07_146",
+   "v2_07_147",
+   "v2_07_149"
+  ]
+ },
+ {
+  "num": 46,
+  "vol": 2,
+  "start": 226,
+  "end": 233,
+  "first_he": "פרק שבעה עשר",
+  "title": "Chapter Seventeen: The rest of R. Akiva's disciples and the other sages of this generation",
+  "subtitle": "",
+  "pages": [
+   "v2_07_150",
+   "v2_07_151",
+   "v2_07_153",
+   "v2_07_155",
+   "v2_07_156"
+  ]
+ },
+ {
+  "num": 47,
+  "vol": 2,
+  "start": 233,
+  "end": 240,
+  "first_he": "פרק שמונה עשר",
+  "title": "Chapter Eighteen: Rabban Simeon ben Gamaliel the Nasi",
+  "subtitle": "",
+  "pages": [
+   "v2_07_156",
+   "v2_07_158",
+   "v2_07_159",
+   "v2_07_160"
+  ]
+ },
+ {
+  "num": 48,
+  "vol": 2,
+  "start": 240,
+  "end": 251,
+  "first_he": "ספר עשירי",
+  "title": "Chapter Nineteen: Rabbi Judah the Prince",
+  "subtitle": "Book Ten: Rabbi Judah, his colleagues and some of his disciples; halakhah, midrash, aggadah; the book of the Mishnah, Tosefta, Mekhilta, Sifra, Sifre, baraita, Avot de-Rabbi Natan; the external tractates, the seven minor tractates, Megillat Ta'anit, Seder Olam; the chapter of the sealing",
+  "pages": [
+   "v2_08_01",
+   "v2_08_02",
+   "v2_08_03",
+   "v2_08_04",
+   "v2_08_05",
+   "v2_08_06",
+   "v2_08_07"
+  ]
+ },
+ {
+  "num": 49,
+  "vol": 2,
+  "start": 251,
+  "end": 260,
+  "first_he": "פרק עשרים",
+  "title": "Chapter Twenty: The colleagues of Rabbi and his disciples",
+  "subtitle": "",
+  "pages": [
+   "v2_08_08",
+   "v2_08_11",
+   "v2_08_12",
+   "v2_08_13",
+   "v2_08_14",
+   "v2_08_15"
+  ]
+ },
+ {
+  "num": 50,
+  "vol": 2,
+  "start": 260,
+  "end": 274,
+  "first_he": "פרק עשרים ואחד.",
+  "title": "Chapter Twenty-One: Halakhah, Midrash, Aggadah",
+  "subtitle": "",
+  "pages": [
+   "v2_08_16",
+   "v2_08_17",
+   "v2_08_18",
+   "v2_08_19",
+   "v2_08_21",
+   "v2_08_22",
+   "v2_08_24",
+   "v2_08_25",
+   "v2_08_26"
+  ]
+ },
+ {
+  "num": 51,
+  "vol": 2,
+  "start": 274,
+  "end": 282,
+  "first_he": "פרק שנים ועשרים",
+  "title": "Chapter Twenty-Two: The Mishnah",
+  "subtitle": "",
+  "pages": [
+   "v2_08_27",
+   "v2_09_02",
+   "v2_09_03",
+   "v2_09_05",
+   "v2_09_07",
+   "v2_09_09"
+  ]
+ },
+ {
+  "num": 52,
+  "vol": 2,
+  "start": 282,
+  "end": 291,
+  "first_he": "פרק שלשה ועשרים",
+  "title": "Chapter Twenty-Three: Tosefta. Avot de-Rabbi Natan",
+  "subtitle": "",
+  "pages": [
+   "v2_09_10",
+   "v2_09_11",
+   "v2_09_14",
+   "v2_09_15",
+   "v2_09_16",
+   "v2_09_17"
+  ]
+ },
+ {
+  "num": 53,
+  "vol": 2,
+  "start": 291,
+  "end": 305,
+  "first_he": "פרק ארבעה ועשרים",
+  "title": "Chapter Twenty-Four: Mekhilta, Sifra, Sifre",
+  "subtitle": "",
+  "pages": [
+   "v2_09_18",
+   "v2_09_20",
+   "v2_09_21",
+   "v2_09_23",
+   "v2_09_24",
+   "v2_09_25",
+   "v2_09_26",
+   "v2_09_27",
+   "v2_09_29"
+  ]
+ },
+ {
+  "num": 54,
+  "vol": 2,
+  "start": 305,
+  "end": 319,
+  "first_he": "פרק חמשה ועשרים",
+  "title": "Chapter Twenty-Five: The Baraita",
+  "subtitle": "",
+  "pages": [
+   "v2_09_29",
+   "v2_10_03",
+   "v2_10_04",
+   "v2_10_05",
+   "v2_10_06",
+   "v2_10_07",
+   "v2_10_09",
+   "v2_10_11",
+   "v2_10_13",
+   "v2_10_14"
+  ]
+ },
+ {
+  "num": 55,
+  "vol": 2,
+  "start": 319,
+  "end": 328,
+  "first_he": "פרק חמשה ועשרים",
+  "title": "Chapter Twenty-Five: Megillat Ta'anit; Seder Olam",
+  "subtitle": "",
+  "pages": [
+   "v2_10_15",
+   "v2_10_16",
+   "v2_10_17",
+   "v2_10_18",
+   "v2_10_19"
+  ]
+ },
+ {
+  "num": 56,
+  "vol": 2,
+  "start": 328,
+  "end": 335,
+  "first_he": "פרק ששה ועשרים",
+  "title": "Chapter Twenty-Six: The Period of the Sealing",
+  "subtitle": "",
+  "pages": [
+   "v2_10_19",
+   "v2_10_21",
+   "v2_10_22",
+   "v2_10_23"
+  ]
+ },
+ {
+  "num": 57,
+  "vol": 2,
+  "start": 335,
+  "end": 358,
+  "first_he": "רשימת תוכן החבור",
+  "title": "Index of the Contents of the Work",
+  "subtitle": "",
+  "pages": [
+   "v2_11_01",
+   "v2_11_02",
+   "v2_11_03",
+   "v2_11_04",
+   "v2_11_05",
+   "v2_11_06"
+  ]
  }
 ]

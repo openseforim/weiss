@@ -1,0 +1,74 @@
+{
+  "1": {
+    "he": "דרך אחד לו",
+    "note": "The print looks like אחר ('another way'); read אחד ('one way, the same way'), which the following אך ('but') requires."
+  },
+  "2": {
+    "he": "ומי יפון בזה",
+    "note": "יפון is not clear Hebrew; perhaps a misprint for יבין or similar. Rendered by the sense."
+  },
+  "3": {
+    "he": "(עי' יבמות ק\"ח:)",
+    "note": "Reading ח/ה uncertain on the scan; the story of R. Ishmael b. R. Yose and Rabbi is in Yevamot 105b. Kept as read."
+  },
+  "4": {
+    "he": "ובירוש' סנהדרין פ\"י צ\"ע",
+    "note": "צ\"ע taken as 'requires examination'; possibly a garbled halakhah number. Line on the next unit's page."
+  },
+  "5": {
+    "he": "למסד דרישתם",
+    "note": "The letter is unclear on the scan (OCR למסר); read למסד, 'foundation'."
+  },
+  "6": {
+    "he": "נתן כבוד לרבי מאין משלו",
+    "note": "Lit. 'gave honor to Rabbi as there is none like him'; rendered 'beyond compare'."
+  },
+  "7": {
+    "he": "(כתובות ק':)",
+    "note": "Printed ק'; the saying 'חנינא בר חמא ישב בראש' is in Ketubbot 103b. Kept as printed."
+  },
+  "8": {
+    "he": "לוי בר סוסי",
+    "note": "Printed סוסי; the name is usually Levi bar Sisi (סיסי). Kept as printed."
+  },
+  "9": {
+    "he": "(תענית ל\"ב.)",
+    "note": "Ta'anit has only 31 folios; the saying is found in Megillah 31b and Nedarim 40a. Kept as printed."
+  },
+  "10": {
+    "he": "והימים ימי בקורי ההוייות",
+    "note": "Printed בקורי; read as בכורי, an allusion to 'והימים ימי בכורי ענבים' (Numbers 13:20)."
+  },
+  "11": {
+    "he": "ואחרי מתי עוד מי זאת יודע?",
+    "note": "Elliptic; rendered 'and after that, for how long — who knows?'."
+  },
+  "12": {
+    "he": "שבת פ\"י ה\"ה",
+    "note": "The chapter number is blurred on the scan (OCR ש\"); read פ\"י."
+  },
+  "13": {
+    "he": "(פסחים פ\"ח ה\"א)",
+    "note": "The mishnah 'שגג או נאנס' is Pesaḥim 9:1; the digit is also unclear on the scan. Kept as OCR."
+  },
+  "14": {
+    "he": "רו\"א",
+    "note": "Abbreviation as printed (רו\"א); read as 'R. Judah says' (Mishnah Eruvin 1:1)."
+  },
+  "15": {
+    "he": "תנו ר\"ח",
+    "note": "Printed thus; perhaps for תנן ('we have learned'), quoting the Mishnah before R. Ḥiyya's baraita."
+  },
+  "16": {
+    "he": "את תופשו משם ראש לשחורים",
+    "note": "Wording as printed; sense uncertain. Rendered literally."
+  },
+  "17": {
+    "he": "שבת פ\"ז ה\"ב",
+    "note": "The halakhah number is unclear on the scan (OCR ה\"ם); read ה\"ב."
+  },
+  "18": {
+    "he": "בעשויין צובא",
+    "note": "Sense of צובא (a geometric arrangement) uncertain; left transliterated."
+  }
+}

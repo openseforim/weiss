@@ -1,0 +1,62 @@
+{
+  "1": {
+    "he": "כללים בסיגים",
+    "note": "Print reads כללים בסיגים; possibly meant as a list 'rules, fences, decrees and ordinances'."
+  },
+  "2": {
+    "he": "קידושין כ\"א:",
+    "note": "Kept as printed; RYBZ's teaching on the pierced ear is in Kiddushin 22b."
+  },
+  "3": {
+    "he": "ב\"ק ע\"א:",
+    "note": "Kept as printed (ע\"א, or possibly ע\"ט on the scan); RYBZ's reasoning on thief and robber is Bava Kamma 79b."
+  },
+  "4": {
+    "he": "שיחשב כירושלים",
+    "note": "Scan may read בירושלים (ב/כ unclear); read כירושלים by sense."
+  },
+  "5": {
+    "he": "להשביתם",
+    "note": "Print looks like להשביחם; read להשביתם 'to put an end to them' by sense (ח/ת)."
+  },
+  "6": {
+    "he": "מנחות ס\"ח:",
+    "note": "Printed thus (as far as legible); Rabban Yoḥanan ben Zakkai's dispute with the Boethusians is at Menaḥot 65a. Kept as printed."
+  },
+  "7": {
+    "he": "סוטה כ\"ד:",
+    "note": "Printed thus; the saying is Mishnah Sotah 5:2, Bavli Sotah 27b. Kept as printed."
+  },
+  "8": {
+    "he": "יומא ט\"ז:",
+    "note": "Read ט\"ז: (or ט\"ו:); the attribution of Middot to R. Eliezer ben Jacob is at Yoma 16a. Kept as printed."
+  },
+  "9": {
+    "he": "כתומכי",
+    "note": "Print looks like בתומכי; read כתומכי 'as the supports of' by sense (ב/כ)."
+  },
+  "10": {
+    "he": "פ\"ב וט\"ו ב\"ק (עא: עט.)",
+    "note": "Small print hard to read; OCR gives שש\"ו and (עא: עם.). Best reading given; Rabban Yoḥanan ben Zakkai's saying on thief and robber is at Bava Kamma 79b."
+  },
+  "11": {
+    "he": "וסנהדרין פ\"א ה\"ב",
+    "note": "Halakhah number unclear in print (ה\"ב or ה\"ג)."
+  },
+  "12": {
+    "he": "אהב את נשיא ר\"ג",
+    "note": "First word of the line partly blurred; read נשיא."
+  },
+  "13": {
+    "he": "הלכותיו הן שבע",
+    "note": "Read שבע 'seven', but only five places follow; the word may be different."
+  },
+  "14": {
+    "he": "טעו בזה כ\"מ",
+    "note": "Taken as כמה מקומות 'several places'; כ\"מ is used below for Kesef Mishneh."
+  },
+  "15": {
+    "he": "פ\"ב מ\"ט",
+    "note": "Mishnah number unclear in print (OCR מ\"ש)."
+  }
+}

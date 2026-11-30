@@ -1,0 +1,82 @@
+{
+  "1": {
+    "he": "מבא הירושלמי כ\"ב. ע\"ד. פ\"א:",
+    "note": "Printed references unclear; rendered as leaf numbers. The middle item ע\"ד may not be a leaf number; check against Frankel's Mevo ha-Yerushalmi."
+  },
+  "2": {
+    "he": "ליובז",
+    "note": "So printed (v2_09_15:1); perhaps for ליובש. Kept as printed."
+  },
+  "3": {
+    "he": "נשאר מעל",
+    "note": "So printed (clear on the scan); sense unclear, perhaps 'remained in the air'; rendered by context as 'remained unfulfilled'."
+  },
+  "4": {
+    "he": "חקירות בקוריות",
+    "note": "So printed; apparently for 'critical' (בקורתיות). Rendered 'critical studies'."
+  },
+  "5": {
+    "he": "תענית פ\"ג",
+    "note": "Chapter letter hard to read on the scan (OCR נ); read ג."
+  },
+  "6": {
+    "he": "עד שתפנום ותזקוף",
+    "note": "Reading unclear on the scan; left untranslated."
+  },
+  "7": {
+    "he": "שם פי\"א ה\"ז תר\"ח בקור חולים",
+    "note": "Chapter number uncertain on the scan (OCR פי\"א-); 'bikkur ḥolim' rendered literally."
+  },
+  "8": {
+    "he": "ממ\"א",
+    "note": "Abbreviation; taken as ממקום אחר 'from another place'."
+  },
+  "9": {
+    "he": "הפ- חרץ",
+    "note": "First word unclear on the scan (perhaps החופר); rendered only 'a ditch'."
+  },
+  "10": {
+    "he": "רוכל",
+    "note": "OCR מרכל; read רוכל 'peddler' by sense; check the scan."
+  },
+  "11": {
+    "he": "נדה (כה.)",
+    "note": "So printed; the passage of R. Oshaiah Ze'ira's eight measures is at Niddah 26a. Kept as printed."
+  },
+  "12": {
+    "he": "רשב\"י אומר משום ר\"ש",
+    "note": "So printed; the pairing of names looks odd, perhaps רשב\"א; kept as printed."
+  },
+  "13": {
+    "he": "חגיגה פ\"ד",
+    "note": "Tosefta Ḥagigah has three chapters; the chapter number may be a misprint or misreading of the scan."
+  },
+  "14": {
+    "he": "בכוש",
+    "note": "Word unclear; left untranslated."
+  },
+  "15": {
+    "he": "כקיטא במקטיורא דנקיט",
+    "note": "Aramaic phrase unclear on the scan and in sense; left untranslated."
+  },
+  "16": {
+    "he": "שיהמין בה",
+    "note": "Word unclear on the scan (OCR שיהמין); left untranslated."
+  },
+  "17": {
+    "he": "ומזכיר דבית דבי ר\"ח",
+    "note": "Phrase unclear (perhaps דתני דבי); rendered literally."
+  },
+  "18": {
+    "he": "ר\"ש בן זירא",
+    "note": "Abbreviation ר\"ש not expanded: could be R. Simeon or R. Samuel."
+  },
+  "19": {
+    "he": "רש\"א",
+    "note": "Abbreviation taken as R. Simeon ben Eleazar; the Bavli (8b) has R. Simeon ben Yoḥai."
+  },
+  "20": {
+    "he": "(כ\"ד:)",
+    "note": "So read; the passage on the 'sword of peace' and 'the breath of our nostrils' is at Ta'anit 22b (perhaps כ\"ב:)."
+  }
+}

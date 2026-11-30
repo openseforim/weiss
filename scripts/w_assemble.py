@@ -24,7 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / "data" / "work"
 EN = ROOT / "data" / "en"
 SPLIT = re.compile(r"^(\{page:[^}]+\}\s*)?(פרק|תקונ|תיקונ|השמטות|מפתח|מפתחות|רשימת|שמות האנשים)")
-TOKEN = re.compile(r"\{(v\d_\d\d_\d\d):(\d{1,2}|\*)\}")
+TOKEN = re.compile(r"\{(v\d_\d\d_\d{2,3}):(\d{1,2}|\*)\}")
 
 
 def load_units(vol):
@@ -47,7 +47,14 @@ def load_units(vol):
 
 def check_and_align(vol):
     units = load_units(vol)
-    stems = [s for u in units for s in u["pages"]]
+    # true page order (vol. 2 file 07: the units were cut from a text sort, so a unit's pages may not be in order)
+    canon = set(wtext.stems_of(vol))
+    stems = sorted({s for u in units for s in u["pages"] if s in canon}, key=wtext.stem_key)
+    for u in units:  # drop what a unit wrote on pages outside the canonical list (vol. 2: the second scan, file 07)
+        u["rows"] = [r for r in u["rows"] if r["start"].split(":")[0] in canon]
+        u["footnotes"] = [f for f in u["footnotes"] if f["page"] in canon]
+        u["pages"] = [s for s in u["pages"] if s in canon]
+    units = [u for u in units if u["pages"]]
     missing = [s for s in stems if not (wtext.HE / f"{s}.txt").exists()]
     if missing:
         sys.exit(f"Hebrew page files missing: {missing}")
@@ -61,24 +68,37 @@ def check_and_align(vol):
         row["en"] = row["en"].rstrip() + " " + text.strip()
         row.setdefault("notes", {}).update({str(int(a) + k): b for a, b in (notes or {}).items()})
     for u in units:
-        prev = next(x for x in units if x["unit"] == 0)  # only unit 2 continues (the pilot)
-        if u.get("cont_row"):
-            join(prev["rows"][-1], u["cont_row"], u.get("cont_row_notes"))
-        if u.get("cont_note"):
-            join(prev["footnotes"][-1], u["cont_note"], u.get("cont_note_notes"))
+        if u.get("cont_row") or u.get("cont_note"):
+            prev = next(x for x in units if x["unit"] == 0)  # only unit 2 continues (the pilot)
+            if u.get("cont_row"):
+                join(prev["rows"][-1], u["cont_row"], u.get("cont_row_notes"))
+            if u.get("cont_note"):
+                join(prev["footnotes"][-1], u["cont_note"], u.get("cont_note_notes"))
+    # pages printed twice in Daat: a token of the dropped copy points to the page kept (vol. 2)
+    same = {"v2_06_23": "v2_07_140", "v2_07_161": "v2_08_01"}
     for u in units:
-        mine = [h for h in he if page_unit.get(h["start"]) == u["unit"]]
-        rows = u["rows"]
+        for r in u["rows"]:
+            r["en"] = re.sub(r"\{(v\d_\d\d_\d{2,3}):", lambda m: "{" + same.get(m.group(1), m.group(1)) + ":", r["en"])
+    order = {s: i for i, s in enumerate(stems)}
+    by_he = {}  # index of a Hebrew unit -> its English row
+
+    def row_key(r):
+        st, _, ln = r["start"].partition(":")
+        m = re.match(r"(\d+)(\+?)", ln)  # '26+' = the second line of a heading on line 26
+        return order.get(st, -1), (int(m.group(1)) + (0.5 if m.group(2) else 0)) if m else 0
+    for u in units:
+        mine = [i for i, h in enumerate(he) if page_unit.get(h["start"]) == u["unit"]]
+        rows = sorted(u["rows"], key=row_key)
         if len(mine) != len(rows):
             bad += 1
             print(f"u{u['unit']:03d}: {len(mine)} Hebrew units begin on its pages, {len(rows)} English rows")
             for i in range(max(len(mine), len(rows))):
-                a = mine[i]["he"][:50] if i < len(mine) else "-"
+                a = he[mine[i]]["he"][:50] if i < len(mine) else "-"
                 b = rows[i]["en"][:50] if i < len(rows) else "-"
                 print(f"   {i}: {a} | {b}")
         for r in rows:
             r["_unit"] = u["unit"]
-        en_rows += rows
+        by_he.update(zip(mine, rows))
         for f in u["footnotes"]:
             key = f"{f['page']}:{f['n']}"
             if key in fn_en:
@@ -90,6 +110,7 @@ def check_and_align(vol):
             if marks != set(r.get("notes", {})):
                 print(f"u{u['unit']:03d}: ⚠ marks {sorted(marks)} vs notes {sorted(r.get('notes', {}))} in {r['en'][:40]}")
                 bad += 1
+    en_rows = [by_he[i] for i in range(len(he)) if i in by_he]
     if len(he) == len(en_rows):
         for h, r in zip(he, en_rows):
             calls = re.findall(r"⟦([^⟧]+)⟧", h["he"])

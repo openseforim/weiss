@@ -15,7 +15,13 @@ by paragraph, and the scripts that build the reader.
 | 1–25. Books One to Five, chapters 1–25 | vol. 1, pp. 1–227 | Pp. 1–3: pilot, 24-Nov-2026. Pp. 4–227: 26-Nov-2026 |
 | 26. Errata | vol. 1, p. 227 | 26-Nov-2026 |
 | 27–28. Index of subjects, index of names | vol. 1, pp. [228]–236 | 26-Nov-2026 |
-| – | vols. 2–5 | OCR only, not checked or translated |
+| 29–57. Vol. 2: title page and contents, Books Six to Ten (chapters 1–26), index | vol. 2, pp. [I]–240 | 30-Nov-2026 |
+| – | vols. 3–5 | OCR only, not checked or translated |
+
+Vol. 2 has 358 rows and 396 notes by Weiss. Its units 102–193 were proofread and translated by Claude Opus 5.5
+through the Anthropic API (`scripts/api_units.py`, Message Batches, the same brief), and units 140–143 by Claude Code
+subagents. In Daat's set for vol. 2, file 07 is a second scan of the whole volume; only its pp. 137–157 are used
+(`data/work/stems-v2.json`), because no chapter file has them.
 
 Vol. 1 has 415 rows, 238 notes by Weiss, and 406 uncertain renderings, each marked with ⚠ and a note. Pp. 4–236
 were done by 46 Claude subagents, each with about five pages. Each agent checked the Hebrew against the scan and

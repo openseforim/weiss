@@ -1,0 +1,94 @@
+{
+  "1": {
+    "he": "כלשאר",
+    "note": "The scan seems to read בלשאר; read כלשאר, 'as for the rest of'."
+  },
+  "2": {
+    "he": "שב. צ.",
+    "note": "Printed so; abbreviation unclear (Shevu'ot has no folio 90). Perhaps שם צ., i.e. Bava Kamma 90a."
+  },
+  "3": {
+    "he": "ר' יוסי בן דורמסקים",
+    "note": "The print seems to end the name with final mem (דורמסקים); rendered with the usual form Durmaskit."
+  },
+  "4": {
+    "he": "חולין ס\"ז:",
+    "note": "Folio figure unclear on the scan (ס\"ז or ט\"ז); kept as OCR."
+  },
+  "5": {
+    "he": "(אבות פ\"ג)",
+    "note": "R. Matya ben Ḥarash's saying stands in Avot ch. 4 (4:15) in the usual division; reference kept as printed."
+  },
+  "6": {
+    "he": "ובש\"ס שם",
+    "note": "Abbreviation unclear on the scan (looks like ובמ\"ס); read ובש\"ס, 'and in the Talmud there'."
+  },
+  "7": {
+    "he": "(שמות פ\"ח)",
+    "note": "So the print appears to read; 'Shemot ch. 8' is an odd reference here and may stand for שמחות (Semahot) ch. 8. Kept as printed."
+  },
+  "8": {
+    "he": "תוספ' ברכות מ\"ג",
+    "note": "Print reads מ\"ג (OCR מ\"נ); a Tosefta reference would be by chapter, perhaps פ\"ג. Kept as printed."
+  },
+  "9": {
+    "he": "אף לעבור זה",
+    "note": "Print appears to read לעבור; rendered as if בעבור ('for this reason')."
+  },
+  "10": {
+    "he": "אשר שם גם והרצה לפניו",
+    "note": "Print reads גם (or נם); the sense seems to require a verb ('where he too was / studied'). Rendered with the addition in brackets."
+  },
+  "11": {
+    "he": "(ספרי י' פי\"ד)",
+    "note": "Printed apparently ספרי י' פי\"ד; since 'there it will be seen' points forward, it is probably ספר י' = Book Ten of this work, ch. 14. Rendered so."
+  },
+  "12": {
+    "he": "סנהדרין (פד.)",
+    "note": "Second letter unclear on the scan (פר/פד); read פד."
+  },
+  "13": {
+    "he": "ש\"מ",
+    "note": "Abbreviation unclear (perhaps 'their places are'); rendered 'are found at'."
+  },
+  "14": {
+    "he": "ב\"ק (קט.)",
+    "note": "Folio letters unclear on the scan (קט or קמ); Bava Kamma has no folio 140, so read קט."
+  },
+  "15": {
+    "he": "ספרי כי תצא רפ\"ב",
+    "note": "רפ\"ב read as section 282; it could also mean 'beginning of ch. 2'."
+  },
+  "16": {
+    "he": "ב\"ק (קנ:)",
+    "note": "Printed so as far as legible; Bava Kamma has no folio 150. Kept as printed."
+  },
+  "17": {
+    "he": "פאה פ\"ו מ\"ו",
+    "note": "R. Eliezer's saying stands in Pe'ah 7:7; reference kept as printed."
+  },
+  "18": {
+    "he": "פסחים (עט:)",
+    "note": "Print unclear (OCR עם:); read עט: = 79b."
+  },
+  "19": {
+    "he": "הוריות (ג:)",
+    "note": "Print unclear (OCR נ:); read ג: = 3b."
+  },
+  "20": {
+    "he": "שם (סג:)",
+    "note": "Print unclear (OCR מנ:); read סג: = 63b."
+  },
+  "21": {
+    "he": "נדה (מו.)",
+    "note": "Print unclear (OCR מי.); read מו. = 46a."
+  },
+  "22": {
+    "he": "ובידים פ\"ד מ\"ה",
+    "note": "Kept as printed; the mishnah about the day R. Eleazar ben Azariah was seated, with Ben Azzai's tradition, is Yadayim 4:2."
+  },
+  "23": {
+    "he": "ומעלה מעל בה'",
+    "note": "The print may read בפ'; read בה' as in the verse."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "1": {
+    "he": "ברכות ט\"ז:",
+    "note": "The print is unclear between ט\"ו and ט\"ז (OCR ט\"ו); read ט\"ז, where the mishnah of Rabban Simeon ben Gamaliel stands."
+  },
+  "2": {
+    "he": "הגיש",
+    "note": "Printed clearly הגיש, which gives no good sense here; perhaps a misprint (for חדש, 'a new principle'?). Translated by the sense of the sentence, the word left out."
+  },
+  "3": {
+    "he": "קצת אחד מס'",
+    "note": "The print reads קצת (\"a little\"); the Talmud has קצח (black cumin), and the sense requires it. Translated as קצח."
+  },
+  "4": {
+    "he": "בנות כיכים",
+    "note": "Left in transliteration; the term in Niddah 48b is obscure."
+  },
+  "5": {
+    "he": "שם (מה:)",
+    "note": "\"Ibid.\" seems to mean Gittin (the rule just quoted is Mishnah Gittin 1:5), though Gittin is not named; kept as printed."
+  },
+  "6": {
+    "he": "אך גי' ראב\"ד ר\"נ",
+    "note": "The letters ג and נ look alike in this small type; the end may be ר\"ג (R. Gamaliel) and the first word גי' or נ'. Read as \"reading ... R. Nathan\"."
+  },
+  "7": {
+    "he": "ערובין (ד:)",
+    "note": "The folio letter is damaged in the print; read as ד."
+  },
+  "8": {
+    "he": "ספ\"ח",
+    "note": "Print unclear (OCR ספ\"ה); read ספ\"ח, end of ch. 8."
+  },
+  "9": {
+    "he": "בכ\"ח",
+    "note": "Abbreviation not expanded; probably the journal Kerem Ḥemed."
+  },
+  "10": {
+    "he": "פי\"א ה\"ו",
+    "note": "Chapter number unclear in the print (OCR פי\"ב); read פי\"א."
+  }
+}

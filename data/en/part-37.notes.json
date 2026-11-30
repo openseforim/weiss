@@ -1,0 +1,70 @@
+{
+  "1": {
+    "he": "חברי ר\"י ור\"ע",
+    "note": "ר\"י could also be R. Joshua; R. Ishmael fits the pairing with R. Akiva just named."
+  },
+  "2": {
+    "he": "(ברכות ט\"ו:)",
+    "note": "Next unit's page; OCR reads ט\"ו and the scan is not clear; the story of Tabi stands in Berakhot 16b (ט\"ז). Kept as read."
+  },
+  "3": {
+    "he": "(ברכות ט\"ו:)",
+    "note": "As note 1; Rabban Gamaliel's delicacy (istenis) stands in Berakhot 16b."
+  },
+  "4": {
+    "he": "בכל אבותיו",
+    "note": "The print appears to read בכל; the sense requires ככל, \"like all\"; translated so."
+  },
+  "5": {
+    "he": "(תמיד פ\"ד מ\"א)",
+    "note": "The prayers of the priests at the morning sacrifice are in Tamid 5:1; reference kept as printed."
+  },
+  "6": {
+    "he": "למנות החסרון",
+    "note": "Literally \"to count the lack\"; probably a misprint for למלאות, \"to fill\"; translated by sense."
+  },
+  "7": {
+    "he": "וכי כל ישעו",
+    "note": "ישעו, literally \"his salvation\", is odd here; perhaps for שעו \"his regard\"; rendered \"his concern\"."
+  },
+  "8": {
+    "he": "ידים פ\"ה מ\"ג",
+    "note": "Printed so; Yadayim has only four chapters (R. Tarfon appears in 4:3). Kept as printed."
+  },
+  "9": {
+    "he": "גם נגדו התרים ר\"ג",
+    "note": "התרים is unclear; read as התרעם 'complained', or 'raised [his voice]'."
+  },
+  "10": {
+    "he": "תוספתא ע\"ז פ\"ב",
+    "note": "The story of Simeon ben Nethanel stands in Tosefta Avodah Zarah ch. 3 in the usual editions; kept as printed."
+  },
+  "11": {
+    "he": "ועדות אחת ביוחסין (חגיגה י\"ד.)",
+    "note": "Reference read from the scan with some doubt; R. Yose the Priest's testimony on lineage is in Eduyot 8:2. Kept as printed."
+  },
+  "12": {
+    "he": "אר\"י",
+    "note": "Abbreviation; could also be R. Joshua or R. Judah; R. Yoḥanan is the usual expansion here."
+  },
+  "13": {
+    "he": "ברכות (מ\"ו.)",
+    "note": "The folio number is unclear in the scan (OCR פ\"); read מ\"ו."
+  },
+  "14": {
+    "he": "גטין (כ.)",
+    "note": "Folio unclear in the scan (OCR בי); read כ."
+  },
+  "15": {
+    "he": "כלים פ\"ט מ\"ש",
+    "note": "The mishnah number is unreadable; the OCR gives מ\"ש, which is not a possible number."
+  },
+  "16": {
+    "he": "פרה פ\"ט מ\"ג",
+    "note": "Chapter unclear (OCR פ\"ש); read פ\"ט."
+  },
+  "17": {
+    "he": "נגעים פ\"ט מ\"ד",
+    "note": "Chapter figure unclear on the scan (OCR ס\"ט); read פ\"ט."
+  }
+}

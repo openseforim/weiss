@@ -1,0 +1,106 @@
+{
+  "1": {
+    "he": "לפי האמוראים הבבליים",
+    "note": "The print reads לפי (\"according to\"); the sense requires לפני (\"before\"), as in line 10 (לפני גדולי החכמים). Translated \"before\"."
+  },
+  "2": {
+    "he": "ובשאט נפש",
+    "note": "Literally \"with despite of soul\" (Ezekiel 25:6); here evidently used for eager, wholehearted effort."
+  },
+  "3": {
+    "he": "מפסיקים לפורים",
+    "note": "Quoted from Soferim without context; the sense of מפסיקים here (interrupting the fasts on account of Purim) is uncertain; rendered literally."
+  },
+  "4": {
+    "he": "מ\"ק כ\"ח.",
+    "note": "As printed; on p. 219 (v2_10_08:20) Weiss gives Mo'ed Katan 24a and 26b for Evel Rabbati, so 28a looks wrong."
+  },
+  "5": {
+    "he": "רמב\"ן תוה\"א פי\"ד הג\"ה מיי' פי\"ב מה' אבל ה\"ז",
+    "note": "The chapter figure after תוה\"א is not clear on the scan (פי\"ד or פ\"ד); read as Torat ha-Adam ch. 14, then Hagahot Maimoniyyot on Hilkhot Evel 12:7."
+  },
+  "6": {
+    "he": "צונץ ג. פ. 711",
+    "note": "Page number as printed; it seems too high for Zunz's Gottesdienstliche Vorträge (cf. p. 88 cited on p. 221); editor to check."
+  },
+  "7": {
+    "he": "(רפ\"ג אבות פל\"ג מ\"ג)",
+    "note": "The middle figure is unclear on the scan (פל\"ג?); rendered as Avot 3:3. The opening of Derekh Eretz Rabbah ch. 3 parallels Avot 3:1."
+  },
+  "8": {
+    "he": "אפיקורסין פטורה",
+    "note": "פטורה is feminine; taken as referring to the garment. Line on v2_10_12 (next unit's page)."
+  },
+  "9": {
+    "he": "(פי\"' שבתעניות",
+    "note": "Chapter figure unclear in OCR and print; read as ch. 17 by sense (Soferim 17 on the fast-day reading)."
+  },
+  "10": {
+    "he": "המזוזה נכתבת בימין",
+    "note": "Printed נכתבת ('is written'); the sense requires 'is placed'. Kept the sense in brackets."
+  },
+  "11": {
+    "he": "ובמסכת כותים (ל\"ב)",
+    "note": "v2_10_13, OCR only: ל\"ב read as פ\"ב (ch. 2)."
+  },
+  "12": {
+    "he": "(חולין נ':)",
+    "note": "v2_10_13, OCR only, not checked on the scan; possibly ה': (5b), where the Kutim's slaughter is discussed."
+  },
+  "13": {
+    "he": "רי\"א",
+    "note": "Abbreviation could be R. Judah or R. Yose (both occurrences); left as R. Y."
+  },
+  "14": {
+    "he": "(מנחות ל\"ר:)",
+    "note": "v2_10_13, OCR only: ל\"ר read as ל\"ד (34b), where the one-section hand tefillin is discussed."
+  },
+  "15": {
+    "he": "של בית אגודא",
+    "note": "OCR אנודא; ג/נ not certain on the scan; read אגודא, family name uncertain."
+  },
+  "16": {
+    "he": "תני רי\"א",
+    "note": "The abbreviation may stand for R. Yose or R. Judah; rendered R. Yose, matching the Sefer Torah parallel."
+  },
+  "17": {
+    "he": "(רנ\"ב שם 24)",
+    "note": "Siglum unclear on the scan and not identified; perhaps רר\"ק (Raphael Kirchheim, on the minor tractates); kept as printed."
+  },
+  "18": {
+    "he": "בפסחים (עט:)",
+    "note": "The figure is hard to read on the scan (עט: or פא:); the baraita on the hidden grave stands at Pesaḥim 81b. Kept as read."
+  },
+  "19": {
+    "he": "(לג:) ד' צריכין חזוק",
+    "note": "The saying \"Four need strengthening\" stands at Berakhot 32b; the figure on the scan is unclear (לב: or לג:). Kept as read."
+  },
+  "20": {
+    "he": "אלו ההלכות מן השנויות ספורות ספורות",
+    "note": "Sense of the doubled ספורות uncertain; taken as \"taught by number, in counted lists\"."
+  },
+  "21": {
+    "he": "שוים ממש בכמותם",
+    "note": "בכמותם may mean \"in their quantity\" or \"like them\"; rendered as quantity."
+  },
+  "22": {
+    "he": "בדדו\"ד",
+    "note": "Abbreviation as read on the scan, unclear; perhaps a misprint for a work or journal of the author (e.g. בבה\"ת, *Beit Talmud*, vol. 5). Left in Hebrew."
+  },
+  "23": {
+    "he": "(ט:) תניא רמ\"א",
+    "note": "The folio figure is unclear on the scan (OCR מ:); read ט: by the order of the list."
+  },
+  "24": {
+    "he": "ג' יוצאים ... אבל שניהם",
+    "note": "The numeral looks like ג' (three), and three passages are cited, yet the text says שניהם (\"both of them\"); perhaps ב' was meant. Kept as printed."
+  },
+  "25": {
+    "he": "אבל בשמין נתנו טעם",
+    "note": "Sense of the quoted phrase uncertain; Weiss cites it for the late use of אבל ('but')."
+  },
+  "26": {
+    "he": "שנאמר ויקח בועז וגו'",
+    "note": "The words 'And Boaz took' match Ruth 4:13; Yerushalmi and Bavli Ketubot 7a cite Ruth 4:2 ('and he took ten men') for this law."
+  }
+}

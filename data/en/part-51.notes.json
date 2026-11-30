@@ -1,0 +1,78 @@
+{
+  "1": {
+    "he": "פט\"ו מ\"ב מ\"ג",
+    "note": "Scan unclear (OCR מ\"נ מ\"נ); read 15:2, 3, where the Schools of Shammai and Hillel dispute."
+  },
+  "2": {
+    "he": "וכשהיה בית הלל קיים",
+    "note": "Reading as on the scan; Weiss paraphrases R. Sherira's letter, and 'the House of Hillel' is odd there; editor may check."
+  },
+  "3": {
+    "he": "עדיות (פ\"א מ\"ט מ\"י פ\"ה ופ\"ח מ\"ז)",
+    "note": "Printed 'פ\"ה' without a mishnah number; kept as printed."
+  },
+  "4": {
+    "he": "והתעצומות",
+    "note": "Unusual word (lit. 'strengthenings'); rendered 'emphases'."
+  },
+  "5": {
+    "he": "לא תשיג גבול עולם",
+    "note": "Weiss's wording combines Deuteronomy 19:14 (לא תסיג גבול רעך) and Proverbs 22:28 (אל תסג גבול עולם); kept as he gives it."
+  },
+  "6": {
+    "he": "תקונ החכמים",
+    "note": "Last letter of the first word unclear on the scan; read תקוני ('the correctors among the sages')."
+  },
+  "7": {
+    "he": "שם פ\"י / מ\"ח מ\"ט",
+    "note": "Line break unclear on the scan (OCR 'ימ\"ח'); read ch. 10, mishnayot 8, 9; could be פי\"א."
+  },
+  "8": {
+    "he": "2) עי' פאה",
+    "note": "The print numbers this note 2), but the only call on the page is 1); treated as note 1."
+  },
+  "9": {
+    "he": "שם פ\"ח מ\"י",
+    "note": "Mishnah number barely legible (OCR מ\"); read 10."
+  },
+  "10": {
+    "he": "ברכות (יא:)",
+    "note": "OCR has (מא:); read יא: (Berakhot 11b), as the note itself cites it further on."
+  },
+  "11": {
+    "he": "פ\"ז מ\"ו",
+    "note": "Chapter letter blurred on the scan (OCR ש\":); read פ\"ז, which repeats the chapter just cited."
+  },
+  "12": {
+    "he": "מ\"ו. גטין",
+    "note": "Number cut off in OCR and faint on the scan; read מ\"ו."
+  },
+  "13": {
+    "he": "מי\"ד, שבועות",
+    "note": "Number unclear on the scan (OCR מי\"י); read מי\"ד. Several numbers here (e.g. Makkot 1:12, 2:14) exceed the usual numbering; kept as printed."
+  },
+  "14": {
+    "he": "ואת הסיפא",
+    "note": "Reads as printed ואת; perhaps for וזאת ('and this end'); rendered so."
+  },
+  "15": {
+    "he": "לר\"י ... לר\"ה",
+    "note": "Initials left unexpanded; the Amoraim meant (e.g. R. Yoḥanan / R. Hoshaya) cannot be fixed without the source."
+  },
+  "16": {
+    "he": "מ\"ש מ\"א פ\"ה ה\"א",
+    "note": "Printed with an extra מ\"א before the chapter; the body (p. 192) cites the same passage as מ\"ש פ\"ה ה\"א."
+  },
+  "17": {
+    "he": "מה נתנו נ\"ר או כ\"ר",
+    "note": "Abbreviations unclear; rendered literally."
+  },
+  "18": {
+    "he": "אני והו",
+    "note": "OCR has והוי; the scan is unclear; read והו, the known Bavli reading."
+  },
+  "19": {
+    "he": "ר\"י",
+    "note": "Abbreviation; could be Rav Judah (Rav Yehudah) rather than the Tanna R. Judah."
+  }
+}

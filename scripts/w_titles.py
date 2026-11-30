@@ -12,7 +12,8 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 EN = ROOT / "data" / "en"
-FIXED = {0: ("Title page and contents", "Weiss's table of contents for vol. 1, with his summaries of each chapter")}
+FIXED = {0: ("Title page and contents", "Weiss's table of contents for vol. 1, with his summaries of each chapter"),
+         29: ("Vol. 2: title page and contents", "Weiss's table of contents for vol. 2")}
 
 
 def blocks(p):
