@@ -98,7 +98,7 @@
    "notes": {
     "1": {
      "he": "(כ\"ד:)",
-     "note": "So read; the passage on the 'sword of peace' and 'the breath of our nostrils' is at Ta'anit 22b (perhaps כ\"ב:)."
+     "note": "So printed (כ\"ד:); the passage on the 'sword of peace', Pharaoh Necho and Josiah, with Lamentations 4:20, is at Ta'anit 22b."
     }
    }
   },
@@ -185,5 +185,8 @@
  "report": "Pages v2_09_15–v2_09_19 (pp. 198–202) proofread and translated; 7 rows (incl. the heading and summary line of Chapter 24), 15 footnotes; the last paragraph was finished on v2_09_20:1–8 (checked on that page's scan, tokens {v2_09_20:1} and {v2_09_20:2}). OCR errors fixed were mostly ג/נ, ח/ה/ת, ט/מ, ר/ד, ב/כ, spaced (emphasised) words rejoined, the missing call 4) on v2_09_19:29 and the dropped word את at v2_09_18:25 restored, and two footnote lines the OCR had merged (end of fn 2 / start of fn 3 on v2_09_17 and v2_09_19) split again. The editor should check: למטרה (OCR למטרת) at v2_09_16:19, שבהבו and the reference (כ\"ד:) in v2_09_16 fn 2 (Ta'anit 22b intended?), טז. for מז. in the same note, ה\"ג readings in v2_09_15 fns 1 and 3, תנ\"א in v2_09_18 fn 2, and the odd phrases נשאר מעל (v2_09_17:30) and מכל האמת (v2_09_17:28), kept as printed.",
  "by": "api claude-opus-5-5",
  "seconds": 0,
- "cost": 0.808
+ "cost": 0.808,
+ "edits": [
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+ ]
 }

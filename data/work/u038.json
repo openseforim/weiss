@@ -88,7 +88,7 @@
   {
    "page": "v1_11_03",
    "n": "1",
-   "en": "It is not the aim of this work to speak at length about the Jewish reckoning by the moon; but [I refer] to what others have written in recent times, and this is enough. See the article of the aged scholar R. Ḥayyim Zelig Slonimski in *Beit Talmud*, vol. 1, p. 253, and my reply⚠1, and in vol. 2 what the scholar R. Abraham Epstein answered him. And see especially the book *Mi-Qadmoniyyot ha-Yehudim* by the scholar A. E.⚠2, pp. 1–22.",
+   "en": "It is not the aim of this work to speak at length about the Jewish reckoning by the moon; but [I refer] to what others have written in recent times, and this is enough. See the article of the aged scholar R. Ḥayyim Zelig Slonimski in *Beit Talmud*, vol. 1, p. 253, and my reply⚠1, and in vol. 2 what the scholar R. Abraham Epstein answered him. And see especially the book *Mi-Qadmoniyyot ha-Yehudim* by the scholar A. E. [Abraham Epstein]⚠2, pp. 1–22.",
    "notes": {
     "1": {
      "he": "ותשובתי",
@@ -96,7 +96,7 @@
     },
     "2": {
      "he": "להחכם אע\"ש",
-     "note": "Abbreviation kept; probably Abraham Epstein, author of Mi-Qadmoniyyot ha-Yehudim (1887)."
+     "note": "אע\"ש: Abraham Epstein, author of Mi-Qadmoniyyot ha-Yehudim (Vienna 1887), whom Weiss names in full just before."
     }
    }
   },
@@ -129,5 +129,8 @@
    "notes": {}
   }
  ],
- "report": "Pages 184-188 (v1_10_18, v1_11_02-05) proofread and translated, from the opening of Book Five / Chapter 21 to the end of the paragraph on v1_11_06:8. OCR fixes were mostly letter confusions (ג/נ, ז/ו, ס/ם, ח/ה, ד/ר), dropped footnote call 1) on p. 184, and the catchwords (מ\"ז) and מחליטים removed. Editor should check: the two-line summary heading on p. 184 is one row; the blurred words in p. 184 n. 1 (והנה) and p. 186 n. 1 (ותשובתי, אע\"ש); and the flagged references (Sanhedrin 32a, Yoma 32b, Keritot 28a, Judah ben Bava)."
+ "report": "Pages 184-188 (v1_10_18, v1_11_02-05) proofread and translated, from the opening of Book Five / Chapter 21 to the end of the paragraph on v1_11_06:8. OCR fixes were mostly letter confusions (ג/נ, ז/ו, ס/ם, ח/ה, ד/ר), dropped footnote call 1) on p. 184, and the catchwords (מ\"ז) and מחליטים removed. Editor should check: the two-line summary heading on p. 184 is one row; the blurred words in p. 184 n. 1 (והנה) and p. 186 n. 1 (ותשובתי, אע\"ש); and the flagged references (Sanhedrin 32a, Yoma 32b, Keritot 28a, Judah ben Bava).",
+ "edits": [
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+ ]
 }

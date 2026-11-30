@@ -56,11 +56,11 @@
   {
    "page": "v1_04_11",
    "n": "1",
-   "en": "See *Me'or Einayim*, chapters 56 and 58; the book *Karmei Shomron* by R. Raphael Kirchheim, p. 33; and further in M.E., ch. 9.⚠1 As to the question how they could change the script on the word of a prophet, when no prophet is permitted to introduce anything new from now on: a similar question was asked in the Gemara (Shabbat 102b)⚠2 about mem, nun, ṣade, pe, kaf, [of which it is said] “the Seers said them”; and they answered that [the forms] had been forgotten and they established them again. So too is the matter with the script; and therefore R. Eliezer ben Jacob said that the prophets testified, and not that they permitted.⚠3",
+   "en": "See *Me'or Einayim*, chapters 56 and 58; the book *Karmei Shomron* by R. Raphael Kirchheim, p. 33; and further in M. E. [*Me'or Einayim*], ch. 9.⚠1 As to the question how they could change the script on the word of a prophet, when no prophet is permitted to introduce anything new from now on: a similar question was asked in the Gemara (Shabbat 102b)⚠2 about mem, nun, ṣade, pe, kaf, [of which it is said] “the Seers said them”; and they answered that [the forms] had been forgotten and they established them again. So too is the matter with the script; and therefore R. Eliezer ben Jacob said that the prophets testified, and not that they permitted.⚠3",
    "notes": {
     "1": {
      "he": "ועוד במ\"ע פ\"ט",
-     "note": "Abbreviation unclear: perhaps Me'or Einayim again, or a journal (מכתב עתי)."
+     "note": "מ\"ע read as מאור עינים: Weiss has named the book and cited two of its chapters earlier in the same note; ועוד takes up the references again after Kirchheim."
     },
     "2": {
      "he": "(שבת קב:)",
@@ -79,5 +79,8 @@
    "notes": {}
   }
  ],
- "report": "Pages v1_04_09 to v1_04_13 (pp. 54-58) proofread; fixed OCR errors were mainly ז read as ו, ג as נ, ח as ת/ה, ר as ד, a garbled spaced first line on p. 56 and p. 58, and stray catchwords. Check: pp. 54-55 hold no paragraph break, so the paragraph begun on v1_04_08 runs to v1_04_10:40 and must be translated in full by u011 (it needs v1_04_10 too); the last row (v1_04_13:29) runs through v1_04_14 to v1_04_15:16 and was finished from unit 13's proofread files. Footnote 1 of v1_04_11 seems to end unfinished; the call on v1_04_14:35 is printed 2) (OCR read 3))."
+ "report": "Pages v1_04_09 to v1_04_13 (pp. 54-58) proofread; fixed OCR errors were mainly ז read as ו, ג as נ, ח as ת/ה, ר as ד, a garbled spaced first line on p. 56 and p. 58, and stray catchwords. Check: pp. 54-55 hold no paragraph break, so the paragraph begun on v1_04_08 runs to v1_04_10:40 and must be translated in full by u011 (it needs v1_04_10 too); the last row (v1_04_13:29) runs through v1_04_14 to v1_04_15:16 and was finished from unit 13's proofread files. Footnote 1 of v1_04_11 seems to end unfinished; the call on v1_04_14:35 is printed 2) (OCR read 3)).",
+ "edits": [
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+ ]
 }

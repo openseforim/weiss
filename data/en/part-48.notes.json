@@ -24,90 +24,86 @@
     "note": "The abbreviation may stand for R. Eliezer or R. Eleazar."
   },
   "7": {
-    "he": "תימור של לבנה",
-    "note": "Rendering of תימור (column, beam) uncertain."
-  },
-  "8": {
     "he": "ובלילה למעלה מן הקרקע",
     "note": "Read so on the scan; the sense of the passage requires 'below the earth' (למטה מן הקרקע). Check the scan."
   },
-  "9": {
+  "8": {
     "he": "לוציאוס פירוס",
     "note": "Printed פירוס; taken as Lucius Verus."
   },
-  "10": {
+  "9": {
     "he": "כי כן דורש הזמן",
     "note": "Last words of the note blurred on the scan (OCR דרים הומי); read as in the body text."
   },
-  "11": {
+  "10": {
     "he": "ובתוספ' ע\"ז פ\"ה צ\"ע",
     "note": "צ\"ע taken as 'requires study'; the sense of the abbreviation here is unclear."
   },
-  "12": {
+  "11": {
     "he": "פסחים (צ.)",
     "note": "The folio letter is blurred on the scan (OCR blank); read צ."
   },
-  "13": {
+  "12": {
     "he": "פרסם עצמו בב' ימים",
     "note": "Meaning unclear; rendered literally."
   },
-  "14": {
+  "13": {
     "he": "ברואה דם מ\"ת",
     "note": "Abbreviation מ\"ת not resolved; left untranslated."
   },
-  "15": {
+  "14": {
     "he": "על תזבח את הפסח",
     "note": "Wording of the verse unclear on the scan (OCR תובח את הפסת)."
   },
-  "16": {
+  "15": {
     "he": "דבחדש פ\"כ",
     "note": "Mekhilta Ba-Ḥodesh has only 11 sections; the figure looks wrong."
   },
-  "17": {
+  "16": {
     "he": "נגד ריב\"י",
-    "note": "Abbreviation not resolved (perhaps R. Yose son of R. Judah or R. Ishmael son of R. Yose)."
+    "note": "ריב\"י = R. Yose son of R. Judah, the author of the kal va-ḥomer in Mo'ed Katan 7b."
   },
-  "18": {
+  "17": {
     "he": "יבמות (צג:)",
     "note": "Folio blurred on the scan (OCR צנ); read צג."
   },
-  "19": {
+  "18": {
     "he": "שם שלח פ' פ\"ה",
     "note": "'As murmurers' (Numbers 11:1) belongs to Beha'alotekha (Sifre §85), not Shelaḥ; reference kept as printed."
   },
-  "20": {
+  "19": {
     "he": "שבת (פו.)",
     "note": "Folio badly printed (OCR 10.); read פו."
   },
-  "21": {
+  "20": {
     "he": "(אבות פ\"ה)",
     "note": "'Do not look at the jug' stands in Avot 4:20 in the usual numbering."
   },
-  "22": {
+  "21": {
     "he": "ישוב מדינה",
-    "note": "Rendered literally; probably 'a livelihood, civil affairs'."
+    "note": "Literally 'the settlement of a country' (ישוב מדינה). The Mekhilta has already spoken of teaching a son a trade; Rabbi adds the duties of life in the community."
   },
-  "23": {
+  "22": {
     "he": "שם בשלח פ\"ב",
     "note": "Section number blurred (OCR פ\"צ); read פ\"ב."
   },
-  "24": {
+  "23": {
     "he": "(שבת ח:)",
     "note": "Reference as read on the scan; it looks doubtful for this rule. Check."
   },
-  "25": {
+  "24": {
     "he": "ודר\"ח בריה\"ג",
     "note": "ר\"ח could be R. Ḥanina or R. Ḥananiah."
   },
-  "26": {
+  "25": {
     "he": "נראין דר\"י בדמים ודר\"י בולד",
-    "note": "Both names are ר\"י; R. Judah and R. Yose is a guess."
+    "note": "Both names are printed ר\"י. In Yerushalmi Yevamot 4:11 the saying is 'R. Judah on the blood and R. Yose on the child' (so the Mechon Mamre text); some texts give the names the other way round. דמים here is menstrual blood."
   },
-  "27": {
+  "26": {
     "he": "שבועות פ\"י",
     "note": "On v2_08_06; OCR פ\"י, but Tosefta Shevuot has only six chapters; read פ\"א from the scan, uncertain."
   },
-  "28": {
+  "27": {
     "he": "ר' חייא בן זמנו",
     "note": "OCR בן זמני; read בן זמנו 'his contemporary'. The Gemara (Ḥullin 85a) names R. Ḥiyya bar Abba citing R. Yoḥanan."
   }

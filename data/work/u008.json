@@ -19,7 +19,7 @@
     },
     "2": {
      "he": "כי איפא מצא תשלומים לחג?",
-     "note": "Terse argument; read: a make-up is possible only for a festival kept in its time, so the seven days cannot be explained as a make-up."
+     "note": "Weiss asks what precedent could extend the make-up of the second month (Numbers 9:9–12), which is for the Passover offering, to a whole seven-day festival (2 Chronicles 30:21)."
     }
    }
   },
@@ -107,5 +107,8 @@
    }
   }
  ],
- "report": "Pages v1_03_14 to v1_03_18 (pp. 34-38) proofread and translated; p. 34 and p. 35 lines 1-19 continue the paragraph from p. 33 and are left to unit 7, and the last paragraph is finished from p. 39 lines 1-4. OCR errors fixed were mainly ג/נ, ר/ד, ח/ת/ה, ט/מ, ס/ם, ז/ו and broken superscript calls; the editor should check the blurred small-type footnotes of p. 35 (the name דרציר, the reference מ\"ב ט\"ז, ה'), the word האסריים on p. 34 line 9, and the references flagged with ⚠ notes (Jer 3:35, 7:21, 18:22, 1 Kings 4, Makkot 23a, 2 Chr 31:21)."
+ "report": "Pages v1_03_14 to v1_03_18 (pp. 34-38) proofread and translated; p. 34 and p. 35 lines 1-19 continue the paragraph from p. 33 and are left to unit 7, and the last paragraph is finished from p. 39 lines 1-4. OCR errors fixed were mainly ג/נ, ר/ד, ח/ת/ה, ט/מ, ס/ם, ז/ו and broken superscript calls; the editor should check the blurred small-type footnotes of p. 35 (the name דרציר, the reference מ\"ב ט\"ז, ה'), the word האסריים on p. 34 line 9, and the references flagged with ⚠ notes (Jer 3:35, 7:21, 18:22, 1 Kings 4, Makkot 23a, 2 Chr 31:21).",
+ "edits": [
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+ ]
 }

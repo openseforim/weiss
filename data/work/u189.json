@@ -75,17 +75,13 @@
   {
    "page": "v2_10_02",
    "n": "3",
-   "en": "I copy here the external mishnayot of this kind in tractate Berakhot. See there (3a): \"For three reasons one does not enter [a ruin].\" (3b): \"The night has four watches.\" (10b): \"Hezekiah did six things.\" (33b)⚠1: \"Four need strengthening.\" (33a): \"Three things, much of which is bad.\" (43b): \"Six things are unbecoming for a disciple of the sages.\" (50b): \"Four things were said of bread.\" (51a): \"Six things were said of asparagus.\" (56b): \"Four things were said of an ox.\" (57b): \"There are three kings.\" (61a): \"There are two kidneys.\" These halakhot are among those taught as numbered lists.⚠2 And of the rules of conduct [derekh eretz]: (46b): \"One does not show honor on the roads.\" (47a): \"Two wait for one another at the dish.\" (61a): \"One who counts out coins from his hand into a woman's hand.\" (62a): \"Who is modest?\" Of the rules of physicians: (40a): \"One who follows his eating with water.\" (44b): \"Spleen is good for the teeth.\" (Ibid.): \"A small salted fish.\" (51a): \"Asparagus is good for the heart.\" Various aggadot: (27b): \"It happened with a certain disciple.\" (28b): \"When R. Eliezer fell ill.\" (Ibid.): \"Simeon ha-Paqoli.\" (32b): \"The early pious men.\" (Ibid.): \"It happened with a pious man.\" (33b): \"It happened in a certain place.\" (34b): \"It happened that his son fell ill.\" (35b): \"'And you shall gather in your grain' — why does Scripture say this?\" (47b): \"Who is an am ha-aretz?\" (56b): \"One who sees a reed in a dream.\" (57b): \"A dead man in the house.\" (61a): \"The kidneys counsel.\" (61b): \"Once the [wicked] kingdom decreed.\" (63b): \"When our Rabbis entered\" etc. These external mishnayot, all of which have the character of aggadah, are exactly equal in their quantity⚠3 to our Mishnah of tractate Berakhot.",
+   "en": "I copy here the external mishnayot of this kind in tractate Berakhot. See there (3a): \"For three reasons one does not enter [a ruin].\" (3b): \"The night has four watches.\" (10b): \"Hezekiah did six things.\" (33b)⚠1: \"Four need strengthening.\" (33a): \"Three things, much of which is bad.\" (43b): \"Six things are unbecoming for a disciple of the sages.\" (50b): \"Four things were said of bread.\" (51a): \"Six things were said of asparagus.\" (56b): \"Four things were said of an ox.\" (57b): \"There are three kings.\" (61a): \"There are two kidneys.\" These halakhot are among those taught as numbered lists. And of the rules of conduct [derekh eretz]: (46b): \"One does not show honor on the roads.\" (47a): \"Two wait for one another at the dish.\" (61a): \"One who counts out coins from his hand into a woman's hand.\" (62a): \"Who is modest?\" Of the rules of physicians: (40a): \"One who follows his eating with water.\" (44b): \"Spleen is good for the teeth.\" (Ibid.): \"A small salted fish.\" (51a): \"Asparagus is good for the heart.\" Various aggadot: (27b): \"It happened with a certain disciple.\" (28b): \"When R. Eliezer fell ill.\" (Ibid.): \"Simeon ha-Paqoli.\" (32b): \"The early pious men.\" (Ibid.): \"It happened with a pious man.\" (33b): \"It happened in a certain place.\" (34b): \"It happened that his son fell ill.\" (35b): \"'And you shall gather in your grain' — why does Scripture say this?\" (47b): \"Who is an am ha-aretz?\" (56b): \"One who sees a reed in a dream.\" (57b): \"A dead man in the house.\" (61a): \"The kidneys counsel.\" (61b): \"Once the [wicked] kingdom decreed.\" (63b): \"When our Rabbis entered\" etc. These external mishnayot, all of which have the character of aggadah, are exactly equal in their quantity⚠2 to our Mishnah of tractate Berakhot.",
    "notes": {
     "1": {
      "he": "(לג:) ד' צריכין חזוק",
      "note": "The saying \"Four need strengthening\" stands at Berakhot 32b; the figure on the scan is unclear (לב: or לג:). Kept as read."
     },
     "2": {
-     "he": "אלו ההלכות מן השנויות ספורות ספורות",
-     "note": "Sense of the doubled ספורות uncertain; taken as \"taught by number, in counted lists\"."
-    },
-    "3": {
      "he": "שוים ממש בכמותם",
      "note": "בכמותם may mean \"in their quantity\" or \"like them\"; rendered as quantity."
     }
@@ -170,5 +166,8 @@
  "report": "Pages v2_10_02–v2_10_06 done (5 rows: the paragraph continuing from p. 212 at the top of v2_10_02 is left to the previous unit; 13 footnotes; footnote 2 of v2_10_06 and the last paragraph finished from v2_10_07, whose lines were read on the scan strips provided, with tokens {v2_10_07:1} and {v2_10_07:2}). OCR errors fixed: נ/ג, ד/ר, ה/ח, ת/ח, ם/ס, מ/ט, ב/כ; restored missed lines (end of fn 4 on v2_10_02, first line of fn 1 and last line of fn 2 on v2_10_03), missed calls 4) on v2_10_02 and v2_10_03 and 1) on v2_10_07, and the star misread for 4) on v2_10_02. Editor should check: several folio figures in the long lists of fn 3 on v2_10_02 and fn 3 on v2_10_03 (small type, partly read by order and sense), the abbreviation בדדו\"ד in fn 4 of v2_10_02, לפי for לפני in v2_10_04:7, and ג' against שניהם in fn 4 of v2_10_03. Rows: 5; footnotes: 13.",
  "by": "api claude-opus-5-5",
  "seconds": 0,
- "cost": 0.785
+ "cost": 0.785,
+ "edits": [
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+ ]
 }

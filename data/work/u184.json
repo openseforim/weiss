@@ -118,18 +118,18 @@
   {
    "page": "v2_09_08",
    "n": "1",
-   "en": "In many places we find in the Yerushalmi “some teach thus and some teach thus” with reference to the reading of the Mishnah, that is, this one read so and that one read so. And at times it says, “Whoever teaches thus supports R. So-and-so, and whoever teaches thus supports R. So-and-so”; and the intention is: since R. So-and-so said thus, we learn from this that his reading in his Mishnah was thus. See Kil'ayim 7:7: “From when does grain become consecrated? From when it reaches a third [of its growth],” and the reading of the Bavli is “from when it takes root.” And it says in the Gemara: “Some teach ‘from when it reaches a third’ and some teach ‘from when it takes root’; whoever says ‘from when it reaches a third’ supports R. Y., and whoever says ‘from when it takes root’ supports R. H.”⚠1 It is not that R. Y. and R. H. made the readings; rather they found these readings, and this one took hold of the one and that one of the other; and the expression “supports” proves it. And see Berakhot 5:3: some teach “upon” and some teach “unto”; Pe'ah 5:1: some teach nemushot and some teach meshushot; Ḥallah 1:1: some teach “before Passover” and some teach “before the Omer”; Eruvin 7:4: some teach “they make an eruv with two” and some teach “they make an eruv with one.” See also Betzah, end of ch. 4; Sotah 7:1; Avodah Zarah 3:7; and the like in many places. And since the Talmud varies its language, and here says “we teach — and some teach,” and there says “some teach and some teach” and does not say “we teach and some teach,” although for the most part the reading in our Mishnah is like one of them, we learn from this that where it says “some teach and some teach,” the original reading was uncertain to it, and every “we teach” is the received reading.",
+   "en": "In many places we find in the Yerushalmi “some teach thus and some teach thus” with reference to the reading of the Mishnah, that is, this one read so and that one read so. And at times it says, “Whoever teaches thus supports R. So-and-so, and whoever teaches thus supports R. So-and-so”; and the intention is: since R. So-and-so said thus, we learn from this that his reading in his Mishnah was thus. See Kil'ayim 7:7: “From when does grain become consecrated? From when it reaches a third [of its growth],” and the reading of the Bavli is “from when it takes root.” And it says in the Gemara: “Some teach ‘from when it reaches a third’ and some teach ‘from when it takes root’; whoever says ‘from when it reaches a third’ supports R. Y. [Yoḥanan], and whoever says ‘from when it takes root’ supports R. H. [Hoshaya]”⚠1 It is not that R. Y. and R. H. made the readings; rather they found these readings, and this one took hold of the one and that one of the other; and the expression “supports” proves it. And see Berakhot 5:3: some teach “upon” and some teach “unto”; Pe'ah 5:1: some teach nemushot and some teach meshushot; Ḥallah 1:1: some teach “before Passover” and some teach “before the Omer”; Eruvin 7:4: some teach “they make an eruv with two” and some teach “they make an eruv with one.” See also Betzah, end of ch. 4; Sotah 7:1; Avodah Zarah 3:7; and the like in many places. And since the Talmud varies its language, and here says “we teach — and some teach,” and there says “some teach and some teach” and does not say “we teach and some teach,” although for the most part the reading in our Mishnah is like one of them, we learn from this that where it says “some teach and some teach,” the original reading was uncertain to it, and every “we teach” is the received reading.",
    "notes": {
     "1": {
      "he": "לר\"י ... לר\"ה",
-     "note": "Initials left unexpanded; the Amoraim meant (e.g. R. Yoḥanan / R. Hoshaya) cannot be fixed without the source."
+     "note": "R. Yoḥanan and R. Hoshaya: the Yerushalmi (Kilayim 7:5 in the Vilna division, on Mishnah Kilayim 7:7) pairs משתשליש with R. Yoḥanan and משתשריש with R. Hoshaya."
     }
    }
   },
   {
    "page": "v2_09_08",
    "n": "2",
-   "en": "In *He-Ḥalutz*, vol. 1, R. J. H. Schorr brought a proof of this from Yerushalmi Ma'aser Sheni 5:1⚠1: Zonai asked Rabbi: “What did they teach, N. R. or K. R.?”⚠2 He said to him: “Go out and ask R. Isaac the Great, with whom I examined the whole Mishnah.” And also a proof from Yerushalmi Ketubbot 4:11 and Bava Batra 8:8; and he aimed well. And I remark here on his article in vol. 6, 32, on the readings of the Mishnah, which in some of its words was a guide to me in this. And R. Z. Frankel, in *Mevo ha-Yerushalmi*, ch. 3, also treated this matter at length in a fine essay, and I see that he too agrees in most things with the aforementioned article.",
+   "en": "In *He-Ḥalutz*, vol. 1, R. J. H. Schorr brought a proof of this from Yerushalmi Ma'aser Sheni 5:1⚠1: Zonai asked Rabbi: “What did they teach, N. R. [neta reva'i, 'fourth-year planting'] or K. R. [kerem reva'i, 'fourth-year vineyard']?”⚠2 He said to him: “Go out and ask R. Isaac the Great, with whom I examined the whole Mishnah.” And also a proof from Yerushalmi Ketubbot 4:11 and Bava Batra 8:8; and he aimed well. And I remark here on his article in vol. 6, 32, on the readings of the Mishnah, which in some of its words was a guide to me in this. And R. Z. Frankel, in *Mevo ha-Yerushalmi*, ch. 3, also treated this matter at length in a fine essay, and I see that he too agrees in most things with the aforementioned article.",
    "notes": {
     "1": {
      "he": "מ\"ש מ\"א פ\"ה ה\"א",
@@ -137,7 +137,7 @@
     },
     "2": {
      "he": "מה נתנו נ\"ר או כ\"ר",
-     "note": "Abbreviations unclear; rendered literally."
+     "note": "נ\"ר = נטע רבעי, כ\"ר = כרם רבעי: which wording of the Mishnah to teach (Yerushalmi Ma'aser Sheni 5:1, Venice 55d, where 'vineyard' stands first)."
     }
    }
   },
@@ -179,5 +179,8 @@
  "report": "Pages v2_09_05 to v2_09_09 (pp. 188–192) proofread and translated; the last paragraph was finished from v2_09_10 (p. 193, checked on its scan). OCR errors fixed: the usual ג/נ, ט/מ/ש, ר/ד, ח/ה/ת confusions (e.g. הקימע → הקיטע, דמבריח → דטבריה, ובל\"ם → ובל\"ס, זעירא for ועירא), dropped words restored (p. 191 'ובני בניו', 'ורבו'; the first line of p. 188 was garbled), catchwords dropped, and the last footnote line of p. 192 ('ה\"ו ובכ\"מ.'), missing from the OCR, was added from the scan. The editor should check the long Mishnah reference lists in the footnotes of p. 188, where many chapter and mishnah numbers are small and blurred (see the ⚠ notes); several numbers follow a non-standard numbering and were kept as printed. Rows: 3; footnotes: 15.",
  "by": "api claude-opus-5-5",
  "seconds": 0,
- "cost": 1.098
+ "cost": 1.098,
+ "edits": [
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+ ]
 }

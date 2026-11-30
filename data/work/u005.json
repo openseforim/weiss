@@ -21,7 +21,7 @@
    "notes": {
     "1": {
      "he": "באותיות אשר תבואנה",
-     "note": "Printed so; read as Aramaic-style אתיות, 'coming [times]'; perhaps a misprint for בעתות."
+     "note": "Printed באותיות: the biblical הָאֹתִיּוֹת, 'the things to come' (Isaiah 41:23), made plain by אשר תבואנה; Weiss uses the same phrase in vol. 2, p. 2 (answer by Codex)."
     },
     "2": {
      "he": "(שם י\"ו, ט')",
@@ -87,7 +87,7 @@
    "notes": {
     "1": {
      "he": "הלא מונח החטא",
-     "note": "Print unclear (looks like מתח ההטא); read מונח החטא, 'there lies the sin'."
+     "note": "The middle word is unclear in the small type (it looks like מתח ההטא); read מונח החטא, 'that is where the sin lies', which fits the argument of the note."
     }
    }
   },
@@ -102,7 +102,7 @@
     },
     "2": {
      "he": "ב\"ב ט\"ו: וזבחים ל'.",
-     "note": "The passage is at Bava Batra 15a; the colon may be a separator, not the folio side. Kept as printed."
+     "note": "So printed (ב\"ב ט\"ו: וזבחים ל'). The passages are Bava Batra 15a and Menaḥot 30a, where the last eight verses and R. Simeon's objection that the Torah could not have lacked even one letter are discussed; Zevaḥim 30a does not fit. Kept as printed."
     }
    }
   },
@@ -150,5 +150,8 @@
    }
   }
  ],
- "report": "Pages v1_02_19, v1_02_20, v1_02_21, v1_03_02 and v1_03_03 (printed pp. 19-23) proofread and translated. OCR errors fixed were mostly ח/ה/ת, ר/ד, ג/נ, ז/ו, ט/מ, ס/ם and כ/ב confusions, lost hyphen-marks and quotes, the Latin word (theoriae) on p. 23, and a last footnote line on p. 20 that the OCR dropped ('הכבד (פירסט ערך שנן).'). The paragraph that begins on p. 23 runs through all of p. 24 and ends at v1_03_05:10 (p. 25), so the last row is finished from v1_03_05 lines 1-10 and carries the calls {v1_03_04:1} and {v1_03_05:1}; the editor should check that unit 6 does not translate those lines again. Also check the name כיניאום in note 3 of p. 20 and several references flagged as printed (Jer. 5:8, Mal. 2:6-5, Deut. 16:9, 2 Sam. 1:15, Mishnah ch. 5)."
+ "report": "Pages v1_02_19, v1_02_20, v1_02_21, v1_03_02 and v1_03_03 (printed pp. 19-23) proofread and translated. OCR errors fixed were mostly ח/ה/ת, ר/ד, ג/נ, ז/ו, ט/מ, ס/ם and כ/ב confusions, lost hyphen-marks and quotes, the Latin word (theoriae) on p. 23, and a last footnote line on p. 20 that the OCR dropped ('הכבד (פירסט ערך שנן).'). The paragraph that begins on p. 23 runs through all of p. 24 and ends at v1_03_05:10 (p. 25), so the last row is finished from v1_03_05 lines 1-10 and carries the calls {v1_03_04:1} and {v1_03_05:1}; the editor should check that unit 6 does not translate those lines again. Also check the name כיניאום in note 3 of p. 20 and several references flagged as printed (Jer. 5:8, Mal. 2:6-5, Deut. 16:9, 2 Sam. 1:15, Mishnah ch. 5).",
+ "edits": [
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+ ]
 }

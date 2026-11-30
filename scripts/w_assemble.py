@@ -88,7 +88,9 @@ def check_and_align(vol):
         return order.get(st, -1), (int(m.group(1)) + (0.5 if m.group(2) else 0)) if m else 0
     for u in units:
         mine = [i for i, h in enumerate(he) if page_unit.get(h["start"]) == u["unit"]]
-        rows = sorted(u["rows"], key=row_key)
+        # a unit's own row order, unless its pages were out of order (vol. 2 file 07, cut from a text sort of stems)
+        in_order = u["pages"] == sorted(u["pages"], key=wtext.stem_key)
+        rows = u["rows"] if in_order else sorted(u["rows"], key=row_key)
         if len(mine) != len(rows):
             bad += 1
             print(f"u{u['unit']:03d}: {len(mine)} Hebrew units begin on its pages, {len(rows)} English rows")

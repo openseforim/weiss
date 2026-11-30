@@ -56,7 +56,7 @@
     },
     "4": {
      "he": "ובירוש' סנהדרין פ\"י צ\"ע",
-     "note": "צ\"ע taken as 'requires examination'; possibly a garbled halakhah number. Line on the next unit's page."
+     "note": "צ\"ע = צריך עיון, 'requires examination': Weiss's own reservation about the Yerushalmi reference. The saying is also in Avot 6:8; the Yerushalmi passage he meant is not found."
     }
    }
   }
@@ -178,5 +178,8 @@
  "report": "Pages v2_08_06–v2_08_10 (pp. 163–167) proofread and translated: 5 rows (2 paragraphs, 2 headings of ch. 20, and one long paragraph running from p. 165 to p. 168 line 15) and 17 footnotes; the top of v2_08_06 (body and the unnumbered note continuation) was left to the previous unit. OCR errors fixed were mainly ג/נ, ח/ת/ה, ט/מ, ס/ם, ר/ד, ב/כ (e.g. הגדולים, גטין, חפשית, סוטה, רשב\"ג, הורקנוס), plus a merged footnote line on v2_08_10 (fn 1 split into its two printed lines) and stray catchwords dropped. The lines finishing the last paragraph (v2_08_11:1–15) and the end of fn 5 of v2_08_10 (v2_08_11:40–41) were read from the next unit's page image; the editor should check the uncertain readings: ומחודד (v2_08_06:12), במקום אחר/אחד (06:31), דרך אחד (08:17), ומי יפון (08:27), סנהדרין צ\"ח (08:29), שבת פ\"י ה\"ה (08 fn 3), יבמות ק\"ח (09:21), שבת קי\"ז (10:17), and the reference forms (עה)/(יד) in 09 fn 4. Rows: 5; footnotes: 17.",
  "by": "api claude-opus-5-5",
  "seconds": 0,
- "cost": 0.784
+ "cost": 0.784,
+ "edits": [
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+ ]
 }

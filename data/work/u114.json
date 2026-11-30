@@ -156,7 +156,7 @@
    "notes": {
     "1": {
      "he": "אר\"י",
-     "note": "Abbreviation; could also be R. Joshua or R. Judah; R. Yoḥanan is the usual expansion here."
+     "note": "אר\"י = R. Yoḥanan: in Yerushalmi Berakhot 1:4 (Venice 3b) the saying that the heavenly voice went forth at Yavneh is R. Bibi's in the name of R. Yoḥanan."
     }
    }
   }
@@ -164,5 +164,8 @@
  "report": "Pages v2_03_29–v2_03_33 (pp. 61–65) done: 10 rows (6 paragraphs, 4 heading rows) and 7 footnotes; the last paragraph was finished on v2_04_02 (to line 16, calls 1 and 2 tokened) using its attached image. OCR errors fixed were mostly נ/ג (גזרו, מנהג, נהגו, גמרא throughout), ח/ה, מ/ס, ב/כ, plus a word lost at the start of v2_03_29:6 (שתקן), the lost third line of fn 1 on v2_03_29 (של תורה תקנו?), and readings in the footnotes (הסריקין, בגיטין, מורייס). Editor please check: v2_03_29:11 (מגלה ח':) kept as printed though Megillah 5b is meant; v2_03_29:17 read זרים (first letter faint); v2_03_29:36 ובר\"מ read ובכ\"מ; v2_03_33:16 לבקשות read לבקשת and v2_03_33:32 העמים read העמיסו; v2_03_31 fn 2 לא נכלה and v2_03_30 fn 2 ס\"ל are uncertain.",
  "by": "api claude-opus-5-5",
  "seconds": 0,
- "cost": 0.737
+ "cost": 0.737,
+ "edits": [
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+ ]
 }
