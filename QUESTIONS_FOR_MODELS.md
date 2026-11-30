@@ -40,10 +40,10 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ## Contents
 
-- **A. Readings: letters, words and figures that are unclear in the print** (279 questions)
-- **B. References: Weiss's citation does not fit the source as we find it** (11 questions)
+- **A. Readings: letters, words and figures that are unclear in the print** (266 questions)
+- **B. References: Weiss's citation does not fit the source as we find it** (22 questions)
 - **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (5 questions)
-- **D. Sense: phrases whose meaning or construction is uncertain** (34 questions)
+- **D. Sense: phrases whose meaning or construction is uncertain** (33 questions)
 
 
 ## A. Readings: letters, words and figures that are unclear in the print
@@ -1021,301 +1021,207 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ### Part 37: Chapter Eight: Rabban Gamaliel II was Nasi in Yavneh (vol. 2)
 
-#### P37-2 (vol. 2, p. 66; row 6)
+#### P37-30 (vol. 2, p. 72; row 12)
 
-- **Hebrew:** (ברכות ט"ו:)
-- **Our English:** …r the distress of his own soul (Sanhedrin 104b; Lamentations Rabbah, section “She weeps”)? So much so that even to his slave he showed kindness, and as a father the son he delights in [cf. Proverbs 3:12], he would favor him and be gracious to him (Berakhot 15b⚠2). And not only this; indeed toward every person, without dist…
-- **Our note now:** Next unit's page; OCR reads ט"ו and the scan is not clear; the story of Tabi stands in Berakhot 16b (ט"ז). Kept as read.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=2) · [reader](https://openseforim.org/weiss/part-37.html#n2)
+- **Hebrew:** תאב אני מתי תבא
+- **Our English:** …whether she is forbidden or permitted to the levir. It is a dispute of the House of Shammai and the House of Hillel. And concerning this matter R. Tarfon said: "I long for the co-wife of the daughter to come into my hands, so that I may marry her!" (Yevamot 15⚠30). From the sense of this language it appears that not only di…
+- **Our note now:** Yevamot 15a emends 'and marry her' (ואשאנה) to 'and marry her off' (ואשיאנה), the view of the House of Hillel. Yerushalmi Yevamot 1:6 reads 'that I might marry her off to a priest' (שאשיאה לכהונה).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_08.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=8) · [reader](https://openseforim.org/weiss/part-37.html#n30)
 
-#### P37-6 (vol. 2, p. 67; row 7)
-
-- **Hebrew:** למנות החסרון
-- **Our English:** …xed communal service in prayer, for the fixed service was the sacrificial service. But after the Temple was destroyed, the altars demolished and the sacrifices ceased, the communal service had indeed come to an end; therefore Rabban Gamaliel saw fit to make up⚠6 this lack by establishing the service of prayer in place of t…
-- **Our note now:** Literally "to count the lack"; probably a misprint for למלאות, "to fill"; translated by sense.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=3) · [reader](https://openseforim.org/weiss/part-37.html#n6)
-
-#### P37-9 (vol. 2, p. 73; row 12)
+#### P37-34 (vol. 2, p. 73; row 12)
 
 - **Hebrew:** גם נגדו התרים ר"ג
-- **Our English:** …House of Shammai. And this suspicion was justified in their eyes when they were told that he had also done this: he had decided the matter of the co-wife of the daughter according to the House of Shammai. Against him too Rabban Gamaliel complained⚠9, only not with all his wrath; rather, he sent to him three of…
-- **Our note now:** התרים is unclear; read as התרעם 'complained', or 'raised [his voice]'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=9) · [reader](https://openseforim.org/weiss/part-37.html#n9)
-
-#### P37-13 (vol. 2, p. 69; Weiss's note 2)
-
-- **Hebrew:** ברכות (מ"ו.)
-- **Our English:** v2_04_05:2) See Berakhot (46a),⚠13 ibid. (53a); Demai 3:1; Shabbat (113a); Beitzah (14a); Sukkah…
-- **Our note now:** The folio number is unclear in the scan (OCR פ"); read מ"ו.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=5) · [reader](https://openseforim.org/weiss/part-37.html#n13)
-
-#### P37-14 (vol. 2, p. 69; Weiss's note 3)
-
-- **Hebrew:** גטין (כ.)
-- **Our English:** …h 4:7; Bikkurim 2:8; Shabbat (150b, 105a); Eruvin (41a), ibid. (95a); Tosefta Shabbat chs. 5, 8; Pesaḥim (11b), ibid. (36a), ibid. (48b); Beitzah (14b, 21b); Rosh Hashanah (33b); Sukkah (10b); Yevamot (50a), ibid. (109a); Ketubot (12b, 13b, 78a); Gittin (20a);⚠14 Bava Metzia (75b); Shevu'ot (38b); Ḥullin (36, 68a); Zevaḥim…
-- **Our note now:** Folio unclear in the scan (OCR בי); read כ.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=5) · [reader](https://openseforim.org/weiss/part-37.html#n14)
-
-#### P37-16 (vol. 2, p. 69; Weiss's note 3)
-
-- **Hebrew:** פרה פ"ט מ"ג
-- **Our English:** …; Sukkah (10b); Yevamot (50a), ibid. (109a); Ketubot (12b, 13b, 78a); Gittin (20a);⚠14 Bava Metzia (75b); Shevu'ot (38b); Ḥullin (36, 68a); Zevaḥim (79a); Tosefta Ḥullin ch. 6; Keritot (15a); Kelim 9:[?],⚠15 12: four things, 16:2, 18:3; Nega'im 6:5; Parah 9:3;⚠16 Tosefta Kelim Bava Kamma ch. 4, Bava Metzia ch. 9. Some halak…
-- **Our note now:** Chapter unclear (OCR פ"ש); read פ"ט.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=5) · [reader](https://openseforim.org/weiss/part-37.html#n16)
-
-#### P37-17 (vol. 2, p. 73; Weiss's note 1)
-
-- **Hebrew:** נגעים פ"ט מ"ד
-- **Our English:** …t is the difference between the earlier generations and the later generations"? Did not the earlier generations of the House of Hillel too rule leniently regarding a captive woman? Of R. Dosa twelve halakhot are mentioned (Eduyot 3:1–6; Eruvin 3:9; Nega'im 9:4⚠17), all leniently. In two places he agrees with an ancient hala…
-- **Our note now:** Chapter figure unclear on the scan (OCR ס"ט); read פ"ט.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=9) · [reader](https://openseforim.org/weiss/part-37.html#n17)
+- **Our English:** …e House of Shammai. And this suspicion was justified in their eyes when they were told that he had also done this: he had decided the matter of the co-wife of the daughter according to the House of Shammai. Against him too Rabban Gamaliel protested⚠34, only not with all his wrath; rather, he sent to him three of…
+- **Our note now:** Printed התרים; probably for התריס, 'protested' (ס and final ם are alike in this type).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=9) · [reader](https://openseforim.org/weiss/part-37.html#n34)
 
 
 ### Part 38: Chapter Nine: R. Eliezer ben Hyrcanus; R. Joshua ben Ḥananiah (vol. 2)
 
-#### P38-5 (vol. 2, p. 77; row 5)
-
-- **Hebrew:** הסכימה דעתו לקבלתם
-- **Our English:** …n and Moab give the poor man's tithe in the Sabbatical year (Yadayim 4:4⚠4, and in the Tosefta there, ch. 2; Ḥagigah 3b). And what was it that stirred all his feelings until his eyes shed tears? Tears of joy, because his view agreed with what they had accepted⚠5, they were not! Did he not grow angry at the report, and was…
-- **Our note now:** Printed so; the sense may be 'their decision agreed with his tradition'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=13) · [reader](https://openseforim.org/weiss/part-38.html#n5)
-
-#### P38-6 (vol. 2, p. 78; row 6)
+#### P38-14 (vol. 2, p. 78; row 6)
 
 - **Hebrew:** אחרי האמת והדברים
-- **Our English:** After the truth⚠6, and the words, and all these deeds, we shall not wonder at t…
+- **Our English:** After the truth⚠14, and the words, and all these deeds, we shall not wonder at t…
 - **Our note now:** Odd phrase, read so on the scan; perhaps an echo of 'after these things'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=14) · [reader](https://openseforim.org/weiss/part-38.html#n6)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=14) · [reader](https://openseforim.org/weiss/part-38.html#n14)
 
-#### P38-7 (vol. 2, p. 79; row 7)
+#### P38-17 (vol. 2, p. 79; row 7)
 
 - **Hebrew:** ע"ז ט"ו:
-- **Our English:** …against him in the secret of their hearts because he had once been arrested for heresy; and did not even R. Akiva, his disciple, say to him outright: "Perhaps some heresy came your way and pleased you, and on account of it you were arrested" (Avodah Zarah 15b⚠7; Tosefta Ḥullin ch. 2)? And although he cleared himself of th…
-- **Our note now:** The story of R. Eliezer's arrest is at Avodah Zarah 16b; reading of the folio on the scan uncertain (ט"ו or ט"ז).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=15) · [reader](https://openseforim.org/weiss/part-38.html#n7)
+- **Our English:** …against him in the secret of their hearts because he had once been arrested for heresy; and did not even R. Akiva, his disciple, say to him outright: "Perhaps some heresy came your way and pleased you, and on account of it you were arrested" (Avodah Zarah 15b⚠17; Tosefta Ḥullin ch. 2)? And although he cleared himself of th…
+- **Our note now:** The figure is unclear in the print (ט"ו or ט"ז); the story is on Avodah Zarah 16b.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=15) · [reader](https://openseforim.org/weiss/part-38.html#n17)
 
-#### P38-9 (vol. 2, p. 80; row 8)
+#### P38-20 (vol. 2, p. 80; row 8)
 
 - **Hebrew:** אנשים דים
-- **Our English:** …their hearts, for their inside was not like their outside. No doubt Rabban Gamaliel recognized those who were truly loyal to him and those who only appeared loyal to the eye. And even if he did not recognize them, were there not among the disciples men enough⚠9 who watched over the ways of their colleagues, who, if these…
+- **Our English:** …their hearts, for their inside was not like their outside. No doubt Rabban Gamaliel recognized those who were truly loyal to him and those who only appeared loyal to the eye. And even if he did not recognize them, were there not among the disciples men enough⚠20 who watched over the ways of their colleagues, who, if these…
 - **Our note now:** Read so on the scan; perhaps a misprint for רבים ('many men').
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=16) · [reader](https://openseforim.org/weiss/part-38.html#n9)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=16) · [reader](https://openseforim.org/weiss/part-38.html#n20)
 
-#### P38-13 (vol. 2, p. 82; row 9)
-
-- **Hebrew:** מרצונו
-- **Our English:** …nd the inquiry of the intellect were in his hand as just scales to weigh the words of the ancients and to decide what to keep and what to annul. This too is the root of his few stringencies. For when he was strict, he did not do so of his own will,⚠13 to decree decrees and to fear remote fears; rather his string…
-- **Our note now:** The print is unclear here (looks like מרצותו, OCR garbled); read מרצונו by sense.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=18) · [reader](https://openseforim.org/weiss/part-38.html#n13)
-
-#### P38-14 (vol. 2, p. 75; Weiss's note 1)
+#### P38-35 (vol. 2, p. 75; Weiss's note 1)
 
 - **Hebrew:** שקלים פ"ח מ"ז
-- **Our English:** …gned in my presence." This is surely because he did not divide his measures; and indeed reason opposes this comparison. See also Makkot (21a), on removing [the hair] with tweezers and a plane; Shabbat (131a), on the preparations for a commandment; Shekalim 8:7⚠14, on burning impurity inside; Ḥallah 2:4, one who makes his do…
-- **Our note now:** ה/ח unclear on the scan (OCR פ"ה); read פ"ח, since Shekalim ch. 5 has no mishnah 7.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=11) · [reader](https://openseforim.org/weiss/part-38.html#n14)
+- **Our English:** …gned in my presence." This is surely because he did not divide his measures; and indeed reason opposes this comparison. See also Makkot (21a), on removing [the hair] with tweezers and a plane; Shabbat (131a), on the preparations for a commandment; Shekalim 8:7⚠35, on burning impurity inside; Ḥallah 2:4, one who makes his do…
+- **Our note now:** ה/ח unclear on the scan (OCR פ"ה); read פ"ח. Shekalim 8:7 has R. Eliezer's rule on burning impure flesh inside or outside.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=11) · [reader](https://openseforim.org/weiss/part-38.html#n35)
 
-#### P38-15 (vol. 2, p. 75; Weiss's note 1)
+#### P38-36 (vol. 2, p. 75; Weiss's note 1)
 
 - **Hebrew:** שבת פ"י, פו"ג
-- **Our English:** …s his dough in kabs — R. Eliezer says: even the basket combines them. See also Yevamot (29a) and Nedarim (74a), on a woman awaiting the levir, whether one levir or two levirs, he may annul. Kil'ayim 6:2; Eruvin (23b); Tosefta Terumot ch. 3; Shabbat ch. 10, 6:3⚠15; Sotah (31a); Kelim 11:9; Parah 2:2, 10:1; Oholot 2:2, Toseft…
+- **Our English:** …s his dough in kabs — R. Eliezer says: even the basket combines them. See also Yevamot (29a) and Nedarim (74a), on a woman awaiting the levir, whether one levir or two levirs, he may annul. Kil'ayim 6:2; Eruvin (23b); Tosefta Terumot ch. 3; Shabbat ch. 10, 6:3⚠36; Sotah (31a); Kelim 11:9; Parah 2:2, 10:1; Oholot 2:2, Toseft…
 - **Our note now:** פו"ג is unclear on the scan; rendered as 6:3.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=11) · [reader](https://openseforim.org/weiss/part-38.html#n15)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=11) · [reader](https://openseforim.org/weiss/part-38.html#n36)
 
-#### P38-16 (vol. 2, p. 75; Weiss's note 1)
+#### P38-37 (vol. 2, p. 75; Weiss's note 1)
 
 - **Hebrew:** זבחים פ"א
-- **Our English:** …nd Nedarim (74a), on a woman awaiting the levir, whether one levir or two levirs, he may annul. Kil'ayim 6:2; Eruvin (23b); Tosefta Terumot ch. 3; Shabbat ch. 10, 6:3⚠15; Sotah (31a); Kelim 11:9; Parah 2:2, 10:1; Oholot 2:2, Tosefta there ch. 18; Zevaḥim ch. 1⚠16; Arakhin (14a). And see Tosefta Demai ch. 5, "just as they ma…
+- **Our English:** …nd Nedarim (74a), on a woman awaiting the levir, whether one levir or two levirs, he may annul. Kil'ayim 6:2; Eruvin (23b); Tosefta Terumot ch. 3; Shabbat ch. 10, 6:3⚠36; Sotah (31a); Kelim 11:9; Parah 2:2, 10:1; Oholot 2:2, Tosefta there ch. 18; Zevaḥim ch. 1⚠37; Arakhin (14a). And see Tosefta Demai ch. 5, "just as they ma…
 - **Our note now:** Scan/OCR has וכהים ש"א; read as זבחים פ"א, uncertain.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=11) · [reader](https://openseforim.org/weiss/part-38.html#n16)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=11) · [reader](https://openseforim.org/weiss/part-38.html#n37)
 
-#### P38-18 (vol. 2, p. 75; Weiss's note 2)
+#### P38-39 (vol. 2, p. 75; Weiss's note 2)
 
 - **Hebrew:** חלק קטן בכ"ש
-- **Our English:** …st of the measures R. Eliezer takes the extreme end, to be stringent in matters of the Scribes. See Berakhot 1:1, 2; Shabbat (94b), "the full mouth of the shears"; Sukkah (27a), on the number of meals in the sukkah; Kelim 26:8, a small piece the size of a sela⚠18; Yoma (80a), drinking on the Day of Atonement, "a cheekful."…
+- **Our English:** …st of the measures R. Eliezer takes the extreme end, to be stringent in matters of the Scribes. See Berakhot 1:1, 2; Shabbat (94b), "the full mouth of the shears"; Sukkah (27a), on the number of meals in the sukkah; Kelim 26:8, a small piece the size of a sela⚠39; Yoma (80a), drinking on the Day of Atonement, "a cheekful."…
 - **Our note now:** Continuation on v2_04_12; the abbreviation is unclear on the scan (OCR בכ"ש); taken as כסלע, uncertain.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=11) · [reader](https://openseforim.org/weiss/part-38.html#n18)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=11) · [reader](https://openseforim.org/weiss/part-38.html#n39)
 
-#### P38-19 (vol. 2, p. 76; Weiss's note 1)
+#### P38-40 (vol. 2, p. 76; Weiss's note 1)
 
 - **Hebrew:** ונזיר רפ"ו
-- **Our English:** …xt. However, the Yerushalmi, Terumot 5:4, holds that R. Eliezer was a disciple of Beit Shammai and held as they did, and it raises objections from Beit Shammai against R. Eliezer (Yerushalmi Betzah 1:5 and 4:7; and see Yevamot 13:2 and Nazir beginning of ch. 6⚠19); but this is not so. And one must look further into the Yeru…
+- **Our English:** …xt. However, the Yerushalmi, Terumot 5:4, holds that R. Eliezer was a disciple of Beit Shammai and held as they did, and it raises objections from Beit Shammai against R. Eliezer (Yerushalmi Betzah 1:5 and 4:7; and see Yevamot 13:2 and Nazir beginning of ch. 6⚠40); but this is not so. And one must look further into the Yeru…
 - **Our note now:** Scan unclear (הפ"ו / רפ"ו); read as 'beginning of ch. 6'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=12) · [reader](https://openseforim.org/weiss/part-38.html#n19)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=12) · [reader](https://openseforim.org/weiss/part-38.html#n40)
 
-#### P38-20 (vol. 2, p. 76; Weiss's note 1)
+#### P38-41 (vol. 2, p. 76; Weiss's note 1)
 
 - **Hebrew:** להרפ"ס
-- **Our English:** …azir beginning of ch. 6⚠19); but this is not so. And one must look further into the Yerushalmi at the end of ch. 2 of Bikkurim, where it says: "And Rabban Gamaliel and R. Eliezer are not of Beit Hillel." See *Ha-Shaḥar*, year 2, p. 84, in the notes of R. P. S.⚠20 to the book *Giv'at Yerushalayim*, who saw well that it is im…
+- **Our English:** …azir beginning of ch. 6⚠40); but this is not so. And one must look further into the Yerushalmi at the end of ch. 2 of Bikkurim, where it says: "And Rabban Gamaliel and R. Eliezer are not of Beit Hillel." See *Ha-Shaḥar*, year 2, p. 84, in the notes of R. P. S.⚠41 to the book *Giv'at Yerushalayim*, who saw well that it is im…
 - **Our note now:** Abbreviation of the author of the notes not identified; kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=12) · [reader](https://openseforim.org/weiss/part-38.html#n20)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=12) · [reader](https://openseforim.org/weiss/part-38.html#n41)
 
-#### P38-25 (vol. 2, p. 77; Weiss's note 2)
+#### P38-46 (vol. 2, p. 77; Weiss's note 2)
 
 - **Hebrew:** (ס.), שם (יג.), ערובין (ס:) ... יומא
-- **Our English:** …fre Naso pisqa 11, on "and put it upon her hands" [Numbers 5:18]; Mekhilta Ba-Ḥodesh, on "Honor your father" [Exodus 20:12]. His midrashim of this kind are few. Most of his midrashim are by the hermeneutic rules, by inclusion and by exclusion; see Berakhot 60a⚠25; ibid. 13a; Eruvin 60b; Terumot 6:6; Ḥagigah 6b; ibid. 10a; R…
+- **Our English:** …fre Naso pisqa 11, on "and put it upon her hands" [Numbers 5:18]; Mekhilta Ba-Ḥodesh, on "Honor your father" [Exodus 20:12]. His midrashim of this kind are few. Most of his midrashim are by the hermeneutic rules, by inclusion and by exclusion; see Berakhot 60a⚠46; ibid. 13a; Eruvin 60b; Terumot 6:6; Ḥagigah 6b; ibid. 10a; R…
 - **Our note now:** This whole line is missing from the OCR and was read from the scan; the folio figures are uncertain.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=13) · [reader](https://openseforim.org/weiss/part-38.html#n25)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=13) · [reader](https://openseforim.org/weiss/part-38.html#n46)
 
-#### P38-26 (vol. 2, p. 78; Weiss's note 1)
-
-- **Hebrew:** כלים פ"ח מ"י
-- **Our English:** v2_04_14:1) This matter is the case in the Mishnah, Kelim 8:10⚠26: an oven that was cut into rings, with sand placed between on…
-- **Our note now:** The oven of Akhnai is Kelim 5:10; the scan reads ח (perhaps ה); kept as read.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=14) · [reader](https://openseforim.org/weiss/part-38.html#n26)
-
-#### P38-29 (vol. 2, p. 83; Weiss's note 2)
+#### P38-51 (vol. 2, p. 83; Weiss's note 2)
 
 - **Hebrew:** מכילתא ב'
-- **Our English:** v2_04_19:2) Mekhilta Bo⚠29 ch. 7 and ch. 14; Beshallaḥ ch. 3; Vayassa ch. 1, 2, 3, 4, 5,…
+- **Our English:** v2_04_19:2) Mekhilta Bo⚠51 ch. 7 and ch. 14; Beshallaḥ ch. 3; Vayassa ch. 1, 2, 3, 4, 5,…
 - **Our note now:** Printed ב'; probably בא (Bo).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_19.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=19) · [reader](https://openseforim.org/weiss/part-38.html#n29)
-
-#### P38-30 (vol. 2, p. 84; Weiss's note 1)
-
-- **Hebrew:** ריב"נ
-- **Our English:** v2_04_20:1) See there in the Mishnah, where there are points to examine: (a) Why did Rabban Gamaliel decree upon R. Joshua and not also upon R. Dosa? (b) Did not R. Yoḥanan ben Nuri⚠30 too once do a deed like this, and we do not hear that Rabban…
-- **Our note now:** Letter unclear (נ or ג); read ריב"נ = R. Yoḥanan ben Nuri.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=20) · [reader](https://openseforim.org/weiss/part-38.html#n30)
-
-
-### Part 39: Chapter Ten: Rabbi Eleazar ben Azariah raised to the patriarchate (vol. 2)
-
-#### P39-1 (vol. 2, p. 86; row 3)
-
-- **Hebrew:** ובמ"ס אות ד'
-- **Our English:** …n this to the furthest extreme, at times expounding things as they are written. In short, if we do not count a small minority of his midrashim that departed from the plain sense but were expounded for the need of the time (Mekhilta Mishpatim ch. 1, and in M"S,⚠1 letter 4; Yevamot 63b), for which purpose they never paid hee…
-- **Our note now:** Abbreviation unclear (on v2_04_22, OCR ובמ"ס); kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=22) · [reader](https://openseforim.org/weiss/part-39.html#n1)
-
-#### P39-6 (vol. 2, p. 89; Weiss's note 1)
-
-- **Hebrew:** ולפי דעתו מהגניזה ג"כ
-- **Our English:** …dden away and were found; and this first statement is the core of the old tradition, and the author of Avot de-Rabbi Natan explains it after his own fashion — why were they hidden away? — and explains their reason; and in his opinion, from the hiding away too,⚠6 the hiding was at a very early time and the coming to light i…
-- **Our note now:** sense unclear as printed; perhaps 'in his view, by the hiding story too'
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_25.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=25) · [reader](https://openseforim.org/weiss/part-39.html#n6)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_19.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=19) · [reader](https://openseforim.org/weiss/part-38.html#n51)
 
 
 ### Part 40: Chapter Eleven: R. Ishmael and R. Akiva (vol. 2)
 
-#### P40-7 (vol. 2, p. 104; row 14)
-
-- **Hebrew:** (עז.)
-- **Our English:** …reverse, he found himself strong support in Scripture; so that once, seeing that the custom of the people was to turn the name of an idol from praise to disgrace by a play on words, he said that so the law requires, and devised a midrash for this purpose (77a⚠7), as if he wished to say that even the custom in Israel has i…
-- **Our note now:** Reference printed as (עז .) with no tractate; probably Avodah Zarah, but folio unclear (the story of changing the names of idols is at Avodah Zarah 46a). Kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=14) · [reader](https://openseforim.org/weiss/part-40.html#n7)
-
-#### P40-8 (vol. 2, p. 105; row 15)
-
-- **Hebrew:** (כתובות כ"ט.)
-- **Our English:** …to you" (Menaḥot 89b; Sifra Tzav ch. 9); and in this language R. Yose the Galilean also said it to him (Zevaḥim 82a; Sifra Tzav ch. 8, Emor parashah 7); and R. Yeshevav complained about him and said: "Come, let us cry out against Akiva ben Joseph" (Ketubot 29a⚠8); and how much more R. Ishmael, in various places. Once he mo…
-- **Our note now:** R. Yeshevav's outcry against R. Akiva is found at Ketubot 84b; the printed כ"ט may be a misprint for פ"ד. Kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=15) · [reader](https://openseforim.org/weiss/part-40.html#n8)
-
-#### P40-9 (vol. 2, p. 93; Weiss's note 1)
+#### P40-35 (vol. 2, p. 93; Weiss's note 1)
 
 - **Hebrew:** מקואות פ"ט מ"ו
-- **Our English:** …. 118b; Bava Batra 28a; Avodah Zarah 49b; Sanhedrin 20a; Yerushalmi ibid., end of ch. 9; Horayot 4b, the school of R. Ishmael taught; Yerushalmi Bikkurim 3:1; Makkot 13b; Bekhorot 19b; Niddah 30a; ibid. 52a; Kelim 2:2, 7:3; Nega'im 1:2, 2:1, 11:5; Mikva'ot 9:6⚠9; Zavim 1:2. Or he decides a new law by reasoning, according t…
+- **Our English:** …. 118b; Bava Batra 28a; Avodah Zarah 49b; Sanhedrin 20a; Yerushalmi ibid., end of ch. 9; Horayot 4b, the school of R. Ishmael taught; Yerushalmi Bikkurim 3:1; Makkot 13b; Bekhorot 19b; Niddah 30a; ibid. 52a; Kelim 2:2, 7:3; Nega'im 1:2, 2:1, 11:5; Mikva'ot 9:6⚠35; Zavim 1:2. Or he decides a new law by reasoning, according t…
 - **Our note now:** Small type unclear; the halakhah number may be מ"ז (9:7). Several numbers in this list are hard to read on the scan.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=3) · [reader](https://openseforim.org/weiss/part-40.html#n9)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=3) · [reader](https://openseforim.org/weiss/part-40.html#n35)
 
-#### P40-10 (vol. 2, p. 93; Weiss's note 2)
+#### P40-36 (vol. 2, p. 93; Weiss's note 2)
 
 - **Hebrew:** בין שתהיה האם או הבת
-- **Our English:** …ibid. 10:6 the reading is "and the second one"; from this it appears that the explanation of the Gemara in Sanhedrin, "for in Greek one is called hena," is not exact, but that he explains it as "and the forbidden one," whether it be the mother or the daughter,⚠10 and the expression "them" (et-hen) is correct; and similar to…
+- **Our English:** …ibid. 10:6 the reading is "and the second one"; from this it appears that the explanation of the Gemara in Sanhedrin, "for in Greek one is called hena," is not exact, but that he explains it as "and the forbidden one," whether it be the mother or the daughter,⚠36 and the expression "them" (et-hen) is correct; and similar to…
 - **Our note now:** OCR שתחיה ('that lives'); read שתהיה ('whether it be') by sense; the small type is not clear.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=3) · [reader](https://openseforim.org/weiss/part-40.html#n10)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=3) · [reader](https://openseforim.org/weiss/part-40.html#n36)
 
-#### P40-13 (vol. 2, p. 94; Weiss's note 4)
+#### P40-39 (vol. 2, p. 94; Weiss's note 4)
 
 - **Hebrew:** מכילתא פ' בא פ"ט
-- **Our English:** …R. Ishmael; Ḥullin 36a, the school of R. Ishmael; ibid. 59a, the school of R. Ishmael; ibid. 72a, words as they are written; Me'ilah 11a; Yerushalmi Yoma 5:5; Yevamot 1:1; Nedarim 2:1 (these last two midrashim have one foundation, see there); Mekhilta Bo ch. 9⚠13; Sifre Naso piska 10; ibid. Shelaḥ piska 112. If you examine…
+- **Our English:** …R. Ishmael; Ḥullin 36a, the school of R. Ishmael; ibid. 59a, the school of R. Ishmael; ibid. 72a, words as they are written; Me'ilah 11a; Yerushalmi Yoma 5:5; Yevamot 1:1; Nedarim 2:1 (these last two midrashim have one foundation, see there); Mekhilta Bo ch. 9⚠39; Sifre Naso piska 10; ibid. Shelaḥ piska 112. If you examine…
 - **Our note now:** Scan unclear (looks like פ' כא); read as the portion Bo, ch. 9.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=4) · [reader](https://openseforim.org/weiss/part-40.html#n13)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=4) · [reader](https://openseforim.org/weiss/part-40.html#n39)
 
-#### P40-14 (vol. 2, p. 95; Weiss's note 1)
+#### P40-40 (vol. 2, p. 95; Weiss's note 1)
 
 - **Hebrew:** ר"ח ב"נ בשמו
-- **Our English:** v2_05_05:1) His expositions by the measures we shall mention here. Kal va-ḥomer: Berakhot 48b, R. Ḥ. b. N.⚠14 in his name; Yoma 85b; Sotah 28a; Sanhedrin 91a; Zevaḥim 46b,…
+- **Our English:** v2_05_05:1) His expositions by the measures we shall mention here. Kal va-ḥomer: Berakhot 48b, R. Ḥ. b. N.⚠40 in his name; Yoma 85b; Sotah 28a; Sanhedrin 91a; Zevaḥim 46b,…
 - **Our note now:** Abbreviated name not expanded; second letter may be ג or נ in the scan.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=5) · [reader](https://openseforim.org/weiss/part-40.html#n14)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=5) · [reader](https://openseforim.org/weiss/part-40.html#n40)
 
-#### P40-16 (vol. 2, p. 95; Weiss's note 1)
+#### P40-42 (vol. 2, p. 95; Weiss's note 1)
 
 - **Hebrew:** שבועות (ס.)
-- **Our English:** …17; ibid. ch. 15; Sifra Shemini ch. 5. Hekesh: Shevi'it 1:4; Pesaḥim 43a; Zevaḥim 60b; Mekhilta Mishpatim ch. 3; ibid. ch. 7; Sifra Tzav section 5; Sifre Pineḥas piska 143. By binyan av, or "what do we find": Shabbat 26b, the school of R. Ishmael; Shevu'ot 60a⚠16, the school of R. Ishmael; Zevaḥim 24a, the school of R. Ishm…
+- **Our English:** …17; ibid. ch. 15; Sifra Shemini ch. 5. Hekesh: Shevi'it 1:4; Pesaḥim 43a; Zevaḥim 60b; Mekhilta Mishpatim ch. 3; ibid. ch. 7; Sifra Tzav section 5; Sifre Pineḥas piska 143. By binyan av, or "what do we find": Shabbat 26b, the school of R. Ishmael; Shevu'ot 60a⚠42, the school of R. Ishmael; Zevaḥim 24a, the school of R. Ishm…
 - **Our note now:** Tractate Shevu'ot ends at 49b; the letter in the scan is unclear (ס/ט/מ). Kept as read.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=5) · [reader](https://openseforim.org/weiss/part-40.html#n16)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=5) · [reader](https://openseforim.org/weiss/part-40.html#n42)
 
-#### P40-17 (vol. 2, p. 97; Weiss's note 1)
+#### P40-43 (vol. 2, p. 97; Weiss's note 1)
 
 - **Hebrew:** ירוש' נזיר פ"ו ה"א
-- **Our English:** v2_05_07:1) The aggadot about the events of his life are mentioned in Ketubbot (62b); Nedarim (50a); Avot de-Rabbi Natan 6; Tractate Derekh Eretz 8; Semaḥot 4; Yerushalmi Nazir 6:1⚠17; and see also Yerushalmi Shabbat 6:1 and Bavli Yevamot (62b).…
+- **Our English:** v2_05_07:1) The aggadot about the events of his life are mentioned in Ketubbot (62b); Nedarim (50a); Avot de-Rabbi Natan 6; Tractate Derekh Eretz 8; Semaḥot 4; Yerushalmi Nazir 6:1⚠43; and see also Yerushalmi Shabbat 6:1 and Bavli Yevamot (62b).…
 - **Our note now:** the story of R. Akiva's beginnings is in Yerushalmi Nazir 7:1; the chapter figure in the scan may be ז rather than ו.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=7) · [reader](https://openseforim.org/weiss/part-40.html#n17)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=7) · [reader](https://openseforim.org/weiss/part-40.html#n43)
 
-#### P40-19 (vol. 2, p. 99; Weiss's note 3)
+#### P40-45 (vol. 2, p. 99; Weiss's note 3)
 
 - **Hebrew:** נדרים (ס"ו.)
-- **Our English:** …taught that they are exempt from removal (Ma'aser Sheni 5:8). The early elders said that a menstruant woman shall not adorn herself, until R. Akiva came and taught: if so, you make her repulsive to her husband, etc. (Shabbat 84a⚠18). And see also Nedarim (66a⚠19); Tosefta Pesaḥim 1; Mo'ed Katan 2; and similar to this in Na…
+- **Our English:** …taught that they are exempt from removal (Ma'aser Sheni 5:8). The early elders said that a menstruant woman shall not adorn herself, until R. Akiva came and taught: if so, you make her repulsive to her husband, etc. (Shabbat 84a⚠44). And see also Nedarim (66a⚠45); Tosefta Pesaḥim 1; Mo'ed Katan 2; and similar to this in Na…
 - **Our note now:** OCR has (ס".), second letter unclear in the scan; read ס"ו.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=9) · [reader](https://openseforim.org/weiss/part-40.html#n19)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=9) · [reader](https://openseforim.org/weiss/part-40.html#n45)
 
-#### P40-22 (vol. 2, p. 100; Weiss's note 1)
+#### P40-48 (vol. 2, p. 100; Weiss's note 1)
 
 - **Hebrew:** מ"י, פכ"ח מ"ו, נגעים פ"ד מ"ו, מ"ח, מ"ט, מ"י
-- **Our English:** …his opponent there is not R. Simeon ben Eleazar but Simeon ben Azzai, according to the reading of Yerushalmi Ketubbot 1:1; ibid. (81b); Keritot (7a). In several of his disputes his reason and his dialectic are lost: Kelim 12:5; ibid. 20:4; 22:6, 8, 9, 10; 28:6⚠22; Nega'im 4:6, 8, 9, 10; Shabbat (28b); Eruvin (22b); ibid. (2…
+- **Our English:** …his opponent there is not R. Simeon ben Eleazar but Simeon ben Azzai, according to the reading of Yerushalmi Ketubbot 1:1; ibid. (81b); Keritot (7a). In several of his disputes his reason and his dialectic are lost: Kelim 12:5; ibid. 20:4; 22:6, 8, 9, 10; 28:6⚠48; Nega'im 4:6, 8, 9, 10; Shabbat (28b); Eruvin (22b); ibid. (2…
 - **Our note now:** this footnote line is badly garbled in the OCR and faint in the scan; the figures are a best reading. The last line (צ"ח:), כריתות (ט.) was missing in the OCR and was read from the scan.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_10.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=10) · [reader](https://openseforim.org/weiss/part-40.html#n22)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_10.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=10) · [reader](https://openseforim.org/weiss/part-40.html#n48)
 
-#### P40-25 (vol. 2, p. 101; Weiss's note 1)
+#### P40-51 (vol. 2, p. 101; Weiss's note 1)
 
 - **Hebrew:** ע"ז (סו:)
-- **Our English:** …ng of the Mekhilta, Shirah ch. 3. And perhaps also his great strictness about the washing of hands, as is explained in Eruvin (21b), is connected with the opinions of the Messianists, who had doubts about the washing of hands. And see further Avodah Zarah (66b⚠25). Likewise his debate with Zonin (ibid. 55a) on the matter of…
+- **Our English:** …ng of the Mekhilta, Shirah ch. 3. And perhaps also his great strictness about the washing of hands, as is explained in Eruvin (21b), is connected with the opinions of the Messianists, who had doubts about the washing of hands. And see further Avodah Zarah (66b⚠51). Likewise his debate with Zonin (ibid. 55a) on the matter of…
 - **Our note now:** Folio hard to read in the scan (OCR שו); read סו (66b), which does not obviously concern hand-washing. Check the reference.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=11) · [reader](https://openseforim.org/weiss/part-40.html#n25)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=11) · [reader](https://openseforim.org/weiss/part-40.html#n51)
 
-#### P40-27 (vol. 2, p. 102; Weiss's note 1)
+#### P40-53 (vol. 2, p. 102; Weiss's note 1)
 
 - **Hebrew:** (ד"א פ"א)
-- **Our English:** …strengthens the kal va-ḥomer and does not refute it, but overturns it, because if we uphold it, it would follow that one goes on adding forever, and we uproot Scripture; and this is close to their saying: one does not argue a kal va-ḥomer to uproot Scripture (⚠27). And this is also the source for the rule: any argument that…
+- **Our English:** …strengthens the kal va-ḥomer and does not refute it, but overturns it, because if we uphold it, it would follow that one goes on adding forever, and we uproot Scripture; and this is close to their saying: one does not argue a kal va-ḥomer to uproot Scripture (⚠53). And this is also the source for the rule: any argument that…
 - **Our note now:** Reference unclear in print (ד"א or ר"א פ"א); kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=12) · [reader](https://openseforim.org/weiss/part-40.html#n27)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=12) · [reader](https://openseforim.org/weiss/part-40.html#n53)
 
-#### P40-28 (vol. 2, p. 102; Weiss's note 2)
+#### P40-54 (vol. 2, p. 102; Weiss's note 2)
 
 - **Hebrew:** ע"ז (מו.)
-- **Our English:** v2_05_12:2) See Ḥagigah (18a) and Sifra Emor parashah 12; Sanhedrin (4b); ibid. (54b); Sifre Re'eh 61; and see Avodah Zarah (46a⚠28). This expression is also found in a few other places.…
+- **Our English:** v2_05_12:2) See Ḥagigah (18a) and Sifra Emor parashah 12; Sanhedrin (4b); ibid. (54b); Sifre Re'eh 61; and see Avodah Zarah (46a⚠54). This expression is also found in a few other places.…
 - **Our note now:** Folio letters unclear in the scan (OCR מר); read מו (46a).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=12) · [reader](https://openseforim.org/weiss/part-40.html#n28)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=12) · [reader](https://openseforim.org/weiss/part-40.html#n54)
 
-#### P40-29 (vol. 2, p. 102; Weiss's note 5)
+#### P40-55 (vol. 2, p. 102; Weiss's note 5)
 
 - **Hebrew:** פי' קכ"ט
-- **Our English:** …a wife in her virginity" [Leviticus 21:13]. Ḥullin (72a): "And whosoever toucheth," etc. — to include the covering-stone (golel) and the side-stone (dofek). And see further Nazir (48b); Sanhedrin (34b): the inclusion of "or"; Bava Kamma (70b); Sifre Ḥukkat 129⚠29; Sotah (27b): the exposition of a vav; Keritot (4b) and Sifra…
+- **Our English:** …a wife in her virginity" [Leviticus 21:13]. Ḥullin (72a): "And whosoever toucheth," etc. — to include the covering-stone (golel) and the side-stone (dofek). And see further Nazir (48b); Sanhedrin (34b): the inclusion of "or"; Bava Kamma (70b); Sifre Ḥukkat 129⚠55; Sotah (27b): the exposition of a vav; Keritot (4b) and Sifra…
 - **Our note now:** Number unclear in the scan (OCR קב"ש); read קכ"ט.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=12) · [reader](https://openseforim.org/weiss/part-40.html#n29)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=12) · [reader](https://openseforim.org/weiss/part-40.html#n55)
 
-#### P40-30 (vol. 2, p. 103; Weiss's note 1)
+#### P40-56 (vol. 2, p. 103; Weiss's note 1)
 
 - **Hebrew:** ארעה כל הפרשה ללא חפשה
-- **Our English:** …ade an end of atoning" [Leviticus 16:20]; Mo'ed Katan (2b) and Sifra Kedoshim ch. 4 on the verse "thou shalt not sow thy field with two kinds of seed" [Leviticus 19:19]. And see further Menaḥot (58a) and Rashi's commentary; and from this also in Gittin (39b): ⚠30 the whole passage [refers] to one not freed; and from this ca…
+- **Our English:** …ade an end of atoning" [Leviticus 16:20]; Mo'ed Katan (2b) and Sifra Kedoshim ch. 4 on the verse "thou shalt not sow thy field with two kinds of seed" [Leviticus 19:19]. And see further Menaḥot (58a) and Rashi's commentary; and from this also in Gittin (39b): ⚠56 the whole passage [refers] to one not freed; and from this ca…
 - **Our note now:** First word read ארעה in the scan; sense unclear. Perhaps an allusion to Leviticus 19:20 ('nor was freedom given her'). Rendered literally from the rest.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=13) · [reader](https://openseforim.org/weiss/part-40.html#n30)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=13) · [reader](https://openseforim.org/weiss/part-40.html#n56)
 
-#### P40-31 (vol. 2, p. 103; Weiss's note 1)
+#### P40-57 (vol. 2, p. 103; Weiss's note 1)
 
 - **Hebrew:** ובחי' רמב"ן
-- **Our English:** …he whole passage [refers] to one not freed; and from this came the measure "we subtract and add and expound"; see Bava Batra (111b), and in many places. And see Sifre Ki Tavo 303 on the verse "nor given thereof for the dead" [Deuteronomy 26:14], and Naḥmanides⚠31 on the Torah.…
+- **Our English:** …he whole passage [refers] to one not freed; and from this came the measure "we subtract and add and expound"; see Bava Batra (111b), and in many places. And see Sifre Ki Tavo 303 on the verse "nor given thereof for the dead" [Deuteronomy 26:14], and Naḥmanides⚠57 on the Torah.…
 - **Our note now:** Abbreviation ובחי' kept as printed (perhaps ובפי', 'in the commentary of'); rendered simply as 'Naḥmanides on the Torah'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=13) · [reader](https://openseforim.org/weiss/part-40.html#n31)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=13) · [reader](https://openseforim.org/weiss/part-40.html#n57)
 
-#### P40-35 (vol. 2, p. 104; Weiss's note 1)
+#### P40-61 (vol. 2, p. 104; Weiss's note 1)
 
 - **Hebrew:** בדבה"י א' י"ו ל"א
-- **Our English:** …ntent⚠34 [refers] to "a nation and its god," as is explicit in Yerushalmi Sukkah 4:3. And from the expression "were it not a written verse" it is evident that he thought that this is the meaning of the verse. Had he seen the verse written in 1 Chronicles 16:31⚠35 he would not have said so; and perhaps the correction of the…
+- **Our English:** …ntent⚠60 [refers] to "a nation and its god," as is explicit in Yerushalmi Sukkah 4:3. And from the expression "were it not a written verse" it is evident that he thought that this is the meaning of the verse. Had he seen the verse written in 1 Chronicles 16:31⚠61 he would not have said so; and perhaps the correction of the…
 - **Our note now:** As printed (OCR and scan). The parallel verse is 1 Chronicles 17:21; the print probably should read י"ז כ"א.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=14) · [reader](https://openseforim.org/weiss/part-40.html#n35)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=14) · [reader](https://openseforim.org/weiss/part-40.html#n61)
 
 
 ### Part 41: Chapter Twelve: The companions of R. Ishmael and R. Akiva, and their disciples (vol. 2)
@@ -2221,14 +2127,100 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=3) · [reader](https://openseforim.org/weiss/part-34.html#n4)
 
 
+### Part 37: Chapter Eight: Rabban Gamaliel II was Nasi in Yavneh (vol. 2)
+
+#### P37-12 (vol. 2, p. 67; row 7)
+
+- **Hebrew:** בתר רישא גופא אזיל
+- **Our English:** …needed his ordinance and that it was good for the whole nation. And it is self-evident that Rabban Gamaliel's opinion became law in Israel, since he was Patriarch and the people submitted to his authority, as they said: “the body follows the head” (Eruvin 41a⚠12). One of the greatest ordinances for the needs of his time wa…
+- **Our note now:** In Eruvin 41a the words are R. Yoḥanan ben Nuri's, after Rabban Gamaliel's death, when R. Joshua came to annul his rulings: 'I see that the body follows the head. All the days of Rabban Gamaliel we fixed the halakhah like him; now you seek to annul his words?'
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=3) · [reader](https://openseforim.org/weiss/part-37.html#n12)
+
+#### P37-39 (vol. 2, p. 73; row 13)
+
+- **Hebrew:** בעצת אשתו
+- **Our English:** …from his loins" (Ḥagigah 14a⚠38). After his teacher's death he left Yavneh and went off to Emmaus at the advice of his wife, for she said: "You are a greater sage than they, and they will come after you" (Ecclesiastes Rabbah on "ki ha-oshek" [Ecclesiastes 7:7]⚠39). But what he hoped for did not come. He remained alone, and…
+- **Our note now:** In Ecclesiastes Rabbah 7:7 his wife does not let him go to the others: 'who needs whom? does the leather bag go to the mice, or the mice to the bag?' The story of his misreading (החרש היה לבם for החדש הזה לכם) is Shabbat 147b, which adds that the sages prayed for him and his learning returned.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=9) · [reader](https://openseforim.org/weiss/part-37.html#n39)
+
+#### P37-44 (vol. 2, p. 69; Weiss's note 3)
+
+- **Hebrew:** גטין (כ.)
+- **Our English:** …h 4:7; Bikkurim 2:8; Shabbat (150b, 105a); Eruvin (41a), ibid. (95a); Tosefta Shabbat chs. 5, 8; Pesaḥim (11b), ibid. (36a), ibid. (48b); Beitzah (14b, 21b); Rosh Hashanah (33b); Sukkah (10b); Yevamot (50a), ibid. (109a); Ketubot (12b, 13b, 78a); Gittin (20a);⚠44 Bava Metzia (75b); Shevu'ot (38b); Ḥullin (36, 68a); Zevaḥim…
+- **Our note now:** The figure is small and unclear (כ. or ב.): Rabban Gamaliel's halakhah 'also one who brings [a bill of divorce] from Reqem and from Ḥeger' is Mishnah Gittin 1:1, on Gittin 2a. Gittin 20a has no Rabban Gamaliel.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=5) · [reader](https://openseforim.org/weiss/part-37.html#n44)
+
+
+### Part 38: Chapter Nine: R. Eliezer ben Hyrcanus; R. Joshua ben Ḥananiah (vol. 2)
+
+#### P38-13 (vol. 2, p. 78; row 5)
+
+- **Hebrew:** אמר בפירוש ראה
+- **Our English:** …of that halakhah which R. Eliezer ascribed to a tradition from Sinai; and R. Yose ben Durmaskit, who told the matter to R. Eliezer, said explicitly that this was a new thing which they had innovated at the vote, and that the people's custom had not followed it⚠13; for had they always practiced so, what need was there for th…
+- **Our note now:** In Mishnah Yadayim 4:3 'What was new?' is R. Eliezer's question; R. Yose only reports the vote, and the Mishnah says nothing of the people's custom.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=14) · [reader](https://openseforim.org/weiss/part-38.html#n13)
+
+#### P38-31 (vol. 2, p. 82; row 10)
+
+- **Hebrew:** התנאים מבלי עולם הם המורים הלכה מתוך משנתם
+- **Our English:** …with R. Eliezer, he was the very opposite; and so it is no wonder that in most of his halakhot he is in dispute with R. Eliezer. There is no doubt that his saying, “The Tannaim are destroyers of the world, they who rule halakhah from their mishnah” (Sotah 22a⚠31), is aimed against the way of R. Eliezer and of all who go in…
+- **Our note now:** In Sotah 22a 'The Tannaim are destroyers of the world' is an anonymous baraita. R. Joshua asks: 'Are they destroyers of the world? They are settlers of the world!' and explains it of those who rule halakhah from their mishnah.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=18) · [reader](https://openseforim.org/weiss/part-38.html#n31)
+
+#### P38-33 (vol. 2, p. 83; row 11)
+
+- **Hebrew:** ועמד בכפירתו עד כי עמדו עדים נגדו
+- **Our English:** …guilt in that he did not admit it to Rabban Gamaliel openly, but denied it to him and said, “I did not act so, and I did not depart from your ruling,” and persisted in his denial until witnesses stood against him and testified that he had denied it to his face⚠33; and then he was forced to admit that at first he had denied…
+- **Our note now:** In Berakhot 27b and Bekhorot 36a no witnesses testify: when Rabban Gamaliel says 'let them testify against you', R. Joshua stands and concedes ('What can I do? If I were alive and he dead…', Bekhorot 36a).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_19.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=19) · [reader](https://openseforim.org/weiss/part-38.html#n33)
+
+
+### Part 39: Chapter Ten: Rabbi Eleazar ben Azariah raised to the patriarchate (vol. 2)
+
+#### P39-2 (vol. 2, p. 86; row 3)
+
+- **Hebrew:** תלמידיך אנו ומימיך אנו שותים
+- **Our English:** …ked them, “What new thing was there in the house of study?” on the day R. Eleazar ben Azariah had expounded there, they said to him, “After you, master!” (Mekhilta ibid.), “We are your disciples and we drink of your waters” (Ḥagigah ibid., Bavli and Yerushalmi⚠2). These words surely show that R. Eleazar ben Azariah's Torah…
+- **Our note now:** In Ḥagigah 3a the speakers are R. Yoḥanan ben Beroka and R. Eleazar Ḥisma, on one visit to R. Joshua at Peki'in; R. Joshua answers 'even so, a house of study cannot be without a new thing'. In the Mekhilta (Pisḥa 16) the visitors report the derashah with enthusiasm, and R. Joshua says: 'I am about seventy years old and have not merited this until today.' The line 'Happy are you, Abraham our father…' is in the Mekhilta only; Ḥagigah 14b has it of R. Eleazar ben Arakh.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=22) · [reader](https://openseforim.org/weiss/part-39.html#n2)
+
+#### P39-7 (vol. 2, p. 86; row 4)
+
+- **Hebrew:** אשר דרש בעמדו על פקידתו
+- **Our English:** …things was that they removed Rabban Gamaliel from his presidency. Against this, they found in R. Eleazar ben Azariah the man who would be ready to fulfill all their wishes with a willing soul. In one of his sermons, which he preached when he took up his office⚠7, did he not proclaim openly his opinion against the desire an…
+- **Our note now:** No source dates this derashah to his first day in office. Ḥagigah 3a and the Mekhilta (Pisḥa 16) say only that it was R. Eleazar's Sabbath; Berakhot 28a explains 'whose Sabbath was it? R. Eleazar ben Azariah's' by the rotation set up after Rabban Gamaliel was restored (Rabban Gamaliel three Sabbaths, R. Eleazar one).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=22) · [reader](https://openseforim.org/weiss/part-39.html#n7)
+
+#### P39-11 (vol. 2, p. 88; row 6)
+
+- **Hebrew:** לא יכלו להכריע מהיות החולקים שוים במנין
+- **Our English:** …hat assembly, they then deliberated on many halakhot; in some of them all agreed to one opinion, in some Beit Shammai outnumbered Beit Hillel, and in some they could not decide, since the disputants were equal in number (Yerushalmi Shabbat 1:4, and Bavli ibid.⚠11). And these halakhot, for which they had found no decision in…
+- **Our note now:** Yerushalmi Shabbat 1:4 reads: 'eighteen things they decreed, on eighteen they prevailed, and on eighteen they disagreed (נחלקו)'. The Mishnah (Shabbat 1:4; Bavli 13b) says that they voted and Beit Shammai outnumbered Beit Hillel. Neither text says that the votes were equal.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=24) · [reader](https://openseforim.org/weiss/part-39.html#n11)
+
+#### P39-12 (vol. 2, p. 88; row 6)
+
+- **Hebrew:** בועד הגדול בבית חנניה
+- **Our English:** …it is among them, and it is: the dispute whether the Song of Songs and Ecclesiastes render the hands unclean. Of this dispute we know clearly that it began in the days of Beit Shammai and Beit Hillel, in the great assembly in the house of Ḥananiah ben Hezekiah⚠12, and the matter remained evenly balanced until the day they s…
+- **Our note now:** Mishnah Yadayim 3:5 and Eduyot 5:3 say only that Ecclesiastes is 'among the leniencies of Beit Shammai and the stringencies of Beit Hillel' (Eduyot 5:3: Beit Shammai, it does not render the hands unclean; Beit Hillel, it does). Neither connects the dispute with the assembly in the upper chamber of Ḥananiah ben Hezekiah, or with a tied vote.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=24) · [reader](https://openseforim.org/weiss/part-39.html#n12)
+
+
 ### Part 40: Chapter Eleven: R. Ishmael and R. Akiva (vol. 2)
 
-#### P40-11 (vol. 2, p. 94; Weiss's note 2)
+#### P40-31 (vol. 2, p. 105; row 14)
+
+- **Hebrew:** תזריע פרשה א'
+- **Our English:** …gure for depth of study; he only said that the consequence he drew is like a potsherd in which there is no value, because it has already been said: "he that is eight days old shall be circumcised among you, every male" [Genesis 17:12] (Sifra Tazria, parashah 1⚠31). And now what follows for us from this? That R. Akiva would…
+- **Our note now:** In Sifra Tazria 1:1 the exposition of 'and in the day' is anonymous. R. Akiva's answer (1:2) is: 'You dived into mighty waters and brought up a potsherd in your hand'.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=15) · [reader](https://openseforim.org/weiss/part-40.html#n31)
+
+#### P40-37 (vol. 2, p. 94; Weiss's note 2)
 
 - **Hebrew:** ר"י בשמו
-- **Our English:** …a. And he set up a great rule: every "if" in the Torah is optional (Mekhilta de-Ba-Ḥodesh ch. 11); and see Mishpatim ch. 1, on "If he came in by himself" [Exodus 21:3]; ibid. ch. 2, on "If his master" [Exodus 21:4]; and see further Yerushalmi Sukkah 2:7, R. Y.⚠11 in his name.…
+- **Our English:** …a. And he set up a great rule: every "if" in the Torah is optional (Mekhilta de-Ba-Ḥodesh ch. 11); and see Mishpatim ch. 1, on "If he came in by himself" [Exodus 21:3]; ibid. ch. 2, on "If his master" [Exodus 21:4]; and see further Yerushalmi Sukkah 2:7, R. Y.⚠37 in his name.…
 - **Our note now:** Abbreviation ר"י not expanded: in this chapter ר"י is R. Ishmael, so here another R. Y. (Yose? Yoḥanan?) quoting him.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=4) · [reader](https://openseforim.org/weiss/part-40.html#n11)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=4) · [reader](https://openseforim.org/weiss/part-40.html#n37)
 
 
 ### Part 43: Chapter Fourteen: The Messianists and the Jews, the Targums, Elisha ben Avuyah (vol. 2)
@@ -2472,39 +2464,32 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ### Part 37: Chapter Eight: Rabban Gamaliel II was Nasi in Yavneh (vol. 2)
 
-#### P37-1 (vol. 2, p. 65; row 2)
+#### P37-8 (vol. 2, p. 67; row 7)
 
-- **Hebrew:** חברי ר"י ור"ע
-- **Our English:** …aliel II was Nasi in Yavneh; the disciples of Rabban Yoḥanan ben Zakkai: R. Eliezer ben Hyrcanus, R. Joshua ben Ḥananiah; R. Eleazar ben Azariah was raised to the office of Nasi in place of Rabban Gamaliel; R. Ishmael and R. Akiva; the colleagues of R. Ishmael⚠1 and R. Akiva, and their disciples.…
-- **Our note now:** ר"י could also be R. Joshua; R. Ishmael fits the pairing with R. Akiva just named.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_33.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=33) · [reader](https://openseforim.org/weiss/part-37.html#n1)
-
-#### P37-7 (vol. 2, p. 70; row 10)
-
-- **Hebrew:** וכי כל ישעו
-- **Our English:** …efore them with a measure of piety, Rabban Gamaliel mocked and said to R. Joshua: “Who is this who points himself out with his finger?” (Yerushalmi Berakhot end of ch. 2). All these and other deeds show us arrogance in Rabban Gamaliel, and that all his concern⚠7 and all his desire was to cast fear upon the disciples. And i…
-- **Our note now:** ישעו, literally "his salvation", is odd here; perhaps for שעו "his regard"; rendered "his concern".
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=6) · [reader](https://openseforim.org/weiss/part-37.html#n7)
+- **Hebrew:** למנות החסרון
+- **Our English:** …xed communal service in prayer, for the fixed service was the sacrificial service. But after the Temple was destroyed, the altars demolished and the sacrifices ceased, the communal service had indeed come to an end; therefore Rabban Gamaliel saw fit to make up⚠8 this lack by establishing the service of prayer in place of t…
+- **Our note now:** Phrase of Ecclesiastes 1:15, וחסרון לא יוכל להמנות, 'a lack that cannot be numbered', used for making up a lack.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=3) · [reader](https://openseforim.org/weiss/part-37.html#n8)
 
 
 ### Part 38: Chapter Nine: R. Eliezer ben Hyrcanus; R. Joshua ben Ḥananiah (vol. 2)
 
-#### P38-27 (vol. 2, p. 79; Weiss's note 1)
+#### P38-48 (vol. 2, p. 79; Weiss's note 1)
 
 - **Hebrew:** להר"ר מאיר פ"ש
-- **Our English:** v2_04_15:1) I have already hinted at this in vol. 1, p. 236, that R. Eliezer was ensnared by heresy. And I have seen a long article by R. Meir P. Sh.⚠27 on this point, where he cited several sayings of R. Eliezer t…
+- **Our English:** v2_04_15:1) I have already hinted at this in vol. 1, p. 236, that R. Eliezer was ensnared by heresy. And I have seen a long article by R. Meir P. Sh.⚠48 on this point, where he cited several sayings of R. Eliezer t…
 - **Our note now:** Abbreviation kept; possibly Meir Friedmann (Ish Shalom).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=15) · [reader](https://openseforim.org/weiss/part-38.html#n27)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=15) · [reader](https://openseforim.org/weiss/part-38.html#n48)
 
 
 ### Part 40: Chapter Eleven: R. Ishmael and R. Akiva (vol. 2)
 
-#### P40-6 (vol. 2, p. 101; row 12)
+#### P40-23 (vol. 2, p. 101; row 12)
 
 - **Hebrew:** אין הקופץ משתבח
-- **Our English:** …b; and see Sanhedrin 99b). According to these rules was the way of his teaching: for so he used to arrange halakhot for his disciples, and his custom was to say: "Whoever has heard a reason against his fellow, let him come and say it," for the one who jumps up⚠6 is praised only if he gives a reason (Tosefta Zevaḥim 1). His…
+- **Our English:** …b; and see Sanhedrin 99b). According to these rules was the way of his teaching: for so he used to arrange halakhot for his disciples, and his custom was to say: "Whoever has heard a reason against his fellow, let him come and say it," for the one who jumps up⚠23 is praised only if he gives a reason (Tosefta Zevaḥim 1). His…
 - **Our note now:** הקופץ taken as one who jumps up to speak (i.e., objects); could also be rendered literally.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=11) · [reader](https://openseforim.org/weiss/part-40.html#n6)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=11) · [reader](https://openseforim.org/weiss/part-40.html#n23)
 
 
 ### Part 41: Chapter Twelve: The companions of R. Ishmael and R. Akiva, and their disciples (vol. 2)

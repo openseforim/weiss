@@ -1,30 +1,118 @@
 {
   "1": {
-    "he": "ובמ\"ס אות ד'",
-    "note": "Abbreviation unclear (on v2_04_22, OCR ובמ\"ס); kept as printed."
+    "he": "היה רצוי בעיני רוב החכמים היה מצטער על הדבר",
+    "note": "In Yerushalmi Ta'anit 4:1 (and Berakhot 4:1) R. Akiva sits grieving and says: 'not that he is greater in Torah than I, but that he is of greater family than I'. The passage gives lineage as the cause; it does not say that the sages rejected R. Akiva or that he sought the office."
   },
   "2": {
-    "he": "לא חדלה אמונתם",
-    "note": "print/OCR looks like הדלה; read חדלה ('did not cease') by sense"
+    "he": "תלמידיך אנו ומימיך אנו שותים",
+    "note": "In Ḥagigah 3a the speakers are R. Yoḥanan ben Beroka and R. Eleazar Ḥisma, on one visit to R. Joshua at Peki'in; R. Joshua answers 'even so, a house of study cannot be without a new thing'. In the Mekhilta (Pisḥa 16) the visitors report the derashah with enthusiasm, and R. Joshua says: 'I am about seventy years old and have not merited this until today.' The line 'Happy are you, Abraham our father…' is in the Mekhilta only; Ḥagigah 14b has it of R. Eleazar ben Arakh."
   },
   "3": {
-    "he": "לא עזב משפטו, לשים פקודתו שלום",
-    "note": "phrase from Isaiah 60:17 'ושמתי פקודתך שלום'; rendered as keeping his tenure peaceful"
+    "he": "ויש בן לעזריה חברנו",
+    "note": "In Yevamot 16a the sages, not Rabban Gamaliel, choose the three who go to R. Dosa (R. Joshua, then R. Eleazar ben Azariah, then R. Akiva). The same passage says that R. Dosa's eyes had dimmed so that he no longer came to the house of study. He greets R. Eleazar with Psalm 37:25, and he knows R. Akiva by fame."
   },
   "4": {
-    "he": "היה הוא לשדה נעבד",
-    "note": "allusion to Ecclesiastes 5:8; understood as 'he became subservient'"
+    "he": "איני שומע לך (ת\"כ צו פי\"א, נדה ע\"ב.)",
+    "note": "The passage is at Niddah 72b, given there as an alternative attribution. In Sifra Tzav 11 and Niddah 72b the ground of the objection is that three measures (half a log of oil for the thanksgiving offering, a quarter-log for the nazirite, the eleven days between menstrual periods) are a law given to Moses at Sinai; it concerns these laws, not R. Akiva's method of including and excluding in general."
   },
   "5": {
-    "he": "ובחולין (נ\"ב:) מיתיבי דרוסת חתול נץ ונמיה עד שתנקב לחלל אבל דרוסה לית להו",
-    "note": "the example is compressed; understood as: the closing words are the Gemara's own, not part of the baraita"
+    "he": "ובמ\"ס אות ד'",
+    "note": "במ\"ס = במדות סופרים, Weiss's own commentary printed with his edition of the Mekhilta (written in full in vol. 1: ובחבורנו מדות סופרים). The derashah of R. Eleazar ben Azariah meant is Mekhilta Nezikin 1: gentile courts that judge by Israel's laws have no standing over Israel."
   },
   "6": {
-    "he": "ולפי דעתו מהגניזה ג\"כ",
-    "note": "sense unclear as printed; perhaps 'in his view, by the hiding story too'"
+    "he": "כי לא מחכמה בחרו",
+    "note": "Berakhot 27b gives three reasons for choosing R. Eleazar ben Azariah, and wisdom is the first: 'he is wise, he is rich, and he is tenth in descent from Ezra'; 'he is wise' is explained as 'if [Rabban Gamaliel] raises an objection, he can answer it'. The same passage says that R. Joshua was passed over as 'a party to the affair', and R. Akiva because he had no ancestral merit."
   },
   "7": {
+    "he": "אשר דרש בעמדו על פקידתו",
+    "note": "No source dates this derashah to his first day in office. Ḥagigah 3a and the Mekhilta (Pisḥa 16) say only that it was R. Eleazar's Sabbath; Berakhot 28a explains 'whose Sabbath was it? R. Eleazar ben Azariah's' by the rotation set up after Rabban Gamaliel was restored (Rabban Gamaliel three Sabbaths, R. Eleazar one)."
+  },
+  "8": {
+    "he": "(תוספתא סוטה פ\"ז, חגיגה ג: ובמדרש בכ\"מ)",
+    "note": "The quotation joins two versions. 'These declare unclean and those declare clean, these disqualify and those declare fit' is in Bavli Ḥagigah 3b. Tosefta Sotah 7:7 (Lieberman 7:10-11) reads instead that they 'say of the unclean \"unclean\" and of the clean \"clean\"'; 'make your heart chambers within chambers' is from the Tosefta (the Bavli has 'make your ears like a funnel')."
+  },
+  "9": {
+    "he": "אשר קבל שמועותיו מב\"ש",
+    "note": "In Mishnah Eduyot 5:7 Akavia says: 'I heard from the many, and they heard from the many'; the Mishnah does not connect him with Beit Shammai. In 5:6 the ban is for his remark on Shemaiah and Avtalyon ('they made her drink a likeness'), and R. Judah there denies that Akavia was banned: the man banned was Eleazar ben Ḥanokh."
+  },
+  "10": {
+    "he": "(עדיות פ\"ג מ\"י)",
+    "note": "In Eduyot 3:10 (= Beitzah 2:6) Rabban Gamaliel himself is stringent like Beit Shammai, and the sages answer him from his family's lenient public ruling (thick loaves on a festival). In 3:11 the sages forbid three of his leniencies. The passage shows the sages opposing a Beit Shammai position held by Rabban Gamaliel."
+  },
+  "11": {
+    "he": "לא יכלו להכריע מהיות החולקים שוים במנין",
+    "note": "Yerushalmi Shabbat 1:4 reads: 'eighteen things they decreed, on eighteen they prevailed, and on eighteen they disagreed (נחלקו)'. The Mishnah (Shabbat 1:4; Bavli 13b) says that they voted and Beit Shammai outnumbered Beit Hillel. Neither text says that the votes were equal."
+  },
+  "12": {
+    "he": "בועד הגדול בבית חנניה",
+    "note": "Mishnah Yadayim 3:5 and Eduyot 5:3 say only that Ecclesiastes is 'among the leniencies of Beit Shammai and the stringencies of Beit Hillel' (Eduyot 5:3: Beit Shammai, it does not render the hands unclean; Beit Hillel, it does). Neither connects the dispute with the assembly in the upper chamber of Ḥananiah ben Hezekiah, or with a tied vote."
+  },
+  "13": {
+    "he": "אשר היה בו ביום",
+    "note": "In Yadayim 3:5 Ben Azzai says 'I have received (מקבל אני) from the mouth of seventy-two elders, on the day they seated R. Eleazar ben Azariah'; the Mishnah does not say that he was present."
+  },
+  "14": {
+    "he": "(שבת י\"ג: שם ל:)",
+    "note": "The reasons in these sources are internal contradictions: Ezekiel, 'because his words contradicted the words of the Torah', saved by Ḥananiah ben Hezekiah's own exegesis (Shabbat 13b); Ecclesiastes, 'because its words contradict one another' (Shabbat 30b, which concerns Ecclesiastes, not Ezekiel). Avot de-Rabbi Natan 1 gives 'they are parables'. None gives a lack of Mosaic or Jewish character."
+  },
+  "15": {
+    "he": "כי אך לשקר עשו ספרים עט שקר סופרים",
+    "note": "Weiss quotes freely. Jeremiah 8:8 reads אכן הנה לשקר עשה עט שקר ספרים, 'surely, behold, the lying pen of the scribes has made it into falsehood'; there ספרים are scribes, not books."
+  },
+  "16": {
+    "he": "לא הדלה אמונתם",
+    "note": "The print has הדלה, a misprint for חדלה, 'did not cease'."
+  },
+  "17": {
+    "he": "לשים פקודתו שלום",
+    "note": "From Isaiah 60:17, ושמתי פקדתך שלום, 'I will make your office peace': he kept his tenure peaceful."
+  },
+  "18": {
+    "he": "(שבת ק\"ל.)",
+    "note": "Shabbat 130a (and Ḥullin 116a) names the places of R. Eliezer and R. Yose the Galilean only. The place of R. Judah ben Betera is in a separate story at Ḥullin 116a, where Levi did not object to fowl in milk there, thinking they followed R. Yose the Galilean."
+  },
+  "19": {
+    "he": "(יבמות צ\"ט.)",
+    "note": "The passage is at Yevamot 99b."
+  },
+  "20": {
+    "he": "שר' טרפון הורה לתגרי לוד",
+    "note": "Mishnah Bava Metzia 4:3 (Bavli 49b): when R. Tarfon told them that one may retract all day, the merchants of Lod asked him to leave them as they were, 'and they returned to the words of the sages'. The local ruling did not last."
+  },
+  "21": {
+    "he": "משתכר ביין ושמן בארץ ישראל",
+    "note": "Bava Batra 91a explains R. Eleazar's trade within the law: in wine he followed R. Judah, and in oil, 'in the place of R. Eleazar ben Azariah oil is plentiful'."
+  },
+  "22": {
+    "he": "(חולין ו.)",
+    "note": "R. Meir's eating a leaf of vegetables in Beit She'an is at Ḥullin 6b; on his testimony Rabbi permitted the whole of Beit She'an."
+  },
+  "23": {
+    "he": "כשעשה ר\"מ מעשה",
+    "note": "In Sefaria's numbering the passage is Yerushalmi Berakhot 1:1. The same discussion opens: 'Rabban Gamaliel disputes the sages and acted according to his own view', and then R. Meir 'disputes the sages and did not act according to his own view'."
+  },
+  "24": {
+    "he": "לא לכבודי ולא לכבוד בית אבי",
+    "note": "The words are Rabban Gamaliel's prayer at sea after the ban on R. Eliezer (Bava Metzia 59b); there 'the sea rested from its rage'."
+  },
+  "25": {
+    "he": "היה הוא לשדה נעבד",
+    "note": "From Ecclesiastes 5:8, מלך לשדה נעבד: he became like a tilled field, worked by others."
+  },
+  "26": {
+    "he": "ראב\"ע פעם אחת כב\"ש בדיני ק\"ש",
+    "note": "In Berakhot 11a and Sifrei Devarim 34 R. Ishmael objects: 'I acted according to Beit Hillel and you according to Beit Shammai', and in the Bavli he adds 'lest the disciples see and fix the halakhah so for generations'."
+  },
+  "27": {
+    "he": "ובחולין (נ\"ב:) מיתיבי דרוסת חתול נץ ונמיה עד שתנקב לחלל אבל דרוסה לית להו",
+    "note": "In each example the words after 'but' are the Gemara's inference from the baraita: Ḥullin 52b; Ketubot 49a (Tosefta Ketubot 4:8 has only 'it is a duty to feed the daughters'); Megillah 7a, an objection to R. Judah in the name of Samuel (Mishnah Yadayim 3:5 and Tosefta Yadayim 2 lack 'but Ruth, the Song of Songs and Esther')."
+  },
+  "28": {
+    "he": "ולפי דעתו מהגניזה ג\"כ",
+    "note": "As printed (scan v2_04_25): the author of Avot de-Rabbi Natan also draws a date from the hiding, early hiding and coming to light under the Men of the Great Assembly."
+  },
+  "29": {
     "he": "שמלבד המשלים הקודמים שהעתיקו אנשי חזקיה",
-    "note": "as printed; the sense seems to be that the men of Hezekiah 'removed' (העתיקו) these proverbs too from their hiding place"
+    "note": "Proverbs 25:1, אשר העתיקו אנשי חזקיה: Weiss reads העתיקו as 'removed', from the place where these proverbs had been hidden."
   }
 }

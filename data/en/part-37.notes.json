@@ -1,70 +1,194 @@
 {
   "1": {
     "he": "חברי ר\"י ור\"ע",
-    "note": "ר\"י could also be R. Joshua; R. Ishmael fits the pairing with R. Akiva just named."
+    "note": "R. Ishmael: the same heading names 'R. Ishmael and R. Akiva' just before, and chapter 11 is 'R. Ishmael and R. Akiva'."
   },
   "2": {
-    "he": "(ברכות ט\"ו:)",
-    "note": "Next unit's page; OCR reads ט\"ו and the scan is not clear; the story of Tabi stands in Berakhot 16b (ט\"ז). Kept as read."
+    "he": "להפיץ חכמות התבל בקרב בני עמו",
+    "note": "In Bava Kamma 83a Rabban Simeon ben Gamaliel says that five hundred children in his father's house learned Greek wisdom; the Gemara explains this as an exception for the house of Rabban Gamaliel 'because they were close to the government'. The same passage (82b) curses one who teaches his son Greek wisdom."
   },
   "3": {
-    "he": "(ברכות ט\"ו:)",
-    "note": "As note 1; Rabban Gamaliel's delicacy (istenis) stands in Berakhot 16b."
+    "he": "איכה רבתי פ' בכה",
+    "note": "In Lamentations Rabbah 1:2 the neighbour's weeping reminds Rabban Gamaliel of the destruction of the Temple, and he weeps with her. Sanhedrin 104b has the story without this reason."
   },
   "4": {
-    "he": "בכל אבותיו",
-    "note": "The print appears to read בכל; the sense requires ככל, \"like all\"; translated so."
+    "he": "(ברכות ט\"ו:)",
+    "note": "The scan reads ט\"ו: clearly. The story of Tabi is Mishnah Berakhot 2:7, on Berakhot 16b. Kept as printed."
   },
   "5": {
-    "he": "(תמיד פ\"ד מ\"א)",
-    "note": "The prayers of the priests at the morning sacrifice are in Tamid 5:1; reference kept as printed."
+    "he": "(ברכות ט\"ו:)",
+    "note": "The scan reads ט\"ו: clearly. Rabban Gamaliel's 'I am delicate' (אסטניס) is Mishnah Berakhot 2:6, on Berakhot 16b. Kept as printed."
   },
   "6": {
-    "he": "למנות החסרון",
-    "note": "Literally \"to count the lack\"; probably a misprint for למלאות, \"to fill\"; translated by sense."
+    "he": "ככל אבותיו",
+    "note": "The scan reads ככל אבותיו, 'like all his forefathers'."
   },
   "7": {
-    "he": "וכי כל ישעו",
-    "note": "ישעו, literally \"his salvation\", is odd here; perhaps for שעו \"his regard\"; rendered \"his concern\"."
+    "he": "(תמיד פ\"ד מ\"א)",
+    "note": "So printed. The prayers at the morning sacrifice are in Tamid 5:1, where the priests recite a blessing, the Ten Commandments, the Shema and three blessings, and bless the people; prayer by the people is not mentioned."
   },
   "8": {
-    "he": "ידים פ\"ה מ\"ג",
-    "note": "Printed so; Yadayim has only four chapters (R. Tarfon appears in 4:3). Kept as printed."
+    "he": "למנות החסרון",
+    "note": "Phrase of Ecclesiastes 1:15, וחסרון לא יוכל להמנות, 'a lack that cannot be numbered', used for making up a lack."
   },
   "9": {
-    "he": "גם נגדו התרים ר\"ג",
-    "note": "התרים is unclear; read as התרעם 'complained', or 'raised [his voice]'."
+    "he": "לפי המקורות הישנים",
+    "note": "Tosefta Berakhot 3:25 reads 'the minim in the blessing of the separatists (פרושין), proselytes in that of the elders'. The wording 'arrogant', 'transgressors', 'support of the righteous' is the Yerushalmi's (Berakhot 2:4, 4:3; Ta'anit 2:2), where R. Ḥuna also says that the blessing of the minim was fixed at Yavneh. Simeon ha-Paqoli and Samuel ha-Qatan are named in Berakhot 28b."
   },
   "10": {
-    "he": "תוספתא ע\"ז פ\"ב",
-    "note": "The story of Simeon ben Nethanel stands in Tosefta Avodah Zarah ch. 3 in the usual editions; kept as printed."
+    "he": "זולתי ר' נחוניא בן הקנה",
+    "note": "Mishnah Berakhot 4:2 says that R. Neḥunya prayed a short prayer on entering and on leaving the house of study, in addition to his prayers; it does not say that he prayed only this. The evening prayer was itself disputed in Rabban Gamaliel's time: Rabban Gamaliel held it obligatory, R. Joshua optional (Berakhot 27b; Yerushalmi Berakhot 4:1)."
   },
   "11": {
-    "he": "ועדות אחת ביוחסין (חגיגה י\"ד.)",
-    "note": "Reference read from the scan with some doubt; R. Yose the Priest's testimony on lineage is in Eduyot 8:2. Kept as printed."
+    "he": "ר' אליעזר המתנגד לכל דבר חדש",
+    "note": "Mishnah Berakhot 4:4 says only: 'whoever makes his prayer fixed (קבע), his prayer is not supplication'. Berakhot 29b explains קבע as a burden, as lacking the language of supplication, or as being unable to add anything new to it. The time of prayer is not mentioned."
   },
   "12": {
+    "he": "בתר רישא גופא אזיל",
+    "note": "In Eruvin 41a the words are R. Yoḥanan ben Nuri's, after Rabban Gamaliel's death, when R. Joshua came to annul his rulings: 'I see that the body follows the head. All the days of Rabban Gamaliel we fixed the halakhah like him; now you seek to annul his words?'"
+  },
+  "13": {
+    "he": "גזל הגוי שיהיה אסור",
+    "note": "The decree is reported only in Yerushalmi Bava Kamma 4:3. In Bava Kamma 38a the two officers come to 'the sages of Israel' and object only to the law of the goring ox; Bava Kamma 113a–b derives the prohibition of robbing a gentile from verses."
+  },
+  "14": {
+    "he": "נתקנה ברכת בונה ירושלים",
+    "note": "No source is given. Berakhot 48b ascribes the blessing 'who builds Jerusalem' to David and Solomon, and says that the blessing instituted at Yavneh was 'who is good and does good', for the slain of Betar."
+  },
+  "15": {
+    "he": "(פסחים קט\"ז.)",
+    "note": "The texts of R. Tarfon and R. Akiva (Mishnah Pesaḥim 10:6) are on Pesaḥim 116b. The Mishnah adds that R. Tarfon 'did not conclude' (ולא היה חותם) with a blessing."
+  },
+  "16": {
+    "he": "הקל ר' אליעזר בפת כותים",
+    "note": "Mishnah Shevi'it 8:10 records only the stringent saying in R. Eliezer's name, and R. Akiva's answer: 'Be silent; I will not tell you what R. Eliezer says about it.' That R. Eliezer was lenient is Weiss's inference."
+  },
+  "17": {
+    "he": "תוספתא דמאי פ\"ה",
+    "note": "In Lieberman's text of Tosefta Demai 5:24 the second visit, and the ruling that all their produce is certainly untithed, belong to Rabban Simeon ben Gamaliel; the Zuckermandel text reads 'R. Gamaliel'. At the first visit only grain and pulse were made demai, and the rest of their produce certainly untithed."
+  },
+  "18": {
+    "he": "שהוא מדרבן גמליאל וחבריו",
+    "note": "In the Yerushalmi (Shevi'it 9, end) the words are the reply of a man 'suspect about the Seventh Year' to his wife: 'ḥallah is from the Torah, the Seventh Year is from Rabban Gamaliel and his colleagues.' A decree of Rabban Gamaliel and his court on the sixth year is in Tosefta Shevi'it 1:1."
+  },
+  "19": {
+    "he": "נשא פנים לבעלי המלאכה",
+    "note": "Both sources concern tenant farmers (אריסין): Ḥallah 4:7, Jewish tenants of gentiles in Syria, whom Rabban Gamaliel exempts; Bava Metzia 74b, Rabban Gamaliel lending wheat to his tenants and taking repayment at the lower price."
+  },
+  "20": {
+    "he": "וצוה לבניו",
+    "note": "Ketubot 8b and Mo'ed Katan 27b say that Rabban Gamaliel 'treated himself lightly' and was carried out in linen, and all the people followed him; a command to his sons is not mentioned there."
+  },
+  "21": {
+    "he": "עי' בכורות ל\"ו.",
+    "note": "In Bekhorot 36a R. Zadok brings the question to Rabban Gamaliel himself. When it is asked again in the house of study, R. Joshua answers 'no', and is made to stand because his earlier 'yes' is reported in his name."
+  },
+  "22": {
+    "he": "יצא נקי בדינו",
+    "note": "In Mishnah Rosh Hashanah 2:9 R. Dosa ben Harkinas himself tells R. Joshua to submit to the court of Rabban Gamaliel; Rabban Gamaliel then kisses R. Joshua on the head and calls him 'my master and my disciple'."
+  },
+  "23": {
+    "he": "האחרונים החלישו את הדבר",
+    "note": "Both 'softenings' are tannaitic: R. Judah in a baraita (Rosh Hashanah 22a) and R. Judah the Baker (Yerushalmi Rosh Hashanah 1:5). In the Yerushalmi the ban is stated as a general rule, 'needs a ban' (צריך נידוי). The Mishnah is on Rosh Hashanah 21b."
+  },
+  "24": {
+    "he": "על פפוס בן יהודה",
+    "note": "Yerushalmi Berakhot 2:9 names him R. Judah ben Papos. Rabban Gamaliel supports his remark with a baraita (in a matter of praise only an appointed leader may set himself apart), and R. Joshua answers with another (in a matter of affliction anyone may)."
+  },
+  "25": {
+    "he": "וכי כל ישעו",
+    "note": "Phrase of 2 Samuel 23:5, כי כל ישעי וכל חפץ, 'all my salvation and all my desire'. 'To cast fear upon the disciples' (לזרוק מרה בתלמידים) is Rabbi's charge to his son on the patriarchate, Ketubot 103b."
+  },
+  "26": {
+    "he": "על מי לא עברה רעתך",
+    "note": "In Yerushalmi Berakhot 4:1 'all the people' stand up and say the verse to Rabban Gamaliel. In Berakhot 27b–28a the people murmur, and the sages decide to remove him."
+  },
+  "27": {
+    "he": "כדברי ב\"ש עושה וכדברי ב\"ה עושה",
+    "note": "The baraita 'the halakhah is always like the House of Hillel, and whoever wishes to act like the House of Shammai may do so' is in Eruvin 6b, Rosh Hashanah 14b and Ḥullin 43b; compare Yevamot 14a. The Yerushalmi is Berakhot 1:4, where this is limited to the time before the heavenly voice."
+  },
+  "28": {
+    "he": "עוד תלמידים מתלמידי",
+    "note": "Ḥagigah 22b tells of one disciple of the House of Shammai (תלמיד אחד מתלמידי בית שמאי) who gives R. Joshua the reason of the House of Shammai."
+  },
+  "29": {
+    "he": "אביהם של ישראל",
+    "note": "In Yerushalmi Yoma 1:1 the title 'father of all Israel' is used by the amora R. Yona, in a passage on R. Tarfon's mistake about the trumpets."
+  },
+  "30": {
+    "he": "תאב אני מתי תבא",
+    "note": "Yevamot 15a emends 'and marry her' (ואשאנה) to 'and marry her off' (ואשיאנה), the view of the House of Hillel. Yerushalmi Yevamot 1:6 reads 'that I might marry her off to a priest' (שאשיאה לכהונה)."
+  },
+  "31": {
+    "he": "בשני דברים עשה בפועל",
+    "note": "Yerushalmi Shevi'it 4:2: 'in these two matters R. Tarfon acted like the House of Shammai and came into danger'. In Mishnah Berakhot 1:3 the sages tell him: 'you deserved to be liable for your life, for you transgressed the words of the House of Hillel'."
+  },
+  "32": {
+    "he": "ידים פ\"ה מ\"ג",
+    "note": "So printed; Yadayim has four chapters. Read 4:3, where his colleagues call him 'Tarfon my brother' and the vote follows his view; Weiss cites 4:3 in his note 2 on p. 72."
+  },
+  "33": {
+    "he": "ודחהו ר\"ט בקש",
+    "note": "Pesaḥim 72b–73a cites R. Tarfon's answer, from Numbers 18:7, 'a service of gift I give your priesthood', as the proof that eating terumah outside the Temple counts as Temple service."
+  },
+  "34": {
+    "he": "גם נגדו התרים ר\"ג",
+    "note": "Printed התרים; probably for התריס, 'protested' (ס and final ם are alike in this type)."
+  },
+  "35": {
+    "he": "עי' יבמות ט\"ז.",
+    "note": "In Yevamot 16a 'the sages' decide to send to R. Dosa, and R. Joshua, R. Eleazar ben Azariah and R. Akiva go; Yerushalmi Yevamot 1:6 has 'elders'. Rabban Gamaliel is not mentioned. The Bavli itself says that R. Dosa's eyes were too dim for him to come to the house of study."
+  },
+  "36": {
+    "he": "תוספתא ע\"ז פ\"ב",
+    "note": "So printed; the story is in Tosefta Avodah Zarah ch. 3 (Sefaria 3:3): 'Rabban Gamaliel the Elder married his daughter's daughter to Simeon ben Nethanel the priest'."
+  },
+  "37": {
+    "he": "ועדות אחת ביוחסין (חגיגה י\"ד.)",
+    "note": "The scan reads חגיגה י\"ד. clearly. R. Yose the Priest's testimony on lineage is Mishnah Eduyot 8:2. Kept as printed."
+  },
+  "38": {
+    "he": "שיצא אלעזר בן ערך מחלציו",
+    "note": "Ḥagigah 14b."
+  },
+  "39": {
+    "he": "בעצת אשתו",
+    "note": "In Ecclesiastes Rabbah 7:7 his wife does not let him go to the others: 'who needs whom? does the leather bag go to the mice, or the mice to the bag?' The story of his misreading (החרש היה לבם for החדש הזה לכם) is Shabbat 147b, which adds that the sages prayed for him and his learning returned."
+  },
+  "40": {
+    "he": "חולין ק\"ו:",
+    "note": "Ḥullin 106a."
+  },
+  "41": {
     "he": "אר\"י",
     "note": "אר\"י = R. Yoḥanan: in Yerushalmi Berakhot 1:4 (Venice 3b) the saying that the heavenly voice went forth at Yavneh is R. Bibi's in the name of R. Yoḥanan."
   },
-  "13": {
-    "he": "ברכות (מ\"ו.)",
-    "note": "The folio number is unclear in the scan (OCR פ\"); read מ\"ו."
+  "42": {
+    "he": "ועיקר הגי' במשנה שבירושלמי",
+    "note": "In the Yerushalmi's Mishnah (Pesaḥim 10:4 in Sefaria's numbering) 'and these are they' is absent, but 'Passover, matzah and maror' follows at once, each with its reason."
   },
-  "14": {
+  "43": {
+    "he": "ברכות (ט\"ו.)",
+    "note": "The print reads ט\"ו. Rabban Gamaliel's customs (Shema on his wedding night, bathing after his wife's death, condolences for Tabi) are Mishnah Berakhot 2:5–7, on Berakhot 16a–b. Berakhot 46a has no Rabban Gamaliel."
+  },
+  "44": {
     "he": "גטין (כ.)",
-    "note": "Folio unclear in the scan (OCR בי); read כ."
+    "note": "The figure is small and unclear (כ. or ב.): Rabban Gamaliel's halakhah 'also one who brings [a bill of divorce] from Reqem and from Ḥeger' is Mishnah Gittin 1:1, on Gittin 2a. Gittin 20a has no Rabban Gamaliel."
   },
-  "15": {
-    "he": "כלים פ\"ט מ\"ש",
-    "note": "The mishnah number is unreadable; the OCR gives מ\"ש, which is not a possible number."
+  "45": {
+    "he": "כלים פ\"ט מ\"ט",
+    "note": "The print reads פ\"ט מ\"ט. Kelim 9:9 has no Rabban Gamaliel; his ruling 'if it has a rim' is Kelim 8:9."
   },
-  "16": {
+  "46": {
     "he": "פרה פ\"ט מ\"ג",
-    "note": "Chapter unclear (OCR פ\"ש); read פ\"ט."
+    "note": "Read פ\"ט; Parah 9:3: 'Rabban Gamaliel says: also the snake'."
   },
-  "17": {
+  "47": {
     "he": "נגעים פ\"ט מ\"ד",
-    "note": "Chapter figure unclear on the scan (OCR ס\"ט); read פ\"ט."
+    "note": "The scan reads פ\"ט. Nega'im ch. 9 has no R. Dosa; R. Dosa ben Harkinas appears at Nega'im 1:4."
+  },
+  "48": {
+    "he": "עזריה חברנו",
+    "note": "Yevamot 16a."
   }
 }

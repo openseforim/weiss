@@ -1,153 +1,257 @@
 {
   "1": {
-    "he": "ופרץ בארץ",
-    "note": "OCR ופרו; the scan reads more like ופרץ ('spread, broke out'); ופרו ('multiplied') also possible."
+    "he": "ופרו בארץ",
+    "note": "The scan reads ופרו ('and multiplied'; cf. Genesis 9:7): the last letter has no descender, unlike the final tsadi of the next word, בארץ. 'Spread' renders the reading ופרץ."
   },
   "2": {
+    "he": "תוספתא הוריות פ\"א",
+    "note": "The story is in Tosefta Horayot 2:5–6, where the child is not named; the name R. Ishmael ben Elisha is given in Gittin 58a."
+  },
+  "3": {
+    "he": "ברכות י\"א: ע\"ז כ\"ט:",
+    "note": "R. Eleazar ben Azariah's 'Ishmael my brother' is on Berakhot 11a. In the Mishnah at Avodah Zarah 29b R. Joshua says only 'Ishmael'; 'Ishmael my brother' is in the Gemara at 35a."
+  },
+  "4": {
+    "he": "ספרי דברים פי' ט\"ז",
+    "note": "Sifre Deuteronomy 16 tells it as R. Ishmael's practice, and R. Simeon ben Gamaliel there says the judge judges by the law the parties chose. Bava Kamma 113a is a baraita of law in R. Ishmael's name; it also permits circumvention (באין עליו בעקיפין), and R. Akiva rejects that 'because of the sanctification of the Name'."
+  },
+  "5": {
+    "he": "(שבת קכ\"ח.)",
+    "note": "Shabbat 128a has no saying of R. Ishmael: Abaye infers from their rulings that R. Simeon ben Gamaliel, R. Simeon, R. Ishmael and R. Akiva all hold 'all Israel are sons of kings'."
+  },
+  "6": {
+    "he": "ירושלמי קידושין פ\"א ה\"ז",
+    "note": "In Yerushalmi Kiddushin 1:7 only 'choose life — this is a craft' is R. Ishmael's; the duty to marry off a son is in the anonymous list. Kiddushin 29b is a teaching of the school of R. Ishmael (תנא דבי רבי ישמעאל). Nedarim 66a–b tells of one girl whom R. Ishmael made beautiful, with a gold tooth from his own money (66b), so that her uncle's vow not to marry her could be annulled."
+  },
+  "7": {
+    "he": "תוספתא סוף סוטה",
+    "note": "In both sources R. Ishmael says such a decree would be 'by right' (דין הוא) and at once declines it: 'let Israel be; better that they sin in error than on purpose' (Bava Batra 60b; Tosefta Sotah 15)."
+  },
+  "8": {
     "he": "(עי' ח\"א 236)",
     "note": "First word of the reference is blurred in the scan (OCR 'יי'); read as עי', i.e. see vol. 1, p. 236."
   },
-  "3": {
+  "9": {
+    "he": "ובקי באגדה",
+    "note": "In Mo'ed Katan 28b it is R. Tarfon who tells the other comforters: 'know that he is a great sage and expert in aggadot'."
+  },
+  "10": {
+    "he": "(סוטה ג.)",
+    "note": "Sotah 3a–b gives this rule as a teaching of the school of R. Ishmael (תנא דבי רבי ישמעאל); so also the rules in Ḥullin 66b and Kiddushin 29b."
+  },
+  "11": {
+    "he": "(ספרי ראה פי' קל\"ה)",
+    "note": "In Sifre Deuteronomy 135 R. Ishmael derives from Deuteronomy 16:8 that work is forbidden on the intermediate days of the festival; 'Scripture handed it over only to the sages' concerns which days and which kinds of work, not conflicting verses in general."
+  },
+  "12": {
+    "he": "בשלשה מקומות ההלכה עוקבת מקרא",
+    "note": "Sotah 16a: 'R. Yoḥanan said in the name of R. Ishmael: in three places the halakhah bypasses Scripture', without 'only'. The Gemara asks why a fourth case is not counted and answers 'the tanna listed some and left some out' (תנא ושייר). 'And in one place midrash' is the form of Yerushalmi Kiddushin 1:2."
+  },
+  "13": {
+    "he": "(חולין ס\"ו:)",
+    "note": "Ḥullin 66b: 'R. Abbahu said, and so the school of R. Ishmael taught: to magnify the Torah and make it glorious'."
+  },
+  "14": {
     "he": "סבות חוציות",
     "note": "so printed; read as חיצוניות, \"external\"."
   },
-  "4": {
+  "15": {
     "he": "להכליתם",
-    "note": "OCR and scan look like להכליתם; read לתכליתם (\"for their purpose\") by sense."
+    "note": "The scan reads להכליתם, a misprint for לתכליתם, 'for their purpose'."
   },
-  "5": {
+  "16": {
+    "he": "(במדבר רבה)",
+    "note": "Numbers Rabbah 19:6: 'revealed to R. Akiva and his colleagues'."
+  },
+  "17": {
+    "he": "(חגיגה י\"ד.)",
+    "note": "The passage is Ḥagigah 15b: the ministering angels wish to push R. Akiva away, and God says: 'Leave this elder, for he is worthy to make use of My glory'."
+  },
+  "18": {
     "he": "יהודה בן נחמני",
-    "note": "so printed; the source in Menaḥot 68b names R. Judah ben Neḥemiah. Kept as printed."
+    "note": "So printed; Menaḥot 68b has R. Judah ben Neḥemiah, Sifre Numbers 148 has R. Judah ben Naḥman. In both, R. Akiva rebukes him for rejoicing at refuting an elder ('I wonder if you will live long'), and he died soon after."
   },
-  "6": {
+  "19": {
+    "he": "(ערובין י\"ג.)",
+    "note": "Eruvin 13b: 'there was a distinguished disciple (תלמיד ותיק) in Yavneh' who declared the creeping thing clean with 150 reasons; the one who declared the unclean clean is R. Meir."
+  },
+  "20": {
+    "he": "כאיל מנגח צפונה וימה להכות",
+    "note": "In Sifre Numbers 124 the ram (R. Akiva) is beaten: the he-goat (R. Yose the Galilean) breaks its horns, as Weiss reports earlier in this paragraph."
+  },
+  "21": {
+    "he": "(ברכות ל\"ז. תוספתא ביצה פ\"ב)",
+    "note": "In both cases R. Akiva follows the majority of the sages against Rabban Gamaliel: 'you taught us: where one and many [disagree], the halakhah follows the many' (Berakhot 37a; Tosefta Beitzah 2:12, ed. Lieberman)."
+  },
+  "22": {
+    "he": "(תוספתא דמאי פ\"ד)",
+    "note": "Tosefta Demai 5:24 (ed. Lieberman). Rabban Gamaliel's charge is that R. Akiva went against 'your colleagues' (חביריך); his answer is only 'know that you have fixed halakhah in Israel, in that you tithed your own vegetables'. The words 'that I fixed and your colleagues fixed' are Weiss's paraphrase."
+  },
+  "23": {
     "he": "אין הקופץ משתבח",
     "note": "הקופץ taken as one who jumps up to speak (i.e., objects); could also be rendered literally."
   },
-  "7": {
+  "24": {
+    "he": "שר\"ע תקן מדרש והלכות ואגדה",
+    "note": "Yerushalmi Shekalim 5:1 adds: 'and some say: these are the Men of the Great Assembly'."
+  },
+  "25": {
+    "he": "אמר עליה ר\"ע אינו צריך",
+    "note": "Pesaḥim 5a: R. Ishmael's verse shows that leaven is removed on the 14th; the baraita says nothing of the sixth hour. R. Akiva's other proof is that burning is a principal kind of work, forbidden on the festival; R. Yose also says 'it is not needed'."
+  },
+  "26": {
+    "he": "(לגי' הגמ' ר\"א)",
+    "note": "Yevamot 70a: 'R. Eleazar (רבי אלעזר) said'. Sifra Emor 4:18 has R. Ishmael, with R. Akiva's 'it is not needed'."
+  },
+  "27": {
+    "he": "אשר המשיחיים אסרו הגירושין",
+    "note": "No rabbinic source gives this motive; Mishnah Gittin 9:10 bases R. Akiva's view on Deuteronomy 24:1 alone."
+  },
+  "28": {
     "he": "(עז.)",
-    "note": "Reference printed as (עז .) with no tractate; probably Avodah Zarah, but folio unclear (the story of changing the names of idols is at Avodah Zarah 46a). Kept as printed."
+    "note": "Reference printed (עז .) without a folio. The passage is Avodah Zarah 46a: R. Akiva derives from Deuteronomy 12:3 that an idol is given a name of disgrace (Beit Galya — Beit Karya). The source says nothing of a popular custom before the exposition."
   },
-  "8": {
+  "29": {
+    "he": "(ברכות כב.)",
+    "note": "Berakhot 22a: R. Yoḥanan ha-Sandlar in the name of R. Akiva rules that a man after a seminal emission 'shall not enter into midrash at all'; some read 'shall not enter the house of study'. The equal value of midrash and Scripture is Weiss's inference."
+  },
+  "30": {
+    "he": "(ת\"כ שמיני פ\"ה ספרי ראה פי' ק\"ג)",
+    "note": "Sifra Shemini 5:2 gives this gezerah shavah in the name of R. Ishmael; Sifre Deuteronomy 103 gives it in the name of R. Akiva."
+  },
+  "31": {
+    "he": "תזריע פרשה א'",
+    "note": "In Sifra Tazria 1:1 the exposition of 'and in the day' is anonymous. R. Akiva's answer (1:2) is: 'You dived into mighty waters and brought up a potsherd in your hand'."
+  },
+  "32": {
+    "he": "(ת\"כ ויקרא פרשה ד', ספרי בהעלתך פי' ע\"ה)",
+    "note": "In both passages R. Akiva's reasoning then confirms the tradition R. Tarfon had heard, and R. Tarfon praises him: 'whoever separates from you is like one who separates from life'."
+  },
+  "33": {
+    "he": "(מנחות פ\"ט: ת\"כ צו פ\"ט)",
+    "note": "Menaḥot 89a."
+  },
+  "34": {
     "he": "(כתובות כ\"ט.)",
-    "note": "R. Yeshevav's outcry against R. Akiva is found at Ketubot 84b; the printed כ\"ט may be a misprint for פ\"ד. Kept as printed."
+    "note": "Ketubot 29b (so also Kiddushin 64a, 68a); the side is b. R. Yeshevav protests R. Akiva's ruling that the child of any forbidden union is a mamzer."
   },
-  "9": {
+  "35": {
     "he": "מקואות פ\"ט מ\"ו",
     "note": "Small type unclear; the halakhah number may be מ\"ז (9:7). Several numbers in this list are hard to read on the scan."
   },
-  "10": {
+  "36": {
     "he": "בין שתהיה האם או הבת",
     "note": "OCR שתחיה ('that lives'); read שתהיה ('whether it be') by sense; the small type is not clear."
   },
-  "11": {
+  "37": {
     "he": "ר\"י בשמו",
     "note": "Abbreviation ר\"י not expanded: in this chapter ר\"י is R. Ishmael, so here another R. Y. (Yose? Yoḥanan?) quoting him."
   },
-  "12": {
+  "38": {
     "he": "ר\"א משמו",
     "note": "ר\"א not expanded: R. Eleazar or R. Eliezer."
   },
-  "13": {
+  "39": {
     "he": "מכילתא פ' בא פ\"ט",
     "note": "Scan unclear (looks like פ' כא); read as the portion Bo, ch. 9."
   },
-  "14": {
+  "40": {
     "he": "ר\"ח ב\"נ בשמו",
     "note": "Abbreviated name not expanded; second letter may be ג or נ in the scan."
   },
-  "15": {
+  "41": {
     "he": "שם (קב:)",
     "note": "OCR קנ'; the scan seems to read קב (102b)."
   },
-  "16": {
+  "42": {
     "he": "שבועות (ס.)",
     "note": "Tractate Shevu'ot ends at 49b; the letter in the scan is unclear (ס/ט/מ). Kept as read."
   },
-  "17": {
+  "43": {
     "he": "ירוש' נזיר פ\"ו ה\"א",
     "note": "the story of R. Akiva's beginnings is in Yerushalmi Nazir 7:1; the chapter figure in the scan may be ז rather than ו."
   },
-  "18": {
+  "44": {
     "he": "(שבת פ\"ד.)",
     "note": "so printed; the baraita is in Shabbat 64b. Kept as printed."
   },
-  "19": {
+  "45": {
     "he": "נדרים (ס\"ו.)",
     "note": "OCR has (ס\".), second letter unclear in the scan; read ס\"ו."
   },
-  "20": {
+  "46": {
     "he": "ב' פעמים ביום",
-    "note": "so printed; the baraita in Berakhot 8b reads \"twice at night\" (בלילה). Kept as printed."
+    "note": "So in the second version of the baraita in Berakhot 8b, of R. Simeon ben Yoḥai in the name of R. Akiva: 'twice in the day, once before sunrise and once after'. The first version reads 'twice at night'."
   },
-  "21": {
+  "47": {
     "he": "כלים פי\"ז מי\"ג",
     "note": "OCR has פי\": מי\"נ, poorly printed; best reading פי\"ז מי\"ג."
   },
-  "22": {
+  "48": {
     "he": "מ\"י, פכ\"ח מ\"ו, נגעים פ\"ד מ\"ו, מ\"ח, מ\"ט, מ\"י",
     "note": "this footnote line is badly garbled in the OCR and faint in the scan; the figures are a best reading. The last line (צ\"ח:), כריתות (ט.) was missing in the OCR and was read from the scan."
   },
-  "23": {
+  "49": {
     "he": "זורע כרמו",
     "note": "so printed (sowing); the context (לזמירה) suggests pruning (זומר)."
   },
-  "24": {
+  "50": {
     "he": "יחוש אולי בלבו אינו כן",
     "note": "this last line is missing in the OCR and was read from the scan; first word read יחוש."
   },
-  "25": {
+  "51": {
     "he": "ע\"ז (סו:)",
     "note": "Folio hard to read in the scan (OCR שו); read סו (66b), which does not obviously concern hand-washing. Check the reference."
   },
-  "26": {
+  "52": {
     "he": "כב\"ע",
     "note": "Abbreviation; taken as כבן עזאי, 'like Ben Azzai'."
   },
-  "27": {
+  "53": {
     "he": "(ד\"א פ\"א)",
     "note": "Reference unclear in print (ד\"א or ר\"א פ\"א); kept as printed."
   },
-  "28": {
+  "54": {
     "he": "ע\"ז (מו.)",
     "note": "Folio letters unclear in the scan (OCR מר); read מו (46a)."
   },
-  "29": {
+  "55": {
     "he": "פי' קכ\"ט",
     "note": "Number unclear in the scan (OCR קב\"ש); read קכ\"ט."
   },
-  "30": {
+  "56": {
     "he": "ארעה כל הפרשה ללא חפשה",
     "note": "First word read ארעה in the scan; sense unclear. Perhaps an allusion to Leviticus 19:20 ('nor was freedom given her'). Rendered literally from the rest."
   },
-  "31": {
+  "57": {
     "he": "ובחי' רמב\"ן",
     "note": "Abbreviation ובחי' kept as printed (perhaps ובפי', 'in the commentary of'); rendered simply as 'Naḥmanides on the Torah'."
   },
-  "32": {
+  "58": {
     "he": "וקנא את אשתו והוא",
     "note": "The word after אשתו is blurred in the scan (OCR חובא); read והוא, i.e. the continuation of the verse ('and she be defiled')."
   },
-  "33": {
+  "59": {
     "he": "כל הנוגע בהם יקדש (בשרצים)",
     "note": "The phrase 'shall be holy' is from Leviticus 6:11 (meal-offering); the creeping-things verse reads 'shall be unclean'. Kept as printed."
   },
-  "34": {
+  "60": {
     "he": "וכונתי",
     "note": "Printed וכונתי ('my intent'); the sense seems to be וכונתו, 'his intent'. Rendered neutrally."
   },
-  "35": {
+  "61": {
     "he": "בדבה\"י א' י\"ו ל\"א",
     "note": "As printed (OCR and scan). The parallel verse is 1 Chronicles 17:21; the print probably should read י\"ז כ\"א."
   },
-  "36": {
+  "62": {
     "he": "ע' בכור פ\"ב מ\"א",
     "note": "Printed ע' בכור; taken as the Mishnah Bikkurim 2:1 (where terumah and bikkurim are compared)."
   },
-  "37": {
+  "63": {
     "he": "ר\"י צאו ואמרו",
     "note": "The word after ר\"י is damaged in the scan; read צאו, as in the parallel saying."
   },
-  "38": {
+  "64": {
     "he": "הודה לר\"י",
     "note": "Letters before י\"י damaged in the scan; read לר\"י."
   }
