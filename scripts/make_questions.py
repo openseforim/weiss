@@ -87,7 +87,7 @@ def main():
             qs[kind].append({
                 "id": f"P{num}-{k}", "part": num, "title": part["title"].replace("*", ""), "vol": v,
                 "page": printed.get(stem, "?"), "where": where, "he": val["he"], "note": val["note"], "ctx": ctx,
-                "scan": f"{SITE}/scans/{stem}.jpg", "daat": DAAT.format(v=v[0] if isinstance(v, str) else v, f=f, p=p),
+                "scan": f"{SITE}/scans/{stem}.png", "daat": DAAT.format(v=v[0] if isinstance(v, str) else v, f=f, p=p),
                 "url": f"{SITE}/part-{num:02d}.html#n{k}"})
     out = [f"""# Hard questions on I. H. Weiss, *Dor Dor ve-Dorshav*, vols. 1–2: a request for help
 

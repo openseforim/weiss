@@ -9,7 +9,7 @@ Hebrew: checked pages data/he/vV_FF_PP.txt (Daat page files), line for line as p
 English: data/en/part-NN.en.txt, one block per Hebrew unit (headings and paragraphs, in order), blank lines between;
 data/en/part-NN.fn.en.txt, one block per footnote ('N) ...'), in order; ⚠n uncertain, explained in part-NN.notes.json.
 Page starts are kept as {page:FILESTEM} in the text and shown as 'p. N' boxes that link to the Daat PDF page and carry
-a page image for the shared scan panel (docs/scans/<stem>.jpg, made by scripts/make_scans.py)."""
+a page image for the shared scan panel (docs/scans/<stem>.png, made by scripts/make_scans.py)."""
 import html
 import json
 import re
@@ -78,7 +78,7 @@ def fmt_he(text, stem_for_calls):
     out = e(text, quote=False)
     def box(m):
         stem, v, f, p = m.group(1), m.group(2), m.group(3), int(m.group(4))
-        return (f'<a class="scanlink" href="{DAAT.format(v=v, f=f, p=p)}" data-scan-img="scans/{stem}.jpg" '
+        return (f'<a class="scanlink" href="{DAAT.format(v=v, f=f, p=p)}" data-scan-img="scans/{stem}.png" '
                 f'data-scan-label="p. {page_label(stem)}" title="Page {page_label(stem)} (Daat scan)">p. {page_label(stem)}</a>')
     out = TOK.sub(box, out)
     # footnote calls, renumbered through the part by parse_pages as ⟦n⟧
@@ -117,8 +117,8 @@ def part_page(part):
         sys.exit(f"part {num}: Hebrew {len(units)} units / {len(notes)} footnotes, English {len(en)} / {len(fn_en)}")
     stems = part["pages"]
     for stem in stems:
-        if not (DOCS / "scans" / f"{stem}.jpg").exists():
-            sys.exit(f"part {num}: no page image docs/scans/{stem}.jpg; run scripts/make_scans.py")
+        if not (DOCS / "scans" / f"{stem}.png").exists():
+            sys.exit(f"part {num}: no page image docs/scans/{stem}.png; run scripts/make_scans.py")
     rows, cur = [], vunits[part["start"]]["start"]
     for i, ((kind, h), x) in enumerate(zip(units, en), 1):
         cls = "row head" if kind == "h" else "row"
