@@ -56,6 +56,16 @@ def cuts(text, lang):
             j = i + 1
             while j < n and text[j] in CLOSERS:
                 j += 1
+            if lang == "en":
+                # a footnote token or a ⚠ mark right after the stop ("rules.{v3_02_12:12} They") belongs to the
+                # sentence before; without this the cut was lost (1-Dec-2026: 155 / 202 / 274 in vols. 1 / 2 / 3)
+                while True:
+                    m = re.match(r"\{[^}]+\}|⚠\d+", text[j:])
+                    if not m:
+                        break
+                    j += m.end()
+                    while j < n and text[j] in CLOSERS:
+                        j += 1
             if j < n and text[j] == " ":
                 k = j
                 while k < n and text[k] == " ":

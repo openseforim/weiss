@@ -51,7 +51,7 @@
   {
    "start": "v3_01_02:7",
    "kind": "h",
-   "en": "Lecturer at the Great Beit ha-Midrash in the city of Vienna.",
+   "en": "Lecturer at the Great *Beit ha-Midrash* in the city of Vienna.",
    "notes": {}
   },
   {
@@ -262,5 +262,8 @@
  "report": "Completed front matter of Vol. 3 (pages v3_01_01 to v3_01_03): half-title (vertical text on v3_01_01), title page (v3_01_02, which had no OCR lines in input.txt; Daat stamp at foot omitted), and Table of Contents (v3_01_03). Fixed numerous OCR errors in the Table of Contents (including missing page numbers 1 and 15, 48 misread as 18, and garbled headings) and dropped the printer's signature (דו\"ד ח\"ג) at the foot of v3_01_03.",
  "by": "api google/gemini-4-argon",
  "seconds": 55,
- "cost": 0.0833
+ "cost": 0.0833,
+ "edits": [
+  "01-Dec-2026: transliterations italicized (scripts/italics_pass.py, google/gemini-4-argon)"
+ ]
 }

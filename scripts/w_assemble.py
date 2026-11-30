@@ -23,7 +23,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / "data" / "work"
 EN = ROOT / "data" / "en"
-SPLIT = re.compile(r"^(\{page:[^}]+\}\s*)?(פרק|תקונ|תיקונ|השמטות|מפתח|מפתחות|רשימת|שמות האנשים)")
+SPLIT = re.compile(r"^(\{page:[^}]+\}\s*)?(פרק|תקונ|תיקונ|השמטות|הוספות|מפתח|מפתחות|רשימת|שמות האנשים)")
 TOKEN = re.compile(r"\{(v\d_\d\d_\d{2,3}):(\d{1,2}|\*)\}")
 
 

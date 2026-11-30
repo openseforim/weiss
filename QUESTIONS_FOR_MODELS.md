@@ -8,7 +8,7 @@
 Isaac Hirsch Weiss (1815–1905), *Dor Dor ve-Dorshav*, the first full history of the Oral Law in Hebrew (Vienna
 1871–91, five volumes). Our base text is the Daat virtual library scan of a later printing (vol. 1 cites vols. 4–5,
 so after 1891). We OCR'd it with Kraken, proofread every line against the scan, and translated it paragraph by
-paragraph. Done: vol. 1 (from the Bible to the destruction of the Second Temple), vol. 2 (from the destruction to the close of the Mishnah and the Tannaitic midrashim), vol. 3 (the Amoraim and the Talmud); 84 parts.
+paragraph. Done: vol. 1 (from the Bible to the destruction of the Second Temple), vol. 2 (from the destruction to the close of the Mishnah and the Tannaitic midrashim), vol. 3 (the Amoraim and the Talmud); 85 parts.
 
 **The type.** A small, worn square type, smaller still in Weiss's footnotes. The letters most easily confused are
 **ג/נ**, **ר/ד**, **ח/ה/ת**, **ז/ו**, **ט/מ**, **ס/ם**, **ב/כ**. Talmud folios are printed in Hebrew numerals with
@@ -2054,12 +2054,15 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Printed לצער בניו ('to grieve his sons' or 'from the grief of his sons'); the context that follows ('marries them off first') suggests either 'to guard against the distress of his sons' or a misprint for להשיא בניו.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_12_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume312.pdf#page=15) · [reader](https://openseforim.org/weiss/part-83.html#n9)
 
-#### P83-27 (vol. 3, p. 289; row 25)
+
+### Part 84: Additions to the Book (vol. 3)
+
+#### P84-3 (vol. 3, p. 289; row 8)
 
 - **Hebrew:** (קנז.)
-- **Our English:** …he is liable, etc." (Temurah 3a). "An androgynous, one is liable for stoning on his account from two places" (Yevamot 83b). In the laws of impurity and offerings: "An incident with Queen Shelzion, etc." (Shabbat 16b). "Gather for me a minor girl, etc." (157a).⚠27 "The halakhah is according to R. Akiva, etc." (133a). "They t…
+- **Our English:** …he is liable, etc." (Temurah 3a). "An androgynous, one is liable for stoning on his account from two places" (Yevamot 83b). In the laws of impurity and offerings: "An incident with Queen Shelzion, etc." (Shabbat 16b). "Gather for me a minor girl, etc." (157a).⚠3 "The halakhah is according to R. Akiva, etc." (133a). "They t…
 - **Our note now:** Not found in the Bavli text used here (Vilna, on Sefaria), neither on Shabbat 157a as printed nor elsewhere.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v3_12_27.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume312.pdf#page=27) · [reader](https://openseforim.org/weiss/part-83.html#n27)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_12_27.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume312.pdf#page=27) · [reader](https://openseforim.org/weiss/part-84.html#n3)
 
 
 
@@ -2264,7 +2267,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P69-18 (vol. 3, p. 127; row 22)
 
 - **Hebrew:** מדרש תהלים פ"א
-- **Our English:** …enesis Rabbah, ch. 41), and transmitted several midrashim in his name (Yerushalmi Pe'ah 1:1; Bikkurim 1:7; Genesis Rabbah, ch. 1, and in several places). We also find that they gave him the title "Abba" instead of the title "Rabbi" (*Midrash Tehillim*, ch. 1);⚠18 sometimes R. Tanḥuma bi-Rabbi is also mentioned, and this too…
+- **Our English:** …esis Rabbah, ch. 41), and transmitted several midrashim in his name (Yerushalmi Pe'ah 1:1; Bikkurim 1:7; Genesis Rabbah, ch. 1, and in several places). We also find that they gave him the title "*Abba*" instead of the title "Rabbi" (*Midrash Tehillim*, ch. 1);⚠18 sometimes R. Tanḥuma bi-Rabbi is also mentioned, and this too…
 - **Our note now:** In Midrash Tehillim, פ"א usually means Psalm 1 (or 81; Weiss uses סי' for Psalm number elsewhere on these pages, e.g. סי' צ"ב, סי' א', סי' כ', so פ"א may be chapter/Psalm 1 or a slip for סי' א' or סי' פ"א).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_06_23.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume306.pdf#page=23) · [reader](https://openseforim.org/weiss/part-69.html#n18)
 
@@ -2284,7 +2287,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P71-2 (vol. 3, p. 152; row 10)
 
 - **Hebrew:** מלוינן להו ברבית
-- **Our English:** …the field] is appraised [and paid in cash]: the firstborn [paying] the ordinary son, the creditor [paying] the purchaser, and the creditor [paying] the orphans" (ibid. 95b); "Money of orphans may be lent out in a manner near to interest [le-karov le-sakhara]"⚠2 (Bava Metzia 70a); "One who writes over his property to his w…
+- **Our English:** …he field] is appraised [and paid in cash]: the firstborn [paying] the ordinary son, the creditor [paying] the purchaser, and the creditor [paying] the orphans" (ibid. 95b); "Money of orphans may be lent out in a manner near to interest [*le-karov le-sakhara*]"⚠2 (Bava Metzia 70a); "One who writes over his property to his w…
 - **Our note now:** Bava Metzia 70a has both: Rav Anan in Samuel's name, 'the money of orphans may be lent at interest' (מותר להלוותן ברבית), which Weiss gives, and below it 'near to gain and far from loss'.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_07_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume307.pdf#page=24) · [reader](https://openseforim.org/weiss/part-71.html#n2)
 
@@ -2294,7 +2297,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P73-1 (vol. 3, p. 170; row 6)
 
 - **Hebrew:** זבחים סב.
-- **Our English:** …his words; and once he spoke words without sense and they laughed at him, and Abaye explained his words, and as a reward for his kindness in saving him from shame, he called him "master [mar]" and a great man, even though Abaye was his disciple (Zevaḥim 62a).⚠1 And this was a great cause for their rejecting Rav Joseph fro…
+- **Our English:** …is words; and once he spoke words without sense and they laughed at him, and Abaye explained his words, and as a reward for his kindness in saving him from shame, he called him "master [*mar*]" and a great man, even though Abaye was his disciple (Zevaḥim 62a).⚠1 And this was a great cause for their rejecting Rav Joseph fro…
 - **Our note now:** This story is not found on Zevaḥim 62a (compare Eruvin 73a / Shabbat 66b / Gittin 45a for similar interactions between Rav Joseph and Abaye).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_08_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume308.pdf#page=15) · [reader](https://openseforim.org/weiss/part-73.html#n1)
 

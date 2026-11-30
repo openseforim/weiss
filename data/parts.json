@@ -1745,7 +1745,7 @@
   "num": 83,
   "vol": 3,
   "start": 392,
-  "end": 422,
+  "end": 409,
   "first_he": "פרק חמשה ועשרים",
   "title": "Chapter Twenty-Five: Marriage, the Family, and Society with Every Man",
   "subtitle": "",
@@ -1760,6 +1760,18 @@
    "v3_12_20",
    "v3_12_21",
    "v3_12_22",
+   "v3_12_23"
+  ]
+ },
+ {
+  "num": 84,
+  "vol": 3,
+  "start": 409,
+  "end": 422,
+  "first_he": "הוספות לספר",
+  "title": "Additions to the Book",
+  "subtitle": "",
+  "pages": [
    "v3_12_23",
    "v3_12_24",
    "v3_12_25",
