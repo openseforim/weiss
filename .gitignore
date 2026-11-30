@@ -8,3 +8,6 @@ data/view/
 logs/
 __pycache__/
 data/work/u*/
+# sentence alignment: model run caches and dumps (scripts/seg_llm.py, seg_align.py dump)
+data/seg/runs/
+data/seg/part-*.dump.txt
