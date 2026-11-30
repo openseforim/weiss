@@ -10,6 +10,7 @@ English: data/en/part-NN.en.txt, one block per Hebrew unit (headings and paragra
 data/en/part-NN.fn.en.txt, one block per footnote ('N) ...'), in order; ⚠n uncertain, explained in part-NN.notes.json.
 Page starts are kept as {page:FILESTEM} in the text and shown as 'p. N' boxes that link to the Daat PDF page and carry
 a page image for the shared scan panel (docs/scans/<stem>.png, made by scripts/make_scans.py)."""
+import hashlib
 import html
 import json
 import re
@@ -70,6 +71,21 @@ def read_blocks(path):
     return blocks
 
 
+def seg_hash(s):
+    return hashlib.sha1(s.encode("utf-8")).hexdigest()[:12]
+
+
+def seg_rows(num):
+    """Sentence alignment of a part (data/seg/part-NN.seg.json, made by scripts/seg_align.py); {} if none."""
+    f = ROOT / "data" / "seg" / f"part-{num:02d}.seg.json"
+    return json.loads(f.read_text(encoding="utf-8"))["rows"] if f.exists() else {}
+
+
+def seg_split(text, cs):
+    b = [0] + cs + [len(text)]
+    return [text[b[k]:b[k + 1]].strip() for k in range(len(b) - 1)]
+
+
 def page_label(stem):
     return PRINTED.get(stem) or str(int(stem.split("_")[2]))
 
@@ -106,10 +122,14 @@ def part_page(part):
     for _, h in units:
         for c in re.findall(r"⟦([^⟧]+)⟧", h):
             order.setdefault(c, len(order) + 1)
-    units = [(k, re.sub(r"⟦([^⟧]+)⟧", lambda m: f"⟦{order[m.group(1)]}⟧", h)) for k, h in units]
+    raw_units = units
+    renum = lambda s: re.sub(r"⟦([^⟧]+)⟧", lambda m: f"⟦{order[m.group(1)]}⟧", s)
+    units = [(k, renum(h)) for k, h in units]
     notes = [(c.split(":")[0], str(n), vnotes[c]) for c, n in order.items()]
-    en = [TOKEN.sub(lambda m: "{" + str(order[m.group(1) + ":" + m.group(2)]) + "}", x)
-          for x in read_blocks(ROOT / "data" / "en" / f"part-{num:02d}.en.txt")]
+    en_tok = lambda x: TOKEN.sub(lambda m: "{" + str(order[m.group(1) + ":" + m.group(2)]) + "}", x)
+    raw_en = read_blocks(ROOT / "data" / "en" / f"part-{num:02d}.en.txt")
+    en = [en_tok(x) for x in raw_en]
+    segs = seg_rows(num)
     fn_en = [TOKEN.sub(lambda m: "{" + str(order[m.group(1) + ":" + m.group(2)]) + "}", x)
              for x in read_blocks(ROOT / "data" / "en" / f"part-{num:02d}.fn.en.txt")]
     warn = json.loads((ROOT / "data" / "en" / f"part-{num:02d}.notes.json").read_text(encoding="utf-8"))
@@ -131,8 +151,21 @@ def part_page(part):
             # the part begins in the middle of a printed page: a box for that page too, so that the scan panel
             # opens on the page where the part begins (not on the next page)
             h = f"{{page:{pg[0]}}} " + h
+        pre = f"{{page:{pg[0]}}} " if h.startswith("{page:") and not raw_units[i - 1][1].startswith("{page:") else ""
+        sg = segs.get(f"u{i}")
+        if sg and (sg["he"] != seg_hash(raw_units[i - 1][1]) or sg["en"] != seg_hash(raw_en[i - 1])):
+            print(f"part {num}: row u{i} changed since it was aligned; shown as one paragraph (run scripts/seg_align.py)")
+            sg = None
+        if sg:
+            hp = [pre + renum(s) if k == 0 else renum(s) for k, s in enumerate(seg_split(raw_units[i - 1][1], sg["he_cuts"]))]
+            ep = [en_tok(s) for s in seg_split(raw_en[i - 1], sg["en_cuts"])]
+            he_html = " ".join(f'<span class="s" data-s="{k}">{fmt_he(s, None)}</span>' for k, s in enumerate(hp, 1))
+            en_html = " ".join(f'<span class="s" data-s="{k}">{fmt_en(s)}</span>' for k, s in enumerate(ep, 1))
+            cls += " segd"
+        else:
+            he_html, en_html = fmt_he(h, None), fmt_en(x)
         rows.append(f'<div class="{cls}" id="u{i}" data-label="{lab}"><a class="ln" href="#u{i}">{i}</a>'
-                    f'<p class="en">{fmt_en(x)}</p><p class="he" lang="he" dir="rtl">{fmt_he(h, None)}</p></div>')
+                    f'<p class="en">{en_html}</p><p class="he" lang="he" dir="rtl">{he_html}</p></div>')
     fnrows = []
     for (stem, n, h), x in zip(notes, fn_en):
         x = re.sub(r"^(v\d_\d\d_\d{2,3}:)?(\d+|\*)\)\s*", "", x)
