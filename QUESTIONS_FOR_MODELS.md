@@ -1176,7 +1176,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P40-51 (vol. 2, p. 101; Weiss's note 1)
 
 - **Hebrew:** ע"ז (סו:)
-- **Our English:** …ng of the Mekhilta, Shirah ch. 3. And perhaps also his great strictness about the washing of hands, as is explained in Eruvin (21b), is connected with the opinions of the Messianists, who had doubts about the washing of hands. And see further Avodah Zarah (66b⚠51). Likewise his debate with Zonin (ibid. 55a) on the matter of…
+- **Our English:** …ing of the Mekhilta, Shirah ch. 3. And perhaps also his great strictness about the washing of hands, as is explained in Eruvin (21b), is connected with the opinions of the Christians, who had doubts about the washing of hands. And see further Avodah Zarah (66b⚠51). Likewise his debate with Zonin (ibid. 55a) on the matter of…
 - **Our note now:** Folio hard to read in the scan (OCR שו); read סו (66b), which does not obviously concern hand-washing. Check the reference.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=11) · [reader](https://openseforim.org/weiss/part-40.html#n51)
 
@@ -1257,7 +1257,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_06_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume206.pdf#page=4) · [reader](https://openseforim.org/weiss/part-42.html#n2)
 
 
-### Part 43: Chapter Fourteen: The Messianists and the Jews, the Targums, Elisha ben Avuyah (vol. 2)
+### Part 43: Chapter Fourteen: The Christians and the Jews, the Targums, Elisha ben Avuyah (vol. 2)
 
 #### P43-6 (vol. 2, p. 122; Weiss's note 1)
 
@@ -2084,7 +2084,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P30-11 (vol. 2, p. 5; row 11)
 
 - **Hebrew:** (מתיא י"ז ל"ז)
-- **Our English:** …udenthum und seine Geschichte*, 113). And from this root sprang the party of the Messianic Jews. It was not national, and did not seek a kingdom like the kingdoms of the earth (John 18:36), and it never rebelled against the spirit of ruling Rome (Matthew 17:37⚠11), and it took care not to give it a pretext for complaint (ib…
+- **Our English:** …nthum und seine Geschichte*, 113). And from this root sprang the party of the Jewish Christians. It was not national, and did not seek a kingdom like the kingdoms of the earth (John 18:36), and it never rebelled against the spirit of ruling Rome (Matthew 17:37⚠11), and it took care not to give it a pretext for complaint (ib…
 - **Our note now:** Matthew 17 has only 27 verses; 17:27 is probably meant. That passage (17:24–27) is about the Temple tax; the next reference, 22:21, is about the tribute to Caesar.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_02_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume202.pdf#page=5) · [reader](https://openseforim.org/weiss/part-30.html#n11)
 

@@ -271,7 +271,7 @@ PDFs (an older OCR) is not used: its words are reversed and out of order.</li>
 <h2>Method</h2>
 <ul>
 <li><b>Rows.</b> One row is one heading or one paragraph of the print. Weiss's footnotes follow the text of each part.</li>
-<li><b>English.</b> Close to the Hebrew; Weiss's references to sources are kept as he gives them.</li>
+<li><b>English.</b> Close to the Hebrew; Weiss's references to sources are kept as he gives them. Weiss's term for the Christians, <span lang="he" dir="rtl">המשיחיים</span> ('the Messianists'), is rendered 'Christians', and <span lang="he" dir="rtl">היהודים המשיחיים</span> 'Jewish Christians'.</li>
 <li><b>Notes</b> have the mark ⚠ and stand at the end of the page: uncertain renderings, and, where it matters, what a source cited by Weiss says and where his history goes beyond it.</li>
 <li><b>Translator.</b> The translation is by Claude (Anthropic) for vols. 1–2 and by Gemini 4 Argon (Google) for vol. 3, directed by Ezra Brand, who reviewed vols. 1–2.</li>
 </ul>

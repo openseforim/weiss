@@ -17,7 +17,7 @@
   {
    "start": "v1_10_18:7",
    "kind": "h",
-   "en": "The state of the Oral Torah at the end of the Temple period; midrash aggadah; the external books; the views of the Alexandrian Jews; the principles of beliefs and opinions; the relation of the Oral Torah to the religion of the Messianic Jews and to their writings; the destruction of the Temple.",
+   "en": "The state of the Oral Torah at the end of the Temple period; midrash aggadah; the external books; the views of the Alexandrian Jews; the principles of beliefs and opinions; the relation of the Oral Torah to the religion of the Jewish Christians and to their writings; the destruction of the Temple.",
    "notes": {}
   },
   {
@@ -131,6 +131,7 @@
  ],
  "report": "Pages 184-188 (v1_10_18, v1_11_02-05) proofread and translated, from the opening of Book Five / Chapter 21 to the end of the paragraph on v1_11_06:8. OCR fixes were mostly letter confusions (ג/נ, ז/ו, ס/ם, ח/ה, ד/ר), dropped footnote call 1) on p. 184, and the catchwords (מ\"ז) and מחליטים removed. Editor should check: the two-line summary heading on p. 184 is one row; the blurred words in p. 184 n. 1 (והנה) and p. 186 n. 1 (ותשובתי, אע\"ש); and the flagged references (Sanhedrin 32a, Yoma 32b, Keritot 28a, Judah ben Bava).",
  "edits": [
-  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)",
+  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)"
  ]
 }

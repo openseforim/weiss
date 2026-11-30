@@ -61,7 +61,7 @@
   {
    "start": "v2_06_01:2",
    "kind": "h",
-   "en": "The fall of Betar and the persecution of Hadrian; the state of the Jews toward the Messianists [the Christians]; the Targums; Elisha ben Avuyah; the court at Usha; R. Meir; R. Judah; R. Yose; R. Simeon; the other sages of the generation; Rabban Simeon ben Gamaliel the Patriarch.",
+   "en": "The fall of Betar and the persecution of Hadrian; the state of the Jews toward the Christians [the Christians]; the Targums; Elisha ben Avuyah; the court at Usha; R. Meir; R. Judah; R. Yose; R. Simeon; the other sages of the generation; Rabban Simeon ben Gamaliel the Patriarch.",
    "notes": {}
   },
   {
@@ -183,6 +183,7 @@
  "seconds": 0,
  "cost": 0.761,
  "edits": [
-  "30-Nov-2026: corrections, notes and answers from Codex's review of parts 41-44 (scripts/fix_parts41_44_review.py)"
+  "30-Nov-2026: corrections, notes and answers from Codex's review of parts 41-44 (scripts/fix_parts41_44_review.py)",
+  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)"
  ]
 }

@@ -196,7 +196,7 @@
   {
    "start": "v2_07_03:19",
    "kind": "p",
-   "en": "Chapter Fourteen: The Messianists [Christians] and the Jews; the Targums; Elisha ben Avuyah. p. 120",
+   "en": "Chapter Fourteen: The Christians [Christians] and the Jews; the Targums; Elisha ben Avuyah. p. 120",
    "notes": {}
   },
   {
@@ -335,5 +335,8 @@
  "report": "Pages v2_06_22 (p. 136), v2_06_23 (p. 137), v2_07_01 (a cover/spine image with large rotated ornamental letters, no readable text, left empty), v2_07_02 (title page of vol. 2, absent from the OCR, transcribed from the image; row starts numbered by my own lines; Daat watermark dropped) and v2_07_03 (table of contents; the ספר lines are headings and each פרק entry with its page number a paragraph) are done; the body of p. 136 and the top of p. 137 continue the previous unit's paragraph and were not translated, but footnotes 1–3 of both pages were. OCR fixes: lost lines restored (p. 137 body line 1 and the last footnote line \"זה עם זה.\", the word רוח at the head of ch. 16), a doubled heading line removed, call ²) on p. 136 (OCR 3), and the usual ג/נ, ר/ד, ט/מ, ס/ם, כ/ב confusions. Editor should check: the ch. 16 paragraph could not be finished because printed p. 138 is not in the scan sequence (v2_06_23 is followed by the vol. 2 title page and p. 1), the last contents page number (238 or 230), and the reading ע\"ז (סד:) in note 3 of p. 137. Rows: 45; footnotes: 6.",
  "by": "api claude-opus-5-5",
  "seconds": 0,
- "cost": 0.514
+ "cost": 0.514,
+ "edits": [
+  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)"
+ ]
 }

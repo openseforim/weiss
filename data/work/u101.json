@@ -176,7 +176,7 @@
   {
    "start": "v2_01_03:19",
    "kind": "p",
-   "en": "Chapter Fourteen: The Messianists [Christians] and the Jews; the Targums; Elisha ben Abuyah, p. 120",
+   "en": "Chapter Fourteen: The Christians [Christians] and the Jews; the Targums; Elisha ben Abuyah, p. 120",
    "notes": {}
   },
   {
@@ -273,5 +273,8 @@
  "report": "Pages v2_01_01–v2_01_03 done. v2_01_01 is a spine/cover image with only rotated, unreadable display letters (OCR gave noise), so its Hebrew file is left empty; v2_01_02 (title page) had no OCR lines, so it was transcribed from the image, each line a heading, its row starts numbered by line of my file, and the Daat site stamp at the foot was dropped; v2_01_03 (contents) fixed many OCR errors (נ/ג, ד/ר, ם/ס, ת/ח: המפלגות, ביחוס, שגרמו, ביבנה, ריב\"ז, במדרש, ר\"ג, הורקנוס, לנשיאות, ורדיפת אדריינוס, היהודים, התרגומים, אבויה, מאיר, יהודה, יוסי, שמעון, הזה, גמליאל, אגדה, מגלת, עולם, החתימה). Chapter entries were treated as TOC entries (paragraphs with their start page, only start pages are printed), Book lines as headings; the editor should check the unclear last word of the ch. 3 title (read ההנהגה) and note that ch. 25 appears twice as printed (the second as '(ב)'). Rows: 43; footnotes: 0.",
  "by": "api claude-opus-5-5",
  "seconds": 0,
- "cost": 0.145
+ "cost": 0.145,
+ "edits": [
+  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)"
+ ]
 }
