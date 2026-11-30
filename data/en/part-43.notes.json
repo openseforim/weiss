@@ -1,21 +1,33 @@
 {
   "1": {
     "he": "מ\"ע פ\"ט",
-    "note": "abbreviation not certain; taken as Me'or Einayim (Azariah de' Rossi), ch. 9, the work cited in the footnote on this page"
+    "note": "מ\"ע is *Me'or Einayim* of Azariah de' Rossi, which the footnote on this page names in full (בס' מאור עינים) on the same subject, Aquila and the Greek translation. The chapter, פ\"ט, was not looked up."
   },
   "2": {
+    "he": "גנז ספר תרגום אחד",
+    "note": "Shabbat 115a: the book that Rabban Gamaliel the Elder had sunk under the masonry on the Temple Mount was a Targum of Job (ספר איוב תרגום); his grandson was later found reading one in Tiberias. That all books of Targum were so treated is Weiss's inference."
+  },
+  "3": {
+    "he": "קראה תרגום לא יצא",
+    "note": "The Mishnah goes on: 'but one may read it to speakers of a foreign language in their language, and a speaker of a foreign language who heard it in Assyrian script has fulfilled his obligation.'"
+  },
+  "4": {
+    "he": "או שהם בדאים או שהם מחרפים ומגדפים",
+    "note": "In Kiddushin 49a R. Judah's saying is general: 'one who translates a verse literally is a liar, and one who adds to it is a reviler and blasphemer'; the Gemara concludes that 'our Targum' is the standard. It names no group of translators."
+  },
+  "5": {
     "he": "בבלי ר\"ה י\"ז:",
     "note": "The baraita on the minim and informers is on Rosh Hashanah 17a; kept as printed (17b)."
   },
-  "3": {
+  "6": {
     "he": "„היחוס",
     "note": "first letter unclear on the scan (looks like מ); read היחוס 'the relation' by sense; Frankel's Über den Einfluss der palästinischen Exegese auf die alexandrinische Hermeneutik"
   },
-  "4": {
+  "7": {
     "he": "ברא להם ארמית",
     "note": "here printed ברא; in the text (v2_06_08) the same saying is printed בדה; both kept as printed"
   },
-  "5": {
+  "8": {
     "he": "ונחמיה",
     "note": "Nehemiah has no Aramaic passages; Weiss perhaps counts Ezra–Nehemiah as one book; kept as printed"
   }

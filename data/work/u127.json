@@ -102,7 +102,7 @@
    "notes": {
     "1": {
      "he": "ובדברי ר\"נ שם",
-     "note": "The print looks like דבי; read ר\"נ (R. Naḥman, whose statement this is in Berakhot 48b). Check on the scan."
+     "note": "Read ר\"נ: R. Naḥman, who in Berakhot 48b lists who instituted each blessing of the Grace, ending '\"Who is good and does good\" they instituted at Yavneh'; Rav Mattena's saying about the dead of Betar follows."
     }
    }
   }
@@ -110,5 +110,8 @@
  "report": "Pages v2_06_12–v2_06_16 (pp. 126–130) proofread and translated: 7 rows (5 paragraphs, 2 headings) and 5 footnotes. OCR errors fixed were mostly ג/נ (גרמו, הגזרה, גדולים, הגליל), ט/מ (מטעם, ט\"ס), ר/ד (ר\"מ, ר' יוחנן) and ח/ה (חשודים, נהרג); OCR line v2_06_16:21 merged 'בעת ההיא.' with the indented next paragraph and was split; the printer's signature line on p. 129 was dropped. The editor should check the emendations מגמתו (12:37), סרדיוטאות (16:1), השמיטו (fn 12:1), ט\"ו (fn 15:1) and ר\"נ (fn 16:2), and the kept reading נשארו (13:21). The last paragraph was finished on v2_06_17 (lines 1–28, read on the scan); its call 1) there has the token {v2_06_17:1}. Self-check done: ⚠ marks and notes match, every token has its call and every call has its token, each footnote appears once.",
  "by": "api claude-opus-5-5",
  "seconds": 0,
- "cost": 0.794
+ "cost": 0.794,
+ "edits": [
+  "30-Nov-2026: corrections, notes and answers from Codex's review of parts 41-44 (scripts/fix_parts41_44_review.py)"
+ ]
 }

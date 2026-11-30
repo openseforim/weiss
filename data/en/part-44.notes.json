@@ -4,54 +4,66 @@
     "note": "The saying about the nephew in Asia is on Bava Kamma 83a; kept as printed (82a)."
   },
   "2": {
+    "he": "כן היה מנהגו של סקרטס",
+    "note": "Diogenes Laertius 1.33: Hermippus ascribes the threefold thanks (a human being, not a beast; a man, not a woman; a Greek, not a barbarian) to Thales, others to Socrates; it is not a daily blessing (see the note in part 33). That R. Meir knew the Greek story is Weiss's conjecture."
+  },
+  "3": {
     "he": "ותורתו לא הצילתהו",
     "note": "OCR הצליתהו; read as הצילתהו 'did not save him'. The print might read הצליחתהו 'did not make him prosper'."
   },
-  "3": {
+  "4": {
     "he": "הרפ\"ס בהשחר",
     "note": "Taken as P. Smolenskin, editor of Ha-Shaḥar; the name is only abbreviated in the text."
   },
-  "4": {
+  "5": {
+    "he": "ויהי כמשל בפיהם",
+    "note": "In Sanhedrin 24a the saying is Ravina's, a Babylonian amora of the last generations: 'whoever sees R. Meir in the house of study, it is as though he uproots mountains of mountains and grinds them one against the other.'"
+  },
+  "6": {
+    "he": "לא קבעו הלכה כמותו",
+    "note": "Eruvin 13b gives another reason, in the name of R. Aḥa bar Ḥanina: they did not fix the halakhah according to him 'because his colleagues could not reach the end of his reasoning', for he gave reasons for calling the unclean clean and the clean unclean."
+  },
+  "7": {
     "he": "ולו ט\"ו",
     "note": "OCR has מ\"ו (46); the scan and the length of the list (about 15–18 references) favour ט\"ו; check."
   },
-  "5": {
+  "8": {
     "he": "ש\"מ",
     "note": "Abbreviation unclear; taken as שמע מינה, 'learn from this'."
   },
-  "6": {
+  "9": {
     "he": "ובדברי ר\"נ שם",
-    "note": "The print looks like דבי; read ר\"נ (R. Naḥman, whose statement this is in Berakhot 48b). Check on the scan."
+    "note": "Read ר\"נ: R. Naḥman, who in Berakhot 48b lists who instituted each blessing of the Grace, ending '\"Who is good and does good\" they instituted at Yavneh'; Rav Mattena's saying about the dead of Betar follows."
   },
-  "7": {
+  "10": {
     "he": "ספק מגעו ברה\"י",
-    "note": "Image unclear between מגעו and מגען; read as 'doubtful contact in the public domain'."
+    "note": "ברה\"י = ברשות היחיד, 'in the private domain' (the last letter of מגעו is hard to read: מגעו or מגען). Mishnah Tahorot 4:5: 'R. Yose says: also doubtful contact in the private domain; the Sages say: in the private domain it is held in suspense, in the public domain it is clean.'"
   },
-  "8": {
+  "11": {
     "he": "(ירוש' סוטה פ\"ב ה\"א)",
     "note": "R. Meir's sermon in Ḥamta is usually cited from Yerushalmi Sotah 1:4; reference kept as printed."
   },
-  "9": {
+  "12": {
     "he": "טעמו של ר\"נ",
     "note": "Abbreviation ר\"נ left unexpanded (R. Nathan or R. Nehemiah; possibly a misprint for ר\"ג)."
   },
-  "10": {
+  "13": {
     "he": "עקר ד\"ה לא יחזיר",
-    "note": "Unclear what עקר refers to (a commentary, or 'the main passage'); rendered literally."
+    "note": "Shabbat 37a, a baraita: 'If he removed [the pot] — all agree that he may not put it back; the words of R. Meir.' עקר ד\"ה = עקר, דברי הכל."
   },
-  "11": {
+  "14": {
     "he": "לא הזכירו ד' ז'",
     "note": "Abbreviation unclear in the image; left as printed."
   },
-  "12": {
+  "15": {
     "he": "זקפוהו לו ואינו ממנו",
     "note": "Last line faint; OCR וקיחהו לו ואעת ממני. Read as זקפוהו לו ואינו ממנו 'they attributed to him and are not from him'; check on the scan."
   },
-  "13": {
+  "16": {
     "he": "(ב\"ק קו.)",
     "note": "R. Meir's dina de-garmi is discussed in Bava Kamma 100a; the print may read ק. — kept as read."
   },
-  "14": {
+  "17": {
     "he": "כלים פב\"ב מ\"ד",
     "note": "Printed פב\"ב, which is no chapter number; read as פכ\"ב (ch. 22)."
   }

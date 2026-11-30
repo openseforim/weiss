@@ -9,9 +9,21 @@
   },
   "3": {
     "he": "ושמעון ב\"ע",
-    "note": "printed ב\"ע; the Mekhilta speaks of R. Simeon (often identified as Rabban Simeon ben Gamaliel); perhaps ב\"ג is meant."
+    "note": "ב\"ע is Weiss's abbreviation for ben Azzai: in ch. 12 (part 41, row 6), in his section on Simeon ben Azzai, he writes 'and Simeon b. A. died for his righteousness' with the same Mekhilta reference. The Mekhilta itself names only 'R. Simeon', whom other sources identify as Rabban Simeon ben Gamaliel."
   },
   "4": {
+    "he": "אמר לנפשו שחי ואקיימה מצות אלהי",
+    "note": "In Berakhot 61b R. Akiva answers his disciples ('Our master, even to this point!'): 'All my days I was troubled by this verse, \"with all your soul\" … and now that it has come to me, I shall fulfil it.' In Yerushalmi Berakhot 9:5 he answers Tineius Rufus. No text has words addressed to his soul: 'bow down' is Weiss's retelling."
+  },
+  "5": {
+    "he": "אין אחד זקן מוסמך בארץ ישראל אשר יכול להסמיך",
+    "note": "Sanhedrin 14a: 'R. Judah ben Bava — others were with him; that they are not counted is out of respect for R. Judah ben Bava.' The Talmud does not say that no other ordained elder was left."
+  },
+  "6": {
+    "he": "ור' נחמיה",
+    "note": "Sanhedrin 14a and Avodah Zarah 8b name five elders: R. Meir, R. Judah, R. Simeon, R. Yose and R. Eleazar ben Shammua; 'Rav Avya adds: also R. Nehemiah'."
+  },
+  "7": {
     "he": "(מגלה כ\"ז:)",
     "note": "the Mishnah on round tefillin is at Megillah 24b; printed/OCR reading כ\"ז kept."
   }

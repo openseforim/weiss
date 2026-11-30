@@ -1,93 +1,105 @@
 {
   "1": {
+    "he": "נשא לו פנים והחריש לו",
+    "note": "Mishnah Rosh Hashanah 2:8 (Bavli 25a): R. Yoḥanan ben Nuri said of the two witnesses 'they are false witnesses'; then 'when they came to Yavneh, Rabban Gamaliel accepted them'. The Mishnah does not say that R. Yoḥanan was at Yavneh or kept silent: that is Weiss's reading."
+  },
+  "2": {
+    "he": "פעמים רבות לקה עקיבא על ידו לפני ר\"ג",
+    "note": "Sifra Kedoshim 4:9: R. Yoḥanan ben Nuri says 'more than four or five times Akiva was punished (לקה) through me before Rabban Gamaliel, for I complained of him to him, and all the more he added love for me' — said on the duty of rebuke. In Arakhin 16b the complaints are 'before Rabban Simeon be-Ribbi'. No text speaks of a court sentence."
+  },
+  "3": {
     "he": "כלשאר",
     "note": "The scan seems to read בלשאר; read כלשאר, 'as for the rest of'."
   },
-  "2": {
+  "4": {
     "he": "שב. צ.",
-    "note": "Printed so; abbreviation unclear (Shevu'ot has no folio 90). Perhaps שם צ., i.e. Bava Kamma 90a."
+    "note": "Printed שב. צ.; read שם צ., 'ibid. 90a', after Bava Kamma 58b: Bava Kamma 90a, where 'R. Judah says in the name of R. Yose the Galilean: a maneh' (Mishnah Bava Kamma 8:6), a fixed measure. Shevu'ot has no folio 90."
   },
-  "3": {
+  "5": {
     "he": "ר' יוסי בן דורמסקים",
     "note": "The print seems to end the name with final mem (דורמסקים); rendered with the usual form Durmaskit."
   },
-  "4": {
+  "6": {
     "he": "חולין ס\"ז:",
-    "note": "Folio figure unclear on the scan (ס\"ז or ט\"ז); kept as OCR."
+    "note": "Ḥullin 67b: 'R. Yose ben Dormaskit says: Leviathan is a clean fish', with his exposition of Job 41. The figure is hard to read on the scan; the passage settles 67b."
   },
-  "5": {
+  "7": {
     "he": "(אבות פ\"ג)",
     "note": "R. Matya ben Ḥarash's saying stands in Avot ch. 4 (4:15) in the usual division; reference kept as printed."
   },
-  "6": {
-    "he": "ובש\"ס שם",
-    "note": "Abbreviation unclear on the scan (looks like ובמ\"ס); read ובש\"ס, 'and in the Talmud there'."
+  "8": {
+    "he": "ובמ\"ס שם",
+    "note": "The scan reads ובמ\"ס: *Middot Soferim*, Weiss's commentary in his edition of the Mekhilta (Vienna 1865), which he names in full elsewhere in this volume (part 40)."
   },
-  "7": {
+  "9": {
+    "he": "בהתירו ביום טוב שחיטה ובשול לצורך אנשי חיל",
+    "note": "The story is a baraita in Beitzah 21a: Simeon of Teman tells R. Judah ben Bava, 'a troop came to our town and sought to plunder the whole town, and we slaughtered a calf for them, fed them and sent them away in peace'; R. Judah ben Bava objects, '\"for you\" — and not for gentiles'. The baraita does not give it as a ruling of Simeon's."
+  },
+  "10": {
     "he": "(שמות פ\"ח)",
     "note": "So the print appears to read; 'Shemot ch. 8' is an odd reference here and may stand for שמחות (Semahot) ch. 8. Kept as printed."
   },
-  "8": {
+  "11": {
     "he": "תוספ' ברכות מ\"ג",
     "note": "Print reads מ\"ג (OCR מ\"נ); a Tosefta reference would be by chapter, perhaps פ\"ג. Kept as printed."
   },
-  "9": {
+  "12": {
     "he": "אף לעבור זה",
     "note": "Print appears to read לעבור; rendered as if בעבור ('for this reason')."
   },
-  "10": {
+  "13": {
     "he": "אשר שם גם והרצה לפניו",
     "note": "Print reads גם (or נם); the sense seems to require a verb ('where he too was / studied'). Rendered with the addition in brackets."
   },
-  "11": {
+  "14": {
     "he": "(ספרי י' פי\"ד)",
-    "note": "Printed apparently ספרי י' פי\"ד; since 'there it will be seen' points forward, it is probably ספר י' = Book Ten of this work, ch. 14. Rendered so."
+    "note": "Printed פי\"ד, ch. 14. The character of the Sifra is the subject of ch. 24 (Mekhilta, Sifra, Sifre; part 53), which is in Book Ten; ch. 14 is in Book Nine. פי\"ד stands for פכ\"ד, ch. 24."
   },
-  "12": {
+  "15": {
     "he": "סנהדרין (פד.)",
-    "note": "Second letter unclear on the scan (פר/פד); read פד."
+    "note": "Sanhedrin 84a: R. Akiva (stoning) and R. Yoḥanan ben Nuri (strangling) dispute the death of a non-priest who served in the Temple. The second letter is hard to read on the scan; the passage settles פד."
   },
-  "13": {
+  "16": {
     "he": "ש\"מ",
     "note": "Abbreviation unclear (perhaps 'their places are'); rendered 'are found at'."
   },
-  "14": {
+  "17": {
     "he": "ב\"ק (קט.)",
     "note": "Folio letters unclear on the scan (קט or קמ); Bava Kamma has no folio 140, so read קט."
   },
-  "15": {
+  "18": {
     "he": "ספרי כי תצא רפ\"ב",
     "note": "רפ\"ב read as section 282; it could also mean 'beginning of ch. 2'."
   },
-  "16": {
+  "19": {
     "he": "ב\"ק (קנ:)",
     "note": "Printed so as far as legible; Bava Kamma has no folio 150. Kept as printed."
   },
-  "17": {
+  "20": {
     "he": "פאה פ\"ו מ\"ו",
     "note": "R. Eliezer's saying stands in Pe'ah 7:7; reference kept as printed."
   },
-  "18": {
-    "he": "פסחים (עט:)",
-    "note": "Print unclear (OCR עם:); read עט: = 79b."
-  },
-  "19": {
-    "he": "הוריות (ג:)",
-    "note": "Print unclear (OCR נ:); read ג: = 3b."
-  },
-  "20": {
-    "he": "שם (סג:)",
-    "note": "Print unclear (OCR מנ:); read סג: = 63b."
-  },
   "21": {
-    "he": "נדה (מו.)",
-    "note": "Print unclear (OCR מי.); read מו. = 46a."
+    "he": "פסחים (עט:)",
+    "note": "Pesaḥim 79b: 'R. Eleazar ben Mattiah says: an individual does not tip the balance of the community toward impurity'. The figure is hard to read on the scan; the passage settles 79b."
   },
   "22": {
+    "he": "הוריות (ג:)",
+    "note": "Horayot 3b: Ben Azzai asks R. Akiva how this one differs from one who sits at home. The figure is hard to read on the scan; the passage settles 3b."
+  },
+  "23": {
+    "he": "שם (סג:)",
+    "note": "Yevamot 63b: Ben Azzai answers those who reproach him for not marrying, 'my soul longs for the Torah'. The figure is hard to read on the scan; the passage settles 63b."
+  },
+  "24": {
+    "he": "נדה (מו.)",
+    "note": "OCR מי.; read מו. as printed. Ben Azzai's sign of maturity ('when the nipple darkens'), after R. Akiva's, is in the Mishnah on Niddah 47a."
+  },
+  "25": {
     "he": "ובידים פ\"ד מ\"ה",
     "note": "Kept as printed; the mishnah about the day R. Eleazar ben Azariah was seated, with Ben Azzai's tradition, is Yadayim 4:2."
   },
-  "23": {
+  "26": {
     "he": "ומעלה מעל בה'",
     "note": "The print may read בפ'; read בה' as in the verse."
   }
