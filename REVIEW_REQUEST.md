@@ -1,4 +1,4 @@
-# Request: scholarly review of Weiss, *Dor Dor ve-Dorshav*, vol. 2, parts 37–40
+# Request: scholarly review of Weiss, *Dor Dor ve-Dorshav*, vol. 2, parts 41–44
 
 **For:** an outside model (Codex, GPT, Gemini). **From:** Ezra Brand, Open Seforim, 30-Nov-2026.
 
@@ -10,15 +10,15 @@ these parts of vol. 2:
 
 | Part | Chapter | Printed pages | Reader | Repository HTML |
 |---|---|---|---|---|
-| 37 | Ch. Eight: Rabban Gamaliel II was Nasi in Yavneh | 65–74 | [part-37](https://openseforim.org/weiss/part-37.html) | [docs/part-37.html](https://github.com/openseforim/weiss/blob/main/docs/part-37.html) |
-| 38 | Ch. Nine: R. Eliezer ben Hyrcanus; R. Joshua ben Ḥananiah | 74–85 | [part-38](https://openseforim.org/weiss/part-38.html) | [docs/part-38.html](https://github.com/openseforim/weiss/blob/main/docs/part-38.html) |
-| 39 | Ch. Ten: Rabbi Eleazar ben Azariah raised to the patriarchate | 85–91 | [part-39](https://openseforim.org/weiss/part-39.html) | [docs/part-39.html](https://github.com/openseforim/weiss/blob/main/docs/part-39.html) |
-| 40 | Ch. Eleven: R. Ishmael and R. Akiva | 91–106 | [part-40](https://openseforim.org/weiss/part-40.html) | [docs/part-40.html](https://github.com/openseforim/weiss/blob/main/docs/part-40.html) |
+| 41 | Ch. Twelve: The companions of R. Ishmael and R. Akiva, and their disciples | 106–114 | [part-41](https://openseforim.org/weiss/part-41.html) | [docs/part-41.html](https://github.com/openseforim/weiss/blob/main/docs/part-41.html) |
+| 42 | Ch. Thirteen: The fall of Betar and the persecution of Hadrian | 115–121 | [part-42](https://openseforim.org/weiss/part-42.html) | [docs/part-42.html](https://github.com/openseforim/weiss/blob/main/docs/part-42.html) |
+| 43 | Ch. Fourteen: The Messianists and the Jews, the Targums, Elisha ben Avuyah | 121–129 | [part-43](https://openseforim.org/weiss/part-43.html) | [docs/part-43.html](https://github.com/openseforim/weiss/blob/main/docs/part-43.html) |
+| 44 | Ch. Fifteen: The court at Usha; Rabbi Meir | 129–137 | [part-44](https://openseforim.org/weiss/part-44.html) | [docs/part-44.html](https://github.com/openseforim/weiss/blob/main/docs/part-44.html) |
 
-Page images: `https://github.com/openseforim/weiss/blob/main/docs/scans/<stem>.jpg` (the stem of each page is in the
+Page images: `https://github.com/openseforim/weiss/blob/main/docs/scans/<stem>.png` (the stem of each page is in the
 scan link of the "p. N" boxes in the Hebrew, for example `v2_04_01`), or the Daat PDF linked from each box.
 
-Earlier reviews of parts 30–36 were applied; see those pages for the kind of notes we now add.
+Earlier reviews of parts 30–40 were applied; see those pages (parts 37–40 above all) for the kind of notes we now add.
 
 ## What we want, in order of value
 
@@ -53,4 +53,4 @@ Do not suggest style changes for their own sake, and do not rewrite Weiss's pole
 
 Answers to the open questions in
 [QUESTIONS_FOR_MODELS.md](https://github.com/openseforim/weiss/blob/main/QUESTIONS_FOR_MODELS.md) for these parts
-(ids P37-… to P40-…), in the answer form given there.
+(ids P41-… to P44-…; 27 questions), in the answer form given there.
