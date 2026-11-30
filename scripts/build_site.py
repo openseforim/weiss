@@ -127,6 +127,10 @@ def part_page(part):
         cur = starts[-1] if starts else cur
         nums = [page_label(x) for x in pg]
         lab = f"row {i}, " + (f"p. {nums[0]}" if len(nums) == 1 else f"pp. {nums[0]}–{nums[-1]}")
+        if i == 1 and not h.startswith("{page:"):
+            # the part begins in the middle of a printed page: a box for that page too, so that the scan panel
+            # opens on the page where the part begins (not on the next page)
+            h = f"{{page:{pg[0]}}} " + h
         rows.append(f'<div class="{cls}" id="u{i}" data-label="{lab}"><a class="ln" href="#u{i}">{i}</a>'
                     f'<p class="en">{fmt_en(x)}</p><p class="he" lang="he" dir="rtl">{fmt_he(h, None)}</p></div>')
     fnrows = []
@@ -141,6 +145,18 @@ def part_page(part):
     warn_rows = "\n".join(f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
                           f' — {e(v["note"], quote=False)}</li>' for k, v in warn.items())
     labs = [page_label(s) for s in stems]
+    # the Hebrew chapter title above the English one: the chapter heading and the summary line after it (as in the
+    # Taḥkemoni reader); parts without a chapter heading take their first heading
+    lead = []
+    for kind, h in units:
+        if kind != "h":
+            break
+        lead.append(re.sub(r"\{page:[^}]+\}\s*|⟦[^⟧]+⟧", "", h).strip())
+    ch = next((j for j, t in enumerate(lead) if t.startswith("פרק")), None)
+    he_title = lead[ch] if ch is not None else (lead[0] if lead else "דור דור ודורשיו")
+    he_sub = lead[ch + 1] if ch is not None and ch + 1 < len(lead) else ""
+    he_head = (f'<p class="title-he" lang="he" dir="rtl">{e(he_title)}</p>'
+               + (f'\n<p class="sub-he" lang="he" dir="rtl">{e(he_sub)}</p>' if he_sub else ""))
     pages = labs[0] if len(labs) == 1 else f"{labs[0]}–{labs[-1]}"
     nums = [q["num"] for q in PARTS]
     i = nums.index(num)
@@ -155,7 +171,7 @@ def part_page(part):
     pn = f'<span class="pn">{prev}{nxt}</span>' if prev or nxt else ""
     page = HEAD.format(title=f"{e(title.replace('*', ''))} — Weiss, Dor Dor ve-Dorshav") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Vol. {part["vol"]}, part {num}</span>{pn}</nav>
-<p class="title-he" lang="he" dir="rtl">דור דור ודורשיו</p>
+{he_head}
 <h1>{italics(e(title))}</h1>
 <p class="sub">{italics(e(subtitle))}</p>
 <details class="about"><summary>About this text</summary>
