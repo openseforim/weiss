@@ -1,4 +1,4 @@
-# Hard questions on I. H. Weiss, *Dor Dor ve-Dorshav*, vols. 1–2: a request for help
+# Hard questions on I. H. Weiss, *Dor Dor ve-Dorshav*, vols. 1–3: a request for help
 
 **For:** frontier models (GPT, Gemini, Codex). **From:** Ezra Brand, Open Seforim (openseforim.org/weiss/),
 30-Nov-2026.
@@ -8,8 +8,7 @@
 Isaac Hirsch Weiss (1815–1905), *Dor Dor ve-Dorshav*, the first full history of the Oral Law in Hebrew (Vienna
 1871–91, five volumes). Our base text is the Daat virtual library scan of a later printing (vol. 1 cites vols. 4–5,
 so after 1891). We OCR'd it with Kraken, proofread every line against the scan, and translated it paragraph by
-paragraph. Vol. 1 (from the Bible to the destruction of the Second Temple) and vol. 2 (from the destruction to the
-close of the Mishnah and the Tannaitic midrashim) are done: 58 parts.
+paragraph. Done: vol. 1 (from the Bible to the destruction of the Second Temple), vol. 2 (from the destruction to the close of the Mishnah and the Tannaitic midrashim), vol. 3 (the Amoraim and the Talmud); 84 parts.
 
 **The type.** A small, worn square type, smaller still in Weiss's footnotes. The letters most easily confused are
 **ג/נ**, **ר/ד**, **ח/ה/ת**, **ז/ו**, **ט/מ**, **ס/ם**, **ב/כ**. Talmud folios are printed in Hebrew numerals with
@@ -40,10 +39,10 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ## Contents
 
-- **A. Readings: letters, words and figures that are unclear in the print** (254 questions)
-- **B. References: Weiss's citation does not fit the source as we find it** (21 questions)
-- **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (5 questions)
-- **D. Sense: phrases whose meaning or construction is uncertain** (31 questions)
+- **A. Readings: letters, words and figures that are unclear in the print** (262 questions)
+- **B. References: Weiss's citation does not fit the source as we find it** (26 questions)
+- **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (6 questions)
+- **D. Sense: phrases whose meaning or construction is uncertain** (32 questions)
 
 
 ## A. Readings: letters, words and figures that are unclear in the print
@@ -1989,6 +1988,83 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_11_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume211.pdf#page=3) · [reader](https://openseforim.org/weiss/part-57.html#n2)
 
 
+### Part 61: Chapter Three: The craftsmanship of the builders' hands in the building of the Talmud (vol. 3)
+
+#### P61-2 (vol. 3, p. 15; row 4)
+
+- **Hebrew:** אשרא
+- **Our English:** …that their intention was to explain, since it is clear to us that the cause of most of these corrections was sometimes some trifling difficulty or minute point, and sometimes to reconcile the baraita with the opposing Mishnah or to uphold the words of an Amora⚠2 that are in contradiction with the Mishnah; and therefore, in…
+- **Our note now:** OCR error on p. 18 (unchecked on scan) for אמורא ('an Amora').
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_02_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume302.pdf#page=15) · [reader](https://openseforim.org/weiss/part-61.html#n2)
+
+
+### Part 63: Chapter Five: The Academy in Sepphoris. Rabban Gamaliel bar Rabbi. R. Ḥanina bar Ḥama and his colleagues (vol. 3)
+
+#### P63-3 (vol. 3, p. 38; Weiss's note 1)
+
+- **Hebrew:** מ"ק (מז.)
+- **Our English:** …halmi Shabbat 7:2, Beitzah 3:2, and it is found further in several places in the Yerushalmi; and see Bavli Eruvin (40b), Menaḥot (86a), Ḥullin (46a). And it is found that he also engaged in give-and-take with Bar Kappara: see Berakhot (13b), Mo'ed Katan (47a).⚠3 But neither R. Ḥiyya Rabbah nor Bar Kappara treated him with…
+- **Our note now:** Tractate Mo'ed Katan has only 29 folios; the reference is wrong as printed (perhaps 17a or another tractate).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_03_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume303.pdf#page=13) · [reader](https://openseforim.org/weiss/part-63.html#n3)
+
+
+### Part 66: Chapter Eight: R. Simeon ben Lakish, R. Eleazar ben Pedat, and their colleagues: (vol. 3)
+
+#### P66-3 (vol. 3, p. 77; row 13)
+
+- **Hebrew:** הענוה תחיה את בעליה סנהדרין (יד.)
+- **Our English:** Like achaplet of grace, he possessed a multitude of precious qualities. Humility clothed him, for he said: "Humility gives life to its possessors" (Sanhedrin 14a).⚠3 He did not exalt himself over others by the gift of his wisdo…
+- **Our note now:** In Sanhedrin 14a the saying of R. Eleazar is 'כל המחזיק עצמו כשיריים...' while this phrase is not found there; kept as printed.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_04_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume304.pdf#page=20) · [reader](https://openseforim.org/weiss/part-66.html#n3)
+
+
+### Part 68: Chapter Ten: Rabban Gamaliel IV, R. Judah Nesi'ah III, R. Ḥaggai, R. Jeremiah, R. Jonah, R. Yose, R. Mana, R. Yose bar Bun (vol. 3)
+
+#### P68-2 (vol. 3, p. 97; row 5)
+
+- **Hebrew:** (שביעית פד ה"ה)
+- **Our English:** …attributed to him which is a great branch in the Torah, and it is: that a matter which was permitted because the government compels it remains in its permitted state even at a time when there is no compulsion, until a court arises and annuls it (Shevi'it 4:2).⚠2 Yet with all this, he too, like his colleague R. Ḥaggai, did…
+- **Our note now:** From OCR-only page v3_05_16: OCR reads פד ה"ה (probably פ"ד ה"ב in Yerushalmi Shevi'it).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_05_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume305.pdf#page=16) · [reader](https://openseforim.org/weiss/part-68.html#n2)
+
+
+### Part 69: Chapter Eleven: The Study of Aggadah and the Rabbis of Aggadah (vol. 3)
+
+#### P69-1 (vol. 3, p. 105; row 2)
+
+- **Hebrew:** דרישת האגדה ורבנן דאגדתא
+- **Our English:** The Study of Aggadah and the Rabbis of Aggadah⚠1…
+- **Our note now:** First two letters of דרישת and last two letters of דאגדתא are faint/missing in the print of this heading line; restored from context and chapter contents.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_05_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume305.pdf#page=24) · [reader](https://openseforim.org/weiss/part-69.html#n1)
+
+#### P69-20 (vol. 3, p. 117; Weiss's note 10)
+
+- **Hebrew:** וקדושין פ"ג ה"ז המ"ו
+- **Our English:** …Holy One, blessed be He, said to him, as it is said, 'And at Your word have I done,'" and so it is also proved in Numbers Rabbah, ch. 14; and see *Seder ha-Dorot*. We also have from R. Simlai several halakhot; see Yerushalmi Gittin 5:9 and Kiddushin 3:7, 5:6,⚠20 and elsewhere, but all his words in halakhah are close to mid…
+- **Our note now:** המ"ו appears to be a misprint in the original (perhaps for ה"ו or a corrupt reference, as Kiddushin has only 4 chapters).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_06_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume306.pdf#page=13) · [reader](https://openseforim.org/weiss/part-69.html#n20)
+
+
+### Part 81: Chapter Twenty-Three: Books of Aggadic Midrash. Continued (vol. 3)
+
+#### P81-3 (vol. 3, p. 261; row 28)
+
+- **Hebrew:** 83–108
+- **Our English:** …t a few from the rest, because we have a brief remark to make concerning what touches upon the purpose before us. The first that we wish to mention here is the book *Heikhalot Rabbati*, which is called *Pirkei Heikhalot* (*Bet ha-Midrash*, part 3, pp. 83–108).⚠3 This work is one of the building stones of the wisdom of the…
+- **Our note now:** Printed as 108–33 (for 83–108; the first 8 is worn and looks like 3).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_11_39.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume311.pdf#page=39) · [reader](https://openseforim.org/weiss/part-81.html#n3)
+
+
+### Part 83: Chapter Twenty-Five: Marriage, the Family, and Society with Every Man (vol. 3)
+
+#### P83-9 (vol. 3, p. 277; row 4)
+
+- **Hebrew:** וישמר לצער בניו
+- **Our English:** …u strike a child, strike only with a shoelace; he who reads, reads, and he who does not read, let him be company for his fellows" (Bava Batra 21a). And a man must tend to his son for thirteen years (Genesis Rabbah, ch. 63). And he should take care to marry off⚠9 his sons; therefore, if a man has grown sons, he marries them…
+- **Our note now:** Printed לצער בניו ('to grieve his sons' or 'from the grief of his sons'); the context that follows ('marries them off first') suggests either 'to guard against the distress of his sons' or a misprint for להשיא בניו.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_12_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume312.pdf#page=15) · [reader](https://openseforim.org/weiss/part-83.html#n9)
+
+
 
 ## B. References: Weiss's citation does not fit the source as we find it
 
@@ -2176,6 +2252,56 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_09_26.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume209.pdf#page=26) · [reader](https://openseforim.org/weiss/part-53.html#n18)
 
 
+### Part 67: Chapter Nine: The disciples of R. Yoḥanan and of his colleagues (vol. 3)
+
+#### P67-4 (vol. 3, p. 88; row 7)
+
+- **Hebrew:** רפ"פ
+- **Our English:** …'ah 1:1; Avodah Zarah 3:1). A colleague of the preceding was R. Abba bar Memel. He was a native of the Land of Israel by birth, and perhaps he was called ben Memel after his birthplace "Mamla" (*Mevo ha-Yerushalmi* in the name of R. Solomon Luria and R. P. P.,⚠4 and see Genesis Rabbah, ch. 59); and it is also possible that…
+- **Our note now:** Abbreviation in Frankel's Mevo ha-Yerushalmi (106a), probably referring to R. Ploni or a work/author initials; left as initials.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_05_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume305.pdf#page=7) · [reader](https://openseforim.org/weiss/part-67.html#n4)
+
+
+### Part 69: Chapter Eleven: The Study of Aggadah and the Rabbis of Aggadah (vol. 3)
+
+#### P69-18 (vol. 3, p. 127; row 22)
+
+- **Hebrew:** מדרש תהלים פ"א
+- **Our English:** …enesis Rabbah, ch. 41), and transmitted several midrashim in his name (Yerushalmi Pe'ah 1:1; Bikkurim 1:7; Genesis Rabbah, ch. 1, and in several places). We also find that they gave him the title "Abba" instead of the title "Rabbi" (*Midrash Tehillim*, ch. 1);⚠18 sometimes R. Tanḥuma bi-Rabbi is also mentioned, and this too…
+- **Our note now:** In Midrash Tehillim, פ"א usually means Psalm 1 (or 81; Weiss uses סי' for Psalm number elsewhere on these pages, e.g. סי' צ"ב, סי' א', סי' כ', so פ"א may be chapter/Psalm 1 or a slip for סי' א' or סי' פ"א).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_06_23.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume306.pdf#page=23) · [reader](https://openseforim.org/weiss/part-69.html#n18)
+
+
+### Part 70: Chapter Twelve: The academies in Babylonia: Rav Shila, Rav (vol. 3)
+
+#### P70-1 (vol. 3, p. 131; row 8)
+
+- **Hebrew:** עירובין עג.
+- **Our English:** …yya Rabbah and his sons went up from Babylonia to the Land of Israel, Rav also went up with them, and there he grew up in the house of R. Ḥiyya and was like a son to him. He taught him, educated him, supported him, and all his needs were upon him (Eruvin 73a).⚠1 Like his uncle R. Ḥiyya, he too went to the great yeshiva and…
+- **Our note now:** In Eruvin 73a the reference is only to Rav's reliance on R. Ḥiyya's table; the details of raising him may be inferred from elsewhere.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_07_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume307.pdf#page=3) · [reader](https://openseforim.org/weiss/part-70.html#n1)
+
+
+### Part 73: Chapter Fifteen: Rabbah, Rav Joseph, Rabbah bar Rav Huna (vol. 3)
+
+#### P73-1 (vol. 3, p. 170; row 6)
+
+- **Hebrew:** זבחים סב.
+- **Our English:** …his words; and once he spoke words without sense and they laughed at him, and Abaye explained his words, and as a reward for his kindness in saving him from shame, he called him "master [mar]" and a great man, even though Abaye was his disciple (Zevaḥim 62a).⚠1 And this was a great cause for their rejecting Rav Joseph fro…
+- **Our note now:** This story is not found on Zevaḥim 62a (compare Eruvin 73a / Shabbat 66b / Gittin 45a for similar interactions between Rav Joseph and Abaye).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_08_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume308.pdf#page=15) · [reader](https://openseforim.org/weiss/part-73.html#n1)
+
+
+### Part 74: Chapter Sixteen: Abaye and Rava and their colleagues, Rav Naḥman bar Isaac, Rav Papa and Rav Huna the son of Rav Joshua, Rav Ḥama of Nehardea, Rav Zevid, Rav Dimi, Rafram, Rav Kahana, Rav Aḥa the son of Rava (vol. 3)
+
+#### P74-1 (vol. 3, p. 177; Weiss's note 9)
+
+- **Hebrew:** ובדיל רבה אכיל תלמידיה
+- **Our English:** …d not bring him any. He said, "What is this?" He went up to the roof and heard a child reciting, "When I heard, my belly trembled" [Habakkuk 3:16]. He said, "Learn from this that Rav Ḥisda has passed away; and because the master abstained, the disciple eats?!"⚠1 From this it is implied that at the death of Rav Ḥisda, Rava…
+- **Our note now:** Literally: 'and because the master abstained, his disciple eats?' In Yoma 75b, the saying is 'Because of the master [bi-dil rabbah], the disciple eats' (i.e., the tenant farmer only brought dates to the disciple while the master was alive).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_08_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume308.pdf#page=22) · [reader](https://openseforim.org/weiss/part-74.html#n1)
+
+
 
 ## C. Identifications and history: people, books, places, events, and Weiss's historical claims
 
@@ -2228,6 +2354,16 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** v2_07_160:1) A long time after I wrote this in my book, a certain scholar pointed out to me that the scholar Pineles had already touched on my explanation of this saying, in K. Ḥ.⚠9; but I saw that he did not reach its farthest end.…
 - **Our note now:** Abbreviation not expanded; probably the journal Kerem Ḥemed.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_07_160.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume207.pdf#page=160) · [reader](https://openseforim.org/weiss/part-47.html#n9)
+
+
+### Part 66: Chapter Eight: R. Simeon ben Lakish, R. Eleazar ben Pedat, and their colleagues: (vol. 3)
+
+#### P66-4 (vol. 3, p. 81; row 16)
+
+- **Hebrew:** (ד"א ל"ט רש"ג באגרתו)
+- **Our English:** …come to his study hall (Yerushalmi Megillah 1:13; Bavli Bava Metzia 84a), and before long he too went to his eternal home, old and full of days (*Dorot ha-Rishonim* [actually *Seder Tanna'im ve-Amora'im* / Sherira], 39 years, R. Sherira Gaon in his *Epistle*).⚠4 How long R. Eleazar lived on after the death of R. Yoḥanan is…
+- **Our note now:** ד"א probably stands for דאורייתא or דאמוראי or a similar abbreviation for years of leadership ('39 years, R. Sherira Gaon in his Epistle').
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_04_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume304.pdf#page=24) · [reader](https://openseforim.org/weiss/part-66.html#n4)
 
 
 
@@ -2524,4 +2660,14 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …anit 226, 27; the rules by which the Torah is expounded 94–97, 101, 139, 151, 176, 208; the midrash of the Torah 39 ff., 101, 133, 139, 175, 186, 200; mah matzinu ("what do we find") 104; better that they sin unwittingly than wilfully 54; Monobaz 112; Muqdanim⚠3 119; tractate Mezuzah 222; circumcision 7, 8; min (heretic) 1…
 - **Our note now:** Left in transliteration; probably 'Macedonians' (soldiers), possibly 'stokers'.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_11_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume211.pdf#page=4) · [reader](https://openseforim.org/weiss/part-57.html#n3)
+
+
+### Part 81: Chapter Twenty-Three: Books of Aggadic Midrash. Continued (vol. 3)
+
+#### P81-2 (vol. 3, p. 251; row 13)
+
+- **Hebrew:** עכשיו דרשה שלא חלה אחד מהם
+- **Our English:** …expressions whose like is not found in any of the books of midrash that we have with us, such as: "What have I to do with the book of Psalms? It is a matter of Torah" (22a); "And if you are astonished" (25a); "Now a homily of which not one of them fell short,"⚠2 etc., "and now you say" (ibid.); "It is a great pathway, but…
+- **Our note now:** Exact sense of this elliptical midrashic quote is uncertain in isolation.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_11_29.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume311.pdf#page=29) · [reader](https://openseforim.org/weiss/part-81.html#n2)
 

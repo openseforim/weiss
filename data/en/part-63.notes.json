@@ -1,0 +1,22 @@
+{
+  "1": {
+    "he": "באמרם",
+    "note": "Printed באמרם ('in their saying'), likely a typographical error for באמרו ('in his saying', referring to R. Ḥanina)."
+  },
+  "2": {
+    "he": "(ח\"ב צד 183)",
+    "note": "Reference to Part 2, p. 183 (likely referring to Graetz's Geschichte der Juden or Frankel's Darkhei ha-Mishnah)."
+  },
+  "3": {
+    "he": "מ\"ק (מז.)",
+    "note": "Tractate Mo'ed Katan has only 29 folios; the reference is wrong as printed (perhaps 17a or another tractate)."
+  },
+  "4": {
+    "he": "יומא פ\"ו ה\"",
+    "note": "The halakhah letter after ה\" is missing in the print (in standard Yerushalmi Yoma it is 6:4 or 6:5)."
+  },
+  "5": {
+    "he": "מ\"ק פ\"ג ה\"ח",
+    "note": "Printed פ\"ג ה\"ח (3:8), though in standard editions of Yerushalmi Mo'ed Katan it is 3:5."
+  }
+}

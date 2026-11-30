@@ -255,7 +255,7 @@ It is still a standard work, and it has no English translation.</p>
 <table>
 <tr><th>Part</th><th>Contents</th><th>Vol.: pages</th><th>Size</th></tr>
 {rows}
-<tr><td></td><td>Vols. 3–5</td><td></td><td>OCR only, not checked or translated</td></tr>
+<tr><td></td><td>Vols. 4–5</td><td></td><td>OCR only, not checked or translated</td></tr>
 </table>
 </div>
 
@@ -264,7 +264,7 @@ It is still a standard work, and it has no English translation.</p>
 <li><b>Base text:</b> the Daat virtual library
 (<a href="https://www.daat.ac.il/daat/vl/tohen.asp?id=349">vol. 1</a>), one PDF per chapter, about 300 dpi. For vol. 2, Daat also has a PDF of the whole volume; pp. 137–157 are taken from it, because no chapter PDF has them. Its title page has no imprint (Daat's stamp stands in its place). It is a later printing, not the first edition of 1871: vol. 1 cites vols. 4 and 5 of the work (1887–91) and a journal of 1889. The hidden text layer of the Daat
 PDFs (an older OCR) is not used: its words are reversed and out of order.</li>
-<li><b>OCR:</b> Kraken with the PP-OCRv6 model, line by line, then checked against the scan by eye.</li>
+<li><b>OCR:</b> Kraken with the PP-OCRv6 model, line by line, then checked against the scan by eye (vol. 3: by Gemini 4 Argon, from the page images, line by line).</li>
 <li><b>Other scans:</b> HathiTrust has the first edition (Columbia and California copies) and the Vilna 1904 and Berlin 1923 printings.</li>
 </ul>
 
@@ -273,7 +273,7 @@ PDFs (an older OCR) is not used: its words are reversed and out of order.</li>
 <li><b>Rows.</b> One row is one heading or one paragraph of the print. Weiss's footnotes follow the text of each part.</li>
 <li><b>English.</b> Close to the Hebrew; Weiss's references to sources are kept as he gives them.</li>
 <li><b>Notes</b> have the mark ⚠ and stand at the end of the page: uncertain renderings, and, where it matters, what a source cited by Weiss says and where his history goes beyond it.</li>
-<li><b>Translator.</b> The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.</li>
+<li><b>Translator.</b> The translation is by Claude (Anthropic) for vols. 1–2 and by Gemini 4 Argon (Google) for vol. 3, directed by Ezra Brand, who reviewed vols. 1–2.</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -290,7 +290,7 @@ def work_json():
     w = {"schema": 1, "slug": "weiss", "order": 35, "kind": "translation",
          "title": "I. H. Weiss, *Dor Dor ve-Dorshav*", "short_title": "*Dor Dor ve-Dorshav*", "title_he": "דור דור ודורשיו",
          "author": "Isaac Hirsch Weiss (1815–1905)",
-         "status_label": "In progress · vols. 1–2 of 5 complete",
+         "status_label": "In progress · vols. 1–3 of 5 complete",
          "start": "part-01.html", "start_label": "Book One, chapter 1",
          "summary": "The classic history of the Oral Law, from the Bible to the sixteenth century, with an English translation paragraph by paragraph.",
          "base_edition": {"label": "Daat scan of a printing after 1891 (first edition Vienna 1871–91)", "scan_url": "https://www.daat.ac.il/daat/vl/tohen.asp?id=349"},

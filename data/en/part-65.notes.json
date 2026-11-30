@@ -1,0 +1,42 @@
+{
+  "1": {
+    "he": "פרק שביע",
+    "note": "Printed 'שביע' (missing final yod for שביעי)."
+  },
+  "2": {
+    "he": "ר' הושעיה רבון",
+    "note": "Printed רבון (usually רבה)."
+  },
+  "3": {
+    "he": "(קדושין יח.)",
+    "note": "OCR on v3_04_10 reads יח. (likely יז: in the printed text, where R. Yoḥanan's statement appears in Kiddushin 17b); no scan for v3_04_10."
+  },
+  "4": {
+    "he": "(נדרים נה.)",
+    "note": "OCR on v3_04_10 reads נה. for סב. (Nedarim 62a); no scan for v3_04_10."
+  },
+  "5": {
+    "he": "(תענית ט.)",
+    "note": "Weiss's reference is Ta'anit 9a; the story of Resh Lakish's illness and death after R. Yoḥanan's remark is in Bava Metzia 84a (Ta'anit 9a has a different exchange between them)."
+  },
+  "6": {
+    "he": "רבי הושעיה אשר לפי הנראה ישב ראש בטבריה",
+    "note": "R. Hoshaiah's academy was famously in Caesarea (followed by R. Yoḥanan in Tiberias); translated as printed."
+  },
+  "7": {
+    "he": "ובדמאי פ\"ז ה\"ב",
+    "note": "Printed פ\"ז ה\"ב (7:2); in Yerushalmi Demai this ruling is in 7:3 (or 7:4 depending on edition)."
+  },
+  "8": {
+    "he": "ה' מאמרים",
+    "note": "In Strip 3 of v3_04_13, the letter is slightly smudged between ה' and ח' (in Berakhot 6b–7a there are several sayings of R. Yoḥanan in the name of R. Yose, and on 7b–8a in the name of R. Simeon b. Yoḥai)."
+  },
+  "9": {
+    "he": "ח' מאמרים",
+    "note": "Printed ח' (eight)."
+  },
+  "10": {
+    "he": "שלא יאמרו או\"ה אין אומה זו ראויה להדבק בה שפשטו ידיהם בגרים",
+    "note": "In Yevamot 79a, R. Yoḥanan's explanation of the Gibeonites episode is there, while 'Better that a letter be uprooted...' follows immediately; Weiss combines them here."
+  }
+}

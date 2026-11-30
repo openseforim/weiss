@@ -46,8 +46,14 @@ def around(text, k, width=260):
 
 def main():
     parts = json.loads((ROOT / "data" / "parts.json").read_text(encoding="utf-8"))
-    vols = {v: wtext.parse_volume(wtext.stems_of(v)) for v in (1, 2)}
-    printed = {**vols[1][2], **vols[2][2]}
+    vols = {v: wtext.parse_volume(wtext.stems_of(v)) for v in sorted({p["vol"] for p in parts})}
+    printed = {k: x for v in vols.values() for k, x in v[2].items()}
+    last = max(vols)
+    span = f"vols. 1–{last}" if last > 1 else "vol. 1"
+    about = {1: "vol. 1 (from the Bible to the destruction of the Second Temple)",
+             2: "vol. 2 (from the destruction to the close of the Mishnah and the Tannaitic midrashim)",
+             3: "vol. 3 (the Amoraim and the Talmud)"}
+    done = ", ".join(about[v] for v in sorted(vols) if v in about)
     qs = {k: [] for k, _, _ in KINDS}
     for part in parts:
         num, v = part["num"], part["vol"]
@@ -89,7 +95,7 @@ def main():
                 "page": printed.get(stem, "?"), "where": where, "he": val["he"], "note": val["note"], "ctx": ctx,
                 "scan": f"{SITE}/scans/{stem}.png", "daat": DAAT.format(v=v[0] if isinstance(v, str) else v, f=f, p=p),
                 "url": f"{SITE}/part-{num:02d}.html#n{k}"})
-    out = [f"""# Hard questions on I. H. Weiss, *Dor Dor ve-Dorshav*, vols. 1–2: a request for help
+    out = [f"""# Hard questions on I. H. Weiss, *Dor Dor ve-Dorshav*, {span}: a request for help
 
 **For:** frontier models (GPT, Gemini, Codex). **From:** Ezra Brand, Open Seforim (openseforim.org/weiss/),
 {date.today():%d-%b-%Y}.
@@ -99,8 +105,7 @@ def main():
 Isaac Hirsch Weiss (1815–1905), *Dor Dor ve-Dorshav*, the first full history of the Oral Law in Hebrew (Vienna
 1871–91, five volumes). Our base text is the Daat virtual library scan of a later printing (vol. 1 cites vols. 4–5,
 so after 1891). We OCR'd it with Kraken, proofread every line against the scan, and translated it paragraph by
-paragraph. Vol. 1 (from the Bible to the destruction of the Second Temple) and vol. 2 (from the destruction to the
-close of the Mishnah and the Tannaitic midrashim) are done: 58 parts.
+paragraph. Done: {done}; {len(parts)} parts.
 
 **The type.** A small, worn square type, smaller still in Weiss's footnotes. The letters most easily confused are
 **ג/נ**, **ר/ד**, **ח/ה/ת**, **ז/ו**, **ט/מ**, **ס/ם**, **ב/כ**. Talmud folios are printed in Hebrew numerals with

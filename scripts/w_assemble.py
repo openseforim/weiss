@@ -159,7 +159,9 @@ def write_parts(vol, he, notes, en_rows, fn_en):
     allparts = json.loads(parts_file.read_text(encoding="utf-8")) if parts_file.exists() else []
     old = {p["num"]: p for p in allparts}
     allparts = [p for p in allparts if p["vol"] != vol]
-    first = max([p["num"] for p in allparts], default=-1) + 1 if vol > 1 else 0
+    # number after the earlier volumes only (re-assembling vol. 2 must not move it after vol. 3)
+    first = max([p["num"] for p in allparts if p["vol"] < vol], default=-1) + 1 if vol > 1 else 0
+    later = [p["num"] for p in allparts if p["vol"] > vol]
     for k, (a, b) in enumerate(cut_parts(he)):
         num = first + k
         rows = en_rows[a:b]
@@ -194,6 +196,9 @@ def write_parts(vol, he, notes, en_rows, fn_en):
                          "subtitle": o.get("subtitle") or (" ".join(heads[1:]) if len(heads) > 1 else ""),
                          "pages": part_pages(he[a:b])})
         print(f"part {num}: units {a}-{b - 1}, {len(calls)} footnotes, {len(wn)} uncertain; {allparts[-1]['title'][:70]}")
+    if later and first + k >= min(later):
+        sys.exit(f"vol. {vol} now has {k + 1} parts and would overlap vol. {vol + 1}, which starts at part "
+                 f"{min(later)}; renumber the later volumes first (nothing written to parts.json)")
     allparts.sort(key=lambda p: p["num"])
     parts_file.write_text(json.dumps(allparts, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 

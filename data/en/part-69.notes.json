@@ -1,0 +1,106 @@
+{
+  "1": {
+    "he": "דרישת האגדה ורבנן דאגדתא",
+    "note": "First two letters of דרישת and last two letters of דאגדתא are faint/missing in the print of this heading line; restored from context and chapter contents."
+  },
+  "2": {
+    "he": "לא ישאר מעל",
+    "note": "Alluding to Job 21:34 (ותשובותיכם נשאר מעל); here used in the sense that divine justice will not remain unfulfilled or prove false."
+  },
+  "3": {
+    "he": "ועל כן גם ערכם שוה",
+    "note": "Literally 'and therefore their value too is equal', governed by the preceding 'אין' ('nor is their value equal')."
+  },
+  "4": {
+    "he": "סי' לד",
+    "note": "Printed סי' לד (ch. 34); in Theophilus, Ad Autolycum, bk. 2, this is ch. 19 (or 24)."
+  },
+  "5": {
+    "he": "סי' כ\"ז",
+    "note": "Printed סי' כ\"ז (ch. 27); in Ad Autolycum, bk. 2, this is ch. 17."
+  },
+  "6": {
+    "he": "(סנהדרין סט.)",
+    "note": "Printed סט. (69a); the passage on Iscah is on Sanhedrin 69b."
+  },
+  "7": {
+    "he": "(ב\"ר פמ\"ט)",
+    "note": "Genesis Rabbah ch. 49 does not contain this exposition (it is in ch. 14:6 on Joshua 14:15); kept as printed."
+  },
+  "8": {
+    "he": "לחבקוק (ג' ט\"ו)",
+    "note": "Printed ג' ט\"ו (3:15); \"Woe unto him that giveth his neighbor drink\" is Habakkuk 2:15."
+  },
+  "9": {
+    "he": "(ש\"ט מ\"ו)",
+    "note": "Printed ש\"ט מ\"ו (Midrash Tehillim / Shoḥer Tov 46); the exposition on Ps. 49:8 is in Midrash Tehillim 49."
+  },
+  "10": {
+    "he": "כמה דאת אמר רצנו אלהים כי לבנו נדבה ורוחנו נשברה",
+    "note": "Paraphrase of the Prayer of Azariah (Daniel 3:39 in the Septuagint/Theodotion)."
+  },
+  "11": {
+    "he": "שקראום שוינים",
+    "note": "Spelled spaced for emphasis on v3_06_12:7: שוינים ('equalizers' / dualists, a play on shnayim / shavim in Weiss's Mekhilta commentary)."
+  },
+  "12": {
+    "he": "ב\"ר פ\"ח ומדרש קהלת",
+    "note": "This famous saying of R. Simlai is in Bavli Sotah 14a; the reference to Genesis Rabbah ch. 8 and Midrash Kohelet appears to be a slip by Weiss."
+  },
+  "13": {
+    "he": "ב\"ר פ\"ט",
+    "note": "Printed פ\"ט (ch. 9), though R. Simlai's disputation with the minim on creation is in Genesis Rabbah ch. 8."
+  },
+  "14": {
+    "he": "וריב\"ל ור' יונתן ורשב\"ל",
+    "note": "Here ריב\"ל is R. Joshua ben Levi and רשב\"ל is R. Simeon ben Lakish (Resh Lakish)."
+  },
+  "15": {
+    "he": "לפום חילך אכול ופרא מן מה דאת לביש ויתיר מן מה דאת שרי",
+    "note": "In Genesis Rabbah 20:12 the sense is usually taken as: eat less than your means, dress according to your means, and dwell above your means; Weiss quotes the Aramaic verbatim."
+  },
+  "16": {
+    "he": "(פ\"ר פס\"ו)",
+    "note": "Printed פ\"ר פס\"ו (or ב\"ר פס\"ו with blurry first letter); this midrash on Song of Songs 7:1 is in Song of Songs Rabbah 7:1 (and Pesiqta de-Rav Kahana / Leviticus Rabbah), not Genesis Rabbah 66."
+  },
+  "17": {
+    "he": "(ב\"ר פב\"ח)",
+    "note": "Printed פב\"ח (a misprint for פ\"ה, Genesis Rabbah 5:1)."
+  },
+  "18": {
+    "he": "מדרש תהלים פ\"א",
+    "note": "In Midrash Tehillim, פ\"א usually means Psalm 1 (or 81; Weiss uses סי' for Psalm number elsewhere on these pages, e.g. סי' צ\"ב, סי' א', סי' כ', so פ\"א may be chapter/Psalm 1 or a slip for סי' א' or סי' פ\"א)."
+  },
+  "19": {
+    "he": "ירושלמי שבת פ\"י ח'",
+    "note": "Yerushalmi Shabbat ch. 10 has only 6 halakhot; kept as printed (10:8)."
+  },
+  "20": {
+    "he": "וקדושין פ\"ג ה\"ז המ\"ו",
+    "note": "המ\"ו appears to be a misprint in the original (perhaps for ה\"ו or a corrupt reference, as Kiddushin has only 4 chapters)."
+  },
+  "21": {
+    "he": "פכ\"ה",
+    "note": "Printed פכ\"ה (ch. 25); the passage on 'Let the waters be gathered together' is in Genesis Rabbah ch. 5."
+  },
+  "22": {
+    "he": "פנ\"ט",
+    "note": "Printed פנ\"ט (ch. 59); the passage on Genesis 19:17 is in Genesis Rabbah ch. 50."
+  },
+  "23": {
+    "he": "ופ\"ח דכים לדוכתא פלונית",
+    "note": "In Leviticus Rabbah 8:1 (or Pesikta), expounding dakkim/dakh (Psalm 74:21) as dukhata."
+  },
+  "24": {
+    "he": "איכה רבתי פ\"ג פסוק טומאתה בשוליה",
+    "note": "The verse 'Her filthiness was in her skirts' is Lamentations 1:9 (in ch. 1 of Lamentations Rabbah), though Weiss prints פ\"ג (ch. 3)."
+  },
+  "25": {
+    "he": "רשב\"ג",
+    "note": "Printed רשב\"ג; in Genesis Rabbah 3:4 the sage is רשב\"י (R. Simeon ben Yoḥai) or ר' שמעון בן יהוצדק."
+  },
+  "26": {
+    "he": "ר\"ז ב\"ר אבהו",
+    "note": "Printed ר\"ז ב\"ר אבהו; in Yerushalmi Berakhot 8:7 it is R. Ze'ira and R. Avahu (two sages, as shown by 'two great men of the world')."
+  }
+}
