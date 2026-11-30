@@ -1,4 +1,4 @@
-# Request: scholarly review of Weiss, *Dor Dor ve-Dorshav*, vol. 2, parts 31 and 34–36
+# Request: scholarly review of Weiss, *Dor Dor ve-Dorshav*, vol. 2, parts 37–40
 
 **For:** an outside model (Codex, GPT, Gemini). **From:** Ezra Brand, Open Seforim, 30-Nov-2026.
 
@@ -10,15 +10,15 @@ these parts of vol. 2:
 
 | Part | Chapter | Printed pages | Reader | Repository HTML |
 |---|---|---|---|---|
-| 31 | Ch. 2: The laws of the nations in relation to the Oral Torah | 10–17 | [part-31](https://openseforim.org/weiss/part-31.html) | [docs/part-31.html](https://github.com/openseforim/weiss/blob/main/docs/part-31.html) |
-| 34 | Ch. 5: The court at Yavneh under Rabban Yoḥanan ben Zakkai (Book Seven) | 33–39 | [part-34](https://openseforim.org/weiss/part-34.html) | [docs/part-34.html](https://github.com/openseforim/weiss/blob/main/docs/part-34.html) |
-| 35 | Ch. 6: A new way in midrash, and its consequences | 39–49 | [part-35](https://openseforim.org/weiss/part-35.html) | [docs/part-35.html](https://github.com/openseforim/weiss/blob/main/docs/part-35.html) |
-| 36 | Ch. 7: Rules concerning fences, decrees and enactments | 49–65 | [part-36](https://openseforim.org/weiss/part-36.html) | [docs/part-36.html](https://github.com/openseforim/weiss/blob/main/docs/part-36.html) |
+| 37 | Ch. Eight: Rabban Gamaliel II was Nasi in Yavneh | 65–74 | [part-37](https://openseforim.org/weiss/part-37.html) | [docs/part-37.html](https://github.com/openseforim/weiss/blob/main/docs/part-37.html) |
+| 38 | Ch. Nine: R. Eliezer ben Hyrcanus; R. Joshua ben Ḥananiah | 74–85 | [part-38](https://openseforim.org/weiss/part-38.html) | [docs/part-38.html](https://github.com/openseforim/weiss/blob/main/docs/part-38.html) |
+| 39 | Ch. Ten: Rabbi Eleazar ben Azariah raised to the patriarchate | 85–91 | [part-39](https://openseforim.org/weiss/part-39.html) | [docs/part-39.html](https://github.com/openseforim/weiss/blob/main/docs/part-39.html) |
+| 40 | Ch. Eleven: R. Ishmael and R. Akiva | 91–106 | [part-40](https://openseforim.org/weiss/part-40.html) | [docs/part-40.html](https://github.com/openseforim/weiss/blob/main/docs/part-40.html) |
 
 Page images: `https://github.com/openseforim/weiss/blob/main/docs/scans/<stem>.jpg` (the stem of each page is in the
-scan link of the "p. N" boxes in the Hebrew, for example `v2_02_10`), or the Daat PDF linked from each box.
+scan link of the "p. N" boxes in the Hebrew, for example `v2_04_01`), or the Daat PDF linked from each box.
 
-Earlier reviews of parts 30, 32 and 33 were applied; see those pages for the kind of notes we now add.
+Earlier reviews of parts 30–36 were applied; see those pages for the kind of notes we now add.
 
 ## What we want, in order of value
 
@@ -53,4 +53,4 @@ Do not suggest style changes for their own sake, and do not rewrite Weiss's pole
 
 Answers to the open questions in
 [QUESTIONS_FOR_MODELS.md](https://github.com/openseforim/weiss/blob/main/QUESTIONS_FOR_MODELS.md) for these parts
-(ids P31-…, P34-…, P35-…, P36-…), in the answer form given there.
+(ids P37-… to P40-…), in the answer form given there.
