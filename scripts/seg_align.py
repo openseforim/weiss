@@ -197,6 +197,21 @@ def apply(num):
             done += 1
     if lines:
         sys.exit(f"rows in the alignment file that are not paragraph rows of part {num}: {', '.join(lines)}")
+    # extra cuts inside oversized pairs (scripts/seg_refine.py), used only while the row's text is unchanged
+    rf = SEG / f"part-{num:02d}.refine.json"
+    if rf.exists():
+        texts = {rid: (he, en) for rid, he, en in rows_of(num)}
+        for rid, x in json.loads(rf.read_text(encoding="utf-8")).items():
+            he, en = texts.get(rid, ("", ""))
+            if x["he"] != h(he) or x["en"] != h(en):
+                print(f"{rid}: text changed since seg_refine.py; its extra cuts are not used")
+                continue
+            r = rows.setdefault(rid, {"he": h(he), "en": h(en), "he_cuts": [], "en_cuts": []})
+            pairs = sorted(set(zip(r["he_cuts"], r["en_cuts"])) | {tuple(p) for p in x["extra"]})
+            if any(b[1] <= a[1] for a, b in zip(pairs, pairs[1:])):
+                print(f"{rid}: extra cuts out of order with the alignment; not used")
+                continue
+            r["he_cuts"], r["en_cuts"] = [p[0] for p in pairs], [p[1] for p in pairs]
     out = SEG / f"part-{num:02d}.seg.json"
     out.write_text(json.dumps({"part": num, "rows": rows}, ensure_ascii=False, indent=1), encoding="utf-8")
     pairs = sum(len(r["he_cuts"]) + 1 for r in rows.values())
