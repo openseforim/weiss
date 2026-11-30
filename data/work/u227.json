@@ -87,7 +87,7 @@
    "notes": {
     "1": {
      "he": "רשב\"ג",
-     "note": "Printed רשב\"ג; in Genesis Rabbah 3:4 the sage is רשב\"י (R. Simeon ben Yoḥai) or ר' שמעון בן יהוצדק."
+     "note": "Printed רשב\"ג; in Genesis Rabbah 3:4 the questioner is R. Simeon ben Yehotzadak, and the answer is R. Samuel bar Naḥman's."
     }
    }
   },
@@ -141,5 +141,8 @@
  "report": "Proofread and translated unit 227 (pages v3_06_22 to v3_07_02; finished the last paragraph using v3_07_03:1–2). Corrected numerous Kraken OCR errors against the scan strips, including missing words at the end of footnote 41 on v3_06_22 (אי אפשר לאמרו), missing גדלה on v3_06_24:15, missing line 1 of v3_07_02 (ויעל (דור דור ודורשיו ח\"א 156). בנציבין אשר בארם נהרים נוסד בימי ר' יהודה), footnote numbers 40–45 and 1–2, and routine letter confusions (כ/ב, ה/ח, ד/ר, ס/ם). Editor may check the three source references flagged with notes in footnotes 40, 41, 42, and 2.",
  "by": "api google/gemini-4-argon",
  "seconds": 188,
- "cost": 0.2419
+ "cost": 0.2419,
+ "edits": [
+  "1-Dec-2026: source claims of the notes checked on corpora/sefaria (scripts/fix_v3_refcheck.py)"
+ ]
 }

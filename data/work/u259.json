@@ -38,7 +38,7 @@
    "notes": {
     "1": {
      "he": "(קנז.)",
-     "note": "In the standard Vilna edition of Shabbat this passage ('הלקטי קטנה') appears on 134b (and 147a reads differently); Weiss prints קנז. (157a)."
+     "note": "Not found in the Bavli text used here (Vilna, on Sefaria), neither on Shabbat 157a as printed nor elsewhere."
     }
    }
   },
@@ -71,5 +71,8 @@
  "report": "Proofread and translated Unit 259 (vol. 3, pp. 286–290, stems v3_12_24 to v3_12_28, finishing the last paragraph on v3_12_29). Corrected numerous Kraken OCR errors against the scan images, including completely garbled top lines on v3_12_28 and v3_12_29, missing first line on v3_12_26, and frequent confusions of ב/כ, ר/ד, ח/ת, and ו/י in Talmudic citations. There are no footnotes on these pages (which consist of endnotes/appendices to Chapters 13 and 14).",
  "by": "api google/gemini-4-argon",
  "seconds": 197,
- "cost": 0.2417
+ "cost": 0.2417,
+ "edits": [
+  "1-Dec-2026: source claims of the notes checked on corpora/sefaria (scripts/fix_v3_refcheck.py)"
+ ]
 }

@@ -21,7 +21,7 @@
    "notes": {
     "1": {
      "he": "הענוה תחיה את בעליה סנהדרין (יד.)",
-     "note": "In Sanhedrin 14a the saying of R. Eleazar is 'כל המחזיק עצמו כשיריים...' while this phrase is not found there; kept as printed."
+     "note": "Sanhedrin 14a: R. Eleazar's saying there is 'לעולם הוה קבל וקיים', 'always be obscure and live'; 'humility keeps its owner alive' is Weiss's paraphrase of it."
     }
    }
   },
@@ -138,5 +138,8 @@
  "report": "Proofread and translated pages v3_04_19 through v3_04_23 (pp. 76–80 of Vol. 3). Fixed numerous OCR errors in the Hebrew text and footnotes (such as האשת -> והאותות, אלעזה -> אלעזר, ליויני -> עודני, and garbled tractate/chapter/halakhah references). The final paragraph beginning on v3_04_23 runs through v3_04_24 and finishes on the first three lines of v3_04_25; those concluding lines on v3_04_25 were translated from the OCR text without a scan.",
  "by": "api google/gemini-4-argon",
  "seconds": 248,
- "cost": 0.3004
+ "cost": 0.3004,
+ "edits": [
+  "1-Dec-2026: source claims of the notes checked on corpora/sefaria (scripts/fix_v3_refcheck.py)"
+ ]
 }

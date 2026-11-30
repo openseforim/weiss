@@ -15,7 +15,7 @@
    "notes": {
     "1": {
      "he": "מלוינן להו ברבית",
-     "note": "Weiss quotes Bava Metzia 70a as מלוינן להו ברבית ('we lend it out at interest'); the standard Talmudic text reads מותר להלוותן קרוב לשכר ורחוק להפסד."
+     "note": "Bava Metzia 70a has both: Rav Anan in Samuel's name, 'the money of orphans may be lent at interest' (מותר להלוותן ברבית), which Weiss gives, and below it 'near to gain and far from loss'."
     }
    }
   },
@@ -102,5 +102,8 @@
  "report": "Proofread and translated Unit 232 (vol. 3, pp. 151–155, stems v3_07_23 through v3_07_27, finishing the last paragraph on v3_07_28). Fixed numerous Kraken OCR errors (such as בהשיאה for בהשואה, לעקיר דין תירה for לעקור דין תורה, ממעוטי misread as ממעותי, and various garbled footnote numerals and Talmudic citations). Verified that all 6 rows and 7 footnotes match their calls and notes.",
  "by": "api google/gemini-4-argon",
  "seconds": 213,
- "cost": 0.2667
+ "cost": 0.2667,
+ "edits": [
+  "1-Dec-2026: source claims of the notes checked on corpora/sefaria (scripts/fix_v3_refcheck.py)"
+ ]
 }

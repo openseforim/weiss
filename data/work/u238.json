@@ -65,7 +65,7 @@
    "notes": {
     "1": {
      "he": "(ב\"מ קמ.)",
-     "note": "Bava Metzia has only 119 folios; the passage with Rav Shisha the son of Rav Idi and Rav Papa is at Bava Batra 140a."
+     "note": "Bava Metzia has 119 folios. Rav Shisha son of Rav Idi speaks with Rav Papa on Bava Metzia 109a; קמ. probably stands for קט."
     }
    }
   },
@@ -144,5 +144,8 @@
  "report": "Proofread and translated all five pages of Unit 238 (v3_08_26 through v3_09_03, pp. 181–185), finishing the final paragraph on v3_09_04 (p. 186). Restored several lines dropped by Kraken OCR at the tops of pages and inside footnotes (including v3_08_27:1–2, v3_08_27:12, v3_08_28:38, v3_09_03:34, and v3_09_04:1), and corrected frequent confusions between ד/ר, ה/ח, נ/ג, and broken footnote numbers.",
  "by": "api google/gemini-4-argon",
  "seconds": 215,
- "cost": 0.2683
+ "cost": 0.2683,
+ "edits": [
+  "1-Dec-2026: source claims of the notes checked on corpora/sefaria (scripts/fix_v3_refcheck.py)"
+ ]
 }

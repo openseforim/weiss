@@ -1,7 +1,7 @@
 # Hard questions on I. H. Weiss, *Dor Dor ve-Dorshav*, vols. 1–3: a request for help
 
 **For:** frontier models (GPT, Gemini, Codex). **From:** Ezra Brand, Open Seforim (openseforim.org/weiss/),
-30-Nov-2026.
+01-Dec-2026.
 
 ## The text
 
@@ -40,7 +40,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 ## Contents
 
 - **A. Readings: letters, words and figures that are unclear in the print** (262 questions)
-- **B. References: Weiss's citation does not fit the source as we find it** (26 questions)
+- **B. References: Weiss's citation does not fit the source as we find it** (28 questions)
 - **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (6 questions)
 - **D. Sense: phrases whose meaning or construction is uncertain** (32 questions)
 
@@ -2008,16 +2008,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_03_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume303.pdf#page=13) · [reader](https://openseforim.org/weiss/part-63.html#n3)
 
 
-### Part 66: Chapter Eight: R. Simeon ben Lakish, R. Eleazar ben Pedat, and their colleagues: (vol. 3)
-
-#### P66-3 (vol. 3, p. 77; row 13)
-
-- **Hebrew:** הענוה תחיה את בעליה סנהדרין (יד.)
-- **Our English:** Like achaplet of grace, he possessed a multitude of precious qualities. Humility clothed him, for he said: "Humility gives life to its possessors" (Sanhedrin 14a).⚠3 He did not exalt himself over others by the gift of his wisdo…
-- **Our note now:** In Sanhedrin 14a the saying of R. Eleazar is 'כל המחזיק עצמו כשיריים...' while this phrase is not found there; kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v3_04_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume304.pdf#page=20) · [reader](https://openseforim.org/weiss/part-66.html#n3)
-
-
 ### Part 68: Chapter Ten: Rabban Gamaliel IV, R. Judah Nesi'ah III, R. Ḥaggai, R. Jeremiah, R. Jonah, R. Yose, R. Mana, R. Yose bar Bun (vol. 3)
 
 #### P68-2 (vol. 3, p. 97; row 5)
@@ -2063,6 +2053,13 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …u strike a child, strike only with a shoelace; he who reads, reads, and he who does not read, let him be company for his fellows" (Bava Batra 21a). And a man must tend to his son for thirteen years (Genesis Rabbah, ch. 63). And he should take care to marry off⚠9 his sons; therefore, if a man has grown sons, he marries them…
 - **Our note now:** Printed לצער בניו ('to grieve his sons' or 'from the grief of his sons'); the context that follows ('marries them off first') suggests either 'to guard against the distress of his sons' or a misprint for להשיא בניו.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_12_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume312.pdf#page=15) · [reader](https://openseforim.org/weiss/part-83.html#n9)
+
+#### P83-27 (vol. 3, p. 289; row 25)
+
+- **Hebrew:** (קנז.)
+- **Our English:** …he is liable, etc." (Temurah 3a). "An androgynous, one is liable for stoning on his account from two places" (Yevamot 83b). In the laws of impurity and offerings: "An incident with Queen Shelzion, etc." (Shabbat 16b). "Gather for me a minor girl, etc." (157a).⚠27 "The halakhah is according to R. Akiva, etc." (133a). "They t…
+- **Our note now:** Not found in the Bavli text used here (Vilna, on Sefaria), neither on Shabbat 157a as printed nor elsewhere.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_12_27.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume312.pdf#page=27) · [reader](https://openseforim.org/weiss/part-83.html#n27)
 
 
 
@@ -2282,6 +2279,16 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_07_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume307.pdf#page=3) · [reader](https://openseforim.org/weiss/part-70.html#n1)
 
 
+### Part 71: Chapter Thirteen: Mar Ukva, Karna, Samuel Yarḥinai (vol. 3)
+
+#### P71-2 (vol. 3, p. 152; row 10)
+
+- **Hebrew:** מלוינן להו ברבית
+- **Our English:** …the field] is appraised [and paid in cash]: the firstborn [paying] the ordinary son, the creditor [paying] the purchaser, and the creditor [paying] the orphans" (ibid. 95b); "Money of orphans may be lent out in a manner near to interest [le-karov le-sakhara]"⚠2 (Bava Metzia 70a); "One who writes over his property to his w…
+- **Our note now:** Bava Metzia 70a has both: Rav Anan in Samuel's name, 'the money of orphans may be lent at interest' (מותר להלוותן ברבית), which Weiss gives, and below it 'near to gain and far from loss'.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_07_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume307.pdf#page=24) · [reader](https://openseforim.org/weiss/part-71.html#n2)
+
+
 ### Part 73: Chapter Fifteen: Rabbah, Rav Joseph, Rabbah bar Rav Huna (vol. 3)
 
 #### P73-1 (vol. 3, p. 170; row 6)
@@ -2300,6 +2307,13 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …d not bring him any. He said, "What is this?" He went up to the roof and heard a child reciting, "When I heard, my belly trembled" [Habakkuk 3:16]. He said, "Learn from this that Rav Ḥisda has passed away; and because the master abstained, the disciple eats?!"⚠1 From this it is implied that at the death of Rav Ḥisda, Rava…
 - **Our note now:** Literally: 'and because the master abstained, his disciple eats?' In Yoma 75b, the saying is 'Because of the master [bi-dil rabbah], the disciple eats' (i.e., the tenant farmer only brought dates to the disciple while the master was alive).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_08_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume308.pdf#page=22) · [reader](https://openseforim.org/weiss/part-74.html#n1)
+
+#### P74-3 (vol. 3, p. 181; Weiss's note 17)
+
+- **Hebrew:** (ב"מ קמ.)
+- **Our English:** …Pedat, and he is also called here "Rabbi" and not "Rav"; therefore perhaps this is not Rav Ḥiyya bar Avin Nagra. Rav Idi bar Avin also had two sons who were Torah scholars: the one was Rav Shisha the son of Rav Idi, and he was with Rav Papa (Bava Metzia 140a),⚠3 and perhaps he was a disciple of Rav Papa, since he said to h…
+- **Our note now:** Bava Metzia has 119 folios. Rav Shisha son of Rav Idi speaks with Rav Papa on Bava Metzia 109a; קמ. probably stands for קט.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_08_26.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume308.pdf#page=26) · [reader](https://openseforim.org/weiss/part-74.html#n3)
 
 
 
