@@ -4,8 +4,8 @@
 ======== u3  (12 H, 15 E)
 H1: בין מחלוקות ומריבות מדיניות ודתיות עברו העשיריות האחרונות לימי הבית, והן החישו חרבנו וחרבן ארץ יהודה ועמה.
 H2: אמנם רושמי מפלתם כבר נראו לפני זה.
-H3: עוד כל ימי הירודום היתה יהודה ממלכה נכבדת בעיני העמים סביבותיה וכן היתה בעיניה, אף כי רשות רומי עליה, אבל מיום מות הירודום נפלה ממשלתו לרסיסים והבאים אחריו לא היו כי אם כלי חמס ביד הרומיים.
-H4: שבט רומי ינוח על גורל ישראל ויאנחו תחת עקת נציביה, והמושלים המדומים לבית הירודום לא יכלו להושיע.
+H3: עוד כל ימי הירודוס היתה יהודה ממלכה נכבדת בעיני העמים סביבותיה וכן היתה בעיניה, אף כי רשות רומי עליה, אבל מיום מות הירודוס נפלה ממשלתו לרסיסים והבאים אחריו לא היו כי אם כלי חמס ביד הרומיים.
+H4: שבט רומי ינוח על גורל ישראל ויאנחו תחת עקת נציביה, והמושלים המדומים לבית הירודוס לא יכלו להושיע.
 H5: חמס נוגשיהם גבר יום יום והכבידו עליהם עול המסים עד כי לא יכלו לנשוא.
 H6: הנציבים השואפים להונם חמסו את העם בשלוח יד בכל קנינם ורכושם.
 H7: בעניניהם הדתיים והדיניים התערבו וקצרו את כח הסנהדרין.
@@ -15,9 +15,9 @@ H10: המצב הרע הזה היה סבה כי כשל כח הסבל, והתעו�
 H11: אולם יען כי המרידה לא הונהגה בלב אחד ובדעה אחת, ופרצו מריבות וקטטות ביניהם חדשות לבקרים ע"כ לא הצליחה, משכרון קנאתם היו נבוכים ולא ידעו מה זמן מסוכן כזמנם דורש מאתם.
 H12: המבוכה הזאת היתה בעוכריהם ובעוכרי תקותם, רבבות אלפי נקיים ואינם נקיים נפלו לרגלה חללים, היא גרמה כי נצחום הרומיים נצוח תמים, כי כבשו כל ערי המצודות ביהודה ושמו ארצם לשממה והלכו בנצחונם מחיל אל חיל עד כי נכבשה לפניהם גם עיר הממלכה ותהי ציון וירושלים למעי מפלה, ונשרף באש מקדש ה' והתפזרו היהודים לארבע רוחות השמים.
 
-E1: Amid political and religious disputes and quarrels the last decades of the days of the Temple passed, and they hastened its destruction and the destruction of the land of Judah and its people.
+E1: Amid political and religious disputes and quarrels the last decades of the days of the Temple passed, and they hastened its destruction and the destruction of the land of Judea and its people.
 E2: Indeed, the marks of their downfall were already visible before this.
-E3: Throughout the days of Herod, Judah was still a respected kingdom in the eyes of the peoples around it, and so it was in its own eyes, even though the authority of Rome was over it; but from the day of Herod's death his dominion fell to pieces, and those who came after him were nothing but instruments of violence in the hands of the Romans.
+E3: Throughout the days of Herod, Judea was still a respected kingdom in the eyes of the peoples around it, and so it was in its own eyes, even though the authority of Rome was over it; but from the day of Herod's death his dominion fell to pieces, and those who came after him were nothing but instruments of violence in the hands of the Romans.
 E4: The rod of Rome rested on the lot of Israel, and they groaned under the oppression of its procurators, and the would-be rulers of the house of Herod could not save them.
 E5: The violence of their oppressors grew from day to day, and they made the yoke of taxes so heavy on them that they could not bear it.
 E6: The procurators, greedy for their wealth, robbed the people by laying hands on all their property and possessions.
@@ -29,7 +29,7 @@ E11: This evil state was the reason why the strength to endure failed; the zeal 
 E12: But because the revolt was not led with one heart and one mind, and quarrels and strife broke out among them anew every morning, it did not succeed.
 E13: In the intoxication of their zeal they were confused and did not know what a time as dangerous as theirs demanded of them.
 E14: This confusion was their undoing and the undoing of their hope; myriads upon thousands, innocent and not innocent, fell slain at its feet.
-E15: It caused the Romans to defeat them with a complete victory: they conquered all the fortified cities in Judah and made their land a desolation, and they went on in their victory from strength to strength until the royal city too was conquered before them, and Zion and Jerusalem became "a ruinous heap" [Isaiah 17:1], the Temple of the Lord was burned with fire, and the Jews were scattered to the four winds of heaven.
+E15: It caused the Romans to defeat them with a complete victory: they conquered all the fortified cities in Judea and made their land a desolation, and they went on in their victory from strength to strength until the royal city too was conquered before them, and Zion and Jerusalem became "a ruinous heap" [Isaiah 17:1], the Temple of the Lord was burned with fire, and the Jews were scattered to the four winds of heaven.
 
 ======== u4  (9 H, 9 E)
 H1: כאש להבה אחזה המרידה כל הלבבות יחד, קצינים ודלת העם חכמים והדיוטים כלם היו בקושרים.
