@@ -11,3 +11,9 @@ data/work/u*/
 # sentence alignment: model run caches and dumps (scripts/seg_llm.py, seg_align.py dump)
 data/seg/runs/
 data/seg/part-*.dump.txt
+# vol. 2 Daat file 07 is a second scan of the whole volume: only v2_07_140..160 are used (tracked);
+# the other pages and v2_06_23 (= v2_07_140) are duplicates kept on disk only
+data/he/v2_07_*.txt
+data/he/v2_06_23.txt
+# model tests (30-Nov-2026), summarized in the run notes
+data/work/test/
