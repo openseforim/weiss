@@ -26,6 +26,7 @@ TOKEN = re.compile(r"\{(v\d_\d\d_\d{2,3}):(\d{1,2}|\*)\}")  # footnote token in 
 
 sys.path.insert(0, str(Path(__file__).parent))
 import wtext  # noqa: E402
+import cite  # noqa: E402
 
 PARTS = json.loads((ROOT / "data" / "parts.json").read_text(encoding="utf-8"))  # written by scripts/w_assemble.py
 PRINTED = {}  # page file -> printed page number (from the checked pages' first line '@ N')
@@ -89,7 +90,7 @@ def italics(text):
 
 
 def fmt_en(text):
-    text = italics(e(text, quote=False))
+    text = cite.link(italics(e(text, quote=False)))  # citations -> Sefaria links (popup by /assets/os-verses.js)
     text = re.sub(r"\[([^\]]+)\]", r'<span class="ref">[\1]</span>', text)
     text = re.sub(r"\{(\d{1,2})\}", r'<sup class="fn" id="fnref-\1"><a href="#fn-\1">\1</a></sup>', text)
     return re.sub(r"\s*⚠(\d+)", r' <a class="warn" href="#n\1" id="r\1" title="uncertain rendering">⚠\1</a>', text)
