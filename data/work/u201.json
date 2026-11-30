@@ -1,0 +1,266 @@
+{
+ "unit": 201,
+ "pages": [
+  "v3_01_01",
+  "v3_01_02",
+  "v3_01_03"
+ ],
+ "rows": [
+  {
+   "start": "v3_01_01:1",
+   "kind": "h",
+   "en": "*Dor Dor ve-Dorshav*",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_02:1",
+   "kind": "h",
+   "en": "*Dor Dor ve-Dorshav*",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_02:2",
+   "kind": "h",
+   "en": "Which is the book of",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_02:3",
+   "kind": "h",
+   "en": "The History of the Oral Law",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_02:4",
+   "kind": "h",
+   "en": "With the accounts of its scribes and its books",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_02:5",
+   "kind": "h",
+   "en": "By",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_02:6",
+   "kind": "h",
+   "en": "Isaac Hirsch Weiss",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_02:7",
+   "kind": "h",
+   "en": "Lecturer at the Great Beit ha-Midrash in the city of Vienna.",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_02:8",
+   "kind": "h",
+   "en": "Part Three",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_02:9",
+   "kind": "h",
+   "en": "From the sealing of the Mishnah until the completion of the Talmud.",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:1",
+   "kind": "h",
+   "en": "Table of Contents of the Work.",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:4",
+   "kind": "h",
+   "en": "Book Eleven",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:5",
+   "kind": "h",
+   "en": "Chapter One: The character of the Talmud in general, p. 1",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:6",
+   "kind": "h",
+   "en": "Chapter Two: Their working tools in the building of the Talmud, p. 9",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:7",
+   "kind": "h",
+   "en": "Chapter Three: The craftsmanship of the builders in building the Talmud, p. 15",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:8",
+   "kind": "h",
+   "en": "Chapter Four: The Land of Israel and the Land of Babylonia, the places of its foundation, p. 26",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:9",
+   "kind": "h",
+   "en": "Chapter Five: The academy in Sepphoris, Rabban Gamaliel bar Rabbi, R. Ḥanina bar Ḥama and his colleagues, p. 38",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:10",
+   "kind": "h",
+   "en": "Chapter Six: The academies in the South, R. Hoshaiah Rabbah, R. Joshua ben Levi and their colleagues, p. 48",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:11",
+   "kind": "h",
+   "en": "Book Twelve",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:12",
+   "kind": "h",
+   "en": "Chapter Seven: R. Judah Nesiah II, the academy in Tiberias, R. Yoḥanan, p. 58",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:13",
+   "kind": "h",
+   "en": "Chapter Eight: R. Simeon ben Lakish, R. Eleazar ben Pedat and their colleagues, p. 71",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:14",
+   "kind": "h",
+   "en": "Chapter Nine: The disciples of R. Yoḥanan and of his colleagues, p. 82",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:15",
+   "kind": "h",
+   "en": "Chapter Ten: Rabban Gamaliel IV, R. Judah Nesiah III, R. Ḥaggai, R. Jeremiah, R. Jonah, R. Yose, R. Mana, R. Yose bar Bun, p. 93",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:16",
+   "kind": "h",
+   "en": "Chapter Eleven: The exposition of aggadah and the rabbis of aggadah, p. 105",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:17",
+   "kind": "h",
+   "en": "Book Thirteen",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:18",
+   "kind": "h",
+   "en": "Chapter Twelve: The academies in Babylonia, Rav Shila, Rav, p. 129",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:19",
+   "kind": "h",
+   "en": "Chapter Thirteen: Mar Ukva, Karna, Samuel Yarḥinai, p. 143",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:20",
+   "kind": "h",
+   "en": "Chapter Fourteen: Rabbah bar Avuhu, Rabban Gamaliel,⚠1 Rav Naḥman, Rav Huna, Rav Judah, p. 156",
+   "notes": {
+    "1": {
+     "he": "ר\"ג",
+     "note": "Printed ר\"ג; likely a misprint for ר\"נ (Rav Naḥman) or redundant before רב נחמן, or stands for Resh Galuta (the Exilarch)."
+    }
+   }
+  },
+  {
+   "start": "v3_01_03:21",
+   "kind": "h",
+   "en": "Chapter Fifteen: Rabbah, Rav Joseph, Rabbah bar Rav Huna, p. 167",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:22",
+   "kind": "h",
+   "en": "Chapter Sixteen: Abaye and Rava and their colleagues, Rav Naḥman bar Isaac, Rav Papa, and Rav Huna son of Rav Joshua, Rav Ḥama of Nehardea, Rav Zevid, Rav Dimi, Rafram, Rav Kahana, Rav Aḥa son of Rava, p. 173",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:24",
+   "kind": "h",
+   "en": "Chapter Seventeen: Rav Ashi, the composition of the Talmud and its sealing, p. 183",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:25",
+   "kind": "h",
+   "en": "Chapter Eighteen: Whether later scholars added or subtracted, p. 190",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:26",
+   "kind": "h",
+   "en": "Book Fourteen",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:27",
+   "kind": "h",
+   "en": "Chapter Nineteen: The two Talmuds, p. 203",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:28",
+   "kind": "h",
+   "en": "Chapter Twenty: The sources of the Talmud, the writing down of the Oral Law, p. 211",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:29",
+   "kind": "h",
+   "en": "Chapter Twenty-One: The aggadah of the Babylonian and Jerusalem Talmuds, p. 220",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:30",
+   "kind": "h",
+   "en": "Chapter Twenty-Two: The books of aggadic midrashim, p. 223",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:31",
+   "kind": "h",
+   "en": "Chapter Twenty-Three: The books of aggadic midrashim, continued, p. 241",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:32",
+   "kind": "h",
+   "en": "Chapter Twenty-Four: The beliefs and opinions of the Jews according to the Talmud, p. 263",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:33",
+   "kind": "h",
+   "en": "Chapter Twenty-Five: Matrimony, the family, and society with all men, continued, p. 275",
+   "notes": {}
+  },
+  {
+   "start": "v3_01_03:34",
+   "kind": "p",
+   "en": "Additions, p. 285",
+   "notes": {}
+  }
+ ],
+ "footnotes": [],
+ "report": "Completed front matter of Vol. 3 (pages v3_01_01 to v3_01_03): half-title (vertical text on v3_01_01), title page (v3_01_02, which had no OCR lines in input.txt; Daat stamp at foot omitted), and Table of Contents (v3_01_03). Fixed numerous OCR errors in the Table of Contents (including missing page numbers 1 and 15, 48 misread as 18, and garbled headings) and dropped the printer's signature (דו\"ד ח\"ג) at the foot of v3_01_03.",
+ "by": "api google/gemini-4-argon",
+ "seconds": 55,
+ "cost": 0.0833
+}

@@ -33,6 +33,9 @@ URL = "https://openrouter.ai/api/v1/chat/completions"
 MAXOUT = {"google/gemini-3.8-flash": 65536, "google/gemini-3.5-flash-lite": 65536}
 LOCK = threading.Lock()
 SPENT = [0.0]
+# OpenRouter reserves credit for max_tokens: with little credit left, 128000 is refused (402) although a unit needs
+# about 20000 (Argon, vol. 3). --max-tokens lowers it.
+MAX_TOKENS = [128000]
 
 
 def messages(v, u, order, sysp):
@@ -46,7 +49,8 @@ def messages(v, u, order, sysp):
 
 
 def call(model, msgs, effort, key):
-    body = {"model": model, "messages": msgs, "max_tokens": MAXOUT.get(model, 128000), "usage": {"include": True},
+    body = {"model": model, "messages": msgs, "max_tokens": min(MAXOUT.get(model, 128000), MAX_TOKENS[0]),
+            "usage": {"include": True},
             "response_format": {"type": "json_schema", "json_schema": {"name": "unit", "strict": True,
                                                                       "schema": au.SCHEMA}}}
     if effort:
@@ -157,7 +161,9 @@ def main():
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--max-cost", type=float, default=5.0)
     ap.add_argument("--score", action="store_true", help="only score the test outputs again")
+    ap.add_argument("--max-tokens", type=int, default=128000)
     a = ap.parse_args()
+    MAX_TOKENS[0] = a.max_tokens
     meta = json.loads((WORK / f"units-v{a.vol}.json").read_text(encoding="utf-8"))
     units, order = meta["units"], meta["stems"]
     (ROOT / "logs").mkdir(exist_ok=True)
