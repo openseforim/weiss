@@ -93,7 +93,7 @@ def fmt_en(text):
     text = cite.link(italics(e(text, quote=False)))  # citations -> Sefaria links (popup by /assets/os-verses.js)
     text = re.sub(r"\[([^\]]+)\]", r'<span class="ref">[\1]</span>', text)
     text = re.sub(r"\{(\d{1,2})\}", r'<sup class="fn" id="fnref-\1"><a href="#fn-\1">\1</a></sup>', text)
-    return re.sub(r"\s*⚠(\d+)", r' <a class="warn" href="#n\1" id="r\1" title="uncertain rendering">⚠\1</a>', text)
+    return re.sub(r"\s*⚠(\d+)", r' <a class="warn" href="#n\1" id="r\1" title="note or uncertain rendering">⚠\1</a>', text)
 
 
 def part_page(part):
@@ -162,8 +162,8 @@ def part_page(part):
 <p class="meta">Vol. {part["vol"]}, pp. {pages} (Daat scan of a printing after 1891). One row is one heading or one paragraph of the print; Weiss's own
 footnotes follow the text, numbered through the part (the print numbers them page by page). Boxes marked "p. N" in the Hebrew show where a printed page begins; they link to the page in
 the Daat scan, and the <b>Scan</b> button at the top shows it beside the text. References in
-<span class="ref">[gray brackets]</span> are the translator's. <a class="warn" href="#notes">⚠</a> marks an uncertain
-rendering. The Hebrew was checked against the scan line by line; spelling and abbreviations are as printed.</p>
+<span class="ref">[gray brackets]</span> are the translator's. <a class="warn" href="#notes">⚠</a> marks a note: an uncertain
+rendering, or where Weiss's history goes beyond his sources. The Hebrew was checked against the scan line by line; spelling and abbreviations are as printed.</p>
 </details>
 </header>
 <main class="prose">
@@ -172,7 +172,7 @@ rendering. The Hebrew was checked against the scan line by line; spelling and ab
 {chr(10).join(fnrows)}
 </main>
 <footer id="notes">
-<h2>Uncertain renderings</h2>
+<h2>Notes and uncertain renderings</h2>
 <ul class="notes">
 {warn_rows}
 </ul>
@@ -223,7 +223,7 @@ PDFs (an older OCR) is not used: its words are reversed and out of order.</li>
 <ul>
 <li><b>Rows.</b> One row is one heading or one paragraph of the print. Weiss's footnotes follow the text of each part.</li>
 <li><b>English.</b> Close to the Hebrew; Weiss's references to sources are kept as he gives them.</li>
-<li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
+<li><b>Notes</b> have the mark ⚠ and stand at the end of the page: uncertain renderings, and, where it matters, what a source cited by Weiss says and where his history goes beyond it.</li>
 <li><b>Translator.</b> The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.</li>
 </ul>
 

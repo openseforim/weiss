@@ -1,66 +1,98 @@
 {
   "1": {
-    "he": "הגוים",
-    "note": "The print looks like הגיים; read הגוים 'the Gentiles'. Given the chapter's subject (the Messianic Jews and Paul), המינים 'the sectarians' may be meant."
+    "he": "משפטי הגיים",
+    "note": "Printed הגיים; read הגוים. The same phrase, משפטי הגוים, is the title of chapter 2 (p. 10 and the table of contents), where Weiss treats the laws and customs of the nations among whom the Jews lived."
   },
   "2": {
+    "he": "ולתת חוקה ועז לתורה",
+    "note": "The print reads חוקה (on the scan the middle letter is a short ו); translated as חזקה, 'strength', which the pair with עז requires."
+  },
+  "3": {
+    "he": "(ברכות י\"ז.)",
+    "note": "Avot 2:8 gives Rabban Yoḥanan ben Zakkai's saying that man was created to study Torah; Berakhot 17a tells that no one, not even a gentile in the market, ever greeted him first. Weiss reads in these traditions a political outlook, peace with Rome and with the nations; the sources themselves speak of study and of courtesy."
+  },
+  "4": {
+    "he": "מסעותיו",
+    "note": "The purpose of the journeys is Weiss's reconstruction. Rabbinic sources tell of R. Akiva's journeys, and Yerushalmi Ta'anit 4:5 says that he called Bar Koziba the King Messiah; no source says that he travelled to prepare the communities for a revolt."
+  },
+  "5": {
     "he": "(מכות כד.)",
     "note": "The story of R. Akiva and the fox on the Temple Mount stands at Makkot 24b; kept as printed."
   },
-  "3": {
+  "6": {
     "he": "על חרבן הקדש, והמקדש",
-    "note": "הקדש is set apart from המקדש by a comma; perhaps 'the holy [city or land]'."
+    "note": "הקדש is set apart from המקדש by a comma: what was sacred in general, then the Temple, Zion and Jerusalem."
   },
-  "4": {
+  "7": {
     "he": "להתבודד במועדם",
-    "note": "Allusion to Isaiah 14:31 'none shall be alone in his appointed times'; understood as keeping themselves apart; the sense of במועדם is not certain."
+    "note": "Weiss adapts Isaiah 14:31 ('none shall be alone in his appointed times'). In context the phrase means keeping apart from the nations in every part of life (dress, way of life, learning), not only at the festivals; the exact sense of במועדם is not certain."
   },
-  "5": {
+  "8": {
     "he": "ולא שעו אל איבתם וקנאתם",
     "note": "Literal; 'their' most likely means the nations' enmity and jealousy which such statutes provoked."
   },
-  "6": {
+  "9": {
     "he": "והתבודדו במועדם",
-    "note": "Same phrase as in the previous paragraph (cf. Isaiah 14:31); exact sense of במועדם uncertain."
+    "note": "The same phrase as in the paragraph before (cf. Isaiah 14:31): keeping apart from the nations in all of life."
   },
-  "7": {
+  "10": {
+    "he": "היהודים המשיחיים",
+    "note": "Weiss's term for the Jewish followers of Jesus in the first century, not the modern movement of the same English name. Further on he describes how the group changed under Paul."
+  },
+  "11": {
     "he": "(מתיא י\"ז ל\"ז)",
-    "note": "Matthew 17 has only 27 verses; 17:27 (the temple tax) is probably meant. Kept as printed."
+    "note": "Matthew 17 has only 27 verses; 17:27 is probably meant. That passage (17:24–27) is about the Temple tax; the next reference, 22:21, is about the tribute to Caesar."
   },
-  "8": {
+  "12": {
     "he": "(מתיא ז' ז')",
     "note": "The saying about dogs and swine is Matthew 7:6; the print seems to read ז' ז'."
   },
-  "9": {
+  "13": {
     "he": "(מתיא י\"ט כ\"ט)",
     "note": "The twelve thrones are in Matthew 19:28. Kept as printed."
   },
-  "10": {
+  "14": {
     "he": "כאשר לא האמינו המשלחת",
     "note": "Sense of המשלחת ('the mission / the emissaries') unclear; probably the apostles' preaching. Reading clear on the scan."
   },
-  "11": {
+  "15": {
+    "he": "כי הוא כלי חפץ לו",
+    "note": "Cf. Acts 9:15, where the words 'a chosen vessel, to bear my name before the gentiles … and the children of Israel' are said to Ananias about Saul; Acts 26:16–18 tells of a commission spoken to Paul himself. Weiss combines the two accounts."
+  },
+  "16": {
+    "he": "(אל הרומים ג' ט')",
+    "note": "Romans 3:9 says that Jews and gentiles alike are under sin; in the same chapter (3:1–2) Paul says that the Jew has much advantage, first that the oracles of God were entrusted to him."
+  },
+  "17": {
     "he": "באגרת אל הקורונטים",
     "note": "Printed so, but the passage quoted is Romans 2:25–26 (the reference that follows is 'ibid. 2:25, 26'); probably a slip for הרומים."
   },
-  "12": {
+  "18": {
     "he": "אל הקולסים ב' כ\"ו",
     "note": "Colossians 2 has 23 verses; the passage on food and Sabbaths is 2:16. Kept as printed."
   },
-  "13": {
+  "19": {
     "he": "עדיות פ\"ח מ\"ו",
-    "note": "The saying about declaring pure or impure is in Eduyot 8:7, and there it is said of Elijah; reference kept as printed."
+    "note": "The saying is in Eduyot 8:7 (reference kept as printed), and it is said there of Elijah: his task is not to declare families pure or impure, to bring near or put far, but to make peace. Weiss applies it to the Messiah. In Bava Metzia 59b, cited next, it is a heavenly voice (bat qol) that is not heeded in matters of Torah."
   },
-  "14": {
+  "20": {
     "he": "אבות פ\"ה",
     "note": "'Be as careful with a light commandment as with a weighty one' is Avot 2:1; the figure on the scan (ה or ב) is not certain."
   },
-  "15": {
+  "21": {
     "he": "יומא סו:",
     "note": "The passage on the statutes Satan objects to is Yoma 67b; read סו: on the scan (ו/ז uncertain), kept."
   },
-  "16": {
+  "22": {
     "he": "והרסו מאפל המצות",
-    "note": "The word reads מאפל on the scan, which gives no clear sense; perhaps מגדל ('tower') or a word for a dividing wall. Rendered 'barrier'."
+    "note": "The word reads מאפל on the scan, which gives no clear sense; '[barrier]' is supplied from the clause that follows, the commandments 'that separated Israel from the peoples'."
+  },
+  "23": {
+    "he": "עלו בה רוב האסיים",
+    "note": "This account of the end of the Essenes is Weiss's reconstruction; the ancient sources (Philo, Josephus, Pliny) do not say what became of them. Jellinek, cited below, is evidence only for Essene teachings in the late midrashim."
+  },
+  "24": {
+    "he": "לאחד מחכמי הדורות אשר היו לפני החרבן",
+    "note": "Weiss's argument rests on the attributions: no such midrash is ascribed to a sage before the destruction. The date of a surviving attribution is not always the date at which an interpretation arose."
   }
 }

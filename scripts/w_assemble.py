@@ -141,6 +141,13 @@ def cut_parts(he):
     return [(a, b) for a, b in zip(starts, starts[1:] + [len(he)])]
 
 
+def part_pages(units):
+    """Every printed page that a part's text touches: where its units begin, and the pages its paragraphs run into
+    (a chapter can end at the top of the page where the next one begins)."""
+    pages = {h["start"] for h in units} | {m for h in units for m in re.findall(r"\{page:([^}]+)\}", h["he"])}
+    return sorted(pages, key=wtext.stem_key)
+
+
 def plain(s):
     return re.sub(r"\{page:[^}]+\}\s*|⟦[^⟧]+⟧", "", s).strip()
 
@@ -183,7 +190,7 @@ def write_parts(vol, he, notes, en_rows, fn_en):
                          "first_he": plain(he[a]["he"])[:60],
                          "title": o.get("title") or (heads[0] if heads else plain(rows[0]["en"])[:60]),
                          "subtitle": o.get("subtitle") or (" ".join(heads[1:]) if len(heads) > 1 else ""),
-                         "pages": sorted({h["start"] for h in he[a:b]})})
+                         "pages": part_pages(he[a:b])})
         print(f"part {num}: units {a}-{b - 1}, {len(calls)} footnotes, {len(wn)} uncertain; {allparts[-1]['title'][:70]}")
     allparts.sort(key=lambda p: p["num"])
     parts_file.write_text(json.dumps(allparts, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
