@@ -4,38 +4,98 @@
     "note": "The word reads שתרה on the scan, which gives no clear sense; probably סתרה ('its secret') or פשרה ('its meaning'); rendered 'whose meaning'."
   },
   "2": {
-    "he": "ובהרנירק = טיאנוס",
-    "note": "Transliterated as printed (a Greek term split by '='); the third letter may be ג rather than נ on the scan."
+    "he": "סוטה",
+    "note": "The Bavli (Sotah 48a) has both accounts: Samuel's, that they cut the calf between its horns so that blood ran into its eyes, and a baraita that they beat it with sticks 'as is done before an idol'; the concern about the membrane of the brain follows the second. So the comparison with idolatry is in the Bavli too. That the aim was to make the animal nod is Weiss's hypothesis."
   },
   "3": {
+    "he": "פלוטארך מביאו דילינגר 209",
+    "note": "Plutarch (On the Obsolescence of Oracles 49) tells of the victim's movement at Delphi and of cold water poured on a goat; that water was poured into the ear, and that the Jerusalem custom had the same purpose, is Weiss's reconstruction (he cites Plutarch through Döllinger)."
+  },
+  "4": {
+    "he": "מנהגו של סקרטס",
+    "note": "Diogenes Laertius 1.33: Hermippus ascribes the threefold thanks (to Fortune: a human being, not a beast; a man, not a woman; a Greek, not a barbarian) to Thales, others to Socrates; it is not a daily prayer. On the Jewish side Menaḥot 43b has 'a boor', then discusses 'a slave' instead; the prayer books have the later form."
+  },
+  "5": {
+    "he": "אנטיגנוס",
+    "note": "The saying (Avot 1:3) warns against serving for the sake of a reward; it does not deny that there is a reward. The Sifre that Weiss quotes next grounds service without reward in the command to love God. The Stoic parallel is real; that Stoicism gave Antigonus his words is Weiss's inference."
+  },
+  "6": {
+    "he": "תשטה",
+    "note": "Without points, ש can be read s or sh: תשטה, tisteh, 'go astray', can be read tishteh and recalls שטות, shetut, 'folly'. The saying speaks of folly that overtakes a man at the moment of sin; Weiss compares it with the Greek view that wrongdoing comes from an error of the mind."
+  },
+  "7": {
+    "he": "(תענית ט\"ז.)",
+    "note": "In Ta'anit 16a Samuel expounds the repentance of Nineveh (Jonah 3:8): even one who had built a stolen beam into a palace tore the palace down. It is a homily on Nineveh, weaker evidence for an old Babylonian civil law than Weiss's wording suggests."
+  },
+  "8": {
+    "he": "בחקות י\"ב הלוחות",
+    "note": "The remedies and reasons differ: the House of Hillel give the owner the value of the beam, 'for the sake of those who repent' (Gittin 55a); Roman law keeps the owner's title, forbids removing the beam while it is in the building, and gives an action for double value (Justinian, Institutes 2.1.29)."
+  },
+  "9": {
+    "he": "(ברכות מ\"ז:)",
+    "note": "In Berakhot 47b R. Eliezer first freed his slave and then counted him; the counting is not the act from which freedom is inferred. Weiss uses the same story in chapter 3 (part 32) for another argument."
+  },
+  "10": {
+    "he": "(גטין מ'.)",
+    "note": "Gittin 40a first says that a slave who puts on tefillin before his master goes free, then quotes a baraita that he does not, and reconciles them: he goes free when the master himself put the tefillin on him. It is the master's act, not his silence, that frees the slave."
+  },
+  "11": {
+    "he": "ובהרנירק = טיאנוס",
+    "note": "Transliterated as printed (a Greek term split by '='); the third letter may be ג rather than נ on the scan. The Yerushalmi parallel (Gittin 4:4) has a similar form, הרנירק טיאונוס; the explanation as a banquet of friends is the one Weiss adopts. The Greek word is not identified."
+  },
+  "12": {
+    "he": "(גטין פ\"ד:)",
+    "note": "Weiss writes שיאכל, 'that he eat'. The case is on Gittin 84a, where a husband gives a divorce on condition that she eat pork; Rava distinguishes there between a condition that cannot be fulfilled and one that is forbidden but possible, with different effects, so the match with the Roman categories is less close than Weiss says."
+  },
+  "13": {
     "he": "res dereticatae",
     "note": "As printed; the Roman term is res derelictae."
   },
-  "4": {
+  "14": {
+    "he": "נכסי רטושין",
+    "note": "Printed רטושין (the usual form is נטושין). In Bava Metzi'a 38b this is property that its owner left behind of his own will when he went away; he does not give up his ownership. Roman res derelictae are things thrown away with the intent to give up ownership, so the match is not exact."
+  },
+  "15": {
+    "he": "Dig. 20, 1",
+    "note": "Digest 20.1.11.1 (Marcian) describes antichresis, the creditor's use of the fruits of the pledge in place of interest; the limit to the legal rate of interest comes from other texts."
+  },
+  "16": {
+    "he": "בדיניהם",
+    "note": "Roman law separates the contract of sale, binding once the price is agreed, from the transfer of ownership, which needs delivery (traditio); payment alone does not transfer ownership. Which law the speaker in Bekhorot 13a meant by 'their laws' is open."
+  },
+  "17": {
+    "he": "אמונת האחדות היא לבדה אמונת לבם",
+    "note": "Weiss's judgment of the Reformers' inner belief. Their own public confession (Augsburg Confession, art. 1, 1530) affirms both the unity of God and the three persons of the Trinity."
+  },
+  "18": {
     "he": "אשר הריחו",
     "note": "Print looks like הריתו; read הריחו (cf. Isaiah 11:3 והריחו), 'gave him discernment'."
   },
-  "5": {
+  "19": {
     "he": "בתתכם בני הגוים שקץ את בנותיהם ונשיהם לשטופות בזימה",
-    "note": "Elliptic phrase; rendered as 'made the gentiles an abomination, their daughters and wives steeped in lewdness'."
+    "note": "Elliptic phrase; read in the light of p. 30, where Weiss names their sons, their daughters and their wives."
   },
-  "6": {
+  "20": {
     "he": "גיטין כ'.",
-    "note": "Read as כ' (20a); the parallel cited in the text is Gittin 40a (מ'); possibly a misprint or a misreading of the small type."
+    "note": "Read as כ' (20a); the parallel cited in the text is Gittin 40a (מ'), where the tefillin case stands; possibly a misprint or a misreading of the small type."
   },
-  "7": {
+  "21": {
     "he": "הר\"ד יה\"ש",
     "note": "Abbreviation read uncertainly on the scan; presumably Yehoshua Heschel Schorr, editor of He-Ḥaluẓ."
   },
-  "8": {
+  "22": {
     "he": "הד'",
     "note": "Abbreviation unclear on the scan; taken as הד' = הדין, 'the ruling'."
   },
-  "9": {
+  "23": {
     "he": "Bangerow",
     "note": "As printed; the author is Karl Adolph von Vangerow."
   },
-  "10": {
+  "24": {
+    "he": "חזקת הקרקעות שהיא שלש שנים",
+    "note": "The Mishnah's ḥazakah (Bava Batra 3:3) supports a claim that the land was bought; possession without a claim does not count. Roman usucapio itself makes the possessor the owner; the Twelve Tables set two years for land, and Justinian three years for movables and ten or twenty for land."
+  },
+  "25": {
     "he": "אמנם שמה מוכיח עליה",
     "note": "שמה taken as 'its name'; it could also be read 'there' (in Jost's place)."
   }
