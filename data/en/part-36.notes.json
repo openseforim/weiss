@@ -12,62 +12,70 @@
     "note": "The figure on the scan looks like פ\"ה (85a); the discussion of leniency for the agunah is at Yevamot 88a (פ\"ח). Kept as read."
   },
   "4": {
+    "he": "להתיר בשביעית שני פרקים הראשונים",
+    "note": "The two periods are the earlier limits for plowing orchards and fields in the sixth year (Mishnah Shevi'it 1:1, 2:1); the enactment permitted plowing until the seventh year began. That poverty after the destruction was its motive is Weiss's explanation."
+  },
+  "5": {
     "he": "ירושלמי שקלים פ\"ז:",
     "note": "Printed with a colon after the chapter number and no halakhah number; reference kept as printed (chapter 7)."
   },
-  "5": {
+  "6": {
     "he": "ירוש' שבת פ\"ו ה\"ב",
     "note": "The chapter figure is unclear on the scan (פ\"ו, possibly פ\"ק = ch. 1); the rule 'a matter enacted by a vote needs another vote' is discussed in Yerushalmi Shabbat ch. 1. Kept as 6:2."
   },
-  "6": {
+  "7": {
+    "he": "חזרו והענו קבעוה בתפלה",
+    "note": "Berakhot 33a goes on: one who said Havdalah in the prayer must also say it over the cup. So the return to the prayer did not simply cancel Havdalah over wine; the case is a weaker example of one enactment replacing another than Weiss's quotation suggests."
+  },
+  "8": {
     "he": "בטלו ובטלו",
     "note": "The verb is repeated as printed; perhaps read the second as 'and it lapsed'."
   },
-  "7": {
+  "9": {
     "he": "ברוב מנין וברוב בנין",
     "note": "Literal; בנין ('building') is apparently set beside מנין (number) for stature in wisdom, echoing 'greater in wisdom and in number'."
   },
-  "8": {
-    "he": "בשני פרקים הראשונים בשביעית",
-    "note": "The two periods of plowing in the sixth year before the Sabbatical year (Mishnah Shevi'it chs. 1–2); rendered literally."
-  },
-  "9": {
-    "he": "(מגלה ח':)",
-    "note": "On the next unit's page; the scan seems to read ח' (8b), but Rabbi's wish to abolish the Ninth of Av is at Megillah 5b. Kept as printed."
-  },
   "10": {
+    "he": "בשני פרקים הראשונים בשביעית",
+    "note": "The two periods of plowing in the sixth year before the Sabbatical year (Mishnah Shevi'it 1:1, 2:1; Mo'ed Katan 3b–4a)."
+  },
+  "11": {
+    "he": "(מגלה ח':)",
+    "note": "On the next unit's page; the scan seems to read ח' (8b). The passage is Megillah 5b: R. Abba bar Zavda corrects the report: that year the Ninth of Av fell on the Sabbath, and Rabbi wished to set aside the postponed fast; the sages did not agree even to that."
+  },
+  "12": {
     "he": "בדרכים / רים",
     "note": "v2_03_29:17 begins with a partly legible word ending in רים (perhaps שונים or זרים); rendered 'various'. Line on the next unit's page, checked only on that strip."
   },
-  "11": {
+  "13": {
     "he": "חגיגה ב':",
     "note": "Printed thus; perhaps folio 2b or chapter 2 (the degrees of stringency for holy things and terumah stand in Ḥagigah ch. 3). Kept as printed."
   },
-  "12": {
+  "14": {
     "he": "ובברכות ל'.",
-    "note": "Reference kept as printed; Berakhot 30a does not obviously deal with waving the lulav."
+    "note": "Berakhot 30a does mention waving the lulav: a baraita on one who sets out early on a journey says לולב ומנענע, '[they bring him] a lulav and he waves it'. Where in Hallel it was waved is in Mishnah Sukkah 3:9."
   },
-  "13": {
+  "15": {
     "he": "פתקוהו",
     "note": "Reading uncertain in the small type; perhaps דחקוהו ('forced it into'); rendered 'inserted'."
   },
-  "14": {
+  "16": {
     "he": "ומר ר\"י",
     "note": "The abbreviation ר\"י is not resolved (R. Yoḥanan or R. Judah); 'ומר' as it appears on the scan, perhaps for ואמר."
   },
-  "15": {
+  "17": {
     "he": "(נ\"ז שם)",
     "note": "Reference printed so (or so read); “ibid.” would be Pesachim, and Pesachim 57 does not obviously fit. Kept as printed."
   },
-  "16": {
+  "18": {
     "he": "שר\"נ ס\"ל",
     "note": "The abbreviation after ר\"נ is unclear on the scan (ס\"ל or ר\"ל); read as ס\"ל, “holds”."
   },
-  "17": {
+  "19": {
     "he": "א\"ל לא נכלה זר באפייהו",
     "note": "So read on the scan and in the OCR; in the Gemara Rav Joseph says “let a non-priest eat it” (ליכלה/ניכלה), which R. Ashi's conclusion presupposes. Translated as read."
   },
-  "18": {
+  "20": {
     "he": "(שם לה.",
     "note": "Continuation lines on v2_03_32; OCR reads לד., the scan is unclear; R. Yoḥanan ben Nuri's view on rice stands at Pesachim 35a."
   }

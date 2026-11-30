@@ -15,7 +15,7 @@
    "notes": {
     "1": {
      "he": "ולא אמרו לו כלום",
-     "note": "So printed; in Ḥullin 116a it is Levi who said nothing to them (ולא אמר להו ולא מידי), which the following question of Rabbi presupposes; translated literally."
+     "note": "So printed; in Ḥullin 116a it is Levi who said nothing to them. When Rabbi asks why he did not put them under the ban, Levi answers that it was the place of R. Judah ben Betera, and he thought they followed R. Yose the Galilean, who permitted fowl in milk. The story shows a local practice with a halakhic authority behind it; a general laxity, or a policy of giving up part of the prohibition, is Weiss's inference."
     }
    }
   },
@@ -104,5 +104,8 @@
  "report": "Pages v2_03_14–v2_03_18 proofread and written (8 rows: 6 paragraphs, 2 headings; 3 footnotes). OCR errors fixed were mainly ג/נ, ח/ת/ה, ד/ר, ז/ו, ט/מ (e.g. גדי, חגבים, מגעו, מזדון, חשב, בב\"ח), the garbled first line of v2_03_18 was restored from the scan, and a word (דבר) dropped by the OCR at v2_03_18:33 was restored; catchwords and the sheet signature were dropped. The editor should check the small-type chapter summary (read וגזרות ותקנות), הממעכים/תכונתם on v2_03_14:3/13, the printed 'ולא אמרו לו כלום' (Ḥullin 116a), and the references Pe'ah 2:1 and Shevi'it 2:2; the last paragraph was finished from v2_03_19 (image) and v2_03_20 (OCR only, lines 1–9 not checked on the scan).",
  "by": "api claude-opus-5-5",
  "seconds": 0,
- "cost": 0.705
+ "cost": 0.705,
+ "edits": [
+  "30-Nov-2026: corrections and notes from an outside review of parts 31, 34-36 (scripts/fix_parts31_36_review.py)"
+ ]
 }

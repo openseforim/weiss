@@ -32,7 +32,7 @@
    "notes": {
     "1": {
      "he": "ובברכות ל'.",
-     "note": "Reference kept as printed; Berakhot 30a does not obviously deal with waving the lulav."
+     "note": "Berakhot 30a does mention waving the lulav: a baraita on one who sets out early on a journey says לולב ומנענע, '[they bring him] a lulav and he waves it'. Where in Hallel it was waved is in Mishnah Sukkah 3:9."
     }
    }
   },
@@ -166,6 +166,7 @@
  "seconds": 0,
  "cost": 0.737,
  "edits": [
-  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)",
+  "30-Nov-2026: corrections and notes from an outside review of parts 31, 34-36 (scripts/fix_parts31_36_review.py)"
  ]
 }

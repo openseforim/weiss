@@ -40,8 +40,8 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ## Contents
 
-- **A. Readings: letters, words and figures that are unclear in the print** (281 questions)
-- **B. References: Weiss's citation does not fit the source as we find it** (10 questions)
+- **A. Readings: letters, words and figures that are unclear in the print** (279 questions)
+- **B. References: Weiss's citation does not fit the source as we find it** (11 questions)
 - **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (5 questions)
 - **D. Sense: phrases whose meaning or construction is uncertain** (34 questions)
 
@@ -879,13 +879,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ### Part 34: Chapter Five: The court at Yavneh under the presidency of Rabban Yoḥanan ben Zakkai (vol. 2)
 
-#### P34-1 (vol. 2, p. 33; row 2)
-
-- **Hebrew:** כללים בסיגים
-- **Our English:** The court at Yavneh under the presidency of Rabban Yoḥanan ben Zakkai; a new way in midrash and its consequences; rules concerning fences,⚠1 decrees and ordinances.…
-- **Our note now:** Print reads כללים בסיגים; possibly meant as a list 'rules, fences, decrees and ordinances'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_02_33.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume202.pdf#page=33) · [reader](https://openseforim.org/weiss/part-34.html#n1)
-
 #### P34-3 (vol. 2, p. 34; row 6)
 
 - **Hebrew:** ב"ק ע"א:
@@ -893,26 +886,26 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Kept as printed (ע"א, or possibly ע"ט on the scan); RYBZ's reasoning on thief and robber is Bava Kamma 79b.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_02.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=2) · [reader](https://openseforim.org/weiss/part-34.html#n3)
 
-#### P34-4 (vol. 2, p. 35; row 7)
+#### P34-5 (vol. 2, p. 35; row 7)
 
 - **Hebrew:** שיחשב כירושלים
-- **Our English:** …is a court alike. This can only mean that R. Yoḥanan wished to confirm and establish the court that he had founded, and to make known that the fixed seat of the Great Court is the essential thing: it causes the sanctity of the place, so that it is reckoned as⚠4 Jerusalem. Although anyone who has an understandi…
+- **Our English:** …is a court alike. This can only mean that R. Yoḥanan wished to confirm and establish the court that he had founded, and to make known that the fixed seat of the Great Court is the essential thing: it causes the sanctity of the place, so that it is reckoned as⚠5 Jerusalem. Although anyone who has an understandi…
 - **Our note now:** Scan may read בירושלים (ב/כ unclear); read כירושלים by sense.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_03.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=3) · [reader](https://openseforim.org/weiss/part-34.html#n4)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_03.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=3) · [reader](https://openseforim.org/weiss/part-34.html#n5)
 
-#### P34-11 (vol. 2, p. 37; Weiss's note 2)
+#### P34-13 (vol. 2, p. 37; Weiss's note 2)
 
 - **Hebrew:** וסנהדרין פ"א ה"ב
-- **Our English:** …), Sanhedrin (40a), Bekhorot (5a), Tosefta Ma'asrot 2, Ḥagigah 3, Parah 9, in the Mishnah Kelim 17:16. His aggadic sayings: see Ḥagigah (5a, 13a), Mekhilta Mishpatim 2 and 15, Bava Kamma (71b, 79a)⚠10, Tosefta there 7, Yerushalmi Shekalim 2:4 and Sanhedrin 1:2⚠11.…
+- **Our English:** …), Sanhedrin (40a), Bekhorot (5a), Tosefta Ma'asrot 2, Ḥagigah 3, Parah 9, in the Mishnah Kelim 17:16. His aggadic sayings: see Ḥagigah (5a, 13a), Mekhilta Mishpatim 2 and 15, Bava Kamma (71b, 79a)⚠12, Tosefta there 7, Yerushalmi Shekalim 2:4 and Sanhedrin 1:2⚠13.…
 - **Our note now:** Halakhah number unclear in print (ה"ב or ה"ג).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_05.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=5) · [reader](https://openseforim.org/weiss/part-34.html#n11)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_05.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=5) · [reader](https://openseforim.org/weiss/part-34.html#n13)
 
-#### P34-15 (vol. 2, p. 38; Weiss's note 9)
+#### P34-17 (vol. 2, p. 38; Weiss's note 9)
 
 - **Hebrew:** פ"ב מ"ט
-- **Our English:** …ah, and therefore he is certainly the second; yet Tosafot and the Rosh wished to rely on this rule for the halakhah. And in Kilayim 4:8 R. Eliezer ben Jacob is cited in the name of Ḥanina ben Ḥakhinai, so that he is certainly the second; and likewise there 2:9⚠15, it refers to R. Meir and his colleagues; and in both places…
+- **Our English:** …ah, and therefore he is certainly the second; yet Tosafot and the Rosh wished to rely on this rule for the halakhah. And in Kilayim 4:8 R. Eliezer ben Jacob is cited in the name of Ḥanina ben Ḥakhinai, so that he is certainly the second; and likewise there 2:9⚠17, it refers to R. Meir and his colleagues; and in both places…
 - **Our note now:** Mishnah number unclear in print (OCR מ"ש).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_06.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=6) · [reader](https://openseforim.org/weiss/part-34.html#n15)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_06.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=6) · [reader](https://openseforim.org/weiss/part-34.html#n17)
 
 
 ### Part 35: Chapter Six: A new way in midrash, and its consequences (vol. 2)
@@ -923,13 +916,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …dy forty years before the destruction. Some of the laws of impurity too lapsed once the water of purification ceased; for only for some time longer did they still purify from corpse impurity (Yerushalmi Berakhot 1:2; Tosefta Ahilot ch. 4 and ch. 15⚠2), because they still had water of purification (Parah 7:6; an…
 - **Our note now:** the letters before פט"ו are unclear in the scan (OCR ומפט"ו); read as ופט"ו, 'and ch. 15'.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_10.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=10) · [reader](https://openseforim.org/weiss/part-35.html#n2)
-
-#### P35-4 (vol. 2, p. 44; row 7)
-
-- **Hebrew:** ע"ש במ"ס
-- **Our English:** …quence of this is that the master may not feed his slaves from his Passover offering until he circumcises them, but he himself is not held back from eating of the Passover offering because of the circumcision of his slaves (Mekhilta Bo ch. 15, see there in M"S⚠4). And now every wise man who understands a matter will unders…
-- **Our note now:** abbreviation במ"ס unclear (perhaps a commentary or edition); kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_12.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=12) · [reader](https://openseforim.org/weiss/part-35.html#n4)
 
 #### P35-5 (vol. 2, p. 45; row 8)
 
@@ -952,26 +938,26 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Literal; the sense requires 'the past' (לשעבר); possibly a slip in the print.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_08.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=8) · [reader](https://openseforim.org/weiss/part-35.html#n14)
 
-#### P35-17 (vol. 2, p. 44; Weiss's note 1)
-
-- **Hebrew:** וצ"ז
-- **Our English:** v2_03_12:1) See Pesaḥim (66a) and ⚠17 (46b); and see Sifra Vayikra, of Nedavah, parashah 2; of Mill…
-- **Our note now:** abbreviation of a tractate or work unclear in the scan; kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_12.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=12) · [reader](https://openseforim.org/weiss/part-35.html#n17)
-
 #### P35-18 (vol. 2, p. 44; Weiss's note 1)
 
-- **Hebrew:** ר"א ור"י
-- **Our English:** v2_03_12:1) See Pesaḥim (66a) and ⚠17 (46b); and see Sifra Vayikra, of Nedavah, parashah 2; of Milluim, Shemini ch. 1, and ibid. ch. 10, in the dispute of R. Eliezer and R. Ishmael⚠18. And see Sifre Ḥukkat, piska 123, 125, 126, and Mattot, piska…
-- **Our note now:** letters blurred (OCR "א וד"ו); ר"י may also be R. Judah or R. Yose, or the second name may be ר"ע.
+- **Hebrew:** וצ"ז
+- **Our English:** v2_03_12:1) See Pesaḥim (66a) and ⚠18 (46b); and see Sifra Vayikra, of Nedavah, parashah 2; of Mill…
+- **Our note now:** abbreviation of a tractate or work unclear in the scan; kept as printed.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_12.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=12) · [reader](https://openseforim.org/weiss/part-35.html#n18)
 
-#### P35-19 (vol. 2, p. 45; Weiss's note 1)
+#### P35-19 (vol. 2, p. 44; Weiss's note 1)
+
+- **Hebrew:** ר"א ור"י
+- **Our English:** v2_03_12:1) See Pesaḥim (66a) and ⚠18 (46b); and see Sifra Vayikra, of Nedavah, parashah 2; of Milluim, Shemini ch. 1, and ibid. ch. 10, in the dispute of R. Eliezer and R. Ishmael⚠19. And see Sifre Ḥukkat, piska 123, 125, 126, and Mattot, piska…
+- **Our note now:** letters blurred (OCR "א וד"ו); ר"י may also be R. Judah or R. Yose, or the second name may be ר"ע.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_12.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=12) · [reader](https://openseforim.org/weiss/part-35.html#n19)
+
+#### P35-20 (vol. 2, p. 45; Weiss's note 1)
 
 - **Hebrew:** וזו הברייתא
-- **Our English:** v2_03_13:1) R. Akiva does not include [this] from "liquor of grapes" [mishrat anavim], for mishrat anavim means only a soaking of grapes, that is, grapes soaked in water; and this is⚠19 the baraita in the Gemara and in Sifre Naso, piska 37. But R.…
+- **Our English:** v2_03_13:1) R. Akiva does not include [this] from "liquor of grapes" [mishrat anavim], for mishrat anavim means only a soaking of grapes, that is, grapes soaked in water; and this is⚠20 the baraita in the Gemara and in Sifre Naso, piska 37. But R.…
 - **Our note now:** first word unclear in the scan (looks like חו); read וזו, 'and this is'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_13.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=13) · [reader](https://openseforim.org/weiss/part-35.html#n19)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_13.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=13) · [reader](https://openseforim.org/weiss/part-35.html#n20)
 
 
 ### Part 36: Chapter Seven: Rules concerning fences, decrees and enactments (vol. 2)
@@ -983,54 +969,54 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Syntax of השכיל unclear; read as 'enlightened him' (causative), the holy spirit being the subject of both verbs.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_19.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=19) · [reader](https://openseforim.org/weiss/part-36.html#n2)
 
-#### P36-5 (vol. 2, p. 56; row 10)
-
-- **Hebrew:** ירוש' שבת פ"ו ה"ב
-- **Our English:** …undation: even though, when the reason lapses, the enactment or the decree lapses, the annulment is not entrusted to each and every individual; rather, any matter that was enacted by a vote requires another vote to permit it (Beitzah 5a; Yerushalmi Shabbat 6:2⚠5), and so it is entrusted to the court. And not only does perm…
-- **Our note now:** The chapter figure is unclear on the scan (פ"ו, possibly פ"ק = ch. 1); the rule 'a matter enacted by a vote needs another vote' is discussed in Yerushalmi Shabbat ch. 1. Kept as 6:2.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_24.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=24) · [reader](https://openseforim.org/weiss/part-36.html#n5)
-
 #### P36-6 (vol. 2, p. 56; row 10)
 
-- **Hebrew:** בטלו ובטלו
-- **Our English:** …s no authority to annul it even when the reason lapses, but because they thought the reason still existed in part and there was still room for concern; but where they knew clearly that the reason had lapsed and was absent, they annulled it, and it was annulled⚠6. We shall mention here two matters of this kind. The first: t…
-- **Our note now:** The verb is repeated as printed; perhaps read the second as 'and it lapsed'.
+- **Hebrew:** ירוש' שבת פ"ו ה"ב
+- **Our English:** …undation: even though, when the reason lapses, the enactment or the decree lapses, the annulment is not entrusted to each and every individual; rather, any matter that was enacted by a vote requires another vote to permit it (Beitzah 5a; Yerushalmi Shabbat 6:2⚠6), and so it is entrusted to the court. And not only does perm…
+- **Our note now:** The chapter figure is unclear on the scan (פ"ו, possibly פ"ק = ch. 1); the rule 'a matter enacted by a vote needs another vote' is discussed in Yerushalmi Shabbat ch. 1. Kept as 6:2.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_24.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=24) · [reader](https://openseforim.org/weiss/part-36.html#n6)
 
-#### P36-11 (vol. 2, p. 62; row 13)
+#### P36-8 (vol. 2, p. 56; row 10)
+
+- **Hebrew:** בטלו ובטלו
+- **Our English:** …s no authority to annul it even when the reason lapses, but because they thought the reason still existed in part and there was still room for concern; but where they knew clearly that the reason had lapsed and was absent, they annulled it, and it was annulled⚠8. We shall mention here two matters of this kind. The first: t…
+- **Our note now:** The verb is repeated as printed; perhaps read the second as 'and it lapsed'.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_24.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=24) · [reader](https://openseforim.org/weiss/part-36.html#n8)
+
+#### P36-13 (vol. 2, p. 62; row 13)
 
 - **Hebrew:** חגיגה ב':
-- **Our English:** …et around things that were precious in value in their eyes, such as the stringency they made in matters of lineage (Ketubbot 13a, and in many places), and the several degrees of stringency they made for holy things and for terumah (see Tohorot 2:2–5; Ḥagigah 2⚠11, and in many places).…
+- **Our English:** …et around things that were precious in value in their eyes, such as the stringency they made in matters of lineage (Ketubbot 13a, and in many places), and the several degrees of stringency they made for holy things and for terumah (see Tohorot 2:2–5; Ḥagigah 2⚠13, and in many places).…
 - **Our note now:** Printed thus; perhaps folio 2b or chapter 2 (the degrees of stringency for holy things and terumah stand in Ḥagigah ch. 3). Kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_30.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=30) · [reader](https://openseforim.org/weiss/part-36.html#n11)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_30.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=30) · [reader](https://openseforim.org/weiss/part-36.html#n13)
 
-#### P36-13 (vol. 2, p. 59; Weiss's note 3)
+#### P36-15 (vol. 2, p. 59; Weiss's note 3)
 
 - **Hebrew:** פתקוהו
-- **Our English:** …cal link to the preceding dictum; and also by the form of the dictum it has nothing to do with the mishnah, for by its form it speaks only of annulling the words of a fellow court at one time; but those who came after the Mishnah extended it, and they inserted⚠13 it into our Mishnah, as will be explained further on, and bel…
+- **Our English:** …cal link to the preceding dictum; and also by the form of the dictum it has nothing to do with the mishnah, for by its form it speaks only of annulling the words of a fellow court at one time; but those who came after the Mishnah extended it, and they inserted⚠15 it into our Mishnah, as will be explained further on, and bel…
 - **Our note now:** Reading uncertain in the small type; perhaps דחקוהו ('forced it into'); rendered 'inserted'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_27.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=27) · [reader](https://openseforim.org/weiss/part-36.html#n13)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_27.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=27) · [reader](https://openseforim.org/weiss/part-36.html#n15)
 
-#### P36-14 (vol. 2, p. 59; Weiss's note 4)
+#### P36-16 (vol. 2, p. 59; Weiss's note 4)
 
 - **Hebrew:** ומר ר"י
-- **Our English:** …majority of the community can abide by it. Tosafot and the Ran explain that it gives two reasons: first, that its prohibition did not spread; second, that the majority of the community cannot abide by it; see there. The reading of the Yerushalmi is this: R. Y.⚠14 said in the name of R. Eleazar ben Zadok: I have received a t…
+- **Our English:** …majority of the community can abide by it. Tosafot and the Ran explain that it gives two reasons: first, that its prohibition did not spread; second, that the majority of the community cannot abide by it; see there. The reading of the Yerushalmi is this: R. Y.⚠16 said in the name of R. Eleazar ben Zadok: I have received a t…
 - **Our note now:** The abbreviation ר"י is not resolved (R. Yoḥanan or R. Judah); 'ומר' as it appears on the scan, perhaps for ואמר.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_27.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=27) · [reader](https://openseforim.org/weiss/part-36.html#n14)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_27.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=27) · [reader](https://openseforim.org/weiss/part-36.html#n16)
 
-#### P36-16 (vol. 2, p. 62; Weiss's note 2)
+#### P36-18 (vol. 2, p. 62; Weiss's note 2)
 
 - **Hebrew:** שר"נ ס"ל
-- **Our English:** v2_03_30:2) See Beitzah (2b), that R. Naḥman holds⚠16 the reverse: that in a weighty matter there is no need to dec…
+- **Our English:** v2_03_30:2) See Beitzah (2b), that R. Naḥman holds⚠18 the reverse: that in a weighty matter there is no need to dec…
 - **Our note now:** The abbreviation after ר"נ is unclear on the scan (ס"ל or ר"ל); read as ס"ל, “holds”.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_30.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=30) · [reader](https://openseforim.org/weiss/part-36.html#n16)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_30.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=30) · [reader](https://openseforim.org/weiss/part-36.html#n18)
 
-#### P36-18 (vol. 2, p. 63; Weiss's note 2)
+#### P36-20 (vol. 2, p. 63; Weiss's note 2)
 
 - **Hebrew:** (שם לה.
-- **Our English:** …[the idea] that it was founded by chance; rather it appears that it began with the ruling of a sage who took into account R. Yoḥanan ben Nuri, [who holds] that for rice one is liable for its leaven and fulfills one's obligation [with it] on Passover (ibid. 35a⚠18; 114b), and by that law it is liable to ḥallah. But since the…
+- **Our English:** …[the idea] that it was founded by chance; rather it appears that it began with the ruling of a sage who took into account R. Yoḥanan ben Nuri, [who holds] that for rice one is liable for its leaven and fulfills one's obligation [with it] on Passover (ibid. 35a⚠20; 114b), and by that law it is liable to ḥallah. But since the…
 - **Our note now:** Continuation lines on v2_03_32; OCR reads לד., the scan is unclear; R. Yoḥanan ben Nuri's view on rice stands at Pesachim 35a.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_31.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=31) · [reader](https://openseforim.org/weiss/part-36.html#n18)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_31.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=31) · [reader](https://openseforim.org/weiss/part-36.html#n20)
 
 
 ### Part 37: Chapter Eight: Rabban Gamaliel II was Nasi in Yavneh (vol. 2)
@@ -2207,12 +2193,12 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ### Part 31: Chapter Two: The laws of the nations in relation to the Oral Torah (vol. 2)
 
-#### P31-5 (vol. 2, p. 12; row 5)
+#### P31-7 (vol. 2, p. 12; row 5)
 
 - **Hebrew:** סב:
-- **Our English:** …cause of the evil spirit that rests on unwashed hands (Ḥullin 105b, 107b; Shabbat 109a; and in many places), or on foods and drinks (Pesaḥim 112a), and how many things they enacted because of the danger of the demons and the mazikin (Berakhot 3a, 5a, 43b, 62b;⚠5 Pesaḥim 109b; Megillah 3a; Gittin 67b; and in many places). A…
+- **Our English:** …cause of the evil spirit that rests on unwashed hands (Ḥullin 105b, 107b; Shabbat 109a; and in many places), or on foods and drinks (Pesaḥim 112a), and how many things they enacted because of the danger of the demons and the mazikin (Berakhot 3a, 5a, 43b, 62b;⚠7 Pesaḥim 109b; Megillah 3a; Gittin 67b; and in many places). A…
 - **Our note now:** Image could also be read כב:; 62b (the privy and the mazikin) fits the sense.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_02_12.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume202.pdf#page=12) · [reader](https://openseforim.org/weiss/part-31.html#n5)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_02_12.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume202.pdf#page=12) · [reader](https://openseforim.org/weiss/part-31.html#n7)
 
 
 ### Part 33: Chapter Four: Greek and Roman ideas that entered the Oral Torah (vol. 2)
@@ -2223,6 +2209,16 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …written in the Torah and a condition that cannot be fulfilled come under one category. And likewise the third kind of conditions is found, namely a condition that one is not permitted to fulfil, such as the condition “on condition that he eat pork” (Gittin 84b⚠12). With regard to the acquisition of fruits from property, the…
 - **Our note now:** Weiss writes שיאכל, 'that he eat'. The case is on Gittin 84a, where a husband gives a divorce on condition that she eat pork; Rava distinguishes there between a condition that cannot be fulfilled and one that is forbidden but possible, with different effects, so the match with the Roman categories is less close than Weiss says.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_02_29.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume202.pdf#page=29) · [reader](https://openseforim.org/weiss/part-33.html#n12)
+
+
+### Part 34: Chapter Five: The court at Yavneh under the presidency of Rabban Yoḥanan ben Zakkai (vol. 2)
+
+#### P34-4 (vol. 2, p. 35; row 7)
+
+- **Hebrew:** בית מדרש ובית תפלה
+- **Our English:** …eir future fate. Rabban Yoḥanan ben Zakkai found grace and favor before the ruler and obtained from him permission to gather his disciples and colleagues, the rest of the escaped remnant, to Yavneh, and to establish there a house of study and a house of prayer⚠4. Not many days passed and he did as the government had permit…
+- **Our note now:** The accounts differ. In Gittin 56b Rabban Yoḥanan asks for 'Yavneh and its sages' among three requests; in Avot de-Rabbi Natan A, ch. 4, he asks to go to Yavneh, teach his disciples and establish prayer. Neither speaks of an imperial grant of the powers of the Sanhedrin in Jerusalem; the continuity of the court that follows is Weiss's reconstruction.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_03.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=3) · [reader](https://openseforim.org/weiss/part-34.html#n4)
 
 
 ### Part 40: Chapter Eleven: R. Ishmael and R. Akiva (vol. 2)
@@ -2456,22 +2452,22 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ### Part 34: Chapter Five: The court at Yavneh under the presidency of Rabban Yoḥanan ben Zakkai (vol. 2)
 
-#### P34-13 (vol. 2, p. 38; Weiss's note 3)
+#### P34-15 (vol. 2, p. 38; Weiss's note 3)
 
 - **Hebrew:** הלכותיו הן שבע
-- **Our English:** …Bekhorot 36b). There are several testimonies of his on halakhah (Eduyot 7:1–4), and there are some that R. Eleazar his son transmitted in his name (Niddah 22a and Tosefta there 4, and Kelim Bava Batra 2, and the Bavli Pesaḥim 36a, 49a). His halakhot are seven⚠13 (Nedarim 64a; Eduyot 3:8; Sukkah 26b; Shabbat 139b (?); Ḥulli…
+- **Our English:** …Bekhorot 36b). There are several testimonies of his on halakhah (Eduyot 7:1–4), and there are some that R. Eleazar his son transmitted in his name (Niddah 22a and Tosefta there 4, and Kelim Bava Batra 2, and the Bavli Pesaḥim 36a, 49a). His halakhot are seven⚠15 (Nedarim 64a; Eduyot 3:8; Sukkah 26b; Shabbat 139b (?); Ḥulli…
 - **Our note now:** Read שבע 'seven', but only five places follow; the word may be different.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_06.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=6) · [reader](https://openseforim.org/weiss/part-34.html#n13)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_06.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=6) · [reader](https://openseforim.org/weiss/part-34.html#n15)
 
 
 ### Part 36: Chapter Seven: Rules concerning fences, decrees and enactments (vol. 2)
 
-#### P36-10 (vol. 2, p. 61; row 11)
+#### P36-12 (vol. 2, p. 61; row 11)
 
 - **Hebrew:** בדרכים / רים
-- **Our English:** …idents that had occurred contradicted their words; and it availed nothing, for after all their distinctions and conditions there are still incidents that stand against them. And after them came the commentators, who explained the words of the Talmud in various⚠10 ways so as to make the power of annulment harder; but this ef…
+- **Our English:** …idents that had occurred contradicted their words; and it availed nothing, for after all their distinctions and conditions there are still incidents that stand against them. And after them came the commentators, who explained the words of the Talmud in various⚠12 ways so as to make the power of annulment harder; but this ef…
 - **Our note now:** v2_03_29:17 begins with a partly legible word ending in רים (perhaps שונים or זרים); rendered 'various'. Line on the next unit's page, checked only on that strip.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_29.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=29) · [reader](https://openseforim.org/weiss/part-36.html#n10)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_29.jpg) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=29) · [reader](https://openseforim.org/weiss/part-36.html#n12)
 
 
 ### Part 37: Chapter Eight: Rabban Gamaliel II was Nasi in Yavneh (vol. 2)

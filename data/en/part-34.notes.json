@@ -1,7 +1,7 @@
 {
   "1": {
     "he": "כללים בסיגים",
-    "note": "Print reads כללים בסיגים; possibly meant as a list 'rules, fences, decrees and ordinances'."
+    "note": "So printed; compare the fuller heading of chapter 7 (part 36), 'Rules concerning fences, decrees and enactments', and the ten principles set out there."
   },
   "2": {
     "he": "קידושין כ\"א:",
@@ -12,50 +12,58 @@
     "note": "Kept as printed (ע\"א, or possibly ע\"ט on the scan); RYBZ's reasoning on thief and robber is Bava Kamma 79b."
   },
   "4": {
+    "he": "בית מדרש ובית תפלה",
+    "note": "The accounts differ. In Gittin 56b Rabban Yoḥanan asks for 'Yavneh and its sages' among three requests; in Avot de-Rabbi Natan A, ch. 4, he asks to go to Yavneh, teach his disciples and establish prayer. Neither speaks of an imperial grant of the powers of the Sanhedrin in Jerusalem; the continuity of the court that follows is Weiss's reconstruction."
+  },
+  "5": {
     "he": "שיחשב כירושלים",
     "note": "Scan may read בירושלים (ב/כ unclear); read כירושלים by sense."
   },
-  "5": {
+  "6": {
+    "he": "(שם ל\"א:)",
+    "note": "The Mishnah (Rosh Hashanah 4:4) states the enactment from the witnesses' side: even if the head of the court is elsewhere, they go only to the place of assembly. That the court could sanctify the month without its head is Weiss's conclusion; elsewhere (2:7) the head of the court says 'Sanctified'."
+  },
+  "7": {
     "he": "להשביתם",
     "note": "Print looks like להשביחם; read להשביתם 'to put an end to them' by sense (ח/ת)."
   },
-  "6": {
+  "8": {
     "he": "מנחות ס\"ח:",
     "note": "Printed thus (as far as legible); Rabban Yoḥanan ben Zakkai's dispute with the Boethusians is at Menaḥot 65a. Kept as printed."
   },
-  "7": {
+  "9": {
     "he": "סוטה כ\"ד:",
     "note": "Printed thus; the saying is Mishnah Sotah 5:2, Bavli Sotah 27b. Kept as printed."
   },
-  "8": {
+  "10": {
     "he": "יומא ט\"ז:",
     "note": "Read ט\"ז: (or ט\"ו:); the attribution of Middot to R. Eliezer ben Jacob is at Yoma 16a. Kept as printed."
   },
-  "9": {
+  "11": {
     "he": "כתומכי",
     "note": "Print looks like בתומכי; read כתומכי 'as the supports of' by sense (ב/כ)."
   },
-  "10": {
+  "12": {
     "he": "פ\"ב וט\"ו ב\"ק (עא: עט.)",
     "note": "Small print hard to read; OCR gives שש\"ו and (עא: עם.). Best reading given; Rabban Yoḥanan ben Zakkai's saying on thief and robber is at Bava Kamma 79b."
   },
-  "11": {
+  "13": {
     "he": "וסנהדרין פ\"א ה\"ב",
     "note": "Halakhah number unclear in print (ה\"ב or ה\"ג)."
   },
-  "12": {
+  "14": {
     "he": "אהב את נשיא ר\"ג",
     "note": "First word of the line partly blurred; read נשיא."
   },
-  "13": {
+  "15": {
     "he": "הלכותיו הן שבע",
     "note": "Read שבע 'seven', but only five places follow; the word may be different."
   },
-  "14": {
+  "16": {
     "he": "טעו בזה כ\"מ",
     "note": "Taken as כמה מקומות 'several places'; כ\"מ is used below for Kesef Mishneh."
   },
-  "15": {
+  "17": {
     "he": "פ\"ב מ\"ט",
     "note": "Mishnah number unclear in print (OCR מ\"ש)."
   }

@@ -13,7 +13,7 @@
   },
   "4": {
     "he": "ע\"ש במ\"ס",
-    "note": "abbreviation במ\"ס unclear (perhaps a commentary or edition); kept as printed."
+    "note": "במ\"ס = במדות סופרים, Weiss's own commentary printed with his edition of the Mekhilta (Vienna 1865)."
   },
   "5": {
     "he": "תלמי לגוס",
@@ -37,7 +37,7 @@
   },
   "10": {
     "he": "ולא אמרו לו כלום",
-    "note": "So printed; in Ḥullin 116a it is Levi who said nothing to them (ולא אמר להו ולא מידי), which the following question of Rabbi presupposes; translated literally."
+    "note": "So printed; in Ḥullin 116a it is Levi who said nothing to them. When Rabbi asks why he did not put them under the ban, Levi answers that it was the place of R. Judah ben Betera, and he thought they followed R. Yose the Galilean, who permitted fowl in milk. The story shows a local practice with a halakhic authority behind it; a general laxity, or a policy of giving up part of the prohibition, is Weiss's inference."
   },
   "11": {
     "he": "(פאה פ\"ב מ\"א)",
@@ -60,18 +60,22 @@
     "note": "first word at the top of v2_03_10's notes is blurred (OCR תולדו); read ונולדו, 'and were born'."
   },
   "16": {
+    "he": "שאחר החרבן פסקו הקרבנות",
+    "note": "Legal possibility and history should be kept apart: R. Joshua reports a tradition that 'one may offer sacrifices even though there is no House' (Mishnah Eduyot 8:6). This bears on the law; whether sacrifices were in fact offered, and the questions of place and vessels, remain open."
+  },
+  "17": {
     "he": "וב\"ב פ\"א פ\"ב פ\"ה",
     "note": "chapter numbers blurred in the scan (OCR פ\"א ס\"ב ש\"ה); best reading."
   },
-  "17": {
+  "18": {
     "he": "וצ\"ז",
     "note": "abbreviation of a tractate or work unclear in the scan; kept as printed."
   },
-  "18": {
+  "19": {
     "he": "ר\"א ור\"י",
     "note": "letters blurred (OCR \"א וד\"ו); ר\"י may also be R. Judah or R. Yose, or the second name may be ר\"ע."
   },
-  "19": {
+  "20": {
     "he": "וזו הברייתא",
     "note": "first word unclear in the scan (looks like חו); read וזו, 'and this is'."
   }
