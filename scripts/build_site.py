@@ -141,8 +141,19 @@ def part_page(part):
                           f' — {e(v["note"], quote=False)}</li>' for k, v in warn.items())
     labs = [page_label(s) for s in stems]
     pages = labs[0] if len(labs) == 1 else f"{labs[0]}–{labs[-1]}"
+    nums = [q["num"] for q in PARTS]
+    i = nums.index(num)
+    def short(q):
+        t = q["title"].replace("*", "")
+        t = t.split(":")[0] if t.startswith("Chapter ") else t
+        return t if q["vol"] == part["vol"] or t.startswith("Vol. ") else f"Vol. {q['vol']}: {t}"
+    prev = (f'<a href="part-{nums[i - 1]:02d}.html" rel="prev" title="{e(PARTS[i - 1]["title"].replace("*", ""))}">'
+            f'← {e(short(PARTS[i - 1]))}</a>') if i > 0 else ""
+    nxt = (f'<a href="part-{nums[i + 1]:02d}.html" rel="next" title="{e(PARTS[i + 1]["title"].replace("*", ""))}">'
+           f'{e(short(PARTS[i + 1]))} →</a>') if i + 1 < len(nums) else ""
+    pn = f'<span class="pn">{prev}{nxt}</span>' if prev or nxt else ""
     page = HEAD.format(title=f"{e(title.replace('*', ''))} — Weiss, Dor Dor ve-Dorshav") + f"""<header class="chapter">
-<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Part {num}</span></nav>
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Vol. {part["vol"]}, part {num}</span>{pn}</nav>
 <p class="title-he" lang="he" dir="rtl">דור דור ודורשיו</p>
 <h1>{italics(e(title))}</h1>
 <p class="sub">{italics(e(subtitle))}</p>
@@ -164,7 +175,7 @@ rendering. The Hebrew was checked against the scan line by line; spelling and ab
 <ul class="notes">
 {warn_rows}
 </ul>
-<nav class="crumb foot" aria-label="Parts"><span><a href="index.html">All parts</a></span></nav>
+<nav class="crumb foot" aria-label="Parts"><span><a href="index.html">All parts</a></span>{pn}</nav>
 </footer>
 </body>
 </html>
