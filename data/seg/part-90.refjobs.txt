@@ -1,0 +1,10 @@
+# Part 90: oversized pairs. Answer in part-90.refine.txt, one line per job:
+#   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
+
+======== J1  (u3, 3 E)
+Hebrew:
+כי על אודות האיספהאני יספר הקראי יהודה הדסי (אשה"כ סי' צ"ז) מפי ספרו של ר' דוד בן מרואן אלרקי הנודע באלמקמץ⟦2⟧ המדבר בענין הכתות הדתיות בעת ההיא, אלה הדברים, עובדיה האספהאני היה ראש כת העסיים, וטיבה של הכת הזאת הוא שהיא מאמינה באותות ומופתים ולחשים אשר עשה מיסדה, ונטתה ממנהג היהודים בהרבה מצות גדולות ונזהרה מזוללות בשר ונאסר להם היין ואסרו הגרושין אף בהמצא ערות דבר וחייב שבע תפלות בכל יום ונהגו כהרבנים בקריאת שמע ובתפלת שמונה עשרה, ואמר הדסי על עובדיה הזה כי לץ היה ובער מדעת ה' והכליל דתו בכלל הדתות אשר כללן במצות לא יהיה לך אלהים אחרים (אשה"כ מ"א ע"ב) ואיך יעלה על הדעת שעובדיה הזה הוא עובדיה הבוצרי אשר היה קראי לאמתו וקראוהו משכיל וחשבו אותו עם גדולי חכמיהם? 
+
+E1: For concerning the man of Isfahan the Karaite Judah Hadassi (*Eshkol ha-Kofer* §97) relates, from the book of R. David ben Marwan al-Raqqi, known as al-Muqammiṣ,{v4_04_16:2} which speaks of the religious sects of that time, these words: Obadiah of Isfahan was the head of the sect of the 'Isawiyya,⚠3 and the nature of this sect is that it believes in the signs and wonders and charms that its founder performed; it turned aside from the custom of the Jews in many great commandments, and kept itself from gluttony of meat, and wine was forbidden to them; they forbade divorce even when "some unseemly thing" [Deuteronomy 24:1] is found, and he made seven prayers a day obligatory; and they followed the Rabbanites in the reading of the Shema and in the Eighteen Benedictions.
+E2: And Hadassi said of this Obadiah that he was a scoffer and void of the knowledge of the Lord, and he included his religion among the religions that he comprised under the commandment "Thou shalt have no other gods" [Exodus 20:3] (*Eshkol ha-Kofer* 41b).
+E3: How then could it enter one's mind that this Obadiah is Obadiah al-Baṣri, who was a Karaite in truth, whom they called *maskil* and counted among their greatest sages?

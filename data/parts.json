@@ -1893,5 +1893,102 @@
    "v4_04_13",
    "v4_04_14"
   ]
+ },
+ {
+  "num": 90,
+  "vol": 4,
+  "start": 61,
+  "end": 72,
+  "first_he": "פרק ששי",
+  "title": "Chapter Six: The Karaites to the end of the sixth century [of the fifth millennium, i.e. to c. 840 CE]",
+  "subtitle": "",
+  "pages": [
+   "v4_04_15",
+   "v4_04_16",
+   "v4_04_17",
+   "v4_04_18",
+   "v4_04_19",
+   "v4_04_20",
+   "v4_04_21",
+   "v4_04_22",
+   "v4_04_23",
+   "v4_04_24"
+  ]
+ },
+ {
+  "num": 91,
+  "vol": 4,
+  "start": 72,
+  "end": 83,
+  "first_he": "פרק שביעי",
+  "title": "Chapter Seven: The Karaites' principles of learning",
+  "subtitle": "",
+  "pages": [
+   "v4_04_25",
+   "v4_04_26",
+   "v4_04_27",
+   "v4_04_28",
+   "v4_04_29",
+   "v4_04_30",
+   "v4_04_31",
+   "v4_04_32",
+   "v4_04_33",
+   "v4_04_34"
+  ]
+ },
+ {
+  "num": 92,
+  "vol": 4,
+  "start": 83,
+  "end": 92,
+  "first_he": "פרק שמיני",
+  "title": "Chapter Eight: The rules and principles by which the Karaites expounded, and their different interpretations",
+  "subtitle": "",
+  "pages": [
+   "v4_04_34",
+   "v4_05_02",
+   "v4_05_03",
+   "v4_05_04",
+   "v4_05_05",
+   "v4_05_06"
+  ]
+ },
+ {
+  "num": 93,
+  "vol": 4,
+  "start": 92,
+  "end": 99,
+  "first_he": "פרק תשיעי",
+  "title": "Chapter Nine: The differences between the Rabbanites and the Karaites in their customs",
+  "subtitle": "",
+  "pages": [
+   "v4_05_07",
+   "v4_05_08",
+   "v4_05_09",
+   "v4_05_10",
+   "v4_05_11",
+   "v4_05_12",
+   "v4_05_13",
+   "v4_05_14"
+  ]
+ },
+ {
+  "num": 94,
+  "vol": 4,
+  "start": 99,
+  "end": 108,
+  "first_he": "פרק עשירי",
+  "title": "Chapter Ten: The stratagems of the Karaites to spread their religion",
+  "subtitle": "",
+  "pages": [
+   "v4_05_14",
+   "v4_05_15",
+   "v4_05_16",
+   "v4_05_17",
+   "v4_05_18",
+   "v4_05_19",
+   "v4_05_20",
+   "v4_05_21"
+  ]
  }
 ]

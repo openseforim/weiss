@@ -1,0 +1,11 @@
+# Part 92: oversized pairs. Answer in part-92.refine.txt, one line per job:
+#   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
+
+======== J1  (u7, 4 E)
+Hebrew:
+ועל ופרשו את השמלה אמרו הנכון היות הדבר בעדים (כ"ת פ' כי תצא) ובפירוש אמר בעל המבחר (כ"ת) שלדעת קצתם הוא משל (עי"ש בפי' טירת כסף): ובפסוק לא תאכלו על הדם הביא בעל המבחר דעת הקראים לא יאכל מן השלמים עד שיזרק דמם, ועוד אמרו לא יאכל אדם ביום שיחייבו בית דין משפט מות לאיש, ויש אומרים אכילה ושתיה שהיא מביאה לשפוך דם והוא אכילת זולל וסובא ואלו וכיוצא בם דרך דרש (מבחר קדשים) והיא דרש משל, ואלה המפרשים לקחו הדברים מן התלמוד, ושנום ועקשום (סנהדרין סג.) וכן פירשו בדרך משל: לא תקלל חרש ולפני עור לא תתן מכשול שבכלל חרש אף מי ששומע אלא שהוא ברחוק מקום ולפני עור מכוון גם על מי שהוא עור בדבר (כל מפרשיהם) והוא מספרא (קדשים פרשה ב). 
+
+E1: And on "and they shall spread the cloth" they said that the correct view is that the matter is by witnesses (*Keter Torah*, section Ki Tetze); and the author of the *Mivḥar* said explicitly (*Keter Torah*⚠2) that according to some of them it is a parable (see there in the commentary *Tirat Kesef*).
+E2: And on the verse "You shall not eat with the blood" [Leviticus 19:26] the author of the *Mivḥar* brings the opinion of the Karaites: one may not eat of the peace offerings until their blood has been sprinkled; and they said further: a man may not eat on the day on which the court sentences a man to death; and some say: eating and drinking that lead to shedding blood, and that is the eating of a glutton and a drunkard; "and these and the like are by way of derash" (*Mivḥar*, Kedoshim), and it is a derash of parable.
+E3: And these interpreters took these matters from the Talmud, and changed them and twisted them (Sanhedrin 63a).
+E4: And likewise they interpreted by way of parable "You shall not curse the deaf, nor put a stumbling block before the blind" [Leviticus 19:14]: that "deaf" includes even one who hears but is far away, and "before the blind" refers also to one who is blind in a matter (all their commentators); and this is from the Sifra (Kedoshim, parashah 2).

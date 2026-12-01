@@ -18,7 +18,8 @@ by paragraph, and the scripts that build the reader.
 | 29–57. Vol. 2: title page and contents, Books Six to Ten (chapters 1–26), index | vol. 2, pp. [I]–240 | 30-Nov-2026 |
 | 58–84. Vol. 3: title page and contents, Books Eleven to Fourteen (chapters 1–25), additions | vol. 3 | 1-Dec-2026 |
 | 85–89. Vol. 4: Books Fifteen and Sixteen, chapters 1–5 | vol. 4, pp. 1–54 | 1-Dec-2026 |
-| – | vol. 4 from chapter 6; vol. 5 | OCR only, not checked or translated |
+| 90–94. Vol. 4: Book Sixteen, chapters 6–10 | vol. 4, pp. 55–94 | 1-Dec-2026 |
+| – | vol. 4 from chapter 11 (p. 94); vol. 5 | OCR only, not checked or translated |
 
 Vol. 2 has 358 rows and 396 notes by Weiss. Its units 102–193 were proofread and translated by Claude Opus 5.5
 through the Anthropic API (`scripts/api_units.py`, Message Batches, the same brief), and units 140–143 by Claude Code
@@ -27,6 +28,10 @@ subagents. In Daat's set for vol. 2, file 07 is a second scan of the whole volum
 
 Vol. 4, chapters 1–5 (pp. 1–54: 61 rows, 86 notes by Weiss, 77 uncertain renderings) were done by 11 Claude Code
 subagents of about five pages each (units 302–312), with `scripts/BRIEF.md` and `data/work/brief-v4-addendum.md`.
+Chapters 6–10 (pp. 55–94: 47 rows, 35 notes by Weiss, 77 uncertain renderings) were done the same way by 8 subagents
+(units 313–320). Unit 320 stops at the end of chapter 10 on p. 94 (`v4_05_21`, line 15): `data/he/v4_05_21.txt` holds
+only those 15 lines. The unit that begins chapter 11 must complete that file from line 16 and add the rows of that page
+(the note is in `data/work/units-v4.json`, unit 320); unit 321 starts at `v4_05_22`.
 The title page and contents of vol. 4 (unit 301) are not done yet.
 
 Vol. 1 has 415 rows, 238 notes by Weiss, and 406 uncertain renderings, each marked with ⚠ and a note. Pp. 4–236

@@ -559,15 +559,17 @@
     "v4_05_18",
     "v4_05_19",
     "v4_05_20",
-    "v4_05_21",
-    "v4_05_22"
+    "v4_05_21"
    ],
-   "next": "v4_05_23"
+   "next": null,
+   "stop": "v4_05_21:15",
+   "note": "Ends chapter 10 at v4_05_21:15. data/he/v4_05_21.txt holds lines 1-15 only; the unit of chapter 11 must complete that file from line 16 (heading \u05e4\u05e8\u05e7 \u05d0\u05d7\u05d3 \u05e2\u05e9\u05e8) and add its rows for that page to u320.json."
   },
   {
    "unit": 321,
    "kind": "text",
    "pages": [
+    "v4_05_22",
     "v4_05_23",
     "v4_05_24",
     "v4_05_25",
