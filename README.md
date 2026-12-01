@@ -19,7 +19,8 @@ by paragraph, and the scripts that build the reader.
 | 58–84. Vol. 3: title page and contents, Books Eleven to Fourteen (chapters 1–25), additions | vol. 3 | 1-Dec-2026 |
 | 85–89. Vol. 4: Books Fifteen and Sixteen, chapters 1–5 | vol. 4, pp. 1–54 | 1-Dec-2026 |
 | 90–94. Vol. 4: Book Sixteen, chapters 6–10 | vol. 4, pp. 55–94 | 1-Dec-2026 |
-| – | vol. 4 from chapter 11 (p. 94); vol. 5 | OCR only, not checked or translated |
+| 95–99. Vol. 4: Books Sixteen and Seventeen, chapters 11–15 | vol. 4, pp. 94–137 | 1-Dec-2026 |
+| – | vol. 4 from chapter 16 (p. 137); vol. 5 | OCR only, not checked or translated |
 
 Vol. 2 has 358 rows and 396 notes by Weiss. Its units 102–193 were proofread and translated by Claude Opus 5.5
 through the Anthropic API (`scripts/api_units.py`, Message Batches, the same brief), and units 140–143 by Claude Code
@@ -29,9 +30,18 @@ subagents. In Daat's set for vol. 2, file 07 is a second scan of the whole volum
 Vol. 4, chapters 1–5 (pp. 1–54: 61 rows, 86 notes by Weiss, 77 uncertain renderings) were done by 11 Claude Code
 subagents of about five pages each (units 302–312), with `scripts/BRIEF.md` and `data/work/brief-v4-addendum.md`.
 Chapters 6–10 (pp. 55–94: 47 rows, 35 notes by Weiss, 77 uncertain renderings) were done the same way by 8 subagents
-(units 313–320). Unit 320 stops at the end of chapter 10 on p. 94 (`v4_05_21`, line 15): `data/he/v4_05_21.txt` holds
-only those 15 lines. The unit that begins chapter 11 must complete that file from line 16 and add the rows of that page
-(the note is in `data/work/units-v4.json`, unit 320); unit 321 starts at `v4_05_22`.
+(units 313–320). Chapters 11–15 (pp. 94–137: 55 rows, 67 notes by Weiss, 55 uncertain renderings) were done by
+9 subagents (units 321–329); the rows of chapter 11 on p. 94 were moved into unit 320, which owns that page.
+Unit 329 stops at the end of chapter 15 on p. 137 (`v4_07_11`, line 20): `data/he/v4_07_11.txt` holds body lines 1–20
+and all the footnotes of that page. The unit that begins chapter 16 must insert body lines 21 on before the `---` line
+and add its rows for that page to `u329.json` (the note is in `data/work/units-v4.json`, units 329 and 330); unit 330
+starts at `v4_07_12`.
+
+From p. 94 on, many Daat pages have heavy show-through from the other side of the leaf (on about 18 of pp. 94–137
+the OCR is useless). Those pages were read from a second scan of the same printing, the copy of the Russian State
+Library ([rsl01006639457](https://viewer.rsl.ru/ru/rsl01006639457), 867×1343 JPEG, RSL page = printed page + 12),
+kept in `data/pages/v4-rsl/` (not in git) with `MAP.tsv`. Weiss's ח"ג with a bare section number is *Ḥemdah Genuzah*;
+with a gate (ש"צ ח"ג ש"א) it is part 3 of *Sha'arei Ẓedek*.
 The title page and contents of vol. 4 (unit 301) are not done yet.
 
 Vol. 1 has 415 rows, 238 notes by Weiss, and 406 uncertain renderings, each marked with ⚠ and a note. Pp. 4–236

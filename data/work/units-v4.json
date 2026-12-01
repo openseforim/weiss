@@ -667,24 +667,27 @@
    "kind": "text",
    "pages": [
     "v4_07_10",
-    "v4_07_11",
-    "v4_07_12",
-    "v4_07_13",
-    "v4_07_14"
+    "v4_07_11"
    ],
-   "next": "v4_07_15"
+   "next": null,
+   "stop": "v4_07_11:20",
+   "note": "Ends chapter 15 at v4_07_11:20. data/he/v4_07_11.txt holds body lines 1-20 and the page's footnotes (they belong to calls in chapter 15); the unit of chapter 16 must add body lines 21 on (heading \u05e4\u05e8\u05e7 \u05e9\u05e9\u05d4 \u05e2\u05e9\u05e8) before the '---' line, and add its rows for that page to u329.json."
   },
   {
    "unit": 330,
    "kind": "text",
    "pages": [
+    "v4_07_12",
+    "v4_07_13",
+    "v4_07_14",
     "v4_07_15",
     "v4_07_16",
     "v4_07_17",
     "v4_07_18",
     "v4_07_19"
    ],
-   "next": "v4_07_20"
+   "next": "v4_07_20",
+   "note": "Starts at v4_07_12 (8 pages; may be split). Chapter 16 begins at v4_07_11:21: this unit also completes data/he/v4_07_11.txt (see unit 329) and its rows for that page go to u329.json."
   },
   {
    "unit": 331,

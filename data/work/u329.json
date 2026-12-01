@@ -1,0 +1,91 @@
+{
+ "unit": 329,
+ "pages": [
+  "v4_07_10",
+  "v4_07_11"
+ ],
+ "rows": [
+  {
+   "start": "v4_07_10:15",
+   "kind": "p",
+   "en": "There is also attributed to him a treatise in Arabic on the Ten Commandments, and it is a piyyut.{v4_07_10:13} [There are] also several prayers and piyyutim. The author of *Sefer ha-Kabbalah* cites from him the *Sefer ha-Galui*, and in the opinion of some it speaks of the reckoning of the End (Graetz 536). But in fact, as it appears from *Sefer ha-Kabbalah*, its subject was his origins and the good things he did for Israel. Of this book we have seen a translation of part of its introduction (*Ha-Tzofeh le-Maggid* 633 [1873 CE], 203). The book is written in Arabic, and he relates in the introduction that when he saw the words of the ban that David ben Zakkai and his faction wrote against him, and [saw] that they reproached him for writing a scroll, like one of the false prophets, so as to liken himself to the prophets, divided into verses, pointed with vowel points and marked with accents, he wrote against them in these words: \"And when the wicked saw that I had composed a book in the holy tongue, in verses, with vowel points and accents, they began to scoff and said that this is a prophetic book. This is of their folly, for they thought that the mark of the prophetic books is that they are in verses, vowel points and accents; but their mark is not so,\" etc. And he goes on to allude to the book of Ben Sira, to the books of the Hasmoneans and to others besides, all of which are in verses, vowel points and accents, and not one of them is a prophet. But we complain against the translator who made this translation from the introduction (the Karaite Abraham Firkovich) that he did not tell more about the content of this book. Rav Saadia Gaon also composed *Sefer ha-Ibbur* in Arabic, on the reckoning of the seasons and the new moons (Graetz, ibid.). Now it cannot be denied that all these works attained their aim: to remove the harm⚠1 of the deniers, to remove the danger from the whole of Israel, and to strike the Karaites on the crown of the head. And rightly did Raavad write: \"He did great good things for Israel, and wrote replies against the Sadducees and against the deniers of the Torah.\" Nor can it be denied that he paved new and straight highways in beliefs and opinions among his people, and showed them the way to understand Scripture according to its plain sense and according to the foundations of the science of language. Yet more than what he achieved in all these matters, he did great things in the wisdom of the Talmud and the halakhah; in it he showed a new and straight path to \"those that find knowledge\" [Proverbs 8:9]. He composed his commentaries and his rulings in logical order and in clear language, and in this he differed from all the Geonim who preceded him; and he became a guide for those who came after him.",
+   "notes": {
+    "1": {
+     "he": "להעביר רעת המכחישים",
+     "note": "Both scans print רעת (\"evil, harm\"); דעת (\"the opinion of the deniers\") would also fit and may be meant."
+    }
+   }
+  },
+  {
+   "start": "v4_07_10:37",
+   "kind": "p",
+   "en": "If we consider all the responsa of the Geonim up to his time, we shall see that the advantage of his responsa over them is \"as the advantage of light over darkness\" [Ecclesiastes 2:13]. Clear language, fine order, the division of the matters and rational reasoning govern all of them. In several of his responsa we see that he loved to give his ruling a foundation from Scripture and to make it the first source from which the consequences of his judgment issue.{v4_07_11:14} He clarifies his decisions by reasoning and by proofs from the tradition, and in his inquiries into halakhah he followed the same practice as in *Emunot ve-De'ot*: to judge in his investigations according to Scripture, reason and tradition. It is the way of this Gaon to go back and restate, in his own clear language, the question put to him, at the beginning of his responsum. His custom is to begin his responsa with these words: \"If the case was as he wrote in the question,\" and he sets out the question once more. This, without doubt, is from concern⚠1 lest the questioners erred in their question, or wrote it in language from which one could understand what they did not want and what they did not intend; therefore he repeats the question in his own words, to let them know what he understood from their question. From this we see how great was his caution and his good sense in all his affairs. Sometimes he writes in this wording but did not see fit to go back and restate [the question], because the wording of the question was clear and explicit. Many of his responsa are written in Arabic; this is when the questioners wrote in Arabic, and then he too answered them in their language.{v4_07_11:15}⚠2 The style of his responsa is a fine and logical arrangement; for the most part he discusses all the possible sides of the question, and sometimes also laws that touch on the matter of the question, even though he was not asked about them in particular.{v4_07_11:16} Sometimes he decides and determines, and brings out the law according to its truth by his own reasoning and considered judgment, without seeking a proof for it from the Talmud; and we even find that he did not refrain from stating his view on the intention of the ancients even where the give-and-take of the Gemara goes another way.{v4_07_11:17} So we have described up to here, briefly, the character of his responsa, his way in them, the style of his inquiry and the spirit that runs through them all; and from this it is seen that his way was a new way, which his predecessors had not imagined⚠3. Rightly can we say that Rav Saadia Gaon created new things in the field of the halakhah and brought it nearer to reason. In this he was the master of some of the Geonim who came after him and who walked in his footsteps, and they paved paths for the generations of the rabbis, especially in Spain and in the Maghreb.",
+   "notes": {
+    "1": {
+     "he": "מראגה מדבר",
+     "note": "Both scans print מראגה; read מדאגה מדבר (\"from concern lest\"), a misprint of ד as ר."
+    },
+    "2": {
+     "he": "בלשונם )",
+     "note": "The call number is missing in both scans (blank before the parenthesis); it is note 15 by sequence, and the Hebrew file gives 15)."
+    },
+    "3": {
+     "he": "כי דרכו דרך דרך חדשה",
+     "note": "דרך is printed twice across the line break; read as one. The phrase echoes Deuteronomy 32:17."
+    }
+   }
+  }
+ ],
+ "footnotes": [
+  {
+   "page": "v4_07_10",
+   "n": "13",
+   "en": "This treatise was printed in Amsterdam in 477 [1717 CE], and the people of Tunis are accustomed to recite it on Shavuot; but it is not stated there who its author is. It is found in an old *Maḥzor* of Tunis, and there it is stated explicitly that Rav Saadia Gaon composed it. In the year 628 [1868 CE] one of my students translated it into Hebrew and German; see there the translator's introduction.",
+   "notes": {}
+  },
+  {
+   "page": "v4_07_11",
+   "n": "14",
+   "en": "See *Sha'arei Tzedek*, part 1, section 24, on the eldest of the brothers for levirate marriage. Gate 2, section 9, on a get that did not reach her hand: he proved it from Scripture and then from the Mishnah. Part 4, gate 2, section 38: he proves that the decreed oath⚠1 is from the Writings. Part 5, gate 4, section 13: \"and calculations are found in the Torah,\" etc. Part 5, gate 8, section 21: \"and the law of the paid bailee is to pay all,\" etc., \"as is written in the Torah: 'And if it be stolen from him, he shall make restitution to its owner'\" [Exodus 22:11]. And in the responsa of the Geonim in *Beit Talmud*, gate 4, section 22: \"From the Torah, from the Prophets, from the Mishnah and Talmud we have found proofs and laws that whoever does a thing under compulsion is exempt from it.\"",
+   "notes": {
+    "1": {
+     "he": "שהגזרה שבועה",
+     "note": "Printed so in both scans; the sense (an oath imposed by decree, or a misprint for another term) is unclear."
+    }
+   }
+  },
+  {
+   "page": "v4_07_11",
+   "n": "15",
+   "en": "There is no need for particular examples of all this, for it is explicit in many places in *Sha'arei Tzedek* and in the above-mentioned responsa in *Beit Talmud*. And the learned editor, R. Joel Müller, rightly attributed in his notes several responsa to Rav Saadia Gaon, on the basis of what he recognized from their language and style, that they are by Rav Saadia Gaon, even though they are not recorded under his name.",
+   "notes": {}
+  },
+  {
+   "page": "v4_07_11",
+   "n": "16",
+   "en": "*Sha'arei Tzedek*, part 1, section 12, on one who changed his mind after he had performed ḥalitzah, [wishing] to take her in levirate marriage⚠1; and he connects with it what difference there is between one who performs ḥalitzah and one who performs levirate marriage with regard to inheritance. Ibid., section 23, on the precept [that falls] on the eldest to perform levirate marriage: he explained all the laws of precedence in levirate marriage. Ibid., gate 2, section 10, on one suspected of [relations with] a married woman: he set out all its laws. Part 4, gate 5, on a loan against a pledge: he wrote four divisions of laws. I would remark here that Rav Saadia calls every law a \"gate\" (sha'ar), whose meaning is like bava in the Talmud; and this term in this sense is usual also in *Emunot ve-De'ot*. And the editor of the responsa of the Geonim in the above-mentioned *Beit Talmud* made, there, section 6, note 3, p. 27, an emendation without justification, because it escaped him that [Rav Saadia] there, in the responsum, also wrote two matters and concludes \"two gates\" (sha'arim); and the learned editor emended it to \"two weeks\" (shevu'ot), which is not right; rather, the reading as written is correct, and the meaning is two ways or sections (bavot).",
+   "notes": {
+    "1": {
+     "he": "מי שנמלך אחר שחלץ ליבם",
+     "note": "Literally \"one who changed his mind after he performed ḥalitzah, to the levir\"; the rendering follows the next clause (ḥalitzah against levirate marriage)."
+    }
+   }
+  },
+  {
+   "page": "v4_07_11",
+   "n": "17",
+   "en": "See *Sha'arei Tzedek*, part 4, gate 4, section 52, where he wrote in his explanation of the Mishnah of Ketubot (96b)⚠1: \"Even though we know,\" etc., \"and even though Samuel explains it as where one [wife] wrote to the other, 'I have no claim or dispute with you regarding a maneh,' and though Rav Jacob in the name of Ravina explains it as two seizures, nevertheless they left room for us too, and we can explain it as a stipulation of the court,\" etc. And in part 1, gate 3, section 11, a law is cited from the *Book of Deeds* (*Sefer ha-Shetarot*) that Rav Saadia Gaon composed, and he ruled that the betrothal of a minor is a valid betrothal; and Rav Sherira Gaon, because he could not uphold his ruling, which contradicts an explicit baraita, said that the words are forged under the name of Rav Saadia Gaon; see there the gloss found in the margin, and Yevamot 112b) and see Tur Even ha-Ezer, section 43. However, his responsa in which he decides the law only by considered judgment and the reasoning of his own mind are few; among them⚠2: ibid., part 4, gate 2, section 38, on partners; and part 5, gate 4, on one who died, and it was found written in his ledger that he had a debt owed by someone.",
+   "notes": {
+    "1": {
+     "he": "(צ\"ו)",
+     "note": "The figure reads צ\"ו (96) in both scans, possibly צ\"ג; the Mishnah (Ketubot 10:4) and the sugya of Samuel and Rav Jacob in the name of Ravina are on Ketubot 93a–94a. Kept as printed."
+    },
+    "2": {
+     "he": "ומתן שם",
+     "note": "Printed ומתן on v4_07_12; read ומהן (\"and among them\")."
+    }
+   }
+  }
+ ],
+ "report": "Pages v4_07_10 (p. 136) and v4_07_11 lines 1-20 (p. 137, end of Chapter Fifteen) proofread against Daat and RSL; fixed OCR letter errors (ג/נ, ר/ד, ס/ם, ח/ה), call numbers (13, 14, 16, 17) and the footnote block of p. 137, where the OCR had lost the first line of note 17 and put its remaining lines after note 16 out of order. Note 17 runs on to v4_07_12 (its two continuation lines, ending with a catchword ועי', belong to that page's file; translated here). Editor to check: call 15 is printed without its number (restored as 15)); misprint מראגה for מדאגה kept as printed; Ketubot (צ\"ו) in note 17; רעת המכחישים."
+}

@@ -1,0 +1,78 @@
+{
+  "1": {
+    "he": "(ח\"ג סי' ע\"ז)",
+    "note": "ח\"ג read as Ḥemdah Genuzah (the collection named in full in note 8 of p. 103), not Sha'arei Ẓedek part 3, which Weiss always cites with ש\"צ and a gate number; the same reading is used for ח\"ג elsewhere in this unit."
+  },
+  "2": {
+    "he": "לבני קהל אליסאנה",
+    "note": "Alisana is Lucena in Spain; the name is kept as printed."
+  },
+  "3": {
+    "he": "הפסיד יחסו",
+    "note": "The last word is damaged in both scans (Daat and RSL): read as יחסו (his lineage); the print may have יחוסו."
+  },
+  "4": {
+    "he": "ח\"ג סי' נ'",
+    "note": "Read as חמדה גנוזה (Ḥemdah Genuzah), the collection of geonic responsa; the same abbreviation with section numbers recurs on these pages (ח\"ג סי' צ\"ג, סי' מ\"ח). Could also be read as another collection."
+  },
+  "5": {
+    "he": "למלשינים מנדינו",
+    "note": "Read as \"the slanderers of our law (דין)\"; the word מנדינו is clear in the scan but its sense is not certain."
+  },
+  "6": {
+    "he": "ועל כן הלא לכל נצדק קדש",
+    "note": "Page v4_06_10:40 read from the RSL scan; the words לכל נצדק קדש are faint and my reading is not certain. Rendered by the sense \"it was justified as holy for all\"."
+  },
+  "7": {
+    "he": "(ש\"צ שם ח\"ג סי' קכ\"ה)",
+    "note": "Read as two references: Sha'arei Ẓedek at the place cited before, and Ḥemdah Genuzah no. 125 (a section number this high does not fit a part of Sha'arei Ẓedek). Weiss may mean one reference only."
+  },
+  "8": {
+    "he": "האמור בעזרא",
+    "note": "The verse is Nehemiah 8:10 (the book of Ezra-Nehemiah, counted as one book in the Talmud); kept as printed."
+  },
+  "9": {
+    "he": "ש\"צ ח\"א ש\"ת סי' י\"א",
+    "note": "Printed ש\"ת (both scans); the gate number is unclear (ת = 400 is impossible); perhaps a misprint for another gate."
+  },
+  "10": {
+    "he": "בט\"ע של רא\"ג",
+    "note": "Abbreviation read as בט\"ע; presumably Geiger's *Jüdische Zeitschrift für Wissenschaft und Leben*; the reading of the letters is not certain."
+  },
+  "11": {
+    "he": "והחלים היתרו בהנאה",
+    "note": "והחלים is clear in both scans but its sense is uncertain; rendered as 'the lenient ones'. It may be a misprint (e.g. והחלו or והחולקים)."
+  },
+  "12": {
+    "he": "ש\"צ ש\"ו סי' ל\"ב",
+    "note": "The part number is missing in the print; kept as printed."
+  },
+  "13": {
+    "he": "בש' ד\"א תמ\"ט",
+    "note": "Kept as printed; (4)449 = 689 CE. Serene is usually dated about 720 CE."
+  },
+  "14": {
+    "he": "שבסדר רע\"נ",
+    "note": "The print (both scans) seems to read רע\"נ; taken as רע\"ג, the Seder of Rav Amram Gaon, where Natronai's responsa are copied (note 10)."
+  },
+  "15": {
+    "he": "ומובאת בה\"ג (פ\"ז ע\"ד)",
+    "note": "The letter after ב is unclear in both scans (בה\"ג or בח\"ג); the folio reference fits *Halakhot Gedolot* better than *Ḥemdah Genuzah*."
+  },
+  "16": {
+    "he": "ונחית מנית",
+    "note": "Quoted from the Epistle; מנית is clear in the scan but not understood (perhaps a corrupt word or place name). Rendered only \"he went down\"."
+  },
+  "17": {
+    "he": "וע' נ\"ע ענין מילה פ\"ג",
+    "note": "Abbreviation of a book title not resolved; left as printed."
+  },
+  "18": {
+    "he": "בתולדות ר\"נ בבכה\"ע",
+    "note": "Read as Rapoport's biography of R. Nathan (of Rome) in Bikkurei ha-Ittim; ר\"נ is not expanded in the print."
+  },
+  "19": {
+    "he": "ר\"ג",
+    "note": "Read as ראש גולה, the exilarch."
+  }
+}

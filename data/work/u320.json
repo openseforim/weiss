@@ -62,6 +62,24 @@
      "note": "First word of v4_05_21 (from a different, bolder scan) is broken: ?אשם. The catchword of v4_05_20 is כן, which ends the previous sentence. Read האשם 'the fault'; it may be ראשם or ואשמם."
     }
    }
+  },
+  {
+   "start": "v4_05_21:16",
+   "kind": "h",
+   "en": "Chapter Eleven",
+   "notes": {}
+  },
+  {
+   "start": "v4_05_21:17",
+   "kind": "h",
+   "en": "What did the Karaites gain by their reform?",
+   "notes": {}
+  },
+  {
+   "start": "v4_05_21:18",
+   "kind": "p",
+   "en": "Whoever looks and gazes back over all the generations that passed from the beginning of the sixth century [of the fifth millennium, c. 740 CE], when the Karaite religion began to raise its head, to the end of that century, will not find that even one of all the Geonim mentions, even by a small hint, anything of the existence of this sect. It cannot be denied that this movement was strong, and by its nature it could have reached the very soul of the Geonim; and yet there is no voice and no hearing [2 Kings 4:31], as though there had always been peace in their world. And indeed this will be a sign to us that the hope of the Karaites to make their religion great and to spread it was disappointed. Had they attained what they hoped for even approximately, and had many of the best of the people and men of renown among their notables gathered to them, then the Geonim would not have kept utterly silent. But they kept silent and paid no attention to them. And why? Because in their eyes they were as a people that had not been, or they regarded them as a sect that has no power to harm them. And we have already said that the Geonim saw well. This sect could not become a general danger. For it was without strength [Psalms 88:5] against the Geonim, into whose hand the land was given [Job 9:24], and on its own side, by the nature of its system, it had no power of attraction. The common people, like its sages, saw in the novelties that they created in the land neither purpose nor benefit, as we have already made clear. And indeed it appears very likely that there was yet another reason on which the Rabbanites relied, so as not to fear the snares of their schemes. There is no doubt at all that the government of the caliphs favored the Jews of the Rabbanite religion, the believers in the tradition, more than the Jews of the Karaite religion, its opponents and deniers. We have seen that Anan was already persecuted by the government and there was but a step between him and death [1 Samuel 20:3]; and although his offence was pardoned, nevertheless he had no standing in Babylonia and was forced to leave the land with all who had joined him. True, Karaite writers said that he spurned the headship and despised the rabbinate and went to Jerusalem; but who does not understand from the very event that the matter was the reverse: the headship spurned him and the rabbinate despised him, and his leaving the land was compelled by the government? And is it not a known thing that all the Karaites reviled and cursed Muhammad and called him a madman (Neubauer, *History of the Karaites* 7, note 3)? This is only because the yoke of the kingdom weighed hard upon their lot. And indeed we think that a religious cause too was at work, so that they [the Muslims] had more inclination of heart toward the Rabbanites than toward the Karaites. For from all that is known to us of the affairs of the first Karaites it appears that all of them were visionaries, sighing and groaning over the destruction of our Temple, and they thought that by their return to the Torah according to their system they would hasten the End, and the subjugation to the kingdoms would cease. Many of them also calculated the End and awaited the coming of the son of David soon (above, ch. 6). But all this did not incline the heart of the Muslims toward them, for they looked with an evil eye on the hope of the coming of the Messiah, since they believed that Muhammad was the seal of prophecy and that after him there is nothing (R. A. Geiger in the book *What Muhammad Took from Judaism* [*Was hat Mohammed aus dem Judenthume aufgenommen?*], p. 34). How then would they now take pleasure in the Karaites, who at that time were all caught in a thicket of messianic thoughts?",
+   "notes": {}
   }
  ],
  "footnotes": [
@@ -89,7 +107,7 @@
    }
   }
  ],
- "report": "Pages v4_05_18 to v4_05_21 (pp. 91-94) proofread and translated up to the end of Chapter Ten (v4_05_21:15); three paragraph rows and footnote 3 of v4_05_18. The OCR dropped the first line of v4_05_18 and of v4_05_21 and the last line of v4_05_20; usual letter errors (ר/ד, ח/ה/ת, ב/כ, ו/י) fixed. v4_05_20 has heavy show-through from the verso: the editor should check the Hadassi quotation (lines 12-15, notes 3-5 of row 2) and the words flagged in row 3; the note number on v4_05_18 is printed like 8 but is 3 by the chapter's sequence. v4_05_21 has no footnotes.",
+ "report": "Pages v4_05_18 to v4_05_21 (pp. 91-94) proofread and translated up to the end of Chapter Ten (v4_05_21:15); three paragraph rows and footnote 3 of v4_05_18. The OCR dropped the first line of v4_05_18 and of v4_05_21 and the last line of v4_05_20; usual letter errors (ר/ד, ח/ה/ת, ב/כ, ו/י) fixed. v4_05_20 has heavy show-through from the verso: the editor should check the Hadassi quotation (lines 12-15, notes 3-5 of row 2) and the words flagged in row 3; the note number on v4_05_18 is printed like 8 but is 3 by the chapter's sequence. v4_05_21 has no footnotes. Rows of v4_05_21 from line 16 (chapter 11: 3 rows) added from unit 321.",
  "edits": [
   "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria, Weiss's text and the scans (scripts/apply_answers_gpt_6.py)"
  ]

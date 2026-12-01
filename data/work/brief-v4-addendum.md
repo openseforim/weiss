@@ -15,4 +15,8 @@ The brief was written for vol. 1. For vol. 4 (Vienna 1887):
   (בה"ג); *Seder Rav Amram*; Sura, Pumbedita, Nehardea; the exilarch (ראש הגולה); Anan, the Karaites; Raavad (Abraham ibn
   Daud) for ראב"ד when he is the chronicler of *Sefer ha-Kabbalah*. Years: keep the Hebrew year as printed and add the
   common-era year in square brackets, e.g. "(4)600 [840 CE]".
+- Second scan (added 01-Dec-2026): the Russian State Library copy of the same printing, without the show-through
+  that spoils many Daat pages from p. 94 on: `REPO\data\pages\v4-rsl\rsl_NNN.jpg` (867×1343), RSL page = printed
+  page + 12; `MAP.tsv` there maps Daat stems to RSL files. Where a Daat page has show-through, read it from RSL and
+  use Daat only where RSL is unclear (small footnote type). Check the printed page number at the top of the RSL image.
 - Do not run git and do not use the network. Write no other files than those the brief names.

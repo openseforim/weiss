@@ -1990,5 +1990,108 @@
    "v4_05_20",
    "v4_05_21"
   ]
+ },
+ {
+  "num": 95,
+  "vol": 4,
+  "start": 108,
+  "end": 115,
+  "first_he": "פרק אחד עשר",
+  "title": "Chapter Eleven: What did the Karaites gain by their reform?",
+  "subtitle": "",
+  "pages": [
+   "v4_05_21",
+   "v4_05_22",
+   "v4_05_23",
+   "v4_05_24",
+   "v4_05_25",
+   "v4_05_26"
+  ]
+ },
+ {
+  "num": 96,
+  "vol": 4,
+  "start": 115,
+  "end": 135,
+  "first_he": "ספר שבעה עשר.",
+  "title": "Chapter Twelve: The Geonim of Sura in the seventh century to Rav Saadia Gaon",
+  "subtitle": "Book Seventeen: The Geonim of Sura in the seventh century to Rav Saadia Gaon. The Geonim of Pumbedita in most of the seventh century. Rav Kohen Tzedek in Pumbedita and Rav Saadia in Sura. His commentaries on Scripture, *Emunot ve-De'ot* and his other works. His rulings and decisions in halakhah. The last Geonim of Pumbedita: Rav Sherira Gaon, Rav Hai Gaon, Rav Samuel ben Ḥofni",
+  "pages": [
+   "v4_05_26",
+   "v4_06_02",
+   "v4_06_03",
+   "v4_06_04",
+   "v4_06_05",
+   "v4_06_06",
+   "v4_06_07",
+   "v4_06_08",
+   "v4_06_09",
+   "v4_06_10",
+   "v4_06_11",
+   "v4_06_12",
+   "v4_06_13",
+   "v4_06_14",
+   "v4_06_15",
+   "v4_06_16",
+   "v4_06_17"
+  ]
+ },
+ {
+  "num": 97,
+  "vol": 4,
+  "start": 135,
+  "end": 142,
+  "first_he": "פרק שלשה עשר",
+  "title": "Chapter Thirteen: The Geonim of Pumbedita in most of the seventh century [(4)600s; 840–940 CE]",
+  "subtitle": "",
+  "pages": [
+   "v4_06_17",
+   "v4_06_18",
+   "v4_06_19",
+   "v4_06_20",
+   "v4_06_21",
+   "v4_06_22"
+  ]
+ },
+ {
+  "num": 98,
+  "vol": 4,
+  "start": 142,
+  "end": 152,
+  "first_he": "פרק ארבעה עשר",
+  "title": "Chapter Fourteen: Rav Kohen Ẓedek in Pumbedita and Rav Saadia in Sura",
+  "subtitle": "",
+  "pages": [
+   "v4_06_22",
+   "v4_06_23",
+   "v4_06_24",
+   "v4_06_25",
+   "v4_06_26",
+   "v4_06_27",
+   "v4_06_28",
+   "v4_06_29"
+  ]
+ },
+ {
+  "num": 99,
+  "vol": 4,
+  "start": 152,
+  "end": 163,
+  "first_he": "פרק חמשה עשר",
+  "title": "Chapter Fifteen: [R. Saadia's] commentary on Holy Scripture; *Emunot ve-De'ot* and the rest of his works",
+  "subtitle": "",
+  "pages": [
+   "v4_06_29",
+   "v4_07_02",
+   "v4_07_03",
+   "v4_07_04",
+   "v4_07_05",
+   "v4_07_06",
+   "v4_07_07",
+   "v4_07_08",
+   "v4_07_09",
+   "v4_07_10",
+   "v4_07_11"
+  ]
  }
 ]
