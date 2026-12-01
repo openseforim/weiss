@@ -56,7 +56,7 @@
     },
     "4": {
      "he": "ובירוש' סנהדרין פ\"י צ\"ע",
-     "note": "צ\"ע = צריך עיון, 'requires examination': Weiss's own reservation about the Yerushalmi reference. The saying is also in Avot 6:8; the Yerushalmi passage he meant is not found."
+     "note": "צ\"ע = צריך עיון, 'requires examination': Weiss's own reservation about the Yerushalmi reference. The passage is Yerushalmi Sanhedrin 11:3 in Sefaria's numbering: after R. Simeon ben Menasya's list of the qualities (also Avot 6:8), 'Rabban Simeon ben Gamaliel says: these seven qualities that the sages counted in the righteous were all fulfilled in Rabbi and his sons'. In the Yerushalmi the words are Rabban Simeon ben Gamaliel's, not R. Simeon ben Menasya's; that may be the reason for Weiss's reservation."
     }
    }
   }
@@ -180,6 +180,7 @@
  "seconds": 0,
  "cost": 0.784,
  "edits": [
-  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria (scripts/apply_answers_gpt_2.py)"
  ]
 }

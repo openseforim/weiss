@@ -62,7 +62,7 @@
    "notes": {
     "1": {
      "he": "זבחים סב.",
-     "note": "This story is not found on Zevaḥim 62a (compare Eruvin 73a / Shabbat 66b / Gittin 45a for similar interactions between Rav Joseph and Abaye)."
+     "note": "Zevaḥim 62a: Rav Joseph says that the altar may not be less than one cubit, and they laugh at him (מחכו עליה), since the Torah gives five cubits. Abaye: 'Perhaps the master means the place of the fire (מקום מערכה)?' Rav Joseph: 'The master, who is a great man, knows what I mean' (מר דגברא רבה הוא ידע מאי קאמינא). So Abaye's explanation is what Rav Joseph says he meant; that he called Abaye 'master' as a reward is Weiss's reading."
     }
    }
   },
@@ -146,6 +146,7 @@
  "seconds": 215,
  "cost": 0.2739,
  "edits": [
-  "01-Dec-2026: transliterations italicized (scripts/italics_pass.py, google/gemini-4-argon)"
+  "01-Dec-2026: transliterations italicized (scripts/italics_pass.py, google/gemini-4-argon)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria (scripts/apply_answers_gpt_2.py)"
  ]
 }

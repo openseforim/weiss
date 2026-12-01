@@ -39,9 +39,9 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ## Contents
 
-- **A. Readings: letters, words and figures that are unclear in the print** (262 questions)
-- **B. References: Weiss's citation does not fit the source as we find it** (28 questions)
-- **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (6 questions)
+- **A. Readings: letters, words and figures that are unclear in the print** (263 questions)
+- **B. References: Weiss's citation does not fit the source as we find it** (25 questions)
+- **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (5 questions)
 - **D. Sense: phrases whose meaning or construction is uncertain** (32 questions)
 
 
@@ -2037,6 +2037,13 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ### Part 81: Chapter Twenty-Three: Books of Aggadic Midrash. Continued (vol. 3)
 
+#### P81-2 (vol. 3, p. 251; row 13)
+
+- **Hebrew:** עכשיו דרשה שלא חלה אחד מהם
+- **Our English:** …essions whose like is not found in any of the books of midrash that we have with us, such as: "What have I to do with the book of Psalms? It is a matter of Torah" (22a); "And if you are astonished" (25a); "Now you have expounded that not one of them fell ill,"⚠2 etc., "and now you say" (ibid.); "It is a great pathway, but…
+- **Our note now:** Pesikta Rabbati 6, on 'and all the work was finished' (1 Kings 7:51): one exposition says that none of Solomon's craftsmen died or fell ill; another, that when they finished the work they died. The objection follows: 'Now you have expounded (דרשת) that not one of them fell ill or had pain in his eyes, and now you say that when the work was finished they died?' Weiss's text reads דרשה.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_11_29.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume311.pdf#page=29) · [reader](https://openseforim.org/weiss/part-81.html#n2)
+
 #### P81-3 (vol. 3, p. 261; row 28)
 
 - **Hebrew:** 83–108
@@ -2163,7 +2170,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** ועמד בכפירתו עד כי עמדו עדים נגדו
 - **Our English:** …guilt in that he did not admit it to Rabban Gamaliel openly, but denied it to him and said, “I did not act so, and I did not depart from your ruling,” and persisted in his denial until witnesses stood against him and testified that he had denied it to his face⚠33; and then he was forced to admit that at first he had denied…
-- **Our note now:** In Berakhot 27b and Bekhorot 36a no witnesses testify: when Rabban Gamaliel says 'let them testify against you', R. Joshua stands and concedes ('What can I do? If I were alive and he dead…', Bekhorot 36a).
+- **Our note now:** In Berakhot 27b and Bekhorot 36a no witnesses testify: Rabban Gamaliel says 'stand on your feet and let them testify against you', and R. Joshua stands and concedes: 'If I were alive and he dead, the living could contradict the dead; but now that I am alive and he is alive, how can the living contradict the living?' Tosafot on Bekhorot 36a strike the words 'and let them testify against you' in both places ('what testimony belongs here?') and say that they came in from the story of King Yannai in Sanhedrin 19a.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_19.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=19) · [reader](https://openseforim.org/weiss/part-38.html#n33)
 
 
@@ -2221,7 +2228,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** ובירוש' סנהדרין פ"י צ"ע
 - **Our English:** …nd his house, and honored him; he said of him that all the qualities which the sages counted in the righteous were fulfilled in Rabbi and his sons (Tosefta Sanhedrin ch. 11, and in the chapter “The sages taught”; and Yerushalmi Sanhedrin ch. 10, to be examined⚠4). He argued with R. Judah the Prince about halakhah, and he e…
-- **Our note now:** צ"ע = צריך עיון, 'requires examination': Weiss's own reservation about the Yerushalmi reference. The saying is also in Avot 6:8; the Yerushalmi passage he meant is not found.
+- **Our note now:** צ"ע = צריך עיון, 'requires examination': Weiss's own reservation about the Yerushalmi reference. The passage is Yerushalmi Sanhedrin 11:3 in Sefaria's numbering: after R. Simeon ben Menasya's list of the qualities (also Avot 6:8), 'Rabban Simeon ben Gamaliel says: these seven qualities that the sages counted in the righteous were all fulfilled in Rabbi and his sons'. In the Yerushalmi the words are Rabban Simeon ben Gamaliel's, not R. Simeon ben Menasya's; that may be the reason for Weiss's reservation.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_08_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume208.pdf#page=11) · [reader](https://openseforim.org/weiss/part-49.html#n4)
 
 
@@ -2262,33 +2269,13 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_05_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume305.pdf#page=7) · [reader](https://openseforim.org/weiss/part-67.html#n4)
 
 
-### Part 69: Chapter Eleven: The Study of Aggadah and the Rabbis of Aggadah (vol. 3)
-
-#### P69-18 (vol. 3, p. 127; row 22)
-
-- **Hebrew:** מדרש תהלים פ"א
-- **Our English:** …esis Rabbah, ch. 41), and transmitted several midrashim in his name (Yerushalmi Pe'ah 1:1; Bikkurim 1:7; Genesis Rabbah, ch. 1, and in several places). We also find that they gave him the title "*Abba*" instead of the title "Rabbi" (*Midrash Tehillim*, ch. 1);⚠18 sometimes R. Tanḥuma bi-Rabbi is also mentioned, and this too…
-- **Our note now:** In Midrash Tehillim, פ"א usually means Psalm 1 (or 81; Weiss uses סי' for Psalm number elsewhere on these pages, e.g. סי' צ"ב, סי' א', סי' כ', so פ"א may be chapter/Psalm 1 or a slip for סי' א' or סי' פ"א).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v3_06_23.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume306.pdf#page=23) · [reader](https://openseforim.org/weiss/part-69.html#n18)
-
-
-### Part 70: Chapter Twelve: The academies in Babylonia: Rav Shila, Rav (vol. 3)
-
-#### P70-1 (vol. 3, p. 131; row 8)
-
-- **Hebrew:** עירובין עג.
-- **Our English:** …yya Rabbah and his sons went up from Babylonia to the Land of Israel, Rav also went up with them, and there he grew up in the house of R. Ḥiyya and was like a son to him. He taught him, educated him, supported him, and all his needs were upon him (Eruvin 73a).⚠1 Like his uncle R. Ḥiyya, he too went to the great yeshiva and…
-- **Our note now:** In Eruvin 73a the reference is only to Rav's reliance on R. Ḥiyya's table; the details of raising him may be inferred from elsewhere.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v3_07_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume307.pdf#page=3) · [reader](https://openseforim.org/weiss/part-70.html#n1)
-
-
 ### Part 71: Chapter Thirteen: Mar Ukva, Karna, Samuel Yarḥinai (vol. 3)
 
 #### P71-2 (vol. 3, p. 152; row 10)
 
 - **Hebrew:** מלוינן להו ברבית
-- **Our English:** …he field] is appraised [and paid in cash]: the firstborn [paying] the ordinary son, the creditor [paying] the purchaser, and the creditor [paying] the orphans" (ibid. 95b); "Money of orphans may be lent out in a manner near to interest [*le-karov le-sakhara*]"⚠2 (Bava Metzia 70a); "One who writes over his property to his w…
-- **Our note now:** Bava Metzia 70a has both: Rav Anan in Samuel's name, 'the money of orphans may be lent at interest' (מותר להלוותן ברבית), which Weiss gives, and below it 'near to gain and far from loss'.
+- **Our English:** …are three for whom the improvement [of the field] is appraised [and paid in cash]: the firstborn [paying] the ordinary son, the creditor [paying] the purchaser, and the creditor [paying] the orphans" (ibid. 95b); "The money of orphans, we lend it at interest"⚠2 (Bava Metzia 70a); "One who writes over his property to his w…
+- **Our note now:** Bava Metzia 70a: Rav Anan in Samuel's name, 'the money of orphans may be lent at interest' (מותר להלוותן ברבית). Rav Naḥman objects and asks what the case was; it proves to be a copper vessel of the orphans that Samuel hired out. Lower on the page a separate ruling allows lending orphans' money 'near to gain and far from loss' (קרוב לשכר ורחוק להפסד). The wording מלוינן להו ברבית, 'we lend it at interest', is Weiss's.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_07_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume307.pdf#page=24) · [reader](https://openseforim.org/weiss/part-71.html#n2)
 
 
@@ -2298,24 +2285,17 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** זבחים סב.
 - **Our English:** …is words; and once he spoke words without sense and they laughed at him, and Abaye explained his words, and as a reward for his kindness in saving him from shame, he called him "master [*mar*]" and a great man, even though Abaye was his disciple (Zevaḥim 62a).⚠1 And this was a great cause for their rejecting Rav Joseph fro…
-- **Our note now:** This story is not found on Zevaḥim 62a (compare Eruvin 73a / Shabbat 66b / Gittin 45a for similar interactions between Rav Joseph and Abaye).
+- **Our note now:** Zevaḥim 62a: Rav Joseph says that the altar may not be less than one cubit, and they laugh at him (מחכו עליה), since the Torah gives five cubits. Abaye: 'Perhaps the master means the place of the fire (מקום מערכה)?' Rav Joseph: 'The master, who is a great man, knows what I mean' (מר דגברא רבה הוא ידע מאי קאמינא). So Abaye's explanation is what Rav Joseph says he meant; that he called Abaye 'master' as a reward is Weiss's reading.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_08_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume308.pdf#page=15) · [reader](https://openseforim.org/weiss/part-73.html#n1)
 
 
 ### Part 74: Chapter Sixteen: Abaye and Rava and their colleagues, Rav Naḥman bar Isaac, Rav Papa and Rav Huna the son of Rav Joshua, Rav Ḥama of Nehardea, Rav Zevid, Rav Dimi, Rafram, Rav Kahana, Rav Aḥa the son of Rava (vol. 3)
 
-#### P74-1 (vol. 3, p. 177; Weiss's note 9)
-
-- **Hebrew:** ובדיל רבה אכיל תלמידיה
-- **Our English:** …d not bring him any. He said, "What is this?" He went up to the roof and heard a child reciting, "When I heard, my belly trembled" [Habakkuk 3:16]. He said, "Learn from this that Rav Ḥisda has passed away; and because the master abstained, the disciple eats?!"⚠1 From this it is implied that at the death of Rav Ḥisda, Rava…
-- **Our note now:** Literally: 'and because the master abstained, his disciple eats?' In Yoma 75b, the saying is 'Because of the master [bi-dil rabbah], the disciple eats' (i.e., the tenant farmer only brought dates to the disciple while the master was alive).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v3_08_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume308.pdf#page=22) · [reader](https://openseforim.org/weiss/part-74.html#n1)
-
 #### P74-3 (vol. 3, p. 181; Weiss's note 17)
 
 - **Hebrew:** (ב"מ קמ.)
 - **Our English:** …Pedat, and he is also called here "Rabbi" and not "Rav"; therefore perhaps this is not Rav Ḥiyya bar Avin Nagra. Rav Idi bar Avin also had two sons who were Torah scholars: the one was Rav Shisha the son of Rav Idi, and he was with Rav Papa (Bava Metzia 140a),⚠3 and perhaps he was a disciple of Rav Papa, since he said to h…
-- **Our note now:** Bava Metzia has 119 folios. Rav Shisha son of Rav Idi speaks with Rav Papa on Bava Metzia 109a; קמ. probably stands for קט.
+- **Our note now:** Bava Metzia has 119 folios; קמ. probably stands for קט. On Bava Metzia 109a Rav Shisha son of Rav Idi says to Rav Papa: 'If so, a palm tree that grew thicker: would the master (מר) claim its increase too?'
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_08_26.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume308.pdf#page=26) · [reader](https://openseforim.org/weiss/part-74.html#n3)
 
 
@@ -2371,16 +2351,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** v2_07_160:1) A long time after I wrote this in my book, a certain scholar pointed out to me that the scholar Pineles had already touched on my explanation of this saying, in K. Ḥ.⚠9; but I saw that he did not reach its farthest end.…
 - **Our note now:** Abbreviation not expanded; probably the journal Kerem Ḥemed.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_07_160.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume207.pdf#page=160) · [reader](https://openseforim.org/weiss/part-47.html#n9)
-
-
-### Part 66: Chapter Eight: R. Simeon ben Lakish, R. Eleazar ben Pedat, and their colleagues: (vol. 3)
-
-#### P66-4 (vol. 3, p. 81; row 16)
-
-- **Hebrew:** (ד"א ל"ט רש"ג באגרתו)
-- **Our English:** …come to his study hall (Yerushalmi Megillah 1:13; Bavli Bava Metzia 84a), and before long he too went to his eternal home, old and full of days (*Dorot ha-Rishonim* [actually *Seder Tanna'im ve-Amora'im* / Sherira], 39 years, R. Sherira Gaon in his *Epistle*).⚠4 How long R. Eleazar lived on after the death of R. Yoḥanan is…
-- **Our note now:** ד"א probably stands for דאורייתא or דאמוראי or a similar abbreviation for years of leadership ('39 years, R. Sherira Gaon in his Epistle').
-- **Page:** [scan](https://openseforim.org/weiss/scans/v3_04_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume304.pdf#page=24) · [reader](https://openseforim.org/weiss/part-66.html#n4)
 
 
 
@@ -2679,12 +2649,12 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_11_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume211.pdf#page=4) · [reader](https://openseforim.org/weiss/part-57.html#n3)
 
 
-### Part 81: Chapter Twenty-Three: Books of Aggadic Midrash. Continued (vol. 3)
+### Part 69: Chapter Eleven: The Study of Aggadah and the Rabbis of Aggadah (vol. 3)
 
-#### P81-2 (vol. 3, p. 251; row 13)
+#### P69-18 (vol. 3, p. 127; row 22)
 
-- **Hebrew:** עכשיו דרשה שלא חלה אחד מהם
-- **Our English:** …expressions whose like is not found in any of the books of midrash that we have with us, such as: "What have I to do with the book of Psalms? It is a matter of Torah" (22a); "And if you are astonished" (25a); "Now a homily of which not one of them fell short,"⚠2 etc., "and now you say" (ibid.); "It is a great pathway, but…
-- **Our note now:** Exact sense of this elliptical midrashic quote is uncertain in isolation.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v3_11_29.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume311.pdf#page=29) · [reader](https://openseforim.org/weiss/part-81.html#n2)
+- **Hebrew:** מדרש תהלים פ"א
+- **Our English:** …esis Rabbah, ch. 41), and transmitted several midrashim in his name (Yerushalmi Pe'ah 1:1; Bikkurim 1:7; Genesis Rabbah, ch. 1, and in several places). We also find that they gave him the title "*Abba*" instead of the title "Rabbi" (*Midrash Tehillim*, ch. 1);⚠18 sometimes R. Tanḥuma bi-Rabbi is also mentioned, and this too…
+- **Our note now:** Psalm 1: in Midrash Tehillim on Psalm 1 (Sefaria 1:18), 'Abba Tanḥuma said: to what are the righteous compared in this world?' (אבא תנחומא אמר).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v3_06_23.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume306.pdf#page=23) · [reader](https://openseforim.org/weiss/part-69.html#n18)
 
