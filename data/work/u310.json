@@ -27,7 +27,7 @@
    "notes": {
     "1": {
      "he": "עד סוף המאה הששית",
-     "note": "Probably the sixth century of the fifth millennium of Creation, i.e. to c. 1040 CE, as Weiss counts in note 5; translated literally."
+     "note": "The sixth century of the fifth millennium of Creation: to AM 4600, 839/40 CE. Weiss places early Geonim 'in the second half of the sixth century' (p. 40)."
     }
    }
   },
@@ -142,5 +142,8 @@
    "notes": {}
   }
  ],
- "report": "Pages v4_03_22 and v4_04_02 to v4_04_05 (pp. 41-45) proofread and translated, from the middle of p. 41 (opening of Book Sixteen and Chapter Five; the three-line book summary is one row, # then #+ #+) to the end of the Anan paragraph on v4_04_07 (p. 47, line 3). OCR fixes were mostly ה/ח, ר/ד, ג/נ, ו/י, ס/ם, plus lines the OCR dropped: 'והיא כת הקראים.' (end of a paragraph on v4_04_02, followed by a paragraph break the OCR missed), the last word 'כבר' of v4_04_02:39, the last line of note 2 on v4_04_03 ('שכתבנו בפנים.'), and 'רצו' on v4_04_04:21. Footnotes on pp. 43-44 run 1-5 across pages as printed (note 4 is printed without a parenthesis). Editor to check: 'בא ברע' (v4_04_02:14), 'הכתיבה/כתיבות' (v4_04_03:17, kept as printed), 'פלס' in note 5, and the small-type note 5 generally."
+ "report": "Pages v4_03_22 and v4_04_02 to v4_04_05 (pp. 41-45) proofread and translated, from the middle of p. 41 (opening of Book Sixteen and Chapter Five; the three-line book summary is one row, # then #+ #+) to the end of the Anan paragraph on v4_04_07 (p. 47, line 3). OCR fixes were mostly ה/ח, ר/ד, ג/נ, ו/י, ס/ם, plus lines the OCR dropped: 'והיא כת הקראים.' (end of a paragraph on v4_04_02, followed by a paragraph break the OCR missed), the last word 'כבר' of v4_04_02:39, the last line of note 2 on v4_04_03 ('שכתבנו בפנים.'), and 'רצו' on v4_04_04:21. Footnotes on pp. 43-44 run 1-5 across pages as printed (note 4 is printed without a parenthesis). Editor to check: 'בא ברע' (v4_04_02:14), 'הכתיבה/כתיבות' (v4_04_03:17, kept as printed), 'פלס' in note 5, and the small-type note 5 generally.",
+ "edits": [
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria, Weiss's text and the scans (scripts/apply_answers_gpt_6.py)"
+ ]
 }

@@ -88,7 +88,7 @@
     },
     "3": {
      "he": "ומבואר שם 115",
-     "note": "'There' is probably Likkutei Kadmoniyyot (the appendices), p. 115."
+     "note": "'There' is Likkutei Kadmoniyyot (Pinsker), p. 115: earlier in the same note Weiss cites בל\"ק צד קט\"ו."
     },
     "4": {
      "he": "ובפי' מלאכת אמר שתורה שכל מעשה מתוקן",
@@ -97,5 +97,8 @@
    }
   }
  ],
- "report": "Pages v4_05_08 to v4_05_12 (pp. 81-85) done. Page 81 and the top of p. 82 finish a paragraph begun on an earlier page, so no row starts on p. 81; the last paragraph runs to the end of chapter 9 on v4_05_14 (p. 87, 'מן התלמוד'), and note 6 of p. 85 ends on v4_05_13. OCR faults fixed: ג/נ, ר/ד, ט/מ, ב/כ, worn vav read as yod, lost footnote digits (the call 1) after לרועץ on p. 82 is blank in the scan and was restored), and the catchword line on p. 81 merged with the signature. Editor to check: Pesaḥim צ: in note 2 (perhaps 91b), the unclosed parenthesis and the abbreviations in notes 1 and 6, and the list of 'about forty-nine' differences, which in fact runs to 50 items."
+ "report": "Pages v4_05_08 to v4_05_12 (pp. 81-85) done. Page 81 and the top of p. 82 finish a paragraph begun on an earlier page, so no row starts on p. 81; the last paragraph runs to the end of chapter 9 on v4_05_14 (p. 87, 'מן התלמוד'), and note 6 of p. 85 ends on v4_05_13. OCR faults fixed: ג/נ, ר/ד, ט/מ, ב/כ, worn vav read as yod, lost footnote digits (the call 1) after לרועץ on p. 82 is blank in the scan and was restored), and the catchword line on p. 81 merged with the signature. Editor to check: Pesaḥim צ: in note 2 (perhaps 91b), the unclosed parenthesis and the abbreviations in notes 1 and 6, and the list of 'about forty-nine' differences, which in fact runs to 50 items.",
+ "edits": [
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria, Weiss's text and the scans (scripts/apply_answers_gpt_6.py)"
+ ]
 }

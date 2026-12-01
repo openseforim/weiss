@@ -84,7 +84,7 @@
    "notes": {
     "1": {
      "he": "הערה 7",
-     "note": "Note 7 on p. 61 does not name Neubauer; probably an earlier note of the chapter is meant."
+     "note": "Note 7 on p. 61 does not name Neubauer. Weiss names this work in ch. 5, p. 52, note 14 (נייאבויער בחבורו Zur Geschichte des Karäismus, printed with Appiryon Asah, Leipzig 1866); the number 7 does not match."
     },
     "2": {
      "he": "כ\"י פ\"ב",
@@ -142,5 +142,8 @@
    }
   }
  ],
- "report": "Pages v4_04_21 to v4_04_25 (pp. 61-65) proofread and translated: Benjamin al-Nahawendi, the Karaites after him, and the start of Chapter Seven, whose first paragraph is finished on v4_04_26 (p. 66, to line 29). OCR had dropped the first body line of p. 62 and the third line of note 8; other fixes were the usual letter confusions (ג/נ, ר/ד, ה/ח, ו/י, ט/מ), lost words at line ends (ספרי, גם, הנה) and broken sigla in the dense notes 9-12. The editor should check: the printed misprints kept as printed (בדעו p. 62; ותם and כ\"ש in note 9; וכתותינו in note 13), the obscure בעלי הזית הנפש (p. 65), the siglum (רש\"פ שה) on p. 64, and Weiss's cross-reference 'note 7' in note 8."
+ "report": "Pages v4_04_21 to v4_04_25 (pp. 61-65) proofread and translated: Benjamin al-Nahawendi, the Karaites after him, and the start of Chapter Seven, whose first paragraph is finished on v4_04_26 (p. 66, to line 29). OCR had dropped the first body line of p. 62 and the third line of note 8; other fixes were the usual letter confusions (ג/נ, ר/ד, ה/ח, ו/י, ט/מ), lost words at line ends (ספרי, גם, הנה) and broken sigla in the dense notes 9-12. The editor should check: the printed misprints kept as printed (בדעו p. 62; ותם and כ\"ש in note 9; וכתותינו in note 13), the obscure בעלי הזית הנפש (p. 65), the siglum (רש\"פ שה) on p. 64, and Weiss's cross-reference 'note 7' in note 8.",
+ "edits": [
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria, Weiss's text and the scans (scripts/apply_answers_gpt_6.py)"
+ ]
 }

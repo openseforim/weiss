@@ -115,11 +115,11 @@
   {
    "page": "v4_02_14",
    "n": "9",
-   "en": "See *Sha'arei Tzedek*, gate 1, §23, the responsum of Rav Saadia Gaon on the matter of all who are fit for levirate marriage: already in the question they asked about all the possible cases, and he answers on everything and concludes that these laws are to be applied in all the ways and one must not change them. And there, gate 2, §1, on the laws of the get and its conditions, which covers most of the laws of the get; it seems to me that this responsum is by Rav Hai Gaon, for at its beginning he says that one must in the first place prepare the scroll so that it does not lack cutting, and if he wrote on the scroll and cut it afterwards it is a valid get; and this is the view of Rav Hai cited by the Ran on Gittin, chapter 2. There, part 5, gate 7, §25, he collected all the laws of those disqualified as witnesses, disqualified by kinship and disqualified by transgression, whether by Torah law or by rabbinic law; it is attributed to Rav Sherira Gaon, while in *Teshuvot Geonim Kadmonim* (Berlin ed., (5)608 [1848 CE]) §1 it is attributed to Rav Naḥshon. The difference between them in the style of the language is slight, and the discerning will understand that they are one, and that the one in Teshuvot ק\"ג⚠1 has been corrupted or forged. And in *Ḥemdah Genuzah* §113 Rav Tzemaḥ Gaon was asked about a gentile who put his hand into the wine of a Jew, and he answered and wrote to them: \"We have only noted a part, and have written for you the general rules of libation wine\"; and in *Teshuvot Geonim Kadmonim* §46 this responsum is written under the name of Mar Sar Shalom.",
+   "en": "See *Sha'arei Tzedek*, gate 1, §23, the responsum of Rav Saadia Gaon on the matter of all who are fit for levirate marriage: already in the question they asked about all the possible cases, and he answers on everything and concludes that these laws are to be applied in all the ways and one must not change them. And there, gate 2, §1, on the laws of the get and its conditions, which covers most of the laws of the get; it seems to me that this responsum is by Rav Hai Gaon, for at its beginning he says that one must in the first place prepare the scroll so that it does not lack cutting, and if he wrote on the scroll and cut it afterwards it is a valid get; and this is the view of Rav Hai cited by the Ran on Gittin, chapter 2. There, part 5, gate 7, §25, he collected all the laws of those disqualified as witnesses, disqualified by kinship and disqualified by transgression, whether by Torah law or by rabbinic law; it is attributed to Rav Sherira Gaon, while in *Teshuvot Geonim Kadmonim* (Berlin ed., (5)608 [1848 CE]) §1 it is attributed to Rav Naḥshon. The difference between them in the style of the language is slight, and the discerning will understand that they are one, and that the one in Teshuvot G[eonim] K[admonim]⚠1 has been corrupted or forged. And in *Ḥemdah Genuzah* §113 Rav Tzemaḥ Gaon was asked about a gentile who put his hand into the wine of a Jew, and he answered and wrote to them: \"We have only noted a part, and have written for you the general rules of libation wine\"; and in *Teshuvot Geonim Kadmonim* §46 this responsum is written under the name of Mar Sar Shalom.",
    "notes": {
     "1": {
      "he": "והך דבתשו' ק\"ג נשתבשה",
-     "note": "ק\"ג unclear: perhaps (Teshuvot Geonim) Kadmonim, or responsum 103; it is not clear which of the two attributions Weiss calls corrupted."
+     "note": "ק\"ג = (Teshuvot) Geonim Kadmonim (Berlin 1848), §1, where the responsum is ascribed to Rav Naḥshon; that is the version Weiss calls corrupted or forged."
     }
    }
   },
@@ -136,5 +136,8 @@
    "notes": {}
   }
  ],
- "report": "Pages 11-15 of vol. 4 proofread and translated; p. 11 continues the previous unit's paragraph (no new row there). OCR errors fixed were mostly ג/נ, ר/ד, ח/ת/ה, ו/י and broken words; the OCR dropped the first body line of p. 14, restored from the image. Editor should check: footnote 5's number is not printed (supplied), the word שרבן in note 5, דים on p. 16 (read as דקים), Graetz 'vol. 8' in note 2, and ק\"ג in note 9."
+ "report": "Pages 11-15 of vol. 4 proofread and translated; p. 11 continues the previous unit's paragraph (no new row there). OCR errors fixed were mostly ג/נ, ר/ד, ח/ת/ה, ו/י and broken words; the OCR dropped the first body line of p. 14, restored from the image. Editor should check: footnote 5's number is not printed (supplied), the word שרבן in note 5, דים on p. 16 (read as דקים), Graetz 'vol. 8' in note 2, and ק\"ג in note 9.",
+ "edits": [
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria, Weiss's text and the scans (scripts/apply_answers_gpt_6.py)"
+ ]
 }

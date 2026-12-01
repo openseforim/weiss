@@ -61,11 +61,11 @@
   {
    "page": "v3_03_13",
    "n": "1",
-   "en": "His father, R. Judah ha-Nasi, greatly extolled his wisdom and his Torah and called him \"the lamp of Israel\" (Arakhin 10b; Menaḥot 88b), and before his death handed over to him the orders of wisdom. Most of his give-and-take was with R. Ḥiyya Rabbah: see Yerushalmi Shabbat 7:2, Beitzah 3:2, and it is found further in several places in the Yerushalmi; and see Bavli Eruvin (40b), Menaḥot (86a), Ḥullin (46a). And it is found that he also engaged in give-and-take with Bar Kappara: see Berakhot (13b), Mo'ed Katan (47a).⚠1 But neither R. Ḥiyya Rabbah nor Bar Kappara treated him with honor, and therefore he was resentful toward them, as appears in Kiddushin (33a). And it appears that he was expert in the midrash of Scripture and in aggadah, and R. Ḥiyya, who was greater than he, studied before him in the aggadah of Midrash Tehillim, and to Bar Kappara he used to teach the midrash of Sifra (ibid., Kiddushin).",
+   "en": "His father, R. Judah ha-Nasi, greatly extolled his wisdom and his Torah and called him \"the lamp of Israel\" (Arakhin 10b; Menaḥot 88b), and before his death handed over to him the orders of wisdom. Most of his give-and-take was with R. Ḥiyya Rabbah: see Yerushalmi Shabbat 7:2, Beitzah 3:2, and it is found further in several places in the Yerushalmi; and see Bavli Eruvin (40b), Menaḥot (86a), Ḥullin (46a). And it is found that he also engaged in give-and-take with Bar Kappara: see Berakhot (13b), Mo'ed Katan (16a).⚠1 But neither R. Ḥiyya Rabbah nor Bar Kappara treated him with honor, and therefore he was resentful toward them, as appears in Kiddushin (33a). And it appears that he was expert in the midrash of Scripture and in aggadah, and R. Ḥiyya, who was greater than he, studied before him in the aggadah of Midrash Tehillim, and to Bar Kappara he used to teach the midrash of Sifra (ibid., Kiddushin).",
    "notes": {
     "1": {
-     "he": "מ\"ק (מז.)",
-     "note": "Tractate Mo'ed Katan has only 29 folios; the reference is wrong as printed (perhaps 17a or another tractate)."
+     "he": "מ\"ק (טז.)",
+     "note": "The scan reads טז. (16a). Mo'ed Katan 16a: R. Simeon son of Rabbi and Bar Kappara study together, and Rabbi takes offence at Bar Kappara ('Bar Kappara, I do not know you at all!')."
     }
    }
   },
@@ -81,6 +81,7 @@
  "seconds": 195,
  "cost": 0.2409,
  "edits": [
-  "01-Dec-2026: transliterations italicized (scripts/italics_pass.py, google/gemini-4-argon)"
+  "01-Dec-2026: transliterations italicized (scripts/italics_pass.py, google/gemini-4-argon)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria, Weiss's text and the scans (scripts/apply_answers_gpt_6.py)"
  ]
 }

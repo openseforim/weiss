@@ -100,7 +100,7 @@
   {
    "page": "v4_02_08",
    "n": "12",
-   "en": "Raavad also cites R. Isaac bar Yishai, and this is a scribal error; it should read Tzadok instead of Isaac. And I found in *Sefer ha-Eshkol* that it cites this explanation, on the words \"letters of permission,\" in the name of Rav Tzadok. But since this explanation is found in *Halakhot Gedolot* in the wording \"and the Rabbis explain,\" it is explicit that this is an early Gaon; and we have not found a Gaon named Tzadok except Rav Tzadok bar Ashi, and he is later than *Halakhot Gedolot*. However, the error⚠1 between Tzadok and Isaac is common; see *Mekhilta*, Yitro, chapter 1, and the *M. S.*⚠2 there, note 8.",
+   "en": "Raavad also cites R. Isaac bar Yishai, and this is a scribal error; it should read Tzadok instead of Isaac. And I found in *Sefer ha-Eshkol* that it cites this explanation, on the words \"letters of permission,\" in the name of Rav Tzadok. But since this explanation is found in *Halakhot Gedolot* in the wording \"and the Rabbis explain,\" it is explicit that this is an early Gaon; and we have not found a Gaon named Tzadok except Rav Tzadok bar Ashi, and he is later than *Halakhot Gedolot*. However, the error⚠1 between Tzadok and Isaac is common; see *Mekhilta*, Yitro, chapter 1, and the *Middot Soferim*⚠2 there, note 8.",
    "notes": {
     "1": {
      "he": "הטעות",
@@ -108,7 +108,7 @@
     },
     "2": {
      "he": "ובמ\"ס שם אות ח'",
-     "note": "Abbreviation מ\"ס kept; perhaps Weiss's own commentary in his Mekhilta edition (Vienna 1865). Check."
+     "note": "מ\"ס = Middot Soferim, Weiss's commentary in his edition of the Mekhilta (Vienna 1865), which he cites elsewhere as 'my book Middot Soferim'."
     }
    }
   },
@@ -137,5 +137,8 @@
    "notes": {}
   }
  ],
- "report": "Pages 6-10 of vol. 4 (v4_02_06 to v4_02_10) proofread and translated; the last paragraph (start of Chapter Two) was finished from v4_02_11 and the first five lines of v4_02_12. OCR errors fixed: the usual ג/נ, ח/ה/ת, ר/ד, ס/מ confusions, footnote calls read as quotes or apostrophes, broken spaced names (Rav Rabba, Rav Huna), and the last line of note 13 on p. 8, which the OCR had dropped. The editor should check the abbreviations ה\"ח (note 10) and מ\"ס (note 12), the reading נעמוד on p. 10, and the Sanhedrin 8a reference (p. 8), which should be 5a."
+ "report": "Pages 6-10 of vol. 4 (v4_02_06 to v4_02_10) proofread and translated; the last paragraph (start of Chapter Two) was finished from v4_02_11 and the first five lines of v4_02_12. OCR errors fixed: the usual ג/נ, ח/ה/ת, ר/ד, ס/מ confusions, footnote calls read as quotes or apostrophes, broken spaced names (Rav Rabba, Rav Huna), and the last line of note 13 on p. 8, which the OCR had dropped. The editor should check the abbreviations ה\"ח (note 10) and מ\"ס (note 12), the reading נעמוד on p. 10, and the Sanhedrin 8a reference (p. 8), which should be 5a.",
+ "edits": [
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria, Weiss's text and the scans (scripts/apply_answers_gpt_6.py)"
+ ]
 }

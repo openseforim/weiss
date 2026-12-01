@@ -68,7 +68,7 @@
   {
    "page": "v4_05_18",
    "n": "3",
-   "en": "In the books of the Karaites it is found that they strove to keep away from the expressions and the fixed terms that are in the books of our Sages of blessed memory, and invented for themselves new ones that are harsh to hear. I set out some of them here. Kabbalah [tradition] they called by various names: sevel ha-yerushah [the burden of inheritance], ha'atakah [transmission], edah [testimony], kibbuts [collection]. Mah matsinu [the inference \"what do we find\"] they called hippukh, and some called it gezerah shavah. Safek [doubt]: pugah⚠1. Inyan [matter]: ma'aneh. Meyuḥad [particular]: mushgal⚠2. Laddun [to infer]: lehakkish. Derekh mashal [by way of parable]: derekh ma'avar. Takhlit [purpose]: tsediyyah. Romez [hints]: marmiz. Tena'ah [condition]: ho'alah. Tanokh⚠3: nihul le-at. Reshut or hetter [permission]: ibbur. Gadol [adult]: boger. Gezerat shavah: hekkesh ha-erekh. Sevarah [reasoning]: derekh hagbarah. Umdana [estimate]: derekh hakravah. Ḥilluk [distinction]: perek. Hokhaḥah or re'ayah [proof]: ishur. Ḥal, yaḥul [to fall due]: karah, yikreh. And many more like these are found. Out of their contempt for the language of our Sages of blessed memory: [our Sages] used the verb harah [to be pregnant] also of any pregnant animal, and said that a pregnant [animal] is forbidden to be slaughtered because of \"it and its young\" [Leviticus 22:28], something found nowhere in Scripture except of a woman; and they praised⚠4 [the word] me'ubberah in the language of the Sages as pure biblical language, in the sense of \"his bull genders [ibbar] and does not fail\" [Job 21:10].",
+   "en": "In the books of the Karaites it is found that they strove to keep away from the expressions and the fixed terms that are in the books of our Sages of blessed memory, and invented for themselves new ones that are harsh to hear. I set out some of them here. Kabbalah [tradition] they called by various names: sevel ha-yerushah [the burden of inheritance], ha'atakah [transmission], edah [testimony], kibbuts [collection]. Mah matsinu [the inference \"what do we find\"] they called hippukh, and some called it gezerah shavah. Safek [doubt]: pugah⚠1. Inyan [matter]: ma'aneh. Meyuḥad [particular]: mushgal⚠2. Laddun [to infer]: lehakkish. Derekh mashal [by way of parable]: derekh ma'avar. Takhlit [purpose]: tsediyyah. Romez [hints]: marmiz. Tena'ah [condition]: ho'alah. Tanokh⚠3: nihul le-at. Reshut or hetter [permission]: ibbur. Gadol [adult]: boger. Gezerat shavah: hekkesh ha-erekh. Sevarah [reasoning]: derekh hagbarah. Umdana [estimate]: derekh hakravah. Ḥilluk [distinction]: perek. Hokhaḥah or re'ayah [proof]: ishur. Ḥal, yaḥul [to fall due]: karah, yikreh. And many more like these are found. Out of their contempt for the language of our Sages of blessed memory: [our Sages] used the verb harah [to be pregnant] also of any pregnant animal, and said that a pregnant [animal] is forbidden to be slaughtered because of \"it and its young\" [Leviticus 22:28], something found nowhere in Scripture except of a woman; and they forgot⚠4 that me'ubberah in the language of the Sages is pure biblical language, in the sense of \"his bull genders [ibbar] and does not fail\" [Job 21:10].",
    "notes": {
     "1": {
      "he": "ספק—פוגה",
@@ -83,11 +83,14 @@
      "note": "First term read תנוך; perhaps חנוך. Left untranslated."
     },
     "4": {
-     "he": "ושבחו כי מעוברה",
-     "note": "Subject of ושבחו is unclear: Weiss seems to say that the Sages' מעוברה is good biblical Hebrew (from עבר, Job 21:10) against the Karaite complaint."
+     "he": "ושכחו כי מעוברה",
+     "note": "The scan reads ושכחו, 'and they forgot': the Karaite critics forgot that the Sages' מעוברה is good biblical Hebrew (from עבר, Job 21:10)."
     }
    }
   }
  ],
- "report": "Pages v4_05_18 to v4_05_21 (pp. 91-94) proofread and translated up to the end of Chapter Ten (v4_05_21:15); three paragraph rows and footnote 3 of v4_05_18. The OCR dropped the first line of v4_05_18 and of v4_05_21 and the last line of v4_05_20; usual letter errors (ר/ד, ח/ה/ת, ב/כ, ו/י) fixed. v4_05_20 has heavy show-through from the verso: the editor should check the Hadassi quotation (lines 12-15, notes 3-5 of row 2) and the words flagged in row 3; the note number on v4_05_18 is printed like 8 but is 3 by the chapter's sequence. v4_05_21 has no footnotes."
+ "report": "Pages v4_05_18 to v4_05_21 (pp. 91-94) proofread and translated up to the end of Chapter Ten (v4_05_21:15); three paragraph rows and footnote 3 of v4_05_18. The OCR dropped the first line of v4_05_18 and of v4_05_21 and the last line of v4_05_20; usual letter errors (ר/ד, ח/ה/ת, ב/כ, ו/י) fixed. v4_05_20 has heavy show-through from the verso: the editor should check the Hadassi quotation (lines 12-15, notes 3-5 of row 2) and the words flagged in row 3; the note number on v4_05_18 is printed like 8 but is 3 by the chapter's sequence. v4_05_21 has no footnotes.",
+ "edits": [
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria, Weiss's text and the scans (scripts/apply_answers_gpt_6.py)"
+ ]
 }
