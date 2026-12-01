@@ -1,4 +1,4 @@
-# Hard questions on I. H. Weiss, *Dor Dor ve-Dorshav*, vols. 1–3: a request for help
+# Hard questions on I. H. Weiss, *Dor Dor ve-Dorshav*, vols. 1–4: a request for help
 
 **For:** frontier models (GPT, Gemini, Codex). **From:** Ezra Brand, Open Seforim (openseforim.org/weiss/),
 01-Dec-2026.
@@ -8,7 +8,7 @@
 Isaac Hirsch Weiss (1815–1905), *Dor Dor ve-Dorshav*, the first full history of the Oral Law in Hebrew (Vienna
 1871–91, five volumes). Our base text is the Daat virtual library scan of a later printing (vol. 1 cites vols. 4–5,
 so after 1891). We OCR'd it with Kraken, proofread every line against the scan, and translated it paragraph by
-paragraph. Done: vol. 1 (from the Bible to the destruction of the Second Temple), vol. 2 (from the destruction to the close of the Mishnah and the Tannaitic midrashim), vol. 3 (the Amoraim and the Talmud); 85 parts.
+paragraph. Done: vol. 1 (from the Bible to the destruction of the Second Temple), vol. 2 (from the destruction to the close of the Mishnah and the Tannaitic midrashim), vol. 3 (the Amoraim and the Talmud); 95 parts.
 
 **The type.** A small, worn square type, smaller still in Weiss's footnotes. The letters most easily confused are
 **ג/נ**, **ר/ד**, **ח/ה/ת**, **ז/ו**, **ט/מ**, **ס/ם**, **ב/כ**. Talmud folios are printed in Hebrew numerals with
@@ -39,10 +39,10 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ## Contents
 
-- **A. Readings: letters, words and figures that are unclear in the print** (266 questions)
-- **B. References: Weiss's citation does not fit the source as we find it** (22 questions)
-- **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (5 questions)
-- **D. Sense: phrases whose meaning or construction is uncertain** (17 questions)
+- **A. Readings: letters, words and figures that are unclear in the print** (320 questions)
+- **B. References: Weiss's citation does not fit the source as we find it** (24 questions)
+- **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (10 questions)
+- **D. Sense: phrases whose meaning or construction is uncertain** (20 questions)
 
 
 ## A. Readings: letters, words and figures that are unclear in the print
@@ -1855,6 +1855,20 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** OCR read כ"ז; the scan seems to show כ"ו. Editor may check.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_09_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume209.pdf#page=22) · [reader](https://openseforim.org/weiss/part-53.html#n2)
 
+#### P53-7 (vol. 2, p. 201; Weiss's note 2)
+
+- **Hebrew:** כתנחומא פ' בא עד סוף פ' בשלח וקצת מפ' יתרו
+- **Our English:** v2_09_18:2) The *Halakhot Gedolot*, at the end of its book, is the first to mention the Mekhilta by name: "Mekhilta of Ve-Elleh Shemot." In the Tanḥuma, from portion Bo to the end of portion Be-Shallaḥ and part of portion Yitro,⚠7 it is called "Mekhilta of R. Ishmael." In *Seder Tanna'im va-…
+- **Our note now:** Read בתנחומא. Lauterbach (Mekilta de-Rabbi Ishmael, vol. 1, p. xxxiv, no. 15) lists the first printing of the Tanḥuma (Constantinople 1522), 'in which is embodied a whole section of the Mekilta'; the portions Weiss gives are presumably that section.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_09_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume209.pdf#page=18) · [reader](https://openseforim.org/weiss/part-53.html#n7)
+
+#### P53-11 (vol. 2, p. 203; Weiss's note 3)
+
+- **Hebrew:** ועוד ס"ו
+- **Our English:** …d if any harm follow" [Exodus 21:23]: harm means only death; this follows the midrash of R. Eleazar ben Pedat in Ketubot (33b). Ibid., ch. 17: "he shall surely pay a dowry for her" [Exodus 22:15]: I might understand, etc., and further, an *a fortiori* argument⚠11, etc.; all this was taught according to the derashah of Rava…
+- **Our note now:** The print is unclear (ס"ו or פ"ו); read ק"ו, קל וחומר. In the Mekhilta (Nezikin 17, Sefaria 17:8-10) 'I might understand' (שומע אני) is followed two paragraphs later by 'further, an a fortiori argument' (עוד קל וחומר), in the order of Weiss's two excerpts.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_09_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume209.pdf#page=20) · [reader](https://openseforim.org/weiss/part-53.html#n11)
+
 #### P53-14 (vol. 2, p. 207; Weiss's note 1)
 
 - **Hebrew:** הנסיחו
@@ -2096,6 +2110,400 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_12_27.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume312.pdf#page=27) · [reader](https://openseforim.org/weiss/part-84.html#n3)
 
 
+### Part 85: Chapter One: The Saboraim and the first Geonim (vol. 4)
+
+#### P85-4 (vol. 4, p. 3; Weiss's note 1)
+
+- **Hebrew:** וה"נ
+- **Our English:** v4_02_03:1) Rav Sherira Gaon counts one more after Rav Simona, namely Rav Rabbai of Rov, and he alludes to the Gemara of Sanhedrin (43a), and [it reads] thus:⚠4 "And if they do not donate of their own, from whose [funds]?…
+- **Our note now:** Print unclear (וה"נ / וח"נ); read as והכי נמי, 'and so it reads'.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_02_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume402.pdf#page=3) · [reader](https://openseforim.org/weiss/part-85.html#n4)
+
+#### P85-6 (vol. 4, p. 5; Weiss's note 6)
+
+- **Hebrew:** בני'
+- **Our English:** …r of the enactment concerning the rebellious wife (moredet), which we shall cite below. According to all, Mar Rav Rabba in Pumbedita enacted it; and in the opinion of Rav Sherira Gaon this Rabba was not one of the Saboraim. And to this agrees the [text of the]⚠6 responsa of the Geonim in *Sha'arei Ẓedek*, part 4, no. 15: t…
+- **Our note now:** Abbreviation unclear in the print; rendered by sense ('the text of').
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_02_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume402.pdf#page=5) · [reader](https://openseforim.org/weiss/part-85.html#n6)
+
+#### P85-7 (vol. 4, p. 7; Weiss's note 10)
+
+- **Hebrew:** ה"ח
+- **Our English:** …betrothal. However, the Rosh, on chapter 2 of Yevamot, §3, did not write so, and he disagrees with Maimonides. But I have already said that before Maimonides there was not only the responsum of Rav Natronai, and the one who disagrees with him, which the H. Ḥ.⚠7, the Rosh and the Rif cited, but also the responsum before us…
+- **Our note now:** Abbreviation unclear in the print (ה"ח); perhaps the halakhic work that cites Rav Natronai's responsum. Check.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_02_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume402.pdf#page=7) · [reader](https://openseforim.org/weiss/part-85.html#n7)
+
+
+### Part 86: Chapter Two: The position of the Geonim in general (vol. 4)
+
+#### P86-5 (vol. 4, p. 14; Weiss's note 5)
+
+- **Hebrew:** שרבן כהלכה לממ"ס
+- **Our English:** v4_02_14:5) There is no need for examples: wherever one opens one of the books of responsa of the Geonim one finds an example. But we note the responsum of R. Yehudai, which ⚠5 [treats the matter] as a halakhah [given] to Moses at Sinai.…
+- **Our note now:** שרבן so printed, sense unclear (perhaps a misprint, e.g. שדנן 'which judged it'); the responsum is not identified. The number 5) is not visible in the print; supplied from the call in the text.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_02_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume402.pdf#page=14) · [reader](https://openseforim.org/weiss/part-86.html#n5)
+
+#### P86-12 (vol. 4, p. 18; Weiss's note 15)
+
+- **Hebrew:** ש"ה סי' ל"ט)
+- **Our English:** …olot*, and below we shall see that the author of the *She'iltot* also copies from it. It is true that in their responsa they cited it only rarely, and this because in ruling they followed only the Babli; as Rav Hai wrote to Rav Naḥshon ben Berekhiah⚠11 (Sh. H.⚠12 §39): "We rely on our Talmud, and where it decides here, we d…
+- **Our note now:** abbreviation unclear and the opening parenthesis is missing in print; possibly ש"ת (Sha'arei Teshuvah).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_02_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume402.pdf#page=18) · [reader](https://openseforim.org/weiss/part-86.html#n12)
+
+
+### Part 87: Chapter Three: R. Simeon Kayyara; R. Aḥai of Shabḥa; the academy of Pumbedita to the end of the sixth century [of the fifth millennium, 840 CE] (vol. 4)
+
+#### P87-2 (vol. 4, p. 24; row 7)
+
+- **Hebrew:** ותהי הזרע למחלוקת
+- **Our English:** Because of this stumbling block, quarrels sometimes flared up among the sages too, and it became the seed⚠2 of dispute in the academy, and there was no peace in its path…
+- **Our note now:** Print reads הזרע; subject unclear (the stumbling block or the quarrel); rendered 'it became the seed of dispute'.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=5) · [reader](https://openseforim.org/weiss/part-87.html#n2)
+
+#### P87-5 (vol. 4, p. 26; row 7)
+
+- **Hebrew:** עקרי הגאונים
+- **Our English:** …hese disputes, which flared up time after time, became in the end a great harm to the honor of the academies and a harm to the raising of the Torah and to its preservation, for many of the sages, and also of the people, came to loathe and resent the principles⚠5 of the Geonim and the harshness of their conduct, and many tu…
+- **Our note now:** Print reads עקרי ('principles'); perhaps a misprint for a word meaning 'perverseness' (עקשות); rendered literally.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=7) · [reader](https://openseforim.org/weiss/part-87.html#n5)
+
+#### P87-10 (vol. 4, p. 23; Weiss's note 9)
+
+- **Hebrew:** כתיב הכא לחם יומים
+- **Our English:** …author's own midrash. Further there: "The Sabbath was given only for eating and drinking; also for the world to come," etc. Further there, on the verse "See, for the Lord has given you the Sabbath," etc. [Exodus 16:29]: "here it is written, bread of two days."⚠10 All these he expounded himself, and so very many more. And se…
+- **Our note now:** Print unclear (הבא/הכא להם); read הכא לחם יומים, the phrase of Exodus 16:29.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=4) · [reader](https://openseforim.org/weiss/part-87.html#n10)
+
+#### P87-11 (vol. 4, p. 24; Weiss's note 10)
+
+- **Hebrew:** ציפורתא דצידין ליה בדבוקה בהר גפא
+- **Our English:** …(c) In the laws of firstlings and fish: "And it is forbidden to eat the eggs of an unclean bird," etc. — *Halakhot Gedolot*, p. 96a–b, and in *Halakhot Pesukot* all in confusion. (d) And in the laws of terefot: "a bird that is caught by the joint of the wing"⚠11 — all is found as written and in its wording in *Halakhot Ged…
+- **Our note now:** Aramaic quotation, print partly unclear (בהר for בהדי?); rendering tentative.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=5) · [reader](https://openseforim.org/weiss/part-87.html#n11)
+
+
+### Part 88: Chapter Four: Mar Rav Yehudai bar Naḥman, to the end of the sixth century [to (4)600, 840 CE] (vol. 4)
+
+#### P88-4 (vol. 4, p. 40; row 12)
+
+- **Hebrew:** האשכול ח"א 1
+- **Our English:** …him and said that in the later generations one cannot rely on the discernment of the daughters of Israel to distinguish between an easy and a hard birth, and therefore in every case she needs seven clean days (*Ḥemdah Genuzah*, no. 68; *Ha-Eshkol*, part 1, 1;⚠4 Mordecai, Laws of Niddah 738). And now, on the basis of these…
+- **Our note now:** The page number after ח"א is partly broken in the print (1 followed by a mark); check the scan.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_21.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=21) · [reader](https://openseforim.org/weiss/part-88.html#n4)
+
+#### P88-5 (vol. 4, p. 28; Weiss's note 2)
+
+- **Hebrew:** ש"ד סי' ס"ט
+- **Our English:** …4, gate 2, §21: a fixed halakhah on the matter of interest. Gate 3, §15: a responsum on an actual case, and he decided without proof. Ibid., §34 and §54, and likewise in part 5, gate 8, §10: a responsum with the bringing of a proof; and likewise there, gate 4,⚠5 §69 and §70. In the *Teshuvot ha-Geonim*, Constantinople ed.,…
+- **Our note now:** The gate number is unclear in the print (ש"ר / ש"ד); read ש"ד, gate 4.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=9) · [reader](https://openseforim.org/weiss/part-88.html#n5)
+
+#### P88-13 (vol. 4, p. 35; Weiss's note 15)
+
+- **Hebrew:** אגרות של רשות פסקי דרשואתא
+- **Our English:** v4_03_16:15) Graetz copies several anonymous halakhot which in his view are taken from responsa of later Geonim. a) *Halakhot Gedolot* (33d): "And the Rabbis explain: optional letters, rulings of the authorities,"⚠13 and it is found in a responsum of Rav Sar Shalom (see p. 81);…
+- **Our note now:** Rendering uncertain; the words gloss 'optional letters' (iggerot shel reshut) as decisions of the authorities.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=16) · [reader](https://openseforim.org/weiss/part-88.html#n13)
+
+#### P88-17 (vol. 4, p. 37; Weiss's note 17)
+
+- **Hebrew:** באיכת רבתי
+- **Our English:** …word Bavela: read be-kallah [in the kallah]; and *Halakhot Gedolot* has a scribal error in "the rabbis said to him": read "he said to the rabbis." The correct reading is that of Rosh, Gittin ch. 2, no. 26, except that the reading there is "in the great Ikhat,"⚠17 which is an evident error; and in Ran the correct reading sta…
+- **Our note now:** As printed; probably a corruption of בכלה רבתא.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=18) · [reader](https://openseforim.org/weiss/part-88.html#n17)
+
+#### P88-19 (vol. 4, p. 37; Weiss's note 19)
+
+- **Hebrew:** סי' ת'
+- **Our English:** v4_03_18:19) See *Sha'arei Ẓedek*, part 1, gate 1, no. ת'⚠19, a responsum of Rav Kohen Ẓedek concerning a relative who bro…
+- **Our note now:** The print reads ת' (400), too high a number for this gate; perhaps ח' (8).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=18) · [reader](https://openseforim.org/weiss/part-88.html#n19)
+
+#### P88-20 (vol. 4, p. 37; Weiss's note 19)
+
+- **Hebrew:** בחכם שמת הכל קרוביו
+- **Our English:** …n Ẓedek concerning a relative who brought the get; he ruled that it is valid, and gave a fine reason for the matter in deep reasoning. See further there, gate 4, no. 14, a responsum of Rav Moses Gaon on a sage who died, [whether] all his relatives [mourn him];⚠20 and no. 15, from Rav Ẓadok, on one who erred in mourning. The…
+- **Our note now:** Print unclear (חכל); read הכל, 'all are his relatives', i.e. all mourn a sage.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=18) · [reader](https://openseforim.org/weiss/part-88.html#n20)
+
+
+### Part 89: Chapter Five: The rise of the Karaite religion (vol. 4)
+
+#### P89-8 (vol. 4, p. 54; row 15)
+
+- **Hebrew:** דבר אלא ישתה מכל מקום מחולל
+- **Our English:** …or the like, so that it is the *dukhifat* of the Torah [Leviticus 11:19] (Appendices 4a,⚠7 and see *Ha-Mivḥar* and *Keter Torah*, portion Shemini). Likewise Anan requires "preparation" in everything, so that one may not drink from any source on [the Sabbath],⚠8 nor [eat] even what falls from the trees, of the fruit that i…
+- **Our note now:** Print clear but sense unclear: אלא = שלא, and מחולל read as 'from any source'; perhaps a misprint.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=14) · [reader](https://openseforim.org/weiss/part-89.html#n8)
+
+#### P89-12 (vol. 4, p. 43; Weiss's note 3)
+
+- **Hebrew:** ר"ח קראי
+- **Our English:** v4_04_03:3) The term "Karaite" [kara'i] is found in several places in the Talmud, as in "R. Ḥ. Kara'i"⚠12; and likewise "masters of Scripture," as in: "The vine: these…
+- **Our note now:** Abbreviated name left as printed; perhaps R. Ḥanina Kara (the Bible reader).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=3) · [reader](https://openseforim.org/weiss/part-89.html#n12)
+
+#### P89-13 (vol. 4, p. 44; Weiss's note 4)
+
+- **Hebrew:** במדרשו
+- **Our English:** …e exalted title "the holy academies." And in the responsum of Rav Sherira Gaon at the beginning of the responsa collection *Sha'arei Tzedek* he wrote: "Their words (that is, all the words of the Geonim) are the words of the living God, and even by the teaching⚠13 of Moses, master of the prophets, they would not be moved fro…
+- **Our note now:** Small type, unclear in the scan; read במדרשו.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=4) · [reader](https://openseforim.org/weiss/part-89.html#n13)
+
+#### P89-19 (vol. 4, p. 47; Weiss's note 8)
+
+- **Hebrew:** והכם בספר בריתא שלו הנק' מחוצה, מספרת באר היטב
+- **Our English:** …there are in it newly coined phrases, such as "the life of the soul after death," "there is not enough to explain half of salvation"; and he wrote there: "see his words (of R. P. b. Y.⚠18) and ... in his book of ... called *Meḥutzah*, which relates it clearly"⚠19. The source of this is in *Eshkol ha-Kofer*, and there he use…
+- **Our note now:** small type damaged; והכם and בריתא uncertain, rendering tentative
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=7) · [reader](https://openseforim.org/weiss/part-89.html#n19)
+
+
+### Part 90: Chapter Six: The Karaites to the end of the sixth century [of the fifth millennium, i.e. to c. 840 CE] (vol. 4)
+
+#### P90-1 (vol. 4, p. 55; row 3)
+
+- **Hebrew:** הידוע בסתנאי ש־ גן המלך
+- **Our English:** …*, note 13, p. 186). In the opinion of others Ganai Barukh was a disciple of Anan (*Oraḥ Tzaddikim* 25a). And some place him earlier still and say: "We have a tradition that in the days of our lord ... Gani Barukh the Nasi, the exilarch, known as Bustanai, ...⚠1 the king, may his Rock preserve him, son of ... Ḥanani the Na…
+- **Our note now:** Printed with a gap, ש־ גן; the word (perhaps a form of 'son-in-law of the king' or a corrupt word in the quoted source) is unclear. Left untranslated as '...'.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=15) · [reader](https://openseforim.org/weiss/part-90.html#n1)
+
+#### P90-4 (vol. 4, p. 57; row 4)
+
+- **Hebrew:** ועשה התורה סחרו
+- **Our English:** …ittle of the events of his life. He tells us that he was also called by the name Rav Aḥa; that he was an orphan boy, abandoned in the city, and lost the inheritance of his fathers and his estate. But from his youth he toiled and made the Torah his merchandise;⚠4 he wandered through the countries and learned languages; his…
+- **Our note now:** The print is unclear between סחרו ('his merchandise') and סתרו ('his hiding place', OCR); read סחרו.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_17.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=17) · [reader](https://openseforim.org/weiss/part-90.html#n4)
+
+#### P90-10 (vol. 4, p. 59; row 5)
+
+- **Hebrew:** ושאר הספירים הבאים בתורה
+- **Our English:** …*Eshkol ha-Kofer* is built on this principle. The author of the Index (*ha-Mafteḥot*) to this book wrote in his introduction that the author came to teach and inform the student that all the commandments, statutes, judgments and teachings and the other matters⚠10 that come in the Torah are all included under the Ten Command…
+- **Our note now:** Printed הספירים; probably הספורים, 'narratives'. Rendered 'the other matters'.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_19.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=19) · [reader](https://openseforim.org/weiss/part-90.html#n10)
+
+#### P90-13 (vol. 4, p. 60; row 6)
+
+- **Hebrew:** בנספחות 1(!)
+- **Our English:** …red their lives with bans, excommunications and anathemas (*Seder Rav Amram* 38b), and according to the statement of the Karaites the Rabbanites overpowered the Karaites with ban and anathema and through foreign rulers (Sahl ben Maṣliaḥ, in the Appendices 1(!)⚠13), this was not from fear that they would prevail, but accordi…
+- **Our note now:** Printed so, with an exclamation mark in parentheses; the page reference is unclear.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=20) · [reader](https://openseforim.org/weiss/part-90.html#n13)
+
+#### P90-16 (vol. 4, p. 64; row 11)
+
+- **Hebrew:** (רש"פ שה)
+- **Our English:** …, p. 22). But he did not mean to inform us by this that up to his time the Karaites were divided into four sects, the sect of Anan, the sect of Benjamin, the sect of the Karaites after him, and the sect of those who came from east and west (R. S. Pinsker, p. 5⚠16); this is vanity and a striving after wind. Salmon ben Jeroha…
+- **Our note now:** Siglum and figure as printed; read as R. Simḥah Pinsker, *Likkutei Kadmoniyyot*, p. 5 (שה = צד ה?).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=24) · [reader](https://openseforim.org/weiss/part-90.html#n16)
+
+#### P90-17 (vol. 4, p. 57; Weiss's note 3)
+
+- **Hebrew:** ובפתרונים נמוגים
+- **Our English:** …seem right to me at all. For what Nissi wrote, that he wrote in the Hebrew language and not in Aramaic, which is a language of reproach on whose account the Hebrews forgot their language, and therefore in Scripture they err, in interpretations they melt away,⚠17 and from the plain sense they turn back—this does not refer t…
+- **Our note now:** The print is unclear (OCR נמונים); read נמוגים, 'melt away'.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_17.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=17) · [reader](https://openseforim.org/weiss/part-90.html#n17)
+
+#### P90-22 (vol. 4, p. 62; Weiss's note 9)
+
+- **Hebrew:** משבועת ותם
+- **Our English:** …. they write their crafts, and if their craft is the same, they write the street of their house, etc." (1d): exactly as in the Mishnah and Gemara, Bava Batra 172a. "A bailee stipulates to be exempt from an oath; a paid bailee and a hirer from the oath, and ותם⚠22 and the borrower from paying" (2d): Mishnah (Bava Metzi'a 94)…
+- **Our note now:** Printed so; ותם is unclear. The Mishnah (Bava Metzi'a 94a) has שומר חנם; perhaps a misprint for וחנם.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=22) · [reader](https://openseforim.org/weiss/part-90.html#n22)
+
+#### P90-23 (vol. 4, p. 62; Weiss's note 9)
+
+- **Hebrew:** כ"ש (ג' ע"ג)
+- **Our English:** …tc." (3a): all of it from the Gemara, Kiddushin (42a) and Gittin (52a), and like Abba Saul there. "One whose heir went abroad ... and he wrote his property over to another, and afterwards his heir came, his gift is no gift ... unless he left something ..." כ"ש⚠23 (3c): from the Gemara (Bava Batra 146b). "A man writes his na…
+- **Our note now:** Printed so; כ"ש unclear, perhaps a misprint for מ"ב (*Mas'at Binyamin*).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=22) · [reader](https://openseforim.org/weiss/part-90.html#n23)
+
+#### P90-24 (vol. 4, p. 63; Weiss's note 11)
+
+- **Hebrew:** הערה 9
+- **Our English:** …up against me, it testifieth to my face*" [Job 16:8]. Ibid. (6a): "A creditor may subdue his young sons to himself as slaves, as it is said: *and the creditor is come to take unto him my two children to be bondmen*" [2 Kings 4:1]; and see below, ch. 7, note 9⚠24. Ibid. (6a): "He who violates a virgin shall give her father…
+- **Our note now:** The small superscript figure is unclear in the scan; read 9.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_23.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=23) · [reader](https://openseforim.org/weiss/part-90.html#n24)
+
+#### P90-25 (vol. 4, p. 63; Weiss's note 13)
+
+- **Hebrew:** וכתותינו
+- **Our English:** …bbah: "*et ha-shamayim* [the heaven]: to include the sun and the moon, etc.," and he expounded it to include the angels. For so Hadassi explained his words: "*et*: His Glory and His hosts, with the upper heavens; *ve-et ha-aretz* [and the earth]: and our hosts⚠25, all our creatures ... each and every one on its day, in the…
+- **Our note now:** Printed so, after וכתותיו on the page before; perhaps read וכתותיו, 'His hosts'.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_23.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=23) · [reader](https://openseforim.org/weiss/part-90.html#n25)
+
+
+### Part 91: Chapter Seven: The Karaites' principles of learning (vol. 4)
+
+#### P91-3 (vol. 4, p. 66; row 4)
+
+- **Hebrew:** הם אתים ונהולים
+- **Our English:** …ee his introduction to his book of commandments, *Gan Eden*): "The commandments of reason—their beauty demands their obligation; and the commandments of the Torah—their obligation demands their beauty ... But the commandments of the Torah are signs and customs⚠3, and for all of them one must ask: Why?" The intent of his wo…
+- **Our note now:** Read as printed; the words are unclear in the scan and in sense. Perhaps a misprint (for example שמעיות ונהוגות, 'received and customary'). Rendered 'signs and customs' as a guess.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_26.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=26) · [reader](https://openseforim.org/weiss/part-91.html#n3)
+
+#### P91-4 (vol. 4, p. 67; row 4)
+
+- **Hebrew:** (ר' ישועה בג"ע מ"ד ע"א)
+- **Our English:** …us from the statute of Egypt, to whom the slaughter of sheep was an abomination, He commanded to slaughter sheep" (*ha-Mivḥar*, Bo, 18a), for the Egyptians thought that their land stood under the sign of the Ram, and made it a god (R. Jeshua, in *Gan Eden* 44a⚠4). In this manner they gave a reason for the service of the Da…
+- **Our note now:** As printed: R. Jeshua cited 'in Gan Eden', which is R. Aaron ben Elijah's book; perhaps R. Jeshua quoted in Gan Eden.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_27.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=27) · [reader](https://openseforim.org/weiss/part-91.html#n4)
+
+#### P91-5 (vol. 4, p. 67; row 5)
+
+- **Hebrew:** בעבור נדע מרחק
+- **Our English:** …xtension or their limitation: all this is counted as though it were written explicitly in the Torah, and it has the law of Torah. To multiply words about this principle would indeed be superfluous; nevertheless we must bring a few examples, so that we may know⚠5 in what way they made use of it. Anan laid down a statute tha…
+- **Our note now:** The word after נדע is unclear in the scan (OCR מרתם); read מרחק, 'from afar'. Left untranslated as a filler.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_27.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=27) · [reader](https://openseforim.org/weiss/part-91.html#n5)
+
+#### P91-6 (vol. 4, p. 68; row 5)
+
+- **Hebrew:** ר"ע
+- **Our English:** …oes not save him, he is a murderer, as it is said: "Deliver them that are drawn to death, and those that are ready to be slain, if you forbear" [Proverbs 24:11]; and all these are included in the commandment "You shall not murder" (*Eshkol ha-Kofer*, §269; R"A⚠6, *Gan Eden*, Laws of Damages). In these, at any rate, we see…
+- **Our note now:** As printed between the Eshkol ha-Kofer and Gan Eden references; not resolved (perhaps a misprint for a name or section).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_28.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=28) · [reader](https://openseforim.org/weiss/part-91.html#n6)
+
+#### P91-7 (vol. 4, p. 69; row 7)
+
+- **Hebrew:** מצדיית השליח
+- **Our English:** …, they had no strength to sustain their religion without tradition. And if we examine the matter with open eyes, we find no difference at all between what they say, "Such and such we hold from the yoke of inheritance," or "So it is known from the righteousness⚠7 of the Apostle, peace be upon him, and it is that to which al…
+- **Our note now:** Read as printed in the scan (OCR the same); the word is unclear, perhaps מצדקת or a misprint. 'The Apostle' is Moses in Karaite usage.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_29.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=29) · [reader](https://openseforim.org/weiss/part-91.html#n7)
+
+#### P91-8 (vol. 4, p. 71; row 9)
+
+- **Hebrew:** הקדמת כ"ת ד"מ ז' ע"א
+- **Our English:** …abbis make as a fence, a safeguard and an enactment is not included in "according to the law which they shall teach you"; rather it is against the Torah, which said "you shall not add, nor diminish" (*Eshkol ha-Kofer* 66d; introduction to *Keter Torah*, D"M 7a⚠8; and in many places in their books). Now the aim of our inqui…
+- **Our note now:** ד"מ is kept as printed; it also stands before the folio of *Matteh Elohim* on p. 73. Probably an edition or folio mark; not resolved.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_31.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=31) · [reader](https://openseforim.org/weiss/part-91.html#n8)
+
+#### P91-12 (vol. 4, p. 68; Weiss's note 5)
+
+- **Hebrew:** (מ"ק כו)
+- **Our English:** …sukkah higher than twenty [cubits] is invalid: "and there shall be a sukkah for a shadow in the daytime" [Isaiah 4:6] (Sukkah 2a). "Whence the seven [days] of mourning? For it is written: 'And I will turn your feasts into mourning'" [Amos 8:10] (Mo'ed Katan 26⚠12). And "most of the laws of mourning we learned from the words…
+- **Our note now:** As printed (the figure is unclear in the scan); the derivation from Amos 8:10 is in Mo'ed Katan 20a.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_28.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=28) · [reader](https://openseforim.org/weiss/part-91.html#n12)
+
+
+### Part 92: Chapter Eight: The rules and principles by which the Karaites expounded, and their different interpretations (vol. 4)
+
+#### P92-2 (vol. 4, p. 77; row 7)
+
+- **Hebrew:** ובפירוש אמר בעל המבחר (כ"ת)
+- **Our English:** …R. Ishmael (see *Mivḥar* and *Keter Torah*, Mishpatim). And on "and they shall spread the cloth" they said that the correct view is that the matter is by witnesses (*Keter Torah*, section Ki Tetze); and the author of the *Mivḥar* said explicitly (*Keter Torah*⚠2) that according to some of them it is a parable (see there in…
+- **Our note now:** As printed: the author of the *Mivḥar* is cited with the siglum of *Keter Torah*. Kept; perhaps 'Mivḥar, Ki Tetze' was meant.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=4) · [reader](https://openseforim.org/weiss/part-92.html#n2)
+
+#### P92-4 (vol. 4, p. 79; row 8)
+
+- **Hebrew:** נאמר כאן ורחץ בשרו במים ונאמר להלן ורחץ בשרו במים
+- **Our English:** …d that the washing of one unclean with an uncleanness until evening must be in running water, from one unclean by the uncleanness of a corpse: it is said here "and he shall bathe his flesh in water," and it is said there "and he shall bathe his flesh in water"⚠4; just as there running water, so here running water (*Gan Ede…
+- **Our note now:** Both quotations as printed; probably Leviticus 15 (uncleanness until evening) and Numbers 19:19 (corpse uncleanness), whose wording differs slightly. No reference added.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=6) · [reader](https://openseforim.org/weiss/part-92.html#n4)
+
+#### P92-5 (vol. 4, p. 79; row 8)
+
+- **Hebrew:** אדרת ש' פי"א
+- **Our English:** …ng into being: whenever the coming into being is by writ, which is marriage, the going out is also by writ; a betrothed woman, whose coming into being was by witnesses, her going out is also by witnesses (*Gan Eden*, Order of Women, ch. 23; *Adderet*, section ⚠5, ch. 11). It is written: "and they took sheep, and oxen, and…
+- **Our note now:** The letter after ש in the image is unclear (a smudge, perhaps ש"נ or a section name). Section left unnamed.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=6) · [reader](https://openseforim.org/weiss/part-92.html#n5)
+
+#### P92-6 (vol. 4, p. 79; row 9)
+
+- **Hebrew:** ס' אפריון עש' ח"ב כ"י
+- **Our English:** …themselves understood this in their hearts, that a great part of the interpretations which they gave of the Torah, and from which they drew statutes and laws, were by way of midrash. And one of their latest, R. Solomon ben Aaron of Troki, said (*Appiryon Asah*⚠6, Part 2, MS, in the introduction): "The Torah is explained in…
+- **Our note now:** Image: עש followed by an unclear mark; read as the title *Appiryon Asah*.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=6) · [reader](https://openseforim.org/weiss/part-92.html#n6)
+
+
+### Part 93: Chapter Nine: The differences between the Rabbanites and the Karaites in their customs (vol. 4)
+
+#### P93-3 (vol. 4, p. 80; row 3)
+
+- **Hebrew:** (שם ע' שבת פ"כ)
+- **Our English:** …ched is the dough whose own baker testifies that it is bad! And even afterwards, when R. Joseph ha-Ro'eh and after him R. Jeshua arose and argued against them and defeated them and abolished almost three parts of what they had forbidden (ibid., section Shabbat⚠3, ch. 20), did not the fourth part that they left still includ…
+- **Our note now:** As printed, 'section Shabbat' for a passage on forbidden relations; perhaps ע' עריות was meant. Kept.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=7) · [reader](https://openseforim.org/weiss/part-93.html#n3)
+
+#### P93-6 (vol. 4, p. 83; Weiss's note 2)
+
+- **Hebrew:** פסחים צ:
+- **Our English:** …yahu*, section Pesaḥ, ch. 6. But they bore false witness against the masters of the tradition. This matter is disputed, and according to the one who says that women's Passover is optional, all is optional, both the offering and the eating; and see Pesaḥim 90b,⚠6 and the Yerushalmi there, 8:1.…
+- **Our note now:** Printed צ: (90b). The dispute whether women's Passover offering is obligatory or optional is at Pesaḥim 91b; perhaps צא: with the alef lost.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_10.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=10) · [reader](https://openseforim.org/weiss/part-93.html#n6)
+
+#### P93-8 (vol. 4, p. 85; Weiss's note 6)
+
+- **Hebrew:** וצד ר"י
+- **Our English:** …in the year four thousand six hundred and ninety of Creation [930 CE]." And this indeed agrees with the time of Rav Saadia Gaon. Besides studying the Torah diligently, he was diligent in the science of philosophy; see *Likkutei Kadmoniyyot*, p. 115 and p. 210,⚠8 and especially in the note §14, 192. And there he brought tha…
+- **Our note now:** The second letter is worn: ר"י (210) or ד"י; read 210.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=12) · [reader](https://openseforim.org/weiss/part-93.html#n8)
+
+
+### Part 94: Chapter Ten: The stratagems of the Karaites to spread their religion (vol. 4)
+
+#### P94-3 (vol. 4, p. 89; row 5)
+
+- **Hebrew:** (סהל בן מצליח בנספחות (!))
+- **Our English:** …e, put them under the ban and excommunicated them, and without doubt injured them with all the power of their hand; and perhaps it is also true, what the Karaites relate, that they persecuted them through foreign rulers (Sahl ben Matzliaḥ in the Appendices (!)⚠3). For such was the way of that time against those who transgr…
+- **Our note now:** the sign after בנספחות is blurred in the scan, perhaps (!) or a page number; no page is given.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=16) · [reader](https://openseforim.org/weiss/part-94.html#n3)
+
+#### P94-5 (vol. 4, p. 91; row 8)
+
+- **Hebrew:** ונצדקו קדש
+- **Our English:** …even more than by all these, they hoped to gain companions and new believers by rising up and stirring themselves against the strange aggadot in the Talmud and against some books of midrashim that had spread at that time among the Rabbanites and were held holy⚠5 by most of the Geonim. Indeed, all the sages of the Karaites…
+- **Our note now:** So printed (v4_05_18); the verb is odd. Read as 'were held [justified as] holy'; perhaps a misprint for ונחשבו or ונקדשו.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=18) · [reader](https://openseforim.org/weiss/part-94.html#n5)
+
+#### P94-6 (vol. 4, p. 93; row 8)
+
+- **Hebrew:** תועבות רבותינו
+- **Our English:** …d the Oral Torah. All the nonsense of the [divine] names and their combinations, of amulets and their working to save from harm and to heal the sick, was in their opinion the fault of the masters of the Talmud, and they said that all these are the abominations⚠6 of our Rabbis (R. Salmon ben Jeroham, the manuscript mentione…
+- **Our note now:** v4_05_20 has heavy show-through from the verso; the word may also be read הועלות. Read תועבות by sense; check the scan.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=20) · [reader](https://openseforim.org/weiss/part-94.html#n6)
+
+#### P94-7 (vol. 4, p. 93; row 8)
+
+- **Hebrew:** הלא אמרתם
+- **Our English:** …against the Rabbanites; and from all of them the evil of his heart is seen before our eyes, and that his whole desire was only to increase the hatred of the common people for the sages. And he ended his statement with these words (ibid. 138b): "Did you not say⚠7, as they said, that it is permitted to stab an am ha-arets on…
+- **Our note now:** First word of the quotation is unreadable under the show-through (OCR תק, letters like ה?ק?ט); read הלא by sense.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=20) · [reader](https://openseforim.org/weiss/part-94.html#n7)
+
+#### P94-8 (vol. 4, p. 91; row 8)
+
+- **Hebrew:** אשר עברו / חמש נסתרו
+- **Our English:** …statement with these words (ibid. 138b): "Did you not say⚠7, as they said, that it is permitted to stab an am ha-arets on a Day of Atonement that falls on the Sabbath? And so they decreed and taught. Were such as these the faithful shepherds in Israel, who ...⚠8? 'Woe to the worthless shepherd that leaves the flock! The sw…
+- **Our note now:** Line end and start of the next line are unreadable under the show-through (OCR אשר"עברי / חמשנסתרו). Not translated; check a clean copy of Eshkol ha-Kofer 138b.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=18) · [reader](https://openseforim.org/weiss/part-94.html#n8)
+
+#### P94-10 (vol. 4, p. 93; row 9)
+
+- **Hebrew:** ומעשקו
+- **Our English:** …ertheless despised and loathed even by the one who receives it. And besides this, the very character of their teaching and their religion had from the first no power to live; for what it demanded of the Jew, and what it decreed for him in his law, his dealings⚠10 and his religious life, was something not acceptable to most…
+- **Our note now:** So in the scan (show-through); perhaps ומעסקו 'his business'. Rendered 'his dealings'.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=20) · [reader](https://openseforim.org/weiss/part-94.html#n10)
+
+#### P94-11 (vol. 4, p. 93; row 9)
+
+- **Hebrew:** הפרוד התכים
+- **Our English:** …l at times some of the sect of the Rabbanites left their religion and went over to the Karaites. For the first leaders, namely the Geonim, did not know and did not understand by what they would make their path pure [cf. Psalms 119:9] so as to stop the complete⚠11 division, and they went in crooked paths in their quarrel wit…
+- **Our note now:** התכים is unclear (show-through); rendered 'complete' as if התמים. Check the scan.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=20) · [reader](https://openseforim.org/weiss/part-94.html#n11)
+
+#### P94-13 (vol. 4, p. 94; row 9)
+
+- **Hebrew:** האשם
+- **Our English:** …, likewise, that some of the claims they argued against the tradition were just, and at any rate they were worthy that attention be paid⚠12 to them, and that they be answered in good faith and not out of love of victory. But the Geonim did not do so; the fault⚠13 [was theirs]. Behold, we have not heard and have not seen tha…
+- **Our note now:** First word of v4_05_21 (from a different, bolder scan) is broken: ?אשם. The catchword of v4_05_20 is כן, which ends the previous sentence. Read האשם 'the fault'; it may be ראשם or ואשמם.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_21.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=21) · [reader](https://openseforim.org/weiss/part-94.html#n13)
+
+#### P94-17 (vol. 4, p. 91; Weiss's note 3)
+
+- **Hebrew:** מיוחד—מושגל
+- **Our English:** …nheritance], ha'atakah [transmission], edah [testimony], kibbuts [collection]. Mah matsinu [the inference "what do we find"] they called hippukh, and some called it gezerah shavah. Safek [doubt]: pugah⚠16. Inyan [matter]: ma'aneh. Meyuḥad [particular]: mushgal⚠17. Laddun [to infer]: lehakkish. Derekh mashal [by way of parab…
+- **Our note now:** Scan reads מושגל; perhaps מוסגל (from סגולה). Transliterated as read.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=18) · [reader](https://openseforim.org/weiss/part-94.html#n17)
+
+
 
 ## B. References: Weiss's citation does not fit the source as we find it
 
@@ -2106,7 +2514,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** מ"ע פנ"ז
 - **Our English:** …h. The Wisdom of Solomon, which the sages of Israel call "the great Wisdom of King Solomon," was attributed to King Solomon, and they thought that it was originally written in Hebrew by Solomon's own hand (Naḥmanides, introduction to the Torah; *Me'or Einayim*⚠5 ch. 57); and some Gentile scholars too held it to be the work…
-- **Our note now:** Expanded as Me'or Einayim (Azariah de Rossi), ch. 57, which discusses the Wisdom of Solomon; abbreviation not certain.
+- **Our note now:** מ"ע פנ"ז = Me'or Einayim (Azariah de Rossi), ch. 57. M. Stein (introduction to the Wisdom of Solomon in Kahana's Ha-Sefarim ha-Ḥitsonim, p. 471, citing Me'or Einayim, Yemei Olam, ch. 57) reports that de Rossi knew an Aramaic version and thought that King Solomon wrote the book in Aramaic 'to send it to some king in the far East'. Naḥmanides, in the introduction to his commentary on the Torah, says he saw 'the translated book called the Great Wisdom of Solomon'. Neither speaks of Hebrew.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v1_11_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume1/dorvolume111.pdf#page=13) · [reader](https://openseforim.org/weiss/part-22.html#n5)
 
 
@@ -2235,24 +2643,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_08_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume208.pdf#page=11) · [reader](https://openseforim.org/weiss/part-49.html#n4)
 
 
-### Part 50: Chapter Twenty-One: Halakhah, Midrash, Aggadah (vol. 2)
-
-#### P50-9 (vol. 2, p. 181; row 10)
-
-- **Hebrew:** מהכרעת הכתוב ומדרשו
-- **Our English:** …); and it is clear from the words “how long” that this was his habit. The midrashim of aggadah that fall into this category are mostly midrashim that speak to the discredit of eminent persons on the strength of their own reading of the verse and their midrash,⚠9 such as what R. Akiva expounded to the discredit of Zelopheha…
-- **Our note now:** Sense unclear; best reading: on the strength of their own determination of the verse and their exposition of it.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_08_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume208.pdf#page=24) · [reader](https://openseforim.org/weiss/part-50.html#n9)
-
-
 ### Part 53: Chapter Twenty-Four: Mekhilta, Sifra, Sifre (vol. 2)
-
-#### P53-7 (vol. 2, p. 201; Weiss's note 2)
-
-- **Hebrew:** כתנחומא פ' בא עד סוף פ' בשלח וקצת מפ' יתרו
-- **Our English:** v2_09_18:2) The *Halakhot Gedolot*, at the end of its book, is the first to mention the Mekhilta by name: "Mekhilta of Ve-Elleh Shemot." In the Tanḥuma, from portion Bo to the end of portion Be-Shallaḥ and part of portion Yitro,⚠7 it is called "Mekhilta of R. Ishmael." In *Seder Tanna'im va-…
-- **Our note now:** Read בתנחומא; the clause is elliptic, rendered literally (perhaps: the Tanḥuma, for these portions, cites it as Mekhilta of R. Ishmael).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_09_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume209.pdf#page=18) · [reader](https://openseforim.org/weiss/part-53.html#n7)
 
 #### P53-18 (vol. 2, p. 209; Weiss's note 3)
 
@@ -2300,6 +2691,46 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …Pedat, and he is also called here "Rabbi" and not "Rav"; therefore perhaps this is not Rav Ḥiyya bar Avin Nagra. Rav Idi bar Avin also had two sons who were Torah scholars: the one was Rav Shisha the son of Rav Idi, and he was with Rav Papa (Bava Metzia 140a),⚠3 and perhaps he was a disciple of Rav Papa, since he said to h…
 - **Our note now:** Bava Metzia has 119 folios; קמ. probably stands for קט. On Bava Metzia 109a Rav Shisha son of Rav Idi says to Rav Papa: 'If so, a palm tree that grew thicker: would the master (מר) claim its increase too?'
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_08_26.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume308.pdf#page=26) · [reader](https://openseforim.org/weiss/part-74.html#n3)
+
+
+### Part 85: Chapter One: The Saboraim and the first Geonim (vol. 4)
+
+#### P85-9 (vol. 4, p. 8; Weiss's note 12)
+
+- **Hebrew:** ובמ"ס שם אות ח'
+- **Our English:** …it is explicit that this is an early Gaon; and we have not found a Gaon named Tzadok except Rav Tzadok bar Ashi, and he is later than *Halakhot Gedolot*. However, the error⚠8 between Tzadok and Isaac is common; see *Mekhilta*, Yitro, chapter 1, and the *M. S.*⚠9 there, note 8.…
+- **Our note now:** Abbreviation מ"ס kept; perhaps Weiss's own commentary in his Mekhilta edition (Vienna 1865). Check.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_02_08.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume402.pdf#page=8) · [reader](https://openseforim.org/weiss/part-85.html#n9)
+
+
+### Part 88: Chapter Four: Mar Rav Yehudai bar Naḥman, to the end of the sixth century [to (4)600, 840 CE] (vol. 4)
+
+#### P88-16 (vol. 4, p. 35; Weiss's note 15)
+
+- **Hebrew:** בנכייתא
+- **Our English:** …ot* is in the Yerushalmi, Terumot ch. 10, and in that [responsum] of the *Pardes* there is an added explanation, and that is from Rav Kohen Ẓedek. d) *Halakhot Gedolot* (92b): "And nowadays it is done every day that they eat [meat] with the gall-bladder skin."⚠16 And in the *Ittur* he cited in the name of Rav Kohen Ẓedek: "…
+- **Our note now:** Talmudic term for the membrane or skin about the gall-bladder or liver (cf. Ḥullin 46a); exact sense here uncertain.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=16) · [reader](https://openseforim.org/weiss/part-88.html#n16)
+
+
+### Part 90: Chapter Six: The Karaites to the end of the sixth century [of the fifth millennium, i.e. to c. 840 CE] (vol. 4)
+
+#### P90-20 (vol. 4, p. 62; Weiss's note 8)
+
+- **Hebrew:** הערה 7
+- **Our English:** v4_04_22:8) The scholar Neubauer, in his work that we mentioned in note 7⚠20, p. 107, cites this subscription from the Petersburg manuscri…
+- **Our note now:** Note 7 on p. 61 does not name Neubauer; probably an earlier note of the chapter is meant.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=22) · [reader](https://openseforim.org/weiss/part-90.html#n20)
+
+
+### Part 91: Chapter Seven: The Karaites' principles of learning (vol. 4)
+
+#### P91-14 (vol. 4, p. 72; Weiss's note 10)
+
+- **Hebrew:** ואמר ר"ט העובד
+- **Our English:** …and he became confused in the main point of his subject. But this we will ask: in the matters that come from the 'yoke of inheritance', what will they do with "you shall not add"? And if they say that the 'yoke of inheritance' is hinted at in a verse, and say⚠14 that the practice is the explanation of the verse, not that t…
+- **Our note now:** Clear in the image as ר"ט העובד; the abbreviation is unclear (perhaps ר"ל, 'that is'). Rendered by the sense: the practice explains the verse.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_32.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=32) · [reader](https://openseforim.org/weiss/part-91.html#n14)
 
 
 
@@ -2356,6 +2787,50 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_07_160.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume207.pdf#page=160) · [reader](https://openseforim.org/weiss/part-47.html#n9)
 
 
+### Part 88: Chapter Four: Mar Rav Yehudai bar Naḥman, to the end of the sixth century [to (4)600, 840 CE] (vol. 4)
+
+#### P88-15 (vol. 4, p. 35; Weiss's note 15)
+
+- **Hebrew:** ר"מ ב"ק / רמב"ק
+- **Our English:** …n the name of a Gaon who preceded him, and from that same Gaon *Halakhot Gedolot* also took it, and not from Rav Sar Shalom. b) In the responsa *Ge'onim Kadmonim*,⚠14 §150, there is a responsum on the matter of the ketubbah of male heirs, cited by R. M. b. K.,⚠15 and within the responsum a responsum is cited in the name of…
+- **Our note now:** Siglum not resolved; probably R. Meshullam (or Moses) b. Kalonymus. Kept as initials.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=16) · [reader](https://openseforim.org/weiss/part-88.html#n15)
+
+
+### Part 89: Chapter Five: The rise of the Karaite religion (vol. 4)
+
+#### P89-1 (vol. 4, p. 41; row 2)
+
+- **Hebrew:** עד סוף המאה הששית
+- **Our English:** The rise of the Karaite religion; the Karaites to the end of the sixth century.⚠1 The scholastic foundations of the Karaites. The rules and pri…
+- **Our note now:** Probably the sixth century of the fifth millennium of Creation, i.e. to c. 1040 CE, as Weiss counts in note 5; translated literally.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=22) · [reader](https://openseforim.org/weiss/part-89.html#n1)
+
+#### P89-5 (vol. 4, p. 53; row 15)
+
+- **Hebrew:** בין מכשרות בין מפסולות
+- **Our English:** …Section 6: "And it is forbidden to a male to marry the son's wife and the brother's wife of his father's wife," etc. And in section 7: "And it is forbidden to a female to marry her father's brother on her father's side, whether from the fit or from the unfit,⚠5 and her mother's brother on her father's side." And all these…
+- **Our note now:** Literally 'whether from the fit or from the unfit'; probably whether the father's brother was born of a valid or an invalid union.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=13) · [reader](https://openseforim.org/weiss/part-89.html#n5)
+
+
+### Part 93: Chapter Nine: The differences between the Rabbanites and the Karaites in their customs (vol. 4)
+
+#### P93-4 (vol. 4, p. 87; row 7)
+
+- **Hebrew:** יספר בשם בשייצי
+- **Our English:** …he Rabbanites when they said that their commandment is "a commandment of men learned by rote." And on the matter of kindling a lamp on the Sabbath, which is one of the principal differences between them and the Talmudists, it is related in the name of Bashyazi⚠4 that in his days the Karaites were of two sects: the one sect…
+- **Our note now:** Which Bashyazi is not stated; R. Elijah Bashyazi is named in the next clause, so this is probably an earlier member of the family (Menahem Bashyazi).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=14) · [reader](https://openseforim.org/weiss/part-93.html#n4)
+
+#### P93-9 (vol. 4, p. 85; Weiss's note 6)
+
+- **Hebrew:** ומבואר שם 115
+- **Our English:** …d ch. 76, on perception and sensation; ch. 86, on knowledge; ch. 95, on the concept of speech in relation to God and its possibility. At times he cites his books *Ha-Ne'imot* and *Ha-Meḥkar* without mentioning the author's name, and it is explained there, 115,⚠9 that the two are one. And ha-Ro'eh is distinguished in this,…
+- **Our note now:** 'There' is probably Likkutei Kadmoniyyot (the appendices), p. 115.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=12) · [reader](https://openseforim.org/weiss/part-93.html#n9)
+
+
 
 ## D. Sense: phrases whose meaning or construction is uncertain
 
@@ -2380,53 +2855,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v1_03_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume1/dorvolume103.pdf#page=2) · [reader](https://openseforim.org/weiss/part-03.html#n17)
 
 
-### Part 6: Chapter Six: The state of Torah study at the beginning of their return from the exile (vol. 1)
-
-#### P6-16 (vol. 1, p. 51; Weiss's note 1)
-
-- **Hebrew:** רי"פ
-- **Our English:** …ecrate etc., a decree on account of buying and selling, which is forbidden by Scripture: "nor pursuing your business" etc. [Isaiah 58:13]; or else, one may come to writing etc.; and if you say, this is a decree upon a decree, it is all one decree. And R. Y. P.⚠16 remarked on this contradiction. Now even for Rashi it was not…
-- **Our note now:** Abbreviation left unexpanded; perhaps R. Isaiah Pick (Berlin), glossator of the Talmud.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v1_04_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume1/dorvolume104.pdf#page=6) · [reader](https://openseforim.org/weiss/part-06.html#n16)
-
-
-### Part 7: Chapter Seven: The work of the Scribes with regard to the Hebrew language (vol. 1)
-
-#### P7-12 (vol. 1, p. 60; Weiss's note 4)
-
-- **Hebrew:** ערך גדול לכל תפלה קדומה
-- **Our English:** …le. And it seems that they also corrected and took away. The psalm Tehillah le-David [Psalm 145] was in my opinion one of the psalms they used in their prayer in very early times, and therefore the sages of the Talmud gave it great value for every early prayer⚠12. The psalm is built on the alphabet, and the letter nun is mi…
-- **Our note now:** Sense unclear: perhaps 'great value, above every early prayer'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v1_04_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume1/dorvolume104.pdf#page=15) · [reader](https://openseforim.org/weiss/part-07.html#n12)
-
-
-### Part 16: Chapter Sixteen: Shemaiah, Avtalyon. — The Sons of Bathyra (vol. 1)
-
-#### P16-2 (vol. 1, p. 140; row 3)
-
-- **Hebrew:** ותהיינה בעובריו
-- **Our English:** …government in Antipater's hand, for he loved quiet; but his sloth brought it about that before long he was pushed aside by the times. His eyes were too dim to see that deceit, cunning and schemes were encamped around him and were among those who passed by him⚠2. If Antipater strove to rule over Yoḥanan's spirit, Herod was…
-- **Our note now:** Literal rendering; the phrase is obscure (perhaps 'among his attendants').
-- **Page:** [scan](https://openseforim.org/weiss/scans/v1_08_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume1/dorvolume108.pdf#page=14) · [reader](https://openseforim.org/weiss/part-16.html#n2)
-
-
-### Part 27: Index of Subjects (vol. 1)
-
-#### P27-1 (vol. 1, p. ?; row 3)
-
-- **Hebrew:** אמונה מעשה
-- **Our English:** …6, 184; Mourning 38, 44; Letter of R. Sherira Gaon 10; Man in the image of God 207; Gospels 88, 111, 212, 218, 222; Marriage 116, 171; "These may be said in any language" 93; Alexandrians 91, 92, 93, 96, 112, 123, 128, 141, 180, 198, 200, 202, 213; Faith, deed⚠1 35, 201, 208, 222; Superstition: sorcery, dreams, charms 14,…
-- **Our note now:** two words without a conjunction; perhaps "faith [and] deed" (belief and practice)
-- **Page:** [scan](https://openseforim.org/weiss/scans/v1_13_01.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume1/dorvolume113.pdf#page=1) · [reader](https://openseforim.org/weiss/part-27.html#n1)
-
-#### P27-2 (vol. 1, p. 229; row 6)
-
-- **Hebrew:** דורות ראשונים ד"א
-- **Our English:** …text 155, 156; The Torah speaks in the language of men 203; Scripture speaks of the usual case 16, 50, 51; Words of the Scribes 61, 113, 130; Words as they are written 132, 160, 172; Capital cases, civil cases 22, 128, 134, 142, 174; The first generations, d"a⚠2 179; Doreshei reshumot, ḥamurot (expounders of allegories, of…
-- **Our note now:** abbreviation ד"א left unexpanded; perhaps דרך ארץ (conduct)
-- **Page:** [scan](https://openseforim.org/weiss/scans/v1_13_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume1/dorvolume113.pdf#page=2) · [reader](https://openseforim.org/weiss/part-27.html#n2)
-
-
 ### Part 30: Chapter One: The Parties in Israel (vol. 2)
 
 #### P30-7 (vol. 2, p. 4; row 9)
@@ -2435,16 +2863,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …it three branches: Sanctuary, king, high priest (Ḥullin 92a); for these alone were their thoughts, waking and dreaming! And as their taskmasters afflicted them and drove them away with contempt and shame, so they on their part kept more and more to themselves⚠7, and enlarged what separated them from the nations of the ear…
 - **Our note now:** Weiss adapts Isaiah 14:31 ('none shall be alone in his appointed times'). In context the phrase means keeping apart from the nations in every part of life (dress, way of life, learning), not only at the festivals; the exact sense of במועדם is not certain.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_02_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume202.pdf#page=4) · [reader](https://openseforim.org/weiss/part-30.html#n7)
-
-
-### Part 36: Chapter Seven: Rules concerning fences, decrees and enactments (vol. 2)
-
-#### P36-12 (vol. 2, p. 61; row 11)
-
-- **Hebrew:** בדרכים / רים
-- **Our English:** …idents that had occurred contradicted their words; and it availed nothing, for after all their distinctions and conditions there are still incidents that stand against them. And after them came the commentators, who explained the words of the Talmud in various⚠12 ways so as to make the power of annulment harder; but this ef…
-- **Our note now:** v2_03_29:17 begins with a partly legible word ending in רים (perhaps שונים or זרים); rendered 'various'. Line on the next unit's page, checked only on that strip.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_03_29.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume203.pdf#page=29) · [reader](https://openseforim.org/weiss/part-36.html#n12)
 
 
 ### Part 37: Chapter Eight: Rabban Gamaliel II was Nasi in Yavneh (vol. 2)
@@ -2467,24 +2885,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=15) · [reader](https://openseforim.org/weiss/part-38.html#n48)
 
 
-### Part 49: Chapter Twenty: The colleagues of Rabbi and his disciples (vol. 2)
-
-#### P49-11 (vol. 2, p. 173; row 9)
-
-- **Hebrew:** ואחרי מתי עוד מי זאת יודע?
-- **Our English:** …iled over the mortals. And we too will say: As long as Rabbi lived, the plain interpreters and the dialecticians both held on to the Oral Torah, and when he died the dialecticians prevailed over the plain interpreters; and after that, for how long — who knows?⚠11…
-- **Our note now:** Elliptic; rendered 'and after that, for how long — who knows?'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_08_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume208.pdf#page=16) · [reader](https://openseforim.org/weiss/part-49.html#n11)
-
-
 ### Part 50: Chapter Twenty-One: Halakhah, Midrash, Aggadah (vol. 2)
-
-#### P50-8 (vol. 2, p. 181; row 10)
-
-- **Hebrew:** ובכ"מ שם
-- **Our English:** …rashim, and at times reproved them with harsh words. A few midrashim of this kind have been preserved for us from R. Akiva, and about them R. Judah ben Betera said to him: “You will have to give account for them” (Sifre Shelaḥ §113, and in several places there⚠8 and in the Talmud); and R. Eleazar ben Azariah said to him: “…
-- **Our note now:** Sense of 'שם' unclear here; rendered 'in several places there'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_08_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume208.pdf#page=24) · [reader](https://openseforim.org/weiss/part-50.html#n8)
 
 #### P50-25 (vol. 2, p. 183; Weiss's note 1)
 
@@ -2503,13 +2904,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Yalkut Shimoni, Ḥukkat, remez 761: Hillel is asked 'in what garment is the heifer burned?' He answers 'in the great [garments]' (בגדול); they say 'only in white'; at the end they ask 'did Eleazar wear the garments of the high priest (בגדי גדול) in his father's lifetime?'
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_09_29.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume209.pdf#page=29) · [reader](https://openseforim.org/weiss/part-53.html#n4)
 
-#### P53-11 (vol. 2, p. 203; Weiss's note 3)
-
-- **Hebrew:** ועוד ס"ו
-- **Our English:** …im*. Mishpatim ch. 8: "And if any harm follow" [Exodus 21:23]: harm means only death; this follows the midrash of R. Eleazar ben Pedat in Ketubot (33b). Ibid., ch. 17: "he shall surely pay a dowry for her" [Exodus 22:15]: I might understand, etc., and further ⚠11, etc.; all this was taught according to the derashah of Rava…
-- **Our note now:** Abbreviation ס"ו unclear; rendered 'and further'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_09_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume209.pdf#page=20) · [reader](https://openseforim.org/weiss/part-53.html#n11)
-
 
 ### Part 69: Chapter Eleven: The Study of Aggadah and the Rabbis of Aggadah (vol. 3)
 
@@ -2519,4 +2913,106 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …esis Rabbah, ch. 41), and transmitted several midrashim in his name (Yerushalmi Pe'ah 1:1; Bikkurim 1:7; Genesis Rabbah, ch. 1, and in several places). We also find that they gave him the title "*Abba*" instead of the title "Rabbi" (*Midrash Tehillim*, ch. 1);⚠18 sometimes R. Tanḥuma bi-Rabbi is also mentioned, and this too…
 - **Our note now:** Psalm 1: in Midrash Tehillim on Psalm 1 (Sefaria 1:18), 'Abba Tanḥuma said: to what are the righteous compared in this world?' (אבא תנחומא אמר).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_06_23.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume306.pdf#page=23) · [reader](https://openseforim.org/weiss/part-69.html#n18)
+
+
+### Part 86: Chapter Two: The position of the Geonim in general (vol. 4)
+
+#### P86-6 (vol. 4, p. 14; Weiss's note 7)
+
+- **Hebrew:** דשור פשר וחמור לא פשר
+- **Our English:** v4_02_14:7) In *Halakhot Pesukot*, laws of mixed kinds: Rav Ḥalai said: As for threshing with an ox and an ass, the rabbis said: Why did the Merciful One forbid ploughing with an ox and an ass? Because the ox ruminates⚠6 and the ass does not ruminate, and it is forbidden; and thres…
+- **Our note now:** פשר rendered 'ruminates' (the ox chews the cud, the ass does not); uncertain.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_02_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume402.pdf#page=14) · [reader](https://openseforim.org/weiss/part-86.html#n6)
+
+#### P86-7 (vol. 4, p. 14; Weiss's note 9)
+
+- **Hebrew:** והך דבתשו' ק"ג נשתבשה
+- **Our English:** …n, while in *Teshuvot Geonim Kadmonim* (Berlin ed., (5)608 [1848 CE]) §1 it is attributed to Rav Naḥshon. The difference between them in the style of the language is slight, and the discerning will understand that they are one, and that the one in Teshuvot ק"ג⚠7 has been corrupted or forged. And in *Ḥemdah Genuzah* §113 Ra…
+- **Our note now:** ק"ג unclear: perhaps (Teshuvot Geonim) Kadmonim, or responsum 103; it is not clear which of the two attributions Weiss calls corrupted.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_02_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume402.pdf#page=14) · [reader](https://openseforim.org/weiss/part-86.html#n7)
+
+
+### Part 87: Chapter Three: R. Simeon Kayyara; R. Aḥai of Shabḥa; the academy of Pumbedita to the end of the sixth century [of the fifth millennium, 840 CE] (vol. 4)
+
+#### P87-13 (vol. 4, p. 24; Weiss's note 11)
+
+- **Hebrew:** ואפשר שהוא ר"ח דנן
+- **Our English:** …ananiah bar Mesharsheya, for that one was much earlier than Rav Tzadok. And in part 4, gate 3, §42, on an unspecified kinyan, [whether] it stands to be written, and there he cites the *Halakhot Pesukot* of Rav Yehudai; and it may be that he is our R. Ḥananiah.⚠13 And there, gate 4, §16 and §17, on the laws of the ketubbah a…
+- **Our note now:** Sense: the Rav Ḥananiah of this responsum may be ours, since it cites Rav Yehudai; the syntax is compressed.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_03_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume403.pdf#page=5) · [reader](https://openseforim.org/weiss/part-87.html#n13)
+
+
+### Part 90: Chapter Six: The Karaites to the end of the sixth century [of the fifth millennium, i.e. to c. 840 CE] (vol. 4)
+
+#### P90-2 (vol. 4, p. 55; row 3)
+
+- **Hebrew:** פקודי גאון מחסיא
+- **Our English:** …still and say: "We have a tradition that in the days of our lord ... Gani Barukh the Nasi, the exilarch, known as Bustanai, ...⚠1 the king, may his Rock preserve him, son of ... Ḥanani the Nasi, may his Rock preserve him, a disciple of Mar Rav Huna, appointed⚠2 Gaon of Maḥsia, there was a dispute on this matter (on the in…
+- **Our note now:** פקודי is unclear; rendered 'appointed'. It may be part of a name or title in the quoted source.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=15) · [reader](https://openseforim.org/weiss/part-90.html#n2)
+
+#### P90-6 (vol. 4, p. 57; row 4)
+
+- **Hebrew:** שלא כתורה לא היה ולא נברא, בארתים
+- **Our English:** …e] in inquiry and reasoning in every book and interpretation, Greek, Edomite,⚠5 Hebrew and Aramaic. And he adds further: "And I saw that I was keeping the commandments and the statutes not according to the Torah; [a thing that] never was and was never created,⚠6 I have explained them in clear speech, in pure language, in t…
+- **Our note now:** The clause seems to begin a new sentence (something unprecedented that he explained); part of the quotation may be missing. Rendered literally.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_17.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=17) · [reader](https://openseforim.org/weiss/part-90.html#n6)
+
+#### P90-8 (vol. 4, p. 58; row 4)
+
+- **Hebrew:** ובתוספות גדולות ותוספות קטנות
+- **Our English:** …the Talmud, but as a man who only wishes to expose its blemishes and to point out its errors. And for this reason we understand why he makes it a statute for students to study the Mishnah, the Talmud, the Halakhot, the Great Additions and the Small Additions.⚠8 For he thought that not everything written in them is blemish…
+- **Our note now:** Literally 'Great Additions (Tosafot) and Small Additions', from Nissi's list; not the medieval Tosafot. The works meant are unclear.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=18) · [reader](https://openseforim.org/weiss/part-90.html#n8)
+
+
+### Part 92: Chapter Eight: The rules and principles by which the Karaites expounded, and their different interpretations (vol. 4)
+
+#### P92-7 (vol. 4, p. 79; row 9)
+
+- **Hebrew:** לבארם על דרך מעבר
+- **Our English:** …ges said figuratively: the Torah spoke in the language of men; and likewise in some commandments where reason is not settled about them if they are explained according to the plain sense of Scripture, and the sages agreed to explain them by way of transference⚠7, so that there should be no contradiction in the words of the…
+- **Our note now:** מעבר taken as 'transference', i.e. a figurative, non-literal reading. The image is clear; the sense is uncertain.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=6) · [reader](https://openseforim.org/weiss/part-92.html#n7)
+
+#### P92-8 (vol. 4, p. 74; Weiss's note 1)
+
+- **Hebrew:** ובסי' קע"ד בדבר מי"ד מדות אלא שהקראים כללו כלן בהן
+- **Our English:** …s words and contradicts his own words. Especially in the matter of the rules there is confusion in it. For from what we wrote in the text we have heard that among the eighty rules there are the thirty-one of the Talmud; and in §174 he speaks of fourteen rules,⚠8 except that the Karaites included all of them in these.…
+- **Our note now:** Short and elliptic; בדבר is perhaps for מדבר ('he speaks'). Compare the fourteen rules in note 10 of p. 72.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_34.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=34) · [reader](https://openseforim.org/weiss/part-92.html#n8)
+
+
+### Part 93: Chapter Nine: The differences between the Rabbanites and the Karaites in their customs (vol. 4)
+
+#### P93-1 (vol. 4, p. 80; row 3)
+
+- **Hebrew:** אף כי עקום כמטיל ברזל
+- **Our English:** …cording to their moral character and the fanciful thoughts with which they were filled, they were inclined more to make the yoke of religion heavy upon themselves than to lighten it, and the weight of the statutes was sweet to their souls, even if it was heavy⚠1 as a bar of iron and as a burdensome stone [Zechariah 12:3].…
+- **Our note now:** Image: עקום ('crooked'); the simile asks for 'heavy, laden' (perhaps עמוס). Rendered by the sense.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=7) · [reader](https://openseforim.org/weiss/part-93.html#n1)
+
+#### P93-5 (vol. 4, p. 82; Weiss's note 1)
+
+- **Hebrew:** אפריון עשה ח"א, א"ע ח"ב כ"י
+- **Our English:** …es and interpretations of Scripture, such as *Sefer ha-Mivḥar*, *Yehi Me'orot* (MS), *Gan Eden*, *Keter Torah*, *Adderet Eliyahu*, *Massa'at Binyamin*, *Eshkol ha-Kofer*, *Dod Mordekhai*, *Oraḥ Tzaddikim*, *Appiryon Asah* part 1, A[ppiryon] A[sah] part 2 (MS),⚠5 and the copies in *Likkutei Kadmoniyyot*, and some further ma…
+- **Our note now:** Abbreviation unclear; read א"ע as Appiryon Asah, part 2 in manuscript.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=9) · [reader](https://openseforim.org/weiss/part-93.html#n5)
+
+
+### Part 94: Chapter Ten: The stratagems of the Karaites to spread their religion (vol. 4)
+
+#### P94-18 (vol. 4, p. 91; Weiss's note 3)
+
+- **Hebrew:** תנוך—נהול לאט
+- **Our English:** …avah. Safek [doubt]: pugah⚠16. Inyan [matter]: ma'aneh. Meyuḥad [particular]: mushgal⚠17. Laddun [to infer]: lehakkish. Derekh mashal [by way of parable]: derekh ma'avar. Takhlit [purpose]: tsediyyah. Romez [hints]: marmiz. Tena'ah [condition]: ho'alah. Tanokh⚠18: nihul le-at. Reshut or hetter [permission]: ibbur. Gadol [ad…
+- **Our note now:** First term read תנוך; perhaps חנוך. Left untranslated.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=18) · [reader](https://openseforim.org/weiss/part-94.html#n18)
+
+#### P94-19 (vol. 4, p. 91; Weiss's note 3)
+
+- **Hebrew:** ושבחו כי מעוברה
+- **Our English:** …Sages] used the verb harah [to be pregnant] also of any pregnant animal, and said that a pregnant [animal] is forbidden to be slaughtered because of "it and its young" [Leviticus 22:28], something found nowhere in Scripture except of a woman; and they praised⚠19 [the word] me'ubberah in the language of the Sages as pure bi…
+- **Our note now:** Subject of ושבחו is unclear: Weiss seems to say that the Sages' מעוברה is good biblical Hebrew (from עבר, Job 21:10) against the Karaite complaint.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_05_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume405.pdf#page=18) · [reader](https://openseforim.org/weiss/part-94.html#n19)
 

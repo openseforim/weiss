@@ -31,7 +31,7 @@
     },
     "5": {
      "he": "מ\"ע פנ\"ז",
-     "note": "Expanded as Me'or Einayim (Azariah de Rossi), ch. 57, which discusses the Wisdom of Solomon; abbreviation not certain."
+     "note": "מ\"ע פנ\"ז = Me'or Einayim (Azariah de Rossi), ch. 57. M. Stein (introduction to the Wisdom of Solomon in Kahana's Ha-Sefarim ha-Ḥitsonim, p. 471, citing Me'or Einayim, Yemei Olam, ch. 57) reports that de Rossi knew an Aramaic version and thought that King Solomon wrote the book in Aramaic 'to send it to some king in the far East'. Naḥmanides, in the introduction to his commentary on the Torah, says he saw 'the translated book called the Great Wisdom of Solomon'. Neither speaks of Hebrew."
     }
    }
   },
@@ -62,5 +62,8 @@
    "notes": {}
   }
  ],
- "report": "Pages v1_11_11–v1_11_15 (pp. 194–198) proofread and translated: two long paragraphs (the apocryphal books: Ben Sira, I Maccabees, Tobit, Baruch, Wisdom, II Maccabees; then IV Ezra, Enoch, Jubilees) and three footnotes; footnote 1 of p. 198 finished from p. 199. OCR fixes were mostly ח/ה/ת, ג/נ, ז/ו, כ/ב, ד/ר, ס/ם and a lost word at line end (v1_11_13:29 'אבל'). Editor should check: בד' (v1_11_12:20), ורוהם (v1_11_12:34, read as ורבם), the reference מ\"ד ו'–ט' (probably Ben Sira 24), and מ\"ע פנ\"ז expanded as Me'or Einayim."
+ "report": "Pages v1_11_11–v1_11_15 (pp. 194–198) proofread and translated: two long paragraphs (the apocryphal books: Ben Sira, I Maccabees, Tobit, Baruch, Wisdom, II Maccabees; then IV Ezra, Enoch, Jubilees) and three footnotes; footnote 1 of p. 198 finished from p. 199. OCR fixes were mostly ח/ה/ת, ג/נ, ז/ו, כ/ב, ד/ר, ס/ם and a lost word at line end (v1_11_13:29 'אבל'). Editor should check: בד' (v1_11_12:20), ורוהם (v1_11_12:34, read as ורבם), the reference מ\"ד ו'–ט' (probably Ben Sira 24), and מ\"ע פנ\"ז expanded as Me'or Einayim.",
+ "edits": [
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria, Weiss's text and page images (scripts/apply_answers_gpt_5.py)"
+ ]
 }

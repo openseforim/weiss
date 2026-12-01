@@ -138,7 +138,7 @@
    "notes": {
     "1": {
      "he": "כתנחומא פ' בא עד סוף פ' בשלח וקצת מפ' יתרו",
-     "note": "Read בתנחומא; the clause is elliptic, rendered literally (perhaps: the Tanḥuma, for these portions, cites it as Mekhilta of R. Ishmael)."
+     "note": "Read בתנחומא. Lauterbach (Mekilta de-Rabbi Ishmael, vol. 1, p. xxxiv, no. 15) lists the first printing of the Tanḥuma (Constantinople 1522), 'in which is embodied a whole section of the Mekilta'; the portions Weiss gives are presumably that section."
     },
     "2": {
      "he": "בסדר תנ\"א",
@@ -187,6 +187,7 @@
  "seconds": 0,
  "cost": 0.808,
  "edits": [
-  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria, Weiss's text and page images (scripts/apply_answers_gpt_5.py)"
  ]
 }
