@@ -247,7 +247,8 @@ def index_page(counts):
 <p class="sub">The history of the Oral Law, with an English translation paragraph by paragraph · <span lang="he" dir="rtl">דור דור ודורשיו</span></p>
 <p class="meta">Isaac Hirsch Weiss (1815–1905), teacher of Talmud at the Vienna Bet ha-Midrash, wrote the first full
 history of the Oral Law in Hebrew, from the Bible to the end of the sixteenth century, in five volumes (Vienna 1871–91).
-It is still a standard work, and it has no English translation.</p>
+It is still a standard work, and it has no English translation.
+<a href="introduction.html">Introduction: Weiss and his book →</a></p>
 </header>
 <article>
 <h2>Parts</h2>
@@ -286,6 +287,29 @@ PDFs (an older OCR) is not used: its words are reversed and out of order.</li>
     print("wrote docs/index.html")
 
 
+def introduction_page():
+    """docs/introduction.html from INTRODUCTION.md (an introduction to Weiss and the book for general readers)."""
+    import markdown
+    md = (ROOT / "INTRODUCTION.md").read_text(encoding="utf-8")
+    title = re.match(r"# (.*)\n", md).group(1)
+    md = re.sub(r"^# .*\n", "", md, count=1)
+    body = markdown.markdown(md, extensions=["extra"])
+    page = HEAD.format(title="Introduction — Weiss, Dor Dor ve-Dorshav") + f"""<header>
+<nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Introduction</span></nav>
+<h1>{italics(e(title))}</h1>
+<p class="sub"><span lang="he" dir="rtl">דור דור ודורשיו</span></p>
+</header>
+<article class="intro-text">
+{body}
+<p><a href="index.html">All parts</a> · <a href="part-01.html">Begin with Book One, chapter 1 →</a></p>
+</article>
+</body>
+</html>
+"""
+    (DOCS / "introduction.html").write_text(page, encoding="utf-8")
+    print("wrote docs/introduction.html")
+
+
 def work_json():
     w = {"schema": 1, "slug": "weiss", "order": 35, "kind": "translation",
          "title": "I. H. Weiss, *Dor Dor ve-Dorshav*", "short_title": "*Dor Dor ve-Dorshav*", "title_he": "דור דור ודורשיו",
@@ -305,6 +329,7 @@ def main():
     DOCS.mkdir(exist_ok=True)
     counts = {p["num"]: part_page(p) for p in PARTS}
     index_page(counts)
+    introduction_page()
     work_json()
 
 

@@ -109,3 +109,8 @@ tr.done td:first-child a { font-weight: 600; }
 sup.fn a { text-decoration: none; font: .7rem system-ui, sans-serif; padding: 0 1px; }
 .fnback { font: .8rem system-ui, sans-serif; color: var(--muted); white-space: nowrap; }
 sup.fn { scroll-margin-top: 5rem; }
+
+/* introduction page */
+.intro-text { line-height: 1.65; padding-bottom: 32px; }
+.intro-text h2 { font-size: 1.25rem; margin: 28px 0 6px; }
+.intro-text li { margin: .45em 0; }
