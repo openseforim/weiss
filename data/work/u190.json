@@ -84,11 +84,11 @@
   {
    "page": "v2_10_07",
    "n": "1",
-   "en": "Ch. 2, hal. 6: \"but [aval] with spices they gave a reason\"⚠1; ch. 5, hal. 10: \"but [aval] all are equal [shavin],\" in place of \"all agree [modim]\" or \"and they are equal.\" I have found this expression also in the other minor tractates. Ch. 10, at its end: \"the sages instituted for the ḥazzanim,\" and he means the prayer leader, who in their days used to lead the Shema (see *Teshuvot ha-Geonim*, Lyck edition, no. 83); we have not found ḥazzan in the Talmud in this sense, and although the author of the *Arukh* explained it so, there is no proof for it from the Talmud, and he explained according to the notions of his time. He also mentions the word ḥazzan in ch. 20, hal. 7, as a name for the prayer leader. See Yerushalmi Yoma 7:2 and Megillah 4:5: \"R. Y. instructed bar Ulla, the ḥazzan of the synagogue of the Babylonians,\" etc.; from there it appears that ḥazzana means the synagogue attendant, and so one must also explain the ḥazzan mentioned in Yerushalmi Yevamot at the end of ch. 12. Ch. 13, hal. 8: \"two Tannaim disagreed in the matter\"; ibid., hal. 10: \"and wherever two Tannaim and two Amoraim disagree and the halakhah has not been made clear to us according to one of them, we follow the one who is stricter.\" From all these expressions it appears that the time of the composition is much later than the Talmud.",
+   "en": "Ch. 2, hal. 6: \"but [aval] for the lines they gave a reason\"⚠1; ch. 5, hal. 10: \"but [aval] all are equal [shavin],\" in place of \"all agree [modim]\" or \"and they are equal.\" I have found this expression also in the other minor tractates. Ch. 10, at its end: \"the sages instituted for the ḥazzanim,\" and he means the prayer leader, who in their days used to lead the Shema (see *Teshuvot ha-Geonim*, Lyck edition, no. 83); we have not found ḥazzan in the Talmud in this sense, and although the author of the *Arukh* explained it so, there is no proof for it from the Talmud, and he explained according to the notions of his time. He also mentions the word ḥazzan in ch. 20, hal. 7, as a name for the prayer leader. See Yerushalmi Yoma 7:2 and Megillah 4:5: \"R. Y. instructed bar Ulla, the ḥazzan of the synagogue of the Babylonians,\" etc.; from there it appears that ḥazzana means the synagogue attendant, and so one must also explain the ḥazzan mentioned in Yerushalmi Yevamot at the end of ch. 12. Ch. 13, hal. 8: \"two Tannaim disagreed in the matter\"; ibid., hal. 10: \"and wherever two Tannaim and two Amoraim disagree and the halakhah has not been made clear to us according to one of them, we follow the one who is stricter.\" From all these expressions it appears that the time of the composition is much later than the Talmud.",
    "notes": {
     "1": {
-     "he": "אבל בשמין נתנו טעם",
-     "note": "Sense of the quoted phrase uncertain; Weiss cites it for the late use of אבל ('but')."
+     "he": "אבל בשטין נתנו טעם",
+     "note": "The scan reads בשטין, that is בשיטין, 'for the lines'. Soferim 2:6: 'but for the lines they give a reason' (אבל בשיטין נותנין טעם): forty-two lines to a column for the forty-two stages of the journeys, sixty for the myriads of Israel, seventy-two for the elders, ninety-eight for the curses of Deuteronomy."
     }
    }
   },
@@ -155,5 +155,8 @@
  "report": "Pages v2_10_07–v2_10_11 (pp. 218–222) proofread: fixed the usual ג/נ, ט/מ, ח/ה, ר/ד, ב/כ, ס/ם confusions, restored words the OCR dropped (הגאונים 1) at v2_10_07:2, וזה at v2_10_11:8, החלק at v2_10_11:17, בימי at v2_10_11:34), corrected the call 3) to 2) at v2_10_10:17, dropped catchwords and a stray margin dot (v2_10_07:27), and split the garbled OCR line v2_10_08:38 into the two printed lines it merged. Editor should check: Rashi Ketubot written כ\"ח at v2_10_08:5 (scan may read כ\"ה), the Ramban/Hagahot Maimoniyyot reference there, the Avot reference at v2_10_11:15, Zunz 'p. 711' at v2_10_11:11, and 'מ\"ק כ\"ח' at v2_10_07:22; row 4 runs through v2_10_12 to the paragraph end on v2_10_13, whose lines come from OCR only and were not checked on the scan. Counts: 4 rows (all paragraphs), 10 footnotes; self-check done (⚠ marks match notes; every token has its call and every call outside the continued top paragraph of v2_10_07 has its token).",
  "by": "api claude-opus-5-5",
  "seconds": 0,
- "cost": 0.909
+ "cost": 0.909,
+ "edits": [
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_3.py)"
+ ]
 }

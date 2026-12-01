@@ -46,7 +46,7 @@
     },
     "4": {
      "he": "תזריע פרשה א'",
-     "note": "In Sifra Tazria 1:1 the exposition of 'and in the day' is anonymous. R. Akiva's answer (1:2) is: 'You dived into mighty waters and brought up a potsherd in your hand'."
+     "note": "Sifra Tazria (Yoledet), ch. 1: the exposition of 'and on the day' (Leviticus 12:3) is anonymous (1:1). In 1:2 a disciple argues that without 'and on the day' one might count seven days and eight, fifteen in all; R. Akiva answers: 'You dived into mighty waters and brought up a potsherd in your hand! Has it not already been said: he that is eight days old shall be circumcised (Genesis 17:12)?'"
     }
    }
   },
@@ -246,6 +246,7 @@
  "cost": 0.809,
  "edits": [
   "30-Nov-2026: corrections and notes from an outside review of part 40 (scripts/fix_part40_review.py)",
-  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)"
+  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_3.py)"
  ]
 }

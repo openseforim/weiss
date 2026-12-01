@@ -39,10 +39,10 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ## Contents
 
-- **A. Readings: letters, words and figures that are unclear in the print** (263 questions)
-- **B. References: Weiss's citation does not fit the source as we find it** (25 questions)
+- **A. Readings: letters, words and figures that are unclear in the print** (267 questions)
+- **B. References: Weiss's citation does not fit the source as we find it** (22 questions)
 - **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (5 questions)
-- **D. Sense: phrases whose meaning or construction is uncertain** (32 questions)
+- **D. Sense: phrases whose meaning or construction is uncertain** (26 questions)
 
 
 ## A. Readings: letters, words and figures that are unclear in the print
@@ -520,6 +520,13 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Mishnah number unclear in print (מ"ו or מ"ז); the elders of both Houses appear in Sukkah 2:7.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v1_10_08.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume1/dorvolume110.pdf#page=8) · [reader](https://openseforim.org/weiss/part-19.html#n6)
 
+#### P19-12 (vol. 1, p. 172; Weiss's note 2)
+
+- **Hebrew:** ולא נחוש שיזיעו שתולין
+- **Our English:** v1_10_06:2) Demai 1:6 [6:6]: the House of Hillel held that one may sell his olives [even] to one who tithes, and we do not fear that they will sweat, since we suppose [that he will eat them first],⚠12 for wherever we can attribute, we attribute. See Shevi'it 5:8…
+- **Our note now:** Weiss prints פ"א מ"ו; the Mishnah is Demai 6:6: 'Beit Shammai say: a man may sell his olives only to a ḥaver; Beit Hillel say: also to one who tithes (למעשר)'. Bartenura there: 'say that perhaps he will eat them before they sweat' (שמא יאכלם קודם שיזיעו), and 'wherever we can attribute, we attribute'. Read שתולין as ש+תולין, 'since we suppose'.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v1_10_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume1/dorvolume110.pdf#page=6) · [reader](https://openseforim.org/weiss/part-19.html#n12)
+
 #### P19-14 (vol. 1, p. 174; Weiss's note 1)
 
 - **Hebrew:** מי"ג
@@ -798,6 +805,16 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …ent as with a weighty one (Avot chapter 5⚠20 and in many places), to keep and to do the statutes as the ordinances (Sifra Aḥarei chapter 9), and that there is no permission to question the statutes to which Satan objects, saying they are a vain thing (Yoma 66b⚠21). And all this was against those who invented the distinction…
 - **Our note now:** The passage on the statutes Satan objects to is Yoma 67b; read סו: on the scan (ו/ז uncertain), kept.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_02_08.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume202.pdf#page=8) · [reader](https://openseforim.org/weiss/part-30.html#n21)
+
+
+### Part 31: Chapter Two: The laws of the nations in relation to the Oral Torah (vol. 2)
+
+#### P31-7 (vol. 2, p. 12; row 5)
+
+- **Hebrew:** כב:
+- **Our English:** …spirit that rests on unwashed hands (Ḥullin 105b, 107b; Shabbat 109a; and in many places), or on foods and drinks (Pesaḥim 112a), and how many things they enacted because of the danger of the demons and the mazikin (Berakhot 3a, 5a, 43b, 22b [probably 62a–b];⚠7 Pesaḥim 109b; Megillah 3a; Gittin 67b; and in many places). A…
+- **Our note now:** The scan reads כב: (22b), which does not fit. Berakhot 62a has the demon of the privy (קבלה דבית הכסא צניעותא ושתיקותא), and 62b the serpent in the privy (דרקונא); 62 is probably meant.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_02_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume202.pdf#page=12) · [reader](https://openseforim.org/weiss/part-31.html#n7)
 
 
 ### Part 32: Chapter Three: The laws of the Greeks and the Romans that gave rise to [Jewish] statutes in opposition to them (vol. 2)
@@ -1113,6 +1130,16 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** v2_04_19:2) Mekhilta Bo⚠51 ch. 7 and ch. 14; Beshallaḥ ch. 3; Vayassa ch. 1, 2, 3, 4, 5,…
 - **Our note now:** Printed ב'; probably בא (Bo).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_19.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=19) · [reader](https://openseforim.org/weiss/part-38.html#n51)
+
+
+### Part 39: Chapter Ten: Rabbi Eleazar ben Azariah raised to the patriarchate (vol. 2)
+
+#### P39-2 (vol. 2, p. 86; row 3)
+
+- **Hebrew:** תלמידיך אנו ומימיך אנו שותים
+- **Our English:** …ked them, “What new thing was there in the house of study?” on the day R. Eleazar ben Azariah had expounded there, they said to him, “After you, master!” (Mekhilta ibid.), “We are your disciples and we drink of your waters” (Ḥagigah ibid., Bavli and Yerushalmi⚠2). These words surely show that R. Eleazar ben Azariah's Torah…
+- **Our note now:** In Ḥagigah 3a the speakers are R. Yoḥanan ben Beroka and R. Eleazar Ḥisma, on one visit to R. Joshua at Peki'in; R. Joshua answers 'even so, a house of study cannot be without a new thing'. In the Mekhilta (Pisḥa 16) the visitors report the derashah with enthusiasm, and R. Joshua says: 'I am about seventy years old and have not merited this until today.' The line 'Happy are you, Abraham our father…' is in the Mekhilta only; Ḥagigah 14b has it of R. Eleazar ben Arakh. The Yerushalmi (Ḥagigah 1:1) reads 'all are your disciples (הכל תלמידיך) and we drink of your waters', and ends with R. Joshua: 'a generation in which R. Eleazar ben Azariah is present is not orphaned' (אין הדור יתום שרבי לעזר בן עזריה בתוכו).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=22) · [reader](https://openseforim.org/weiss/part-39.html#n2)
 
 
 ### Part 40: Chapter Eleven: R. Ishmael and R. Akiva (vol. 2)
@@ -1987,6 +2014,13 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Scan looks like נהמני; read נחמני (ח/ה confusion); check the scan.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_11_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume211.pdf#page=3) · [reader](https://openseforim.org/weiss/part-57.html#n2)
 
+#### P57-3 (vol. 2, p. 238; row 14)
+
+- **Hebrew:** מוקדנים
+- **Our English:** …t 226, 27; the rules by which the Torah is expounded 94–97, 101, 139, 151, 176, 208; the midrash of the Torah 39 ff., 101, 133, 139, 175, 186, 200; mah matzinu ("what do we find") 104; better that they sin unwittingly than wilfully 54; Monobaz 112; Macedonians⚠3 119; tractate Mezuzah 222; circumcision 7, 8; min (heretic) 1…
+- **Our note now:** מוקדנים = Macedonians. Page 119 has nothing on them; p. 19 has 'Polybius testified of the Macedonians (המוקדונים) that it was their custom to share their wives', and the index gives Polybius 19. So 119 is probably a misprint for 19.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v2_11_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume211.pdf#page=4) · [reader](https://openseforim.org/weiss/part-57.html#n3)
+
 
 ### Part 61: Chapter Three: The craftsmanship of the builders' hands in the building of the Talmud (vol. 3)
 
@@ -2096,16 +2130,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_02_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume202.pdf#page=5) · [reader](https://openseforim.org/weiss/part-30.html#n11)
 
 
-### Part 31: Chapter Two: The laws of the nations in relation to the Oral Torah (vol. 2)
-
-#### P31-7 (vol. 2, p. 12; row 5)
-
-- **Hebrew:** סב:
-- **Our English:** …cause of the evil spirit that rests on unwashed hands (Ḥullin 105b, 107b; Shabbat 109a; and in many places), or on foods and drinks (Pesaḥim 112a), and how many things they enacted because of the danger of the demons and the mazikin (Berakhot 3a, 5a, 43b, 62b;⚠7 Pesaḥim 109b; Megillah 3a; Gittin 67b; and in many places). A…
-- **Our note now:** Image could also be read כב:; 62b (the privy and the mazikin) fits the sense.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_02_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume202.pdf#page=12) · [reader](https://openseforim.org/weiss/part-31.html#n7)
-
-
 ### Part 33: Chapter Four: Greek and Roman ideas that entered the Oral Torah (vol. 2)
 
 #### P33-12 (vol. 2, p. 29; row 6)
@@ -2176,13 +2200,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ### Part 39: Chapter Ten: Rabbi Eleazar ben Azariah raised to the patriarchate (vol. 2)
 
-#### P39-2 (vol. 2, p. 86; row 3)
-
-- **Hebrew:** תלמידיך אנו ומימיך אנו שותים
-- **Our English:** …ked them, “What new thing was there in the house of study?” on the day R. Eleazar ben Azariah had expounded there, they said to him, “After you, master!” (Mekhilta ibid.), “We are your disciples and we drink of your waters” (Ḥagigah ibid., Bavli and Yerushalmi⚠2). These words surely show that R. Eleazar ben Azariah's Torah…
-- **Our note now:** In Ḥagigah 3a the speakers are R. Yoḥanan ben Beroka and R. Eleazar Ḥisma, on one visit to R. Joshua at Peki'in; R. Joshua answers 'even so, a house of study cannot be without a new thing'. In the Mekhilta (Pisḥa 16) the visitors report the derashah with enthusiasm, and R. Joshua says: 'I am about seventy years old and have not merited this until today.' The line 'Happy are you, Abraham our father…' is in the Mekhilta only; Ḥagigah 14b has it of R. Eleazar ben Arakh.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=22) · [reader](https://openseforim.org/weiss/part-39.html#n2)
-
 #### P39-7 (vol. 2, p. 86; row 4)
 
 - **Hebrew:** אשר דרש בעמדו על פקידתו
@@ -2197,13 +2214,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Yerushalmi Shabbat 1:4 reads: 'eighteen things they decreed, on eighteen they prevailed, and on eighteen they disagreed (נחלקו)'. The Mishnah (Shabbat 1:4; Bavli 13b) says that they voted and Beit Shammai outnumbered Beit Hillel. Neither text says that the votes were equal.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=24) · [reader](https://openseforim.org/weiss/part-39.html#n11)
 
-#### P39-12 (vol. 2, p. 88; row 6)
-
-- **Hebrew:** בועד הגדול בבית חנניה
-- **Our English:** …it is among them, and it is: the dispute whether the Song of Songs and Ecclesiastes render the hands unclean. Of this dispute we know clearly that it began in the days of Beit Shammai and Beit Hillel, in the great assembly in the house of Ḥananiah ben Hezekiah⚠12, and the matter remained evenly balanced until the day they s…
-- **Our note now:** Mishnah Yadayim 3:5 and Eduyot 5:3 say only that Ecclesiastes is 'among the leniencies of Beit Shammai and the stringencies of Beit Hillel' (Eduyot 5:3: Beit Shammai, it does not render the hands unclean; Beit Hillel, it does). Neither connects the dispute with the assembly in the upper chamber of Ḥananiah ben Hezekiah, or with a tied vote.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=24) · [reader](https://openseforim.org/weiss/part-39.html#n12)
-
 
 ### Part 40: Chapter Eleven: R. Ishmael and R. Akiva (vol. 2)
 
@@ -2211,7 +2221,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** תזריע פרשה א'
 - **Our English:** …gure for depth of study; he only said that the consequence he drew is like a potsherd in which there is no value, because it has already been said: "he that is eight days old shall be circumcised among you, every male" [Genesis 17:12] (Sifra Tazria, parashah 1⚠31). And now what follows for us from this? That R. Akiva would…
-- **Our note now:** In Sifra Tazria 1:1 the exposition of 'and in the day' is anonymous. R. Akiva's answer (1:2) is: 'You dived into mighty waters and brought up a potsherd in your hand'.
+- **Our note now:** Sifra Tazria (Yoledet), ch. 1: the exposition of 'and on the day' (Leviticus 12:3) is anonymous (1:1). In 1:2 a disciple argues that without 'and on the day' one might count seven days and eight, fifteen in all; R. Akiva answers: 'You dived into mighty waters and brought up a potsherd in your hand! Has it not already been said: he that is eight days old shall be circumcised (Genesis 17:12)?'
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_05_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume205.pdf#page=15) · [reader](https://openseforim.org/weiss/part-40.html#n31)
 
 #### P40-37 (vol. 2, p. 94; Weiss's note 2)
@@ -2407,16 +2417,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v1_08_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume1/dorvolume108.pdf#page=14) · [reader](https://openseforim.org/weiss/part-16.html#n2)
 
 
-### Part 17: Chapter Seventeen: Hillel the Babylonian, Menaḥem, Shammai (vol. 1)
-
-#### P17-8 (vol. 1, p. 154; row 10)
-
-- **Hebrew:** שכנגד פניו יצא
-- **Our English:** …his deed and his conduct from then on? This has not been told to us. Indeed, the sages of a later generation said that he went to the king's service, and some say that he went out from one measure to another, and some say that he went out against his own face⚠8 (Ḥagigah 16b, and Yerushalmi there). From all these conjectur…
-- **Our note now:** Literal rendering of the Talmudic phrase ("went out against his face"); its sense is obscure, perhaps that he went out in open opposition.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v1_09_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume1/dorvolume109.pdf#page=9) · [reader](https://openseforim.org/weiss/part-17.html#n8)
-
-
 ### Part 19: Chapter Nineteen: The House of Shammai — the House of Hillel (vol. 1)
 
 #### P19-11 (vol. 1, p. 170; Weiss's note 7)
@@ -2425,13 +2425,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …nd Tosefta ch. 4. Makhshirin 1:2, 3, 4; 5:4; 5:5, two halakhot (in 5:9 it is not found that the House of Hillel disagreed). Zavim 1:1, 2; Tosefta ch. 1, five halakhot. Tevul Yom 1:1; Tosefta ch. 2, three halakhot according to R. Judah and R. Yoḥanan ben Beroka⚠11. Uktzin 3:6, two halakhot, the aforementioned I have already…
 - **Our note now:** Abbreviations; ר"י may be R. Judah or R. Yose, and ריב"ב R. Yoḥanan ben Beroka or R. Judah ben Betera.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v1_10_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume1/dorvolume110.pdf#page=4) · [reader](https://openseforim.org/weiss/part-19.html#n11)
-
-#### P19-12 (vol. 1, p. 172; Weiss's note 2)
-
-- **Hebrew:** ולא נחוש שיזיעו שתולין
-- **Our English:** v1_10_06:2) Demai 1:6: the House of Hillel held that one may sell his olives for tithe, and we do not fear that they will exude liquid,⚠12 for wherever we can attribute, we attribute. See Shevi'it 5:8…
-- **Our note now:** Compressed phrase; rendered as 'we do not fear that they will exude liquid [and become susceptible], since we attribute'; שתולין is unclear.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v1_10_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume1/dorvolume110.pdf#page=6) · [reader](https://openseforim.org/weiss/part-19.html#n12)
 
 
 ### Part 27: Index of Subjects (vol. 1)
@@ -2541,16 +2534,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_06_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume206.pdf#page=15) · [reader](https://openseforim.org/weiss/part-44.html#n8)
 
 
-### Part 45: Chapter Sixteen: R. Judah, R. Yose and R. Simeon (vol. 2)
-
-#### P45-16 (vol. 2, p. 142; Weiss's note 1)
-
-- **Hebrew:** סוטה (כד.) שנכנסו ברוחק
-- **Our English:** …ly in Rosh Hashanah (8a), and in Sifrei Re'eh piska 119, Zevaḥim (108b), Kiddushin (20b), Pesaḥim (93a); and not as the conclusion of the Gemara in Bava Metzia (31b) — and see Tosafot there — and Menaḥot (17b), Sotah (24a), “that they entered with difficulty.”⚠16…
-- **Our note now:** sense unclear; rendered literally
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_07_145.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume207.pdf#page=145) · [reader](https://openseforim.org/weiss/part-45.html#n16)
-
-
 ### Part 48: Chapter Nineteen: Rabbi Judah the Prince (vol. 2)
 
 #### P48-10 (vol. 2, p. 161; Weiss's note 1)
@@ -2559,13 +2542,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** v2_08_04:1) His leniencies for the sake of life: see Bava Batra (90b) and Tosefta Avodah Zarah 5, which requires study;⚠10 Yoma (83b), Yevamot (64b), Pesahim (90a⚠11). For the sake of…
 - **Our note now:** צ"ע taken as 'requires study'; the sense of the abbreviation here is unclear.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_08_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume208.pdf#page=4) · [reader](https://openseforim.org/weiss/part-48.html#n10)
-
-#### P48-12 (vol. 2, p. 161; Weiss's note 1)
-
-- **Hebrew:** פרסם עצמו בב' ימים
-- **Our English:** v2_08_04:1) His leniencies for the sake of life: see Bava Batra (90b) and Tosefta Avodah Zarah 5, which requires study;⚠10 Yoma (83b), Yevamot (64b), Pesahim (90a⚠11). For the sake of trouble: he made himself public⚠12 on the two days, and bathed on the seventeenth of Tammuz, and…
-- **Our note now:** Meaning unclear; rendered literally.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_08_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume208.pdf#page=4) · [reader](https://openseforim.org/weiss/part-48.html#n12)
 
 
 ### Part 49: Chapter Twenty: The colleagues of Rabbi and his disciples (vol. 2)
@@ -2617,8 +2593,8 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P53-4 (vol. 2, p. 212; row 13)
 
 - **Hebrew:** ששרף את הפרה בגדול
-- **Our English:** …places: that it has confused the order of the times. Thus in the section Ḥukkat, on the verse "and you shall give her to Eleazar the priest" [Numbers 19:3] (Remez 761), it tells a story of Hillel, who said: "I saw Joshua ben Peraḥiah burn the heifer be-gadol."⚠4 All this is impossible, for between Hillel and Joshua ben Per…
-- **Our note now:** sense of בגדול unclear (perhaps 'as/with a high priest'); left transliterated
+- **Our English:** …rder of the times. Thus in the section Ḥukkat, on the verse "and you shall give her to Eleazar the priest" [Numbers 19:3] (Remez 761), it tells a story of Hillel, who said: "I saw Joshua ben Peraḥiah burn the heifer in the great [garments of the high priest]."⚠4 All this is impossible, for between Hillel and Joshua ben Per…
+- **Our note now:** Yalkut Shimoni, Ḥukkat, remez 761: Hillel is asked 'in what garment is the heifer burned?' He answers 'in the great [garments]' (בגדול); they say 'only in white'; at the end they ask 'did Eleazar wear the garments of the high priest (בגדי גדול) in his father's lifetime?'
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_09_29.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume209.pdf#page=29) · [reader](https://openseforim.org/weiss/part-53.html#n4)
 
 #### P53-11 (vol. 2, p. 203; Weiss's note 3)
@@ -2627,26 +2603,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …im*. Mishpatim ch. 8: "And if any harm follow" [Exodus 21:23]: harm means only death; this follows the midrash of R. Eleazar ben Pedat in Ketubot (33b). Ibid., ch. 17: "he shall surely pay a dowry for her" [Exodus 22:15]: I might understand, etc., and further ⚠11, etc.; all this was taught according to the derashah of Rava…
 - **Our note now:** Abbreviation ס"ו unclear; rendered 'and further'.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_09_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume209.pdf#page=20) · [reader](https://openseforim.org/weiss/part-53.html#n11)
-
-
-### Part 54: Chapter Twenty-Five: The Baraita (vol. 2)
-
-#### P54-24 (vol. 2, p. 218; Weiss's note 1)
-
-- **Hebrew:** אבל בשמין נתנו טעם
-- **Our English:** v2_10_07:1) Ch. 2, hal. 6: "but [aval] with spices they gave a reason"⚠24; ch. 5, hal. 10: "but [aval] all are equal [shavin]," in plac…
-- **Our note now:** Sense of the quoted phrase uncertain; Weiss cites it for the late use of אבל ('but').
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_10_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume210.pdf#page=7) · [reader](https://openseforim.org/weiss/part-54.html#n24)
-
-
-### Part 57: Index of the Contents of the Work (vol. 2)
-
-#### P57-3 (vol. 2, p. 238; row 14)
-
-- **Hebrew:** מוקדנים
-- **Our English:** …anit 226, 27; the rules by which the Torah is expounded 94–97, 101, 139, 151, 176, 208; the midrash of the Torah 39 ff., 101, 133, 139, 175, 186, 200; mah matzinu ("what do we find") 104; better that they sin unwittingly than wilfully 54; Monobaz 112; Muqdanim⚠3 119; tractate Mezuzah 222; circumcision 7, 8; min (heretic) 1…
-- **Our note now:** Left in transliteration; probably 'Macedonians' (soldiers), possibly 'stokers'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v2_11_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume211.pdf#page=4) · [reader](https://openseforim.org/weiss/part-57.html#n3)
 
 
 ### Part 69: Chapter Eleven: The Study of Aggadah and the Rabbis of Aggadah (vol. 3)

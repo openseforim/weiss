@@ -208,11 +208,11 @@
   {
    "page": "v1_10_06",
    "n": "2",
-   "en": "Demai 1:6: the House of Hillel held that one may sell his olives for tithe, and we do not fear that they will exude liquid,⚠1 for wherever we can attribute, we attribute. See Shevi'it 5:8 concerning the sale of a cow, and in the Tosefta ch. 4 concerning the sale of fields and ch. 6 concerning the sale of Sabbatical-year produce; and in Shabbat (18b) concerning selling his article to a gentile; and see further there 1:7 and 8, and in Avodah Zarah (15b).",
+   "en": "Demai 1:6 [6:6]: the House of Hillel held that one may sell his olives [even] to one who tithes, and we do not fear that they will sweat, since we suppose [that he will eat them first],⚠1 for wherever we can attribute, we attribute. See Shevi'it 5:8 concerning the sale of a cow, and in the Tosefta ch. 4 concerning the sale of fields and ch. 6 concerning the sale of Sabbatical-year produce; and in Shabbat (18b) concerning selling his article to a gentile; and see further there 1:7 and 8, and in Avodah Zarah (15b).",
    "notes": {
     "1": {
      "he": "ולא נחוש שיזיעו שתולין",
-     "note": "Compressed phrase; rendered as 'we do not fear that they will exude liquid [and become susceptible], since we attribute'; שתולין is unclear."
+     "note": "Weiss prints פ\"א מ\"ו; the Mishnah is Demai 6:6: 'Beit Shammai say: a man may sell his olives only to a ḥaver; Beit Hillel say: also to one who tithes (למעשר)'. Bartenura there: 'say that perhaps he will eat them before they sweat' (שמא יאכלם קודם שיזיעו), and 'wherever we can attribute, we attribute'. Read שתולין as ש+תולין, 'since we suppose'."
     }
    }
   },
@@ -258,5 +258,8 @@
    "notes": {}
   }
  ],
- "report": "Pages v1_10_03–v1_10_07 (pp. 169–173) proofread and translated; the last paragraph runs through all of p. 174 (v1_10_08) and ends there. OCR fixes: two whole lines the OCR dropped (top line of p. 169, 'רשום ובית שמאי בהפוכן' on p. 172) and lost footnote lines (end of fn 5 p. 169, end of fn 3 p. 170, 'ערלה' in fn 5 p. 172), plus many נ/ג, ס/ט, ו/ז, ד/ר confusions in the dense reference footnotes; the footnote references (chapter/mishnah numbers, small type) are the least certain part and are worth a spot check. Pages 169–170 hold only the end of a paragraph from the previous unit, so rows start on p. 171; the Zera'im total on p. 169 (35+7+16=58, printed 66) is in that earlier paragraph."
+ "report": "Pages v1_10_03–v1_10_07 (pp. 169–173) proofread and translated; the last paragraph runs through all of p. 174 (v1_10_08) and ends there. OCR fixes: two whole lines the OCR dropped (top line of p. 169, 'רשום ובית שמאי בהפוכן' on p. 172) and lost footnote lines (end of fn 5 p. 169, end of fn 3 p. 170, 'ערלה' in fn 5 p. 172), plus many נ/ג, ס/ט, ו/ז, ד/ר confusions in the dense reference footnotes; the footnote references (chapter/mishnah numbers, small type) are the least certain part and are worth a spot check. Pages 169–170 hold only the end of a paragraph from the previous unit, so rows start on p. 171; the Zera'im total on p. 169 (35+7+16=58, printed 66) is in that earlier paragraph.",
+ "edits": [
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_3.py)"
+ ]
 }

@@ -99,11 +99,11 @@
   {
    "start": "v2_11_04:6",
    "kind": "p",
-   "en": "Mem. R. Meir 90, 126, 130 ff.; hidden scrolls 168; the scroll of the pious 182; the scroll of genealogies 182; Megillat Ta'anit 226, 27; the rules by which the Torah is expounded 94–97, 101, 139, 151, 176, 208; the midrash of the Torah 39 ff., 101, 133, 139, 175, 186, 200; mah matzinu (\"what do we find\") 104; better that they sin unwittingly than wilfully 54; Monobaz 112; Muqdanim⚠1 119; tractate Mezuzah 222; circumcision 7, 8; min (heretic) 14; Mekhilta 201; sale 48; angels 12, 14, 16; custom in Israel 62, 104, 174; R. Menaḥem bar Yose 166; Masorah 124; the Work of Creation 125, 126; the Work of the Chariot 126; tithes 160; a national party 3; parties in Israel 1; Messiah 7; Christians 8, 80, 121, 127; Proverbs, Song of Songs and Ecclesiastes 88; the laws of the nations in relation to the Oral Law 10 ff.; R. Matya ben Ḥeresh 110; Metivta Rabbah 147.",
+   "en": "Mem. R. Meir 90, 126, 130 ff.; hidden scrolls 168; the scroll of the pious 182; the scroll of genealogies 182; Megillat Ta'anit 226, 27; the rules by which the Torah is expounded 94–97, 101, 139, 151, 176, 208; the midrash of the Torah 39 ff., 101, 133, 139, 175, 186, 200; mah matzinu (\"what do we find\") 104; better that they sin unwittingly than wilfully 54; Monobaz 112; Macedonians⚠1 119; tractate Mezuzah 222; circumcision 7, 8; min (heretic) 14; Mekhilta 201; sale 48; angels 12, 14, 16; custom in Israel 62, 104, 174; R. Menaḥem bar Yose 166; Masorah 124; the Work of Creation 125, 126; the Work of the Chariot 126; tithes 160; a national party 3; parties in Israel 1; Messiah 7; Christians 8, 80, 121, 127; Proverbs, Song of Songs and Ecclesiastes 88; the laws of the nations in relation to the Oral Law 10 ff.; R. Matya ben Ḥeresh 110; Metivta Rabbah 147.",
    "notes": {
     "1": {
      "he": "מוקדנים",
-     "note": "Left in transliteration; probably 'Macedonians' (soldiers), possibly 'stokers'."
+     "note": "מוקדנים = Macedonians. Page 119 has nothing on them; p. 19 has 'Polybius testified of the Macedonians (המוקדונים) that it was their custom to share their wives', and the index gives Polybius 19. So 119 is probably a misprint for 19."
     }
    }
   },
@@ -173,6 +173,7 @@
  "seconds": 0,
  "cost": 0.378,
  "edits": [
-  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)"
+  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_3.py)"
  ]
 }

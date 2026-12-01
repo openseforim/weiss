@@ -56,7 +56,7 @@
    "notes": {
     "1": {
      "he": "שכנגד פניו יצא",
-     "note": "Literal rendering of the Talmudic phrase (\"went out against his face\"); its sense is obscure, perhaps that he went out in open opposition."
+     "note": "Literal rendering. Yerushalmi Ḥagigah 2:2, of Menaḥem: 'some say he went out from one measure to another; some say he went out כנגד פניו', and it goes on: he and eighty pairs of scholars, whose faces were blackened, for they were told 'write on the horn of an ox that you have no share in the God of Israel'. So the phrase may mean that he went out against his will."
     },
     "2": {
      "he": "(כ\"ב קל\"ד:)",
@@ -98,5 +98,8 @@
    }
   }
  ],
- "report": "Pages v1_09_04–08 (pp. 149–153) proofread and translated; the last paragraph runs on to v1_09_10:7. OCR errors fixed were the usual letter confusions (ג/נ, ר/ד, ח/ת/ה, ס/ם, ז/ו), split words, and the first line of v1_09_07, which the OCR lost entirely. Editor check: on v1_09_06 the footnote is printed as 2) while the body call is 1); it is written 1) in the Hebrew file. On v1_09_04 line 25, מרצותם is kept as printed (probably for מרצונם). Several Avot chapter references differ from the usual numbering; they are kept and flagged."
+ "report": "Pages v1_09_04–08 (pp. 149–153) proofread and translated; the last paragraph runs on to v1_09_10:7. OCR errors fixed were the usual letter confusions (ג/נ, ר/ד, ח/ת/ה, ס/ם, ז/ו), split words, and the first line of v1_09_07, which the OCR lost entirely. Editor check: on v1_09_06 the footnote is printed as 2) while the body call is 1); it is written 1) in the Hebrew file. On v1_09_04 line 25, מרצותם is kept as printed (probably for מרצונם). Several Avot chapter references differ from the usual numbering; they are kept and flagged.",
+ "edits": [
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_3.py)"
+ ]
 }

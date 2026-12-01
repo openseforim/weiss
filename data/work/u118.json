@@ -91,7 +91,7 @@
     },
     "4": {
      "he": "תלמידיך אנו ומימיך אנו שותים",
-     "note": "In Ḥagigah 3a the speakers are R. Yoḥanan ben Beroka and R. Eleazar Ḥisma, on one visit to R. Joshua at Peki'in; R. Joshua answers 'even so, a house of study cannot be without a new thing'. In the Mekhilta (Pisḥa 16) the visitors report the derashah with enthusiasm, and R. Joshua says: 'I am about seventy years old and have not merited this until today.' The line 'Happy are you, Abraham our father…' is in the Mekhilta only; Ḥagigah 14b has it of R. Eleazar ben Arakh."
+     "note": "In Ḥagigah 3a the speakers are R. Yoḥanan ben Beroka and R. Eleazar Ḥisma, on one visit to R. Joshua at Peki'in; R. Joshua answers 'even so, a house of study cannot be without a new thing'. In the Mekhilta (Pisḥa 16) the visitors report the derashah with enthusiasm, and R. Joshua says: 'I am about seventy years old and have not merited this until today.' The line 'Happy are you, Abraham our father…' is in the Mekhilta only; Ḥagigah 14b has it of R. Eleazar ben Arakh. The Yerushalmi (Ḥagigah 1:1) reads 'all are your disciples (הכל תלמידיך) and we drink of your waters', and ends with R. Joshua: 'a generation in which R. Eleazar ben Azariah is present is not orphaned' (אין הדור יתום שרבי לעזר בן עזריה בתוכו)."
     },
     "5": {
      "he": "ויש בן לעזריה חברנו",
@@ -212,6 +212,7 @@
  "edits": [
   "30-Nov-2026: corrections and notes from an outside review of part 38 (scripts/fix_part38_review.py)",
   "30-Nov-2026: corrections and notes from an outside review of part 39 (scripts/fix_part39_review.py)",
-  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria (scripts/apply_answers_gpt_2.py)"
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria (scripts/apply_answers_gpt_2.py)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_3.py)"
  ]
 }

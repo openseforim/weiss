@@ -53,7 +53,7 @@
     },
     "3": {
      "he": "בועד הגדול בבית חנניה",
-     "note": "Mishnah Yadayim 3:5 and Eduyot 5:3 say only that Ecclesiastes is 'among the leniencies of Beit Shammai and the stringencies of Beit Hillel' (Eduyot 5:3: Beit Shammai, it does not render the hands unclean; Beit Hillel, it does). Neither connects the dispute with the assembly in the upper chamber of Ḥananiah ben Hezekiah, or with a tied vote."
+     "note": "Eduyot 5:3 gives the dispute (Beit Shammai: Ecclesiastes does not render the hands unclean; Beit Hillel: it does), and R. Simeon in Yadayim 3:5 counts it among the leniencies of Beit Shammai. Yadayim 3:5 dates the decision to 'the day they seated R. Eleazar ben Azariah in the academy' (Ben Azzai, from seventy-two elders). No source connects the dispute with the assembly in the upper chamber of Ḥananiah ben Hezekiah (Shabbat 1:4, the eighteen decrees) or with a tied vote; that is Weiss's reconstruction."
     },
     "4": {
      "he": "(שבת י\"ג: שם ל:)",
@@ -164,6 +164,7 @@
  "seconds": 0,
  "cost": 0.688,
  "edits": [
-  "30-Nov-2026: corrections and notes from an outside review of part 39 (scripts/fix_part39_review.py)"
+  "30-Nov-2026: corrections and notes from an outside review of part 39 (scripts/fix_part39_review.py)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_3.py)"
  ]
 }

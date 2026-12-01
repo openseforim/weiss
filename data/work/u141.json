@@ -62,11 +62,11 @@
   {
    "page": "v2_07_145",
    "n": "1",
-   "en": "R. Simeon does not expound “et,” and so R. Yoḥanan said explicitly (Menaḥot 11b); the later authorities debated the matter at Bekhorot (6a). In Menaḥot (60b), R. Simeon said: “‘the meal-offering’ — to include other meal-offerings for bringing near”; and Tosafot s.v. R. Simeon understood the meaning to be that R. Simeon expounded the “et” of “et ha-minḥah”; but in Sifra Vayikra Dibbura di-Nedavah ch. 13 it is plainly shown that he expounded from the inclusive form “the meal-offering”; see there in *Korban Aharon*. He disputes R. Akiva, who holds that we need a verse as it is written (Sanhedrin 45b). But he holds that we do not say “the Torah spoke in the language of men,” and this is like the rule of R. Akiva, as stated explicitly in Rosh Hashanah (8a), and in Sifrei Re'eh piska 119, Zevaḥim (108b), Kiddushin (20b), Pesaḥim (93a); and not as the conclusion of the Gemara in Bava Metzia (31b) — and see Tosafot there — and Menaḥot (17b), Sotah (24a), “that they entered with difficulty.”⚠1",
+   "en": "R. Simeon does not expound “et,” and so R. Yoḥanan said explicitly (Menaḥot 11b); the later authorities debated the matter at Bekhorot (6a). In Menaḥot (60b), R. Simeon said: “‘the meal-offering’ — to include other meal-offerings for bringing near”; and Tosafot s.v. R. Simeon understood the meaning to be that R. Simeon expounded the “et” of “et ha-minḥah”; but in Sifra Vayikra Dibbura di-Nedavah ch. 13 it is plainly shown that he expounded from the inclusive form “the meal-offering”; see there in *Korban Aharon*. He disputes R. Akiva, who holds that we need a verse as it is written (Sanhedrin 45b). But he holds that we do not say “the Torah spoke in the language of men,” and this is like the rule of R. Akiva, as stated explicitly in Rosh Hashanah (8a), and in Sifrei Re'eh piska 119, Zevaḥim (108b), Kiddushin (20b), Pesaḥim (93a); and not as the conclusion of the Gemara in Bava Metzia (31b) — and see Tosafot there — and Menaḥot (17b), Sotah (24a), where they were driven to strained explanations.⚠1",
    "notes": {
     "1": {
-     "he": "סוטה (כד.) שנכנסו ברוחק",
-     "note": "sense unclear; rendered literally"
+     "he": "סוטה (כד.) שנכנסו בדוחק",
+     "note": "The scan reads שנכנסו בדוחק: the commentators who reconcile the uses of 'the Torah speaks in the language of men' were driven to strained explanations. Compare Tosafot on Sotah 24a: 'it is hard to reconcile the passages on \"the Torah speaks [in the language of men]\"' (וקשה ליישב שמועות דד\"ת)."
     }
    }
   },
@@ -142,5 +142,8 @@
    }
   }
  ],
- "report": "Pages v2_07_144–148 (printed pp. 141–145) proofread and translated; p. 141 and the top of p. 142 continue the R. Simeon paragraph from the previous unit and were not translated, and the last paragraph (R. Yose) was finished on p. 146 (v2_07_149) up to its call 3. OCR errors fixed: the usual ג/נ, ח/ה, ט/מ, ר/ד, ז/ו, ס/ם, ב/כ confusions, plus whole lines the OCR dropped (last lines of 144 n.1, 145 n.1 and 146 n.1, and אפס at the end of 142 line 1). For the editor to check: a lone פ\"ד at the foot of p. 141 in the catchword place, kept as text of n.2 because p. 142 begins מ\"ב; the worn words in 145 n.4 (במדת ב\"כ המבהישים), צוי and בחובא in 145 n.3; ב\"ר פע\"ט on p. 143 (the ר is broken); and Yoma פ\"ד מ\"י in 148 n.3 (that chapter has only six mishnayot)."
+ "report": "Pages v2_07_144–148 (printed pp. 141–145) proofread and translated; p. 141 and the top of p. 142 continue the R. Simeon paragraph from the previous unit and were not translated, and the last paragraph (R. Yose) was finished on p. 146 (v2_07_149) up to its call 3. OCR errors fixed: the usual ג/נ, ח/ה, ט/מ, ר/ד, ז/ו, ס/ם, ב/כ confusions, plus whole lines the OCR dropped (last lines of 144 n.1, 145 n.1 and 146 n.1, and אפס at the end of 142 line 1). For the editor to check: a lone פ\"ד at the foot of p. 141 in the catchword place, kept as text of n.2 because p. 142 begins מ\"ב; the worn words in 145 n.4 (במדת ב\"כ המבהישים), צוי and בחובא in 145 n.3; ב\"ר פע\"ט on p. 143 (the ר is broken); and Yoma פ\"ד מ\"י in 148 n.3 (that chapter has only six mishnayot).",
+ "edits": [
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_3.py)"
+ ]
 }
