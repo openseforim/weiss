@@ -1,0 +1,82 @@
+{
+  "1": {
+    "he": "מבארי לספסתין",
+    "note": "place name as printed (from Sefer ha-Kabbalah); its identification is disputed, left in transliteration"
+  },
+  "2": {
+    "he": "ולישר הדורות",
+    "note": "Rendered after Isaiah 45:2 (הדורים אושר), 'to straighten the crooked places'; i.e. to make difficult passages plain."
+  },
+  "3": {
+    "he": "מגלת סדרים",
+    "note": "Printed so in Daat and RSL; elsewhere the book is מגלת סתרים (Megillat Setarim). Kept as printed."
+  },
+  "4": {
+    "he": "ד' ווילנא תר\"מ",
+    "note": "Year printed small and blurred in both scans (ת.מ / ת־מ); read תר\"מ = 1880, the Romm Vilna Talmud edition."
+  },
+  "5": {
+    "he": "עי' בס' הישר לר\"ת ע\"ד ר'",
+    "note": "The abbreviation ע\"ד ר' after *Sefer ha-Yashar* is unclear (perhaps an edition or a section); RSL and Daat both print it so."
+  },
+  "6": {
+    "he": "תולדות ר\"נ ה' 49",
+    "note": "Printed ר\"נ (Rapoport's life of R. Nissim) with the same note number 49 as *Toldot he-Arukh* just before; perhaps an error for ר\"ח or הערוך. Kept as printed."
+  },
+  "7": {
+    "he": "כדי לגנות עצמם",
+    "note": "Literally “to disgrace themselves”; probably a euphemism for “to disgrace us” (the Rabbanites)."
+  },
+  "8": {
+    "he": "מעדותו של רח\"ג",
+    "note": "printed רח\"ג (ח and ה look alike here); read as רה\"ג, Rav Hai Gaon, the author of the responsum just cited"
+  },
+  "9": {
+    "he": "רפ\"פ הערה .",
+    "note": "No note number printed in Daat (blank before the dot); RSL shows a faint digit, perhaps 2."
+  },
+  "10": {
+    "he": "החליט",
+    "note": "Printed החלים (ט and ם alike in this type); read החליט, 'decided'."
+  },
+  "11": {
+    "he": "וכש\"כ בפנים",
+    "note": "Printed וכש\"כ ('all the more so'); possibly וכמש\"כ ('as we wrote'). Rendered as printed."
+  },
+  "12": {
+    "he": "ור\"ח ז\"ל",
+    "note": "Both scans read ור\"ח (or ור\"ה); in context probably Rav Hai (ור\"ה), since the note lists his citations of Rav Hai."
+  },
+  "13": {
+    "he": "פסחים (טו.)",
+    "note": "The folio letter is unclear in both scans: טו or מו."
+  },
+  "14": {
+    "he": "ברכות (לד:)",
+    "note": "The dispute of Rav Huna and Rav Asi on an error in the first three blessings stands in Berakhot 34a; kept as printed."
+  },
+  "15": {
+    "he": "ובשבת (קנה:)",
+    "note": "The folio letter is unclear in both scans: קנה or קנח."
+  },
+  "16": {
+    "he": "סכין משכתו למה שתון",
+    "note": "The quoted words are unclear in the print and their sense uncertain; left in Hebrew."
+  },
+  "17": {
+    "he": "מקינ\"ש",
+    "note": "A foreign (probably Old French) word for stilts or high shoes; transliterated as printed."
+  },
+  "18": {
+    "he": "סי' תר\"י",
+    "note": "The section number is unclear in both scans (תר\"י or תר\"ו); the order of the list requires a number between 606 and 612."
+  },
+  "19": {
+    "he": "ח\"ב סי' ט\"ז",
+    "note": "Read ט\"ז from RSL; the Daat OCR has מ\"ז, which is also the next section cited."
+  },
+  "20": {
+    "he": "גאמע...",
+    "note": "Name cut short in the print, with dots; transliterated as printed."
+  }
+}

@@ -1,0 +1,10 @@
+# Part 86: oversized pairs. Answer in part-86.refine.txt, one line per job:
+#   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
+
+======== J1  (u3, 3 E)
+Hebrew:
+אמנם החלוקה על הדרך הזה לא היתה כן על כל אודת, כי מלבד ההכנסות הקצובות מקהלות גלילותיהן ומלבד החק הקבוע להישיבות מכל המדינות הרחוקות, אשר לפי הנראה היה עיקר ההכנסה אשר היו הישיבות נשענות עליה, כי ידענו כי בימי רב האי גאון אחרון הגאונים כאשר נכרת להם החק הזה מארץ ספרד והמערב ואפריקא ומצרים וארץ הצבי פסקו הישיבות ובטלו (ס' הקבלה להראב"ד) בהיות שבאלה המקומות נאחזו חכמים גדולים ויסדו שם ישיבות עד שלא היו צריכים עוד לאנשי בבל (שם) — הנה מלבד כל אלה הלא היו להן הכנסות גדולות מנדרים ונדבות ששלחו להן השואלים בדבר הלכה ותורה עם שאלותיהם, ובהכנסות האלה היה משפטן כן: כל מה שנשלח לישיבה האחת אין להאחרת חלק בו. ומה שנשלח סתם מתנות ונדרים לטובת הישיבות חלקו חלק כחלק ואין לישיבת סורא על ישיבת פומבדיתא יתרון בזה⟦2⟧. 
+
+E1: However, the division in this way did not hold in every respect.
+E2: For besides the fixed revenues from the communities of their districts, and besides the fixed allotment to the academies from all the distant lands (which, as it appears, was the chief revenue on which the academies relied; for we know that in the days of Rav Hai Gaon, the last of the Geonim, when this allotment was cut off from them from Spain and the West and Africa and Egypt and the Land of Israel, the academies ceased and came to an end (*Sefer ha-Kabbalah* of Raavad), because in these places great sages had settled and founded academies there, so that they no longer needed the men of Babylonia (ibid.)), besides all these, they had great revenues from the vows and donations that those who asked about matters of halakhah and Torah sent them with their questions.
+E3: And for these revenues their rule was this: whatever was sent to one academy, the other had no share in it; and whatever was sent unspecified, as gifts and vows for the benefit of the academies, they divided share and share alike, and the academy of Sura had no precedence over the academy of Pumbedita in this.{v4_02_12:2}

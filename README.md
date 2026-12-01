@@ -21,7 +21,8 @@ by paragraph, and the scripts that build the reader.
 | 90–94. Vol. 4: Book Sixteen, chapters 6–10 | vol. 4, pp. 55–94 | 1-Dec-2026 |
 | 95–99. Vol. 4: Books Sixteen and Seventeen, chapters 11–15 | vol. 4, pp. 94–137 | 1-Dec-2026 |
 | 100–104. Vol. 4: Books Seventeen and Eighteen, chapters 16–20 | vol. 4, pp. 137–184 | 1-Dec-2026 |
-| – | vol. 4 from chapter 21 (p. 184); vol. 5 | OCR only, not checked or translated |
+| 105–109. Vol. 4: Books Eighteen and Nineteen, chapters 21–25 | vol. 4, pp. 184–244 | 1-Dec-2026 |
+| – | vol. 4 from chapter 26 (p. 244); vol. 5 | OCR only, not checked or translated |
 
 Vol. 2 has 358 rows and 396 notes by Weiss. Its units 102–193 were proofread and translated by Claude Opus 5.5
 through the Anthropic API (`scripts/api_units.py`, Message Batches, the same brief), and units 140–143 by Claude Code
@@ -37,8 +38,12 @@ Chapters 16–20 (pp. 137–184: 54 rows, 77 notes by Weiss, 59 uncertain render
 pages each (units 330–337); the rows of chapter 16 on p. 137 were moved into unit 329. Unit 337 stops at the end of
 chapter 20 on p. 184 (`v4_09_08`, line 8): `data/he/v4_09_08.txt` holds body lines 1–8 and an empty note block (note 1
 of that page belongs to chapter 21). The unit that begins chapter 21 must insert the rest of the body before the `---`
-line, add note 1, and move its rows on that page into `u337.json` (the note is in `data/work/units-v4.json`, unit
-337); unit 338 starts at `v4_09_09`.
+line, add note 1, and move its rows on that page into `u337.json`; this was done for chapter 21. Chapters 21–25
+(pp. 184–244: 67 rows, 93 notes by Weiss, 92 uncertain renderings) were done by 12 subagents of five pages each
+(units 338–349). Unit 349 stops at the end of chapter 25 on p. 244 (`v4_11_12`, OCR line 18; the OCR lost the first
+printed line of that page, which the Hebrew file has): `data/he/v4_11_12.txt` holds the body to that line and note 20.
+The unit that begins chapter 26 must insert the rest of the body before the `---` line and move its rows on that page
+into `u349.json` (note in `data/work/units-v4.json`); unit 350 starts at `v4_11_13`.
 
 Italics: transliterated words (a word Weiss discusses, a reading in brackets, technical terms such as *ḥalitzah*) are
 in italics in vol. 4 (524 marks added on 1-Dec-2026 by one subagent; only asterisks were added, checked by script);

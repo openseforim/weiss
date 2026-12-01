@@ -23,7 +23,8 @@ The brief was written for vol. 1. For vol. 4 (Vienna 1887):
   and if the RSL page's text differs from the Daat page (an added or changed passage), follow Daat and report it.
 - Weiss's "sixth century" / "seventh century" (המאה הששית / השביעית) are centuries of the fifth millennium. Where no
   date bracket follows, add "[c. late 8th–early 9th century CE]" after "sixth century" and "[c. late 9th–early 10th
-  century CE]" after "seventh century" (an exact year in brackets is better where the text gives one).
+  century CE]" after "seventh century" (an exact year in brackets is better where the text gives one). If the events
+  Weiss names do not fit that range (for example Charlemagne for "the seventh century"), add no bracket but a ⚠ note.
 - ח"ג with a bare section number (ח"ג סי' ק"י) is *Ḥemdah Genuzah*; ש"צ ח"ג ש"N סי' N is *Sha'arei Ẓedek*, part 3,
   gate N; after another book's name (ס' האשכול ח"ג צד 50) it is part 3 of that book; בה"ג is *Halakhot Gedolot*.
 - Transliterated Hebrew, Aramaic, Arabic or Greek words (a word Weiss discusses, a reading, a term given in brackets)

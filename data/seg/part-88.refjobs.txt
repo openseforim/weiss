@@ -1,0 +1,22 @@
+# Part 88: oversized pairs. Answer in part-88.refine.txt, one line per job:
+#   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
+
+======== J1  (u5, 6 E)
+Hebrew:
+הן ראינו במשנת רבי, אשר לא יסופק בה שרבי חבר ותקן את המשנה (ביצה ב: ובכ"מ) ומצאנו בה דברים רבים האמורים על שמו ועוד אחרים האמורים על שם חכמים מאוחרים לרבי, הלבעבור זה נדחה רבי מנחלתו ואם נוציא קצת מבוהלים מבקרים עד קצה האחרון מן הכלל הלא הכל יקראו את שם רבי על חבור המשנה, ונאמר כי אלה הענינים הכוללים דברים האמורים בה על שמו כמגוף שלישי אינם כי אם הוספות מאוחרות וכמו כן בכל המדרשים הקדמונים אשר בידינו נמצא הוספות מזמן מאוחר, ואין מספר לכל התוספות אשר נתוספו לתלמוד אחרי סיומו (לעיל ח"ג פי"ח ח"ד פ"ב), וכן נמצאו הוספות בשאילתות דרב אחא משבחא (לעיל פ"ג), וכן יש הוספות בפירוש רש"י על התלמוד (עי' תולדות רש"י שלי צד 61) ובספר פרדס הגדול וספר איסור והיתר (כ"י) המיוחסים שניהם לרש"י הלא נראה כי מספר גדול מדברי סופרים אחרים המאוחרים נתערבו ובאו בהם, ועוד יותר נגלתה המראה הזאת בספר הישר מרבנו יעקב ב"ר מאיר הנקרא ר"ת וכמעט נוכל לאמר כי הרבות הוספות מאוחרות הוא המטבע לכל ספרי הקדמונים, ואמנם בכל זאת לא יגרע שם המחבר הראשון והעיקרי מנחלתו. 
+
+E1: Behold, we have seen in the Mishnah of Rabbi, of which there is no doubt that Rabbi composed and arranged the Mishnah (Beitzah 2b, and in many places), that we find in it many things said in his name, and yet others said in the name of sages later than Rabbi; is Rabbi on this account thrust out of his inheritance?
+E2: And if we except a few hasty critics who go to the farthest extreme, do not all call the composition of the Mishnah by the name of Rabbi?
+E3: And we say that these passages, which include things said in it in his name as of a third person, are nothing but late additions.
+E4: And likewise in all the ancient midrashim that we have we find additions from a late time; and there is no number to all the additions that were added to the Talmud after its completion (above, vol. 3, ch. 18; vol. 4, ch. 2).
+E5: And likewise additions are found in the *She'iltot* of Rav Aḥa of Shabḥa (above, ch. 3); and likewise there are additions in Rashi's commentary on the Talmud (see my *Toledot Rashi*, p. 61); and in *Sefer ha-Pardes ha-Gadol* and *Sefer Issur ve-Hetter* (manuscript), both ascribed to Rashi, do we not see that a great number of the words of other, later writers were mixed into them and entered them?
+E6: And this phenomenon appeared even more in *Sefer ha-Yashar* of our master Jacob ben R. Meir, called Rabbenu Tam; and we can almost say that a multitude of late additions is the stamp of all the books of the ancients; and yet with all this the name of the first and chief author is not taken away from his inheritance.
+
+======== J2  (u8, 4 E)
+Hebrew:
+ונראה מאד כי כל הדברים הנעתקים מן השאילתות לא היו כתובים בהלכות גדולות הראשונות של רב שמעון מקיירא כי אם רב יהודאי גאון הוא שתקנם והגיהם והוסיפם אל תוך נוסחאתו כי רחוק הוא שרב שמעון אשר היה בן זמנו של רב אחא משבחא ואולי היה זקן ממנו שהוא כבר ראה את השאילתות. ובפרט שלפי השערתנו חבר רב אחא ספרו בארץ ישראל, ורב אחא על כל פנים לא עלה לארץ ישראל קודם שנת תק"ח ורב שמעון הלא חבר ספרו בשנת תק"א⟦14⟧ אמנם נמצא בה"ג לפעמים הלכות סתמות אשר דוגמתן נמצא בתשובות גאונים מאוחרים ולפעמים הן נאמרות ככתבן וכלשונן בתשובות ההן, באלה לא נאמר כי הן הוספות ולקוחות מתשובות הגאונים, כי אם נאמר להפך שהדברים ההם לקוחים מה"ג ובהן מקורם ומשם שאבום אלה הגאונים וכתבום בתשובותיהם⟦15⟧. 
+
+E1: And it seems very likely that all the things copied from the *She'iltot* were not written in the first *Halakhot Gedolot* of Rav Simeon Kayyara; rather, it was Rav Yehudai Gaon who revised them, corrected them and added them into his version.
+E2: For it is unlikely that Rav Simeon, who was a contemporary of Rav Aḥai of Shabḥa and perhaps older than he, had already seen the *She'iltot*; especially since, according to our conjecture, Rav Aḥai composed his book in the Land of Israel, and Rav Aḥai in any case did not go up to the Land of Israel before the year (4)508 [748 CE], while Rav Simeon surely composed his book in the year (4)501 [741 CE].{v4_03_16:14}
+E3: It is true that one finds in *Halakhot Gedolot* at times anonymous halakhot whose like is found in responsa of later Geonim, and at times they are stated word for word in those responsa.
+E4: Of these we will not say that they are additions taken from the responsa of the Geonim; rather we will say the reverse, that those things are taken from *Halakhot Gedolot* and have their source in it, and from there those Geonim drew them and wrote them in their responsa.{v4_03_16:15}

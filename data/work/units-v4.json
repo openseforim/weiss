@@ -790,7 +790,7 @@
     "v4_09_13"
    ],
    "next": "v4_09_14",
-   "note": "Chapter 21 begins at v4_09_08:9 (page of unit 337): see that unit's note."
+   "note": "Chapter 21 begins at v4_09_08:9 (page of unit 337): this unit completes data/he/v4_09_08.txt (inserts body lines 9 on before '---' and note 1 after it) and its rows for that page go to u337.json."
   },
   {
    "unit": 339,
@@ -922,7 +922,9 @@
     "v4_11_11",
     "v4_11_12"
    ],
-   "next": "v4_11_13"
+   "next": null,
+   "stop": "v4_11_12:18",
+   "note": "Ends chapter 25 at v4_11_12:18. data/he/v4_11_12.txt holds body lines 1-18 and the footnotes of calls in them; the unit of chapter 26 must add the rest of the page and move its rows on that page into u349.json."
   },
   {
    "unit": 350,
@@ -934,7 +936,8 @@
     "v4_11_16",
     "v4_11_17"
    ],
-   "next": "v4_11_18"
+   "next": "v4_11_18",
+   "note": "Chapter 26 begins at v4_11_12:19 (page of unit 349): see that unit's note."
   },
   {
    "unit": 351,

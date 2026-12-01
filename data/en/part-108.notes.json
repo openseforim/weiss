@@ -1,0 +1,86 @@
+{
+  "1": {
+    "he": "מלאכה בבחינה עצמית",
+    "note": "Sense unclear: perhaps 'a work of examination in itself' (of collecting and checking), as against the pointing as a work of understanding."
+  },
+  "2": {
+    "he": "בקריות",
+    "note": "Daat damaged; RSL reads בקריות, not a known word. Rendered by sense (Graetz: without laborious proofs); perhaps a misprint."
+  },
+  "3": {
+    "he": "מעיר ציוב",
+    "note": "Firkovich's inscription; ציוב taken as Kiev."
+  },
+  "4": {
+    "he": "כ\"ה יהודה המגיה",
+    "note": "Abbreviation of an honorific (perhaps כבוד הרב); note 8 names כה' as an anachronistic title of honor."
+  },
+  "5": {
+    "he": "על ים השיטים ששטים ומשוטים מקניהם",
+    "note": "Obscure phrase of the forged inscription; literal rendering."
+  },
+  "6": {
+    "he": "האדון כסדורי הפרסי",
+    "note": "Name read כסדורי in both scans; perhaps meant for Khosroes."
+  },
+  "7": {
+    "he": "המונח במקרא לפניהם",
+    "note": "printed במקרא (both scans); read as במקרה, 'that happened to lie before them'"
+  },
+  "8": {
+    "he": "בעלי הגליונות",
+    "note": "gilyonot as the rabbinic name for the Gospels (evangelion), which quote the Old Testament in Greek translation; read so from the context"
+  },
+  "9": {
+    "he": "ופעולתם הפיקה רצונם",
+    "note": "literally 'and their work obtained their favor'; it is not clear whose work and whose favor (the Geonim's support, or the others' work)"
+  },
+  "10": {
+    "he": "בח\"ג מאמר א' בסוף הספר",
+    "note": "ח\"ג with no book name and no section number: perhaps vol. 3 of this work, or *Ḥemdah Genuzah*; editor to check."
+  },
+  "11": {
+    "he": "א' ירמיה, למערבאי כרתו עצה",
+    "note": "No verse given; the words are faint in both scans (Daat may read כרתי for the Ma'arbai). Kept as read."
+  },
+  "12": {
+    "he": "ישעיה מ\"ו ח'",
+    "note": "RSL clearly ח' (46:8, the correct verse); Daat is blurred and may read ה'."
+  },
+  "13": {
+    "he": "שם כ\"ב ב'",
+    "note": "The words על כל עדת ישראל are in Joshua 22:20 (cf. 22:12), not 22:2; reference kept as printed."
+  },
+  "14": {
+    "he": "ית כל התגמיא",
+    "note": "Printed התגמיא, evidently for Targum's פתגמיא (\"words\"); kept as printed."
+  },
+  "15": {
+    "he": "אחיו בשם",
+    "note": "Literally \"his brother in name\": Firkovich was also named Abraham."
+  },
+  "16": {
+    "he": "כה'",
+    "note": "The honorific כ\"ה used in the inscription (\"k\"h Judah the corrector\"); expansion uncertain."
+  },
+  "17": {
+    "he": "ר' דוד אפ\"ה",
+    "note": "Abbreviation; RSL seems to read אפ\"ת. Taken as Oppenheim (named in full in the text, p. 229)."
+  },
+  "18": {
+    "he": "צד 56",
+    "note": "Second digit unclear in Daat (56 or 50)."
+  },
+  "19": {
+    "he": "שגם לב\"נ מ\"י",
+    "note": "the abbreviation מ\"י is unclear in both scans; read as 'has the yod' from the sense"
+  },
+  "20": {
+    "he": "בדה\"י ב' י\"ד",
+    "note": "as printed; the words אכביד את עלכם are in 2 Chronicles 10:14"
+  },
+  "21": {
+    "he": "צד 120",
+    "note": "Daat reads 120, the RSL copy (Vilna 1904) 129; Daat followed"
+  }
+}

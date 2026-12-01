@@ -238,7 +238,7 @@ rendering, or where Weiss's history goes beyond his sources. The Hebrew was chec
 VOL_DESC = {1: "From the beginnings of the Oral Law to the destruction of the Second Temple",
             2: "The tannaim, from Yavneh to the Mishnah and the halakhic midrashim",
             3: "The amoraim, the two Talmuds and the aggadic midrashim",
-            4: "The Saboraim, the Geonim and the Karaites (chapters 1–20 so far)"}
+            4: "The Saboraim, the Geonim and the Karaites (chapters 1–25 so far)"}
 
 
 def toc_html():
@@ -258,7 +258,7 @@ def toc_html():
             sections[-1]["items"].append({"href": f'part-{p["num"]:02d}.html', "n": n,
                                           "title": italics(e(re.sub(r"^Chapter [A-Za-z-]+: ", "", p["title"])))})
         groups.append({"title": f"Volume {v}", "desc": VOL_DESC.get(v, ""), "open": v == 1, "sections": sections})
-    return toc.render(groups, note="Volume 4 from chapter 21 on, and volume 5, are not yet translated.",
+    return toc.render(groups, note="Volume 4 from chapter 26 on, and volume 5, are not yet translated.",
                       extras=("Title pages, Weiss's tables of contents, corrections and indexes", extras))
 
 
@@ -327,7 +327,7 @@ def work_json():
     w = {"schema": 1, "slug": "weiss", "order": 35, "kind": "translation",
          "title": "I. H. Weiss, *Dor Dor ve-Dorshav*", "short_title": "*Dor Dor ve-Dorshav*", "title_he": "דור דור ודורשיו",
          "author": "Isaac Hirsch Weiss (1815–1905)",
-         "status_label": "In progress · vols. 1–3 of 5 complete, vol. 4 chapters 1–20",
+         "status_label": "In progress · vols. 1–3 of 5 complete, vol. 4 chapters 1–25",
          "start": "part-01.html", "start_label": "Book One, chapter 1",
          "summary": "The classic history of the Oral Law, from the Bible to the sixteenth century, with an English translation paragraph by paragraph.",
          "base_edition": {"label": "Daat scan of a printing after 1891 (first edition Vienna 1871–91)", "scan_url": "https://www.daat.ac.il/daat/vl/tohen.asp?id=349"},
