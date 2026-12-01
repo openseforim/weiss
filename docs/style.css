@@ -115,25 +115,6 @@ sup.fn { scroll-margin-top: 5rem; }
 .intro-text h2 { font-size: 1.25rem; margin: 28px 0 6px; }
 .intro-text li { margin: .45em 0; }
 
-/* contents (index page) */
+/* contents (index page): the list itself is styled by the shared os.css (.os-toc) */
 .about-link { margin: 4px 0 18px; font-size: .95rem; }
-.os-toc details.vol { border-top: 1px solid var(--rule); }
-.os-toc details.vol:last-of-type { border-bottom: 1px solid var(--rule); }
-.os-toc details.vol > summary { cursor: pointer; list-style: none; padding: 14px 0; display: flex; flex-direction: column; gap: 2px; }
-.os-toc details.vol > summary::-webkit-details-marker { display: none; }
-.os-toc .vt { font-size: 1.2rem; font-weight: 600; }
-.os-toc .vt::after { content: " +"; color: var(--muted); font-weight: 400; }
-.os-toc details.vol[open] .vt::after { content: " −"; }
-.os-toc .vs { color: var(--muted); font-size: .95rem; }
-.os-toc details.vol[open] { padding-bottom: 14px; }
-.os-toc h3 { font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 14px 0 4px; }
-.os-toc ol.ch { list-style: none; margin: 0; padding: 0; }
-.os-toc ol.ch a { display: flex; gap: 12px; padding: 5px 0; text-decoration: none; color: inherit; }
-.os-toc ol.ch a:hover .t { text-decoration: underline; }
-.os-toc ol.ch .n { min-width: 1.5em; text-align: right; color: var(--muted); font-size: .88rem; line-height: 1.7; }
-.os-toc .toc-note, .os-toc .toc-extra { font-size: .88rem; color: var(--muted); margin: 18px 0 0; }
-.os-toc .toc-extra summary, details.edition > summary { cursor: pointer; }
-.os-toc .toc-extra ul { margin: 6px 0 0; }
-details.edition { margin: 26px 0 32px; font-size: .95rem; }
-details.edition > summary { color: var(--muted); }
 header.home { max-width: 760px; }

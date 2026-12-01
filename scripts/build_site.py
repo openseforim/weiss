@@ -241,29 +241,24 @@ VOL_DESC = {1: "From the beginnings of the Oral Law to the destruction of the Se
 
 
 def toc_html():
-    """The contents: one block per volume (opens and closes), Books as small labels, one line per chapter.
-    Title pages, Weiss's tables of contents, corrections and indexes are listed apart, at the end."""
-    vols, extras = [], []
+    """The contents, in the shared layout (openseforim-site/tools/toc.py): a group per volume, Books as labels."""
+    sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
+    import toc
+    groups, extras = [], []
     for v in sorted({p["vol"] for p in PARTS}):
-        parts = [p for p in PARTS if p["vol"] == v]
-        rows, n = [], 0
-        for p in parts:
+        sections, n = [], 0
+        for p in [p for p in PARTS if p["vol"] == v]:
             if not p["title"].startswith("Chapter"):
-                extras.append(f'<li><a href="part-{p["num"]:02d}.html">{italics(e(re.sub(r"^Vol. \d: ", "", p["title"])))}</a> (vol. {v})</li>')
+                extras.append((f'part-{p["num"]:02d}.html', f'{italics(e(re.sub(r"^Vol. [0-9]: ", "", p["title"])))} (vol. {v})'))
                 continue
-            if p["subtitle"].startswith("Book"):
-                if rows:
-                    rows.append("</ol>")
-                rows.append(f'<h3>{e(p["subtitle"].partition(":")[0])}</h3>\n<ol class="ch">')
+            if p["subtitle"].startswith("Book") or not sections:
+                sections.append({"label": p["subtitle"].partition(":")[0] if p["subtitle"].startswith("Book") else "", "items": []})
             n += 1
-            title = re.sub(r"^Chapter [A-Za-z-]+: ", "", p["title"])
-            rows.append(f'<li><a href="part-{p["num"]:02d}.html"><span class="n">{n}</span><span class="t">{italics(e(title))}</span></a></li>')
-        rows.append("</ol>")
-        vols.append(f'<details class="vol"{" open" if v == 1 else ""}><summary><span class="vt">Volume {v}</span>'
-                    f'<span class="vs">{e(VOL_DESC.get(v, ""))}</span></summary>\n' + "\n".join(rows) + "\n</details>")
-    return (f'<nav class="os-toc" aria-label="Contents">\n' + "\n".join(vols) +
-            '\n<p class="toc-note">Volumes 4–5 are not yet translated.</p>\n'
-            f'<details class="toc-extra"><summary>Title pages, Weiss\'s tables of contents, corrections and indexes</summary><ul>{"".join(extras)}</ul></details>\n</nav>')
+            sections[-1]["items"].append({"href": f'part-{p["num"]:02d}.html', "n": n,
+                                          "title": italics(e(re.sub(r"^Chapter [A-Za-z-]+: ", "", p["title"])))})
+        groups.append({"title": f"Volume {v}", "desc": VOL_DESC.get(v, ""), "open": v == 1, "sections": sections})
+    return toc.render(groups, note="Volumes 4–5 are not yet translated.",
+                      extras=("Title pages, Weiss's tables of contents, corrections and indexes", extras))
 
 
 def index_page(counts):
@@ -275,7 +270,7 @@ def index_page(counts):
 <p class="about-link"><a href="introduction.html">About the book →</a></p>
 {toc_html()}
 
-<details class="edition"><summary>About this edition: the Hebrew text, the method, other translations</summary>
+<details class="os-edition"><summary>About this edition: the Hebrew text, the method, other translations</summary>
 <h2>The Hebrew text</h2>
 <ul>
 <li><b>Base text:</b> the Daat virtual library
