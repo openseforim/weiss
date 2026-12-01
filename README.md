@@ -38,9 +38,10 @@ and add its rows for that page to `u329.json` (the note is in `data/work/units-v
 starts at `v4_07_12`.
 
 From p. 94 on, many Daat pages have heavy show-through from the other side of the leaf (on about 18 of pp. 94–137
-the OCR is useless). Those pages were read from a second scan of the same printing, the copy of the Russian State
-Library ([rsl01006639457](https://viewer.rsl.ru/ru/rsl01006639457), 867×1343 JPEG, RSL page = printed page + 12),
-kept in `data/pages/v4-rsl/` (not in git) with `MAP.tsv`. Weiss's ח"ג with a bare section number is *Ḥemdah Genuzah*;
+the OCR is useless). Those pages were read from a second scan, the copy of the Russian State Library
+([rsl01006639457](https://viewer.rsl.ru/ru/rsl01006639457), 867×1343 JPEG, RSL page = printed page + 12), kept in
+`data/pages/v4-rsl/` (not in git) with `MAP.tsv`. Its title page says Vilna (Romm) 1904, "fourth edition, corrected
+with many additions"; on pp. 94–137 its pages and lines are the same as those of the Daat scan. Weiss's ח"ג with a bare section number is *Ḥemdah Genuzah*;
 with a gate (ש"צ ח"ג ש"א) it is part 3 of *Sha'arei Ẓedek*.
 The title page and contents of vol. 4 (unit 301) are not done yet.
 
