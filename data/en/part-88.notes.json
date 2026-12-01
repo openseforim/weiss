@@ -1,0 +1,86 @@
+{
+  "1": {
+    "he": "וחבר את ספרו בשנת תק\"א ... בשנת ח' לגדולת רב שמואל",
+    "note": "As printed: the book in (4)501, yet Rav Samuel became Gaon only in (4)508, and the eighth year of his office would be about (4)515. The years do not agree; kept as printed."
+  },
+  "2": {
+    "he": "וכתבנו (אם) [אותם] מפי רב שמואל אחי של (פנחס ומרים) [מר פנחס] ... בתרביץ (מוגה) [מרנא]",
+    "note": "In the Hebrew Weiss gives the Yalkut's corrupt words in parentheses and his corrections in square brackets; here both are in parentheses, the correction second, because square brackets are kept for the translator."
+  },
+  "3": {
+    "he": "ריש כלה",
+    "note": "The print reads כלי, a broken ה; read ריש כלה (resh kallah)."
+  },
+  "4": {
+    "he": "האשכול ח\"א 1",
+    "note": "The page number after ח\"א is partly broken in the print (1 followed by a mark); check the scan."
+  },
+  "5": {
+    "he": "ש\"ד סי' ס\"ט",
+    "note": "The gate number is unclear in the print (ש\"ר / ש\"ד); read ש\"ד, gate 4."
+  },
+  "6": {
+    "he": "ה\"ג דף פ' ע\"ד",
+    "note": "OCR read ש'; the print looks like פ' (80), which fits the size of the Vienna edition."
+  },
+  "7": {
+    "he": "ומתניתין כי הא לא בקא בר יומא בגרסא קאמרינן",
+    "note": "Obscure Aramaic in a passage Weiss calls corrupt; literal rendering."
+  },
+  "8": {
+    "he": "משום דהויין בה",
+    "note": "Terse phrase; read as 'because of the objections raised against it'."
+  },
+  "9": {
+    "he": "וסוף פכ\"ב",
+    "note": "Print damaged at the start of the line; read וסוף, 'and the end of'."
+  },
+  "10": {
+    "he": "והנתי פסיקות מנו?",
+    "note": "So printed (והנתי); read as והני, 'and these'."
+  },
+  "11": {
+    "he": "מתחלה וע\"ס",
+    "note": "Print looks like וע\"ם; read וע\"ס, 'and to the end'."
+  },
+  "12": {
+    "he": "שם 58",
+    "note": "Figure blurred in the scan; 58 or 53."
+  },
+  "13": {
+    "he": "אגרות של רשות פסקי דרשואתא",
+    "note": "Rendering uncertain; the words gloss 'optional letters' (iggerot shel reshut) as decisions of the authorities."
+  },
+  "14": {
+    "he": "בשו\"ת ג\"ק",
+    "note": "Print reads נ\"ק; read ג\"ק = Teshuvot Ge'onim Kadmonim."
+  },
+  "15": {
+    "he": "ר\"מ ב\"ק / רמב\"ק",
+    "note": "Siglum not resolved; probably R. Meshullam (or Moses) b. Kalonymus. Kept as initials."
+  },
+  "16": {
+    "he": "בנכייתא",
+    "note": "Talmudic term for the membrane or skin about the gall-bladder or liver (cf. Ḥullin 46a); exact sense here uncertain."
+  },
+  "17": {
+    "he": "באיכת רבתי",
+    "note": "As printed; probably a corruption of בכלה רבתא."
+  },
+  "18": {
+    "he": "ר\"ה",
+    "note": "Read as Rav Hai, whom the note named just before; the responsum is in Sha'arei Ẓedek."
+  },
+  "19": {
+    "he": "סי' ת'",
+    "note": "The print reads ת' (400), too high a number for this gate; perhaps ח' (8)."
+  },
+  "20": {
+    "he": "בחכם שמת הכל קרוביו",
+    "note": "Print unclear (חכל); read הכל, 'all are his relatives', i.e. all mourn a sage."
+  },
+  "21": {
+    "he": "עי' הערה 8",
+    "note": "The print seems to read 8; the Constantinople Yuḥasin reading is discussed in note 18 (v4_03_18), so read 18."
+  }
+}

@@ -1780,5 +1780,118 @@
    "v3_12_28",
    "v3_12_29"
   ]
+ },
+ {
+  "num": 85,
+  "vol": 4,
+  "start": 0,
+  "end": 14,
+  "first_he": "ספר חמשה עשר.",
+  "title": "Chapter One: The Saboraim and the first Geonim",
+  "subtitle": "Book Fifteen: The Saboraim and the first Geonim; the nature of the Geonim in general; R. Simeon Kayyara; R. Aḥai of Shabḥa; the academies of Pumbedita to the end of (4)600 [840 CE]; Rav Yehudai Gaon and the academy of Sura to the end of (4)600 [840 CE]",
+  "pages": [
+   "v4_02_01",
+   "v4_02_02",
+   "v4_02_03",
+   "v4_02_04",
+   "v4_02_05",
+   "v4_02_06",
+   "v4_02_07",
+   "v4_02_08",
+   "v4_02_09",
+   "v4_02_10"
+  ]
+ },
+ {
+  "num": 86,
+  "vol": 4,
+  "start": 14,
+  "end": 24,
+  "first_he": "פרק שני",
+  "title": "Chapter Two: The position of the Geonim in general",
+  "subtitle": "",
+  "pages": [
+   "v4_02_10",
+   "v4_02_11",
+   "v4_02_12",
+   "v4_02_13",
+   "v4_02_14",
+   "v4_02_15",
+   "v4_02_16",
+   "v4_02_17",
+   "v4_02_18",
+   "v4_02_19",
+   "v4_02_20"
+  ]
+ },
+ {
+  "num": 87,
+  "vol": 4,
+  "start": 24,
+  "end": 32,
+  "first_he": "פרק שלישי",
+  "title": "Chapter Three: R. Simeon Kayyara; R. Aḥai of Shabḥa; the academy of Pumbedita to the end of the sixth century [of the fifth millennium, 840 CE]",
+  "subtitle": "",
+  "pages": [
+   "v4_02_20",
+   "v4_03_02",
+   "v4_03_03",
+   "v4_03_04",
+   "v4_03_05",
+   "v4_03_06",
+   "v4_03_07",
+   "v4_03_08"
+  ]
+ },
+ {
+  "num": 88,
+  "vol": 4,
+  "start": 32,
+  "end": 46,
+  "first_he": "פרק רביעי",
+  "title": "Chapter Four: Mar Rav Yehudai bar Naḥman, to the end of the sixth century [to (4)600, 840 CE]",
+  "subtitle": "",
+  "pages": [
+   "v4_03_08",
+   "v4_03_09",
+   "v4_03_10",
+   "v4_03_11",
+   "v4_03_12",
+   "v4_03_13",
+   "v4_03_14",
+   "v4_03_15",
+   "v4_03_16",
+   "v4_03_17",
+   "v4_03_18",
+   "v4_03_19",
+   "v4_03_20",
+   "v4_03_21",
+   "v4_03_22"
+  ]
+ },
+ {
+  "num": 89,
+  "vol": 4,
+  "start": 46,
+  "end": 61,
+  "first_he": "ספר ששה עשר",
+  "title": "Chapter Five: The rise of the Karaite religion",
+  "subtitle": "Book Sixteen: The rise of the Karaite religion; the Karaites to the end of the sixth century. The scholastic foundations of the Karaites. The rules and principles by which the Karaites expounded. The difference between the Karaites and the Rabbanites in customs. The devices of the Karaites to spread their religion. What the Karaites achieved by their reform",
+  "pages": [
+   "v4_03_22",
+   "v4_04_02",
+   "v4_04_03",
+   "v4_04_04",
+   "v4_04_05",
+   "v4_04_06",
+   "v4_04_07",
+   "v4_04_08",
+   "v4_04_09",
+   "v4_04_10",
+   "v4_04_11",
+   "v4_04_12",
+   "v4_04_13",
+   "v4_04_14"
+  ]
  }
 ]

@@ -1,0 +1,58 @@
+{
+  "1": {
+    "he": "שני דבורי הצעת",
+    "note": "Print reads הצעת; read הצעה, 'setting out, presentation' (the two formulas with which a she'ilta is laid out)."
+  },
+  "2": {
+    "he": "ותהי הזרע למחלוקת",
+    "note": "Print reads הזרע; subject unclear (the stumbling block or the quarrel); rendered 'it became the seed of dispute'."
+  },
+  "3": {
+    "he": "רב רבא בן רב דואדי",
+    "note": "Printed דואדי, a transposition of דודאי (as in the line before); rendered Dudai."
+  },
+  "4": {
+    "he": "בח\"ג",
+    "note": "Read ח\"ג as *Ḥemdah Genuzah*, the Geonic responsa collection; the siglum is not expanded in the text."
+  },
+  "5": {
+    "he": "עקרי הגאונים",
+    "note": "Print reads עקרי ('principles'); perhaps a misprint for a word meaning 'perverseness' (עקשות); rendered literally."
+  },
+  "6": {
+    "he": "נעצב",
+    "note": "Print damaged and marked by hand; read נעצב, 'grieved'."
+  },
+  "7": {
+    "he": "רב הונא הלוי",
+    "note": "Print looks like הינא; read הונא (broken vav)."
+  },
+  "8": {
+    "he": "לא כלו המינוי",
+    "note": "Printed כלו; taken as כלה, 'was not completed'."
+  },
+  "9": {
+    "he": "מאמר בכרת",
+    "note": "Print reads בכרת; read בקרת, 'critique'."
+  },
+  "10": {
+    "he": "כתיב הכא לחם יומים",
+    "note": "Print unclear (הבא/הכא להם); read הכא לחם יומים, the phrase of Exodus 16:29."
+  },
+  "11": {
+    "he": "ציפורתא דצידין ליה בדבוקה בהר גפא",
+    "note": "Aramaic quotation, print partly unclear (בהר for בהדי?); rendering tentative."
+  },
+  "12": {
+    "he": "קציר",
+    "note": "Read קצור, 'abridged'."
+  },
+  "13": {
+    "he": "ואפשר שהוא ר\"ח דנן",
+    "note": "Sense: the Rav Ḥananiah of this responsum may be ours, since it cites Rav Yehudai; the syntax is compressed."
+  },
+  "14": {
+    "he": "כתב העטור מובא ברא\"ש ... ואת התשובה",
+    "note": "Print reads כתב העטור and ואת התשובה (read וזאת); the clause is elliptic; rendering tentative."
+  }
+}

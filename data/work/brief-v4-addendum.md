@@ -1,0 +1,18 @@
+# Vol. 4 addendum to scripts/BRIEF.md (units 302 onward, 01-Dec-2026)
+
+The brief was written for vol. 1. For vol. 4 (Vienna 1887):
+
+- Pages of a paragraph that runs on beyond your next-unit page: OCR in
+  `C:\Users\ezrab\Ezra Brandt\Claude\judaica\openseforim-scans\kaggle\merged\weiss-v4\STEM.txt`, images in
+  `C:\Users\ezrab\Ezra Brandt\Claude\judaica\weiss-dor-dor\data\pages\v4\STEM.png`. Skip a page file that repeats the page
+  before (the first page of a Daat file repeats the last page of the file before).
+- Ignore the brief's remarks about the vol. 1 pilot and unit 2. The style model files it names (vol. 1) still apply; also
+  read the first rows of `data\work\u302.json` (vol. 4, by an earlier agent) for the vol. 4 name forms.
+- Your first page may begin in the middle of a paragraph or a footnote: skip those lines (the previous unit translates
+  them), as the brief says.
+- Vol. 4 covers the Saboraim and the Geonim. Name forms: the Saboraim (רבנן סבוראי); the Geonim; Rav Sherira Gaon (רש"ג);
+  Rav Hai Gaon; Rav Saadia Gaon (רס"ג); Rav Yehudai Gaon; Rav Aḥai of Shabḥa and his *She'iltot*; *Halakhot Gedolot*
+  (בה"ג); *Seder Rav Amram*; Sura, Pumbedita, Nehardea; the exilarch (ראש הגולה); Anan, the Karaites; Raavad (Abraham ibn
+  Daud) for ראב"ד when he is the chronicler of *Sefer ha-Kabbalah*. Years: keep the Hebrew year as printed and add the
+  common-era year in square brackets, e.g. "(4)600 [840 CE]".
+- Do not run git and do not use the network. Write no other files than those the brief names.

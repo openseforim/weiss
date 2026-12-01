@@ -16,12 +16,18 @@ by paragraph, and the scripts that build the reader.
 | 26. Errata | vol. 1, p. 227 | 26-Nov-2026 |
 | 27–28. Index of subjects, index of names | vol. 1, pp. [228]–236 | 26-Nov-2026 |
 | 29–57. Vol. 2: title page and contents, Books Six to Ten (chapters 1–26), index | vol. 2, pp. [I]–240 | 30-Nov-2026 |
-| – | vols. 3–5 | OCR only, not checked or translated |
+| 58–84. Vol. 3: title page and contents, Books Eleven to Fourteen (chapters 1–25), additions | vol. 3 | 1-Dec-2026 |
+| 85–89. Vol. 4: Books Fifteen and Sixteen, chapters 1–5 | vol. 4, pp. 1–54 | 1-Dec-2026 |
+| – | vol. 4 from chapter 6; vol. 5 | OCR only, not checked or translated |
 
 Vol. 2 has 358 rows and 396 notes by Weiss. Its units 102–193 were proofread and translated by Claude Opus 5.5
 through the Anthropic API (`scripts/api_units.py`, Message Batches, the same brief), and units 140–143 by Claude Code
 subagents. In Daat's set for vol. 2, file 07 is a second scan of the whole volume; only its pp. 137–157 are used
 (`data/work/stems-v2.json`), because no chapter file has them.
+
+Vol. 4, chapters 1–5 (pp. 1–54: 61 rows, 86 notes by Weiss, 77 uncertain renderings) were done by 11 Claude Code
+subagents of about five pages each (units 302–312), with `scripts/BRIEF.md` and `data/work/brief-v4-addendum.md`.
+The title page and contents of vol. 4 (unit 301) are not done yet.
 
 Vol. 1 has 415 rows, 238 notes by Weiss, and 406 uncertain renderings, each marked with ⚠ and a note. Pp. 4–236
 were done by 46 Claude subagents, each with about five pages. Each agent checked the Hebrew against the scan and
