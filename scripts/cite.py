@@ -66,6 +66,38 @@ PAT = re.compile(
 )
 
 
+# A bare "Tractate 3:4" takes its work from the nearest work name before it in the same parenthesis or sentence
+# ("the Yerushalmi in Sanhedrin 11:10", "Yerushalmi Berakhot 2:4; Ta'anit 2:2"); with none, it is the Mishnah.
+WORK_BEFORE = re.compile(r"\b(Yerushalmi|Jerusalem Talmud|Tosefta|Mishnah|Bavli|Gemara)\b")
+SENT_END = re.compile(r"(?<!\bch)(?<!\bp)(?<!\bpp)(?<!\bvol)(?<!\bhal)(?<!\bibid)(?<!\bcf)(?<!\bR)[.!?]\s+(?=[A-Z\"“])")
+WORK_PREFIX = {"Yerushalmi": "Jerusalem Talmud ", "Jerusalem Talmud": "Jerusalem Talmud "}  # not the Tosefta: Weiss cites it by chapter, and the N:N after it are Mishnah
+# halakhot per chapter in Sefaria's Jerusalem Talmud, read from corpora/sefaria (None if the corpus is not there)
+_JT = {}
+
+
+def jt_halakhot(t):
+    if t not in _JT:
+        import json
+        from pathlib import Path
+        f = Path(__file__).resolve().parents[2] / "corpora" / "sefaria" / "Yerushalmi" / f"Jerusalem Talmud {t}.json"
+        _JT[t] = [len(c) for c in json.loads(f.read_text(encoding="utf-8"))["text"]] if f.exists() else None
+    return _JT[t]
+
+
+def work_before(s, start):
+    """The work name that governs a bare chapter:mishnah reference at s[start:]."""
+    before = s[max(0, start - 160):start]
+    ends = [m.end() for m in SENT_END.finditer(s[max(0, start - 160):start + 1])]
+    cut = max(before.rfind("("), before.rfind(")"), ends[-1] - 1 if ends else -1)
+    ms = list(WORK_BEFORE.finditer(before[cut + 1:]))
+    if not ms:
+        return None
+    after = before[cut + 1:][ms[-1].end():]
+    if re.match(r"\s*(?:there|ibid|,|\))", after):  # "and the Yerushalmi there": it goes back to the Mishnah
+        return None
+    return ms[-1].group(1)
+
+
 def a(ref, text):
     return f'<a class="ref" href="{URL}{ref.replace(" ", "_")}">{text}</a>'
 
@@ -94,6 +126,17 @@ def _sub(m):
         out = [a(f"{t}.{locs[0].replace('–', '-')}", locs[0])] + [a(f"{t}.{x.replace('–', '-')}", x) for x in locs[1:]]
         return head + ", ".join(out)
     t = TRACT[g("mt")]
+    pre = None if t == "Pirkei Avot" else WORK_PREFIX.get(work_before(m.string, m.start()))
+    if pre == "Jerusalem Talmud " and jt_halakhot(t) is None:  # no Yerushalmi on this tractate (Eduyot, Kelim)
+        pre = None
+    if pre == "Jerusalem Talmud ":
+        hal = jt_halakhot(t)
+        c, h = int(g("mc")), int(g("mm"))
+        if hal is not None and not (c <= len(hal) and h <= hal[c - 1]):  # no such halakhah in Sefaria: the chapter
+            return a(f"{pre}{t}.{c}", m.group(0))
+        return a(f"{pre}{t}.{c}.{h}", m.group(0))
+    if pre:
+        return a(f"{pre}{t}.{g('mc')}.{g('mm')}", m.group(0))
     return a(f"{'' if t == 'Pirkei Avot' else 'Mishnah '}{t}.{g('mc')}.{g('mm')}", m.group(0))
 
 

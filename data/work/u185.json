@@ -164,11 +164,11 @@
   {
    "page": "v2_09_14",
    "n": "1",
-   "en": "Resh Lakish had the Mishnah of Bar Kappara complete (Bava Batra 154b). Rav Safra the Babylonian had the Mishnah of R. Ḥiyya, and he mentions \"of the house⚠1 of R. Ḥiyya\" (Bava Metzi'a 62b), although the words were copied into the Tosefta, ch. 4. Rav Sherevya taught in the Kiddushin of the house of Levi (Bava Batra 52b), and it is taught in Tosefta Kiddushin ch. 1; and likewise R. S.⚠2 ben Zera taught in the Kiddushin of the house of Levi (Kiddushin 76b); and there are many like these in the Yerushalmi and the Babylonian. As for the name Tosefta that is found in Megillah (28b) and Kiddushin (49b), it refers to the Tosefta in general, which existed at all times. But the later masters of midrash arranged the subjects of Torah in this order: Scripture, Mishnah, Talmud, Tosefta and aggadot (Genesis Rabbah ch. 16; Song of Songs Rabbah, section \"Eshkol\"); and perhaps this refers to the book of the Tosefta, and they put Talmud and after it Tosefta because of the Talmud's priority in time. And in Shabbat (67a) a Tanna taught the \"Chapters of the Amorites\" before R. Ḥiyya bar Avin, and these chapters are in the Tosefta; and perhaps they come from the Matnita of R. Ḥiyya and R. Oshaiah and were attached to our Tosefta, as several matters from this Matnita were attached to it.",
+   "en": "Resh Lakish had the Mishnah of Bar Kappara complete (Bava Batra 154b). Rav Safra the Babylonian had the Mishnah of R. Ḥiyya, and he mentions \"the [teaching on] interest of the house⚠1 of R. Ḥiyya\" (Bava Metzi'a 62b), although the words were copied into the Tosefta, ch. 4. Rav Sherevya taught in the Kiddushin of the house of Levi (Bava Batra 52b), and it is taught in Tosefta Kiddushin ch. 1; and likewise R. S.⚠2 ben Zera taught in the Kiddushin of the house of Levi (Kiddushin 76b); and there are many like these in the Yerushalmi and the Babylonian. As for the name Tosefta that is found in Megillah (28b) and Kiddushin (49b), it refers to the Tosefta in general, which existed at all times. But the later masters of midrash arranged the subjects of Torah in this order: Scripture, Mishnah, Talmud, Tosefta and aggadot (Genesis Rabbah ch. 16; Song of Songs Rabbah, section \"Eshkol\"); and perhaps this refers to the book of the Tosefta, and they put Talmud and after it Tosefta because of the Talmud's priority in time. And in Shabbat (67a) a Tanna taught the \"Chapters of the Amorites\" before R. Ḥiyya bar Avin, and these chapters are in the Tosefta; and perhaps they come from the Matnita of R. Ḥiyya and R. Oshaiah and were attached to our Tosefta, as several matters from this Matnita were attached to it.",
    "notes": {
     "1": {
-     "he": "ומזכיר דבית דבי ר\"ח",
-     "note": "Phrase unclear (perhaps דתני דבי); rendered literally."
+     "he": "ומזכיר רבית דבי ר\"ח",
+     "note": "The scan reads רבית דבי ר\"ח. Bava Metzia 62b: 'as Rav Safra taught in the [teaching on] interest of the house of R. Ḥiyya' (דתני רב ספרא ברבית דבי רבי חייא)."
     },
     "2": {
      "he": "ר\"ש בן זירא",
@@ -182,6 +182,7 @@
  "seconds": 0,
  "cost": 0.885,
  "edits": [
-  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)"
+  "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_4.py)"
  ]
 }

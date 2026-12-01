@@ -49,7 +49,7 @@
     },
     "2": {
      "he": "(שביעית פד ה\"ה)",
-     "note": "From OCR-only page v3_05_16: OCR reads פד ה\"ה (probably פ\"ד ה\"ב in Yerushalmi Shevi'it)."
+     "note": "The scan reads פ ד ה\"ה (ch. 4, hal. 5). The passage is Yerushalmi Shevi'it 4:2 in Sefaria's numbering, with R. Jeremiah and the words 'the court did not stand up and annul it' (לא עמד בית דין וביטל)."
     }
    }
   }
@@ -97,6 +97,7 @@
  "seconds": 238,
  "cost": 0.2839,
  "edits": [
-  "01-Dec-2026: transliterations italicized (scripts/italics_pass.py, google/gemini-4-argon)"
+  "01-Dec-2026: transliterations italicized (scripts/italics_pass.py, google/gemini-4-argon)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_4.py)"
  ]
 }

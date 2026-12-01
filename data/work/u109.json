@@ -130,7 +130,7 @@
     },
     "2": {
      "he": "הלכותיו הן שבע",
-     "note": "Read שבע 'seven', but only five places follow; the word may be different."
+     "note": "The scan reads שבע. The five references give seven halakhot, since Eduyot 3:8 has three: 'three things R. Zadok declares unclean and the sages clean: the money-changer's nail, the chest of the grits-dealers, and the nail of a sundial'."
     }
    }
   },
@@ -204,5 +204,8 @@
  "report": "Pages v2_03_04–v2_03_08 proofread and written; 7 rows (5 paragraphs, 2 headings) and 14 footnotes. OCR errors fixed were mainly ג/נ (נדולה, ננדע, נשנבה), ז/ו (ריב\"ו for ריב\"ז throughout), ח/ה/ת, ט/מ/ס, the garbled first line of v2_03_06, and lost text restored from the scans: the last lines of the footnotes on v2_03_04, v2_03_06 and v2_03_07, the whole footnote 5 and the word group 'ולא בוש' on v2_03_06, 'לר\"נ' in fn 8 there, and 'וכן' at the end of v2_03_07:17. The last paragraph was finished on v2_03_09 lines 1–11 (checked on its image; token {v2_03_09:1}); the editor should check the small-print references flagged with ⚠ (Menaḥot 68b, Sotah 24b, Yoma 16b, Shevuot 25a, Mekhilta/BK in v2_03_05 fn 2) and the readings להשביתם, כתומכי, נשיא, שבע.",
  "by": "api claude-opus-5-5",
  "seconds": 0,
- "cost": 0.809
+ "cost": 0.809,
+ "edits": [
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_4.py)"
+ ]
 }

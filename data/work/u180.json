@@ -132,7 +132,7 @@
   {
    "page": "v2_08_13",
    "n": "1",
-   "en": "The sayings of Bar Kappara are many in both Talmuds, and we shall remark here on some of them that have a bearing on our Mishnah. See Terumot 4:3, Ma'aser Sheni 4:8. For the most part the wording of his Mishnah is lengthy and halting in language, whereas Rabbi's Mishnah is brief and pure in its language. See Nazir 5:1: \"consecration in error … How so? 'The black ox that comes out of my house first,' and a white one came out,\" etc.; and Bar Kappara's Mishnah reads thus: \"'The black ox that comes out of my house first,' and a white one came out, and black ones came out after it — the one he takes from there is the head of the black ones⚠1,\" etc.; see there in the Yerushalmi. Ketubbot 1:1: \"A virgin is married etc., for sometimes on the Sabbath,\" etc.; and Bar Kappara's Mishnah: \"A virgin is married on the fourth day and has intercourse on the fifth, since a blessing was said on it for the fish; a widow is married,\" etc.; see there in the Gemara (5a). Gittin 3:3: \"One who brings a bill of divorce and left him old or sick gives it on the presumption that he is alive\"; and Bar Kappara's Mishnah: \"One who brings etc., or sick; even if he left him a hundred years old and spent a hundred years on the way, he gives it,\" etc.; see there in the Yerushalmi. And sometimes his correction is in a single word only; see Yerushalmi Shabbat 7:2⚠2 and Ketubbot 5:8. And sometimes he explains; see Eruvin 1:1: \"an alley that is high\" — Bar Kappara taught: even a hundred cubits. Ibid. 5:2: \"three villages in a triangle\" — Bar Kappara said: when they are made like a tzova⚠3. We shall speak more of this when we discuss the Tosefta.",
+   "en": "The sayings of Bar Kappara are many in both Talmuds, and we shall remark here on some of them that have a bearing on our Mishnah. See Terumot 4:3, Ma'aser Sheni 4:8. For the most part the wording of his Mishnah is lengthy and halting in language, whereas Rabbi's Mishnah is brief and pure in its language. See Nazir 5:1: \"consecration in error … How so? 'The black ox that comes out of my house first,' and a white one came out,\" etc.; and Bar Kappara's Mishnah reads thus: \"'The black ox that comes out of my house first,' and a white one came out, and black ones came out after it — the one he takes from there is the head of the black ones⚠1,\" etc.; see there in the Yerushalmi. Ketubbot 1:1: \"A virgin is married etc., for sometimes on the Sabbath,\" etc.; and Bar Kappara's Mishnah: \"A virgin is married on the fourth day and has intercourse on the fifth, since a blessing was said on it for the fish; a widow is married,\" etc.; see there in the Gemara (5a). Gittin 3:3: \"One who brings a bill of divorce and left him old or sick gives it on the presumption that he is alive\"; and Bar Kappara's Mishnah: \"One who brings etc., or sick; even if he left him a hundred years old and spent a hundred years on the way, he gives it,\" etc.; see there in the Yerushalmi. And sometimes his correction is in a single word only; see Yerushalmi Shabbat 7:2⚠2 and Ketubbot 5:8. And sometimes he explains; see Eruvin 1:1: \"an alley that is high\" — Bar Kappara taught: even a hundred cubits. Ibid. 5:2: \"three villages in a triangle\" — Bar Kappara said: when they are made like a tripod [tzova]⚠3. We shall speak more of this when we discuss the Tosefta.",
    "notes": {
     "1": {
      "he": "את תופשו משם ראש לשחורים",
@@ -144,7 +144,7 @@
     },
     "3": {
      "he": "בעשויין צובא",
-     "note": "Sense of צובא (a geometric arrangement) uncertain; left transliterated."
+     "note": "Yerushalmi Eruvin 5:2: Samuel says 'when they are made in a row' (בעשויים שורה); Bar Kappara 'when they are made צובה', that is, in a triangle, like the feet of a tripod, the middle village facing the gap between the other two."
     }
    }
   }
@@ -152,5 +152,8 @@
  "report": "Pages v2_08_11–v2_08_15 proofread (168–172): fixed the usual ר/ד, ג/נ, ח/ה/ת, ז/ו, ם/ס confusions, a garbled first line on v2_08_13, and many small errors in the dense footnotes of v2_08_12 and v2_08_14. The editor should check: v2_08_13:30 begins with '86)', a page reference (החלוץ ח\"ב 86), not a footnote call; the top of v2_08_14 ('עוד תלמיד שלישי') shows no indent and was treated as continuing the paragraph from v2_08_13; several unclear readings in the footnotes (רו\"א, תנו ר\"ח, ה\"ב, צובא) and the references flagged as doubtful (Ketubbot 100b, Ta'anit 32a, Pesaḥim 8:1) are marked ⚠. The last paragraph was finished from v2_08_16:1–8, read on the scan strips given. Rows: 6; footnotes: 7.",
  "by": "api claude-opus-5-5",
  "seconds": 0,
- "cost": 0.736
+ "cost": 0.736,
+ "edits": [
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_4.py)"
+ ]
 }

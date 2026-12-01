@@ -55,11 +55,11 @@
   {
    "page": "v3_06_13",
    "n": "10",
-   "en": "In Yerushalmi Megillah 1:13: \"R. Simlai Devira said to him: 'And at Your word have I done' [1 Kings 18:36]—by Your speech have I done\"; so too in Ta'anit 2:8. The author of *Mevo ha-Yerushalmi* [Frankel] gave this R. Simlai a separate entry, and I thought at first that R. Simlai was called in this place by the byname *Devira* after his midrash on \"And at Your word have I done.\" But the matter is a scribal error, and it should read: \"The Divine Speech [*Dibbura*] said to him: 'And at Your word have I done'\" [i.e., R. Simlai said: He said to him, \"And by Your speech have I done\"]; and it is explicitly so in Leviticus Rabbah, ch. 22: \"R. Simlai said: The Holy One, blessed be He, said to him, as it is said, 'And at Your word have I done,'\" and so it is also proved in Numbers Rabbah, ch. 14; and see *Seder ha-Dorot*. We also have from R. Simlai several halakhot; see Yerushalmi Gittin 5:9 and Kiddushin 3:7, 5:6,⚠1 and elsewhere, but all his words in halakhah are close to midrash and aggadah. He was a trusted member of the household of R. Judah Nesiah; see Avodah Zarah (37a), and it is explained in the text that his words were heeded by the Nasi.",
+   "en": "In Yerushalmi Megillah 1:13: \"R. Simlai Devira said to him: 'And at Your word have I done' [1 Kings 18:36]—by Your speech have I done\"; so too in Ta'anit 2:8. The author of *Mevo ha-Yerushalmi* [Frankel] gave this R. Simlai a separate entry, and I thought at first that R. Simlai was called in this place by the byname *Devira* after his midrash on \"And at Your word have I done.\" But the matter is a scribal error, and it should read: \"The Divine Speech [*Dibbura*] said to him: 'And at Your word have I done'\" [i.e., R. Simlai said: He said to him, \"And by Your speech have I done\"]; and it is explicitly so in Leviticus Rabbah, ch. 22: \"R. Simlai said: The Holy One, blessed be He, said to him, as it is said, 'And at Your word have I done,'\" and so it is also proved in Numbers Rabbah, ch. 14; and see *Seder ha-Dorot*. We also have from R. Simlai several halakhot; see Yerushalmi Gittin 5:9 and Kiddushin 3:7, [15?],⚠1 and elsewhere, but all his words in halakhah are close to midrash and aggadah. He was a trusted member of the household of R. Judah Nesiah; see Avodah Zarah (37a), and it is explained in the text that his words were heeded by the Nasi.",
    "notes": {
     "1": {
      "he": "וקדושין פ\"ג ה\"ז המ\"ו",
-     "note": "המ\"ו appears to be a misprint in the original (perhaps for ה\"ו or a corrupt reference, as Kiddushin has only 4 chapters)."
+     "note": "The print after פ\"ג ה\"ז is damaged (perhaps הט\"ו, '15'); the Yerushalmi on Kiddushin has four chapters, so '5:6' was wrong. In Sefaria's text R. Simlai's ruling in Antioch is Kiddushin 3:13 (רבי שמלאי הורי באנטוכיא)."
     }
    }
   },
@@ -141,6 +141,7 @@
  "seconds": 285,
  "cost": 0.2854,
  "edits": [
-  "01-Dec-2026: transliterations italicized (scripts/italics_pass.py, google/gemini-4-argon)"
+  "01-Dec-2026: transliterations italicized (scripts/italics_pass.py, google/gemini-4-argon)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_4.py)"
  ]
 }

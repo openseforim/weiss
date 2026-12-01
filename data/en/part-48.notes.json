@@ -20,90 +20,94 @@
     "note": "The print seems to read אחר 'another'; the saying (Shabbat 138b) has במקום אחד 'in one place', which the sense needs; rendered so."
   },
   "6": {
+    "he": "בסנהדרין פי\"א ה\"י",
+    "note": "In Sefaria's text of the Yerushalmi the passage is Sanhedrin 11:3, where the words 'these seven qualities … were all fulfilled in Rabbi and his sons' are Rabban Simeon ben Gamaliel's."
+  },
+  "7": {
     "he": "ר\"א",
     "note": "The abbreviation may stand for R. Eliezer or R. Eleazar."
   },
-  "7": {
+  "8": {
     "he": "ובלילה למעלה מן הקרקע",
     "note": "Read so on the scan; the sense of the passage requires 'below the earth' (למטה מן הקרקע). Check the scan."
   },
-  "8": {
+  "9": {
     "he": "לוציאוס פירוס",
     "note": "Printed פירוס; taken as Lucius Verus."
   },
-  "9": {
+  "10": {
     "he": "כי כן דורש הזמן",
     "note": "Last words of the note blurred on the scan (OCR דרים הומי); read as in the body text."
   },
-  "10": {
-    "he": "ובתוספ' ע\"ז פ\"ה צ\"ע",
-    "note": "צ\"ע taken as 'requires study'; the sense of the abbreviation here is unclear."
-  },
   "11": {
+    "he": "ובתוספ' ע\"ז פ\"ה צ\"ע",
+    "note": "צ\"ע = צריך עיון, 'requires examination'. Bava Batra 90b gives the permission to export wine, 'because it lessens frivolity', to R. Judah ben Betera, and then says of export to Syria 'and Rabbi permits'; in Tosefta Avodah Zarah 5:1 Rabbi himself says: 'I say that one may export wine to Syria, because it lessens frivolity'. The difference may be why Weiss marks the Tosefta."
+  },
+  "12": {
     "he": "פסחים (צ.)",
     "note": "The folio letter is blurred on the scan (OCR blank); read צ."
   },
-  "12": {
+  "13": {
     "he": "פרסם עצמו בב' ימים",
     "note": "Yerushalmi Megillah 1:1: 'Rabbi made himself public (מפרסם עצמו) on two days of the year: he bathed on the seventeenth of Tammuz and planted on Purim.'"
   },
-  "13": {
+  "14": {
     "he": "ברואה דם מ\"ת",
     "note": "Abbreviation מ\"ת not resolved; left untranslated."
   },
-  "14": {
+  "15": {
     "he": "על תזבח את הפסח",
     "note": "Wording of the verse unclear on the scan (OCR תובח את הפסת)."
   },
-  "15": {
+  "16": {
     "he": "דבחדש פ\"כ",
     "note": "Mekhilta Ba-Ḥodesh has only 11 sections; the figure looks wrong."
   },
-  "16": {
+  "17": {
     "he": "נגד ריב\"י",
     "note": "ריב\"י = R. Yose son of R. Judah, the author of the kal va-ḥomer in Mo'ed Katan 7b."
   },
-  "17": {
+  "18": {
     "he": "יבמות (צג:)",
     "note": "Folio blurred on the scan (OCR צנ); read צג."
   },
-  "18": {
+  "19": {
     "he": "שם שלח פ' פ\"ה",
     "note": "'As murmurers' (Numbers 11:1) belongs to Beha'alotekha (Sifre §85), not Shelaḥ; reference kept as printed."
   },
-  "19": {
+  "20": {
     "he": "שבת (פו.)",
     "note": "Folio badly printed (OCR 10.); read פו."
   },
-  "20": {
+  "21": {
     "he": "(אבות פ\"ה)",
     "note": "'Do not look at the jug' stands in Avot 4:20 in the usual numbering."
   },
-  "21": {
+  "22": {
     "he": "ישוב מדינה",
     "note": "Literally 'the settlement of a country' (ישוב מדינה). The Mekhilta has already spoken of teaching a son a trade; Rabbi adds the duties of life in the community."
   },
-  "22": {
+  "23": {
     "he": "שם בשלח פ\"ב",
     "note": "Section number blurred (OCR פ\"צ); read פ\"ב."
   },
-  "23": {
+  "24": {
     "he": "(שבת ח:)",
     "note": "Reference as read on the scan; it looks doubtful for this rule. Check."
   },
-  "24": {
+  "25": {
     "he": "ודר\"ח בריה\"ג",
     "note": "ר\"ח could be R. Ḥanina or R. Ḥananiah."
   },
-  "25": {
+  "26": {
     "he": "נראין דר\"י בדמים ודר\"י בולד",
     "note": "Both names are printed ר\"י. In Yerushalmi Yevamot 4:11 the saying is 'R. Judah on the blood and R. Yose on the child' (so the Mechon Mamre text); some texts give the names the other way round. דמים here is menstrual blood."
   },
-  "26": {
+  "27": {
     "he": "שבועות פ\"י",
     "note": "On v2_08_06; OCR פ\"י, but Tosefta Shevuot has only six chapters; read פ\"א from the scan, uncertain."
   },
-  "27": {
+  "28": {
     "he": "ר' חייא בן זמנו",
     "note": "OCR בן זמני; read בן זמנו 'his contemporary'. The Gemara (Ḥullin 85a) names R. Ḥiyya bar Abba citing R. Yoḥanan."
   }

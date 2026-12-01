@@ -30,7 +30,7 @@
    "notes": {
     "1": {
      "he": "התנאים מבלי עולם הם המורים הלכה מתוך משנתם",
-     "note": "In Sotah 22a 'The Tannaim are destroyers of the world' is an anonymous baraita. R. Joshua asks: 'Are they destroyers of the world? They are settlers of the world!' and explains it of those who rule halakhah from their mishnah."
+     "note": "Sotah 22a: a baraita, 'The Tannaim are destroyers of the world'; Ravina explains: 'those who rule halakhah from their mishnah'; and another baraita gives R. Joshua's words: 'Are they destroyers of the world? They are settlers of the world! … but those who rule halakhah from their mishnah.' Weiss joins the charge to its explanation; that it is aimed at R. Eliezer is his inference."
     },
     "2": {
      "he": "(ירושלמי שם)",
@@ -213,6 +213,7 @@
   "30-Nov-2026: corrections and notes from an outside review of part 38 (scripts/fix_part38_review.py)",
   "30-Nov-2026: corrections and notes from an outside review of part 39 (scripts/fix_part39_review.py)",
   "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria (scripts/apply_answers_gpt_2.py)",
-  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_3.py)"
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_3.py)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_4.py)"
  ]
 }

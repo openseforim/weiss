@@ -215,11 +215,11 @@
   {
    "start": "v1_13_06:28",
    "kind": "p",
-   "en": "Bet. Bava ben Buta 168; Babylon 210, and see under Babylonia, state of the Torah; Paneas 78; Boaz 15, 16; Beth-shean 117; Bilgah, bat k\"n⚠1 107; Ben Bukhri 181; Ben Dama 211, 222; Benei Betera 144, 145, 147, 155, 156, 185?⚠2; Ben Stada⚠3 224?; Ben Temalion 210; Bar Kokhba, see above; Bar Nafli 215.",
+   "en": "Bet. Bava ben Buta 168; Babylon 210, and see under Babylonia, state of the Torah; Paneas 78; Boaz 15, 16; Beth-shean 117; Bilgah, a priest's daughter⚠1 107; Ben Bukhri 181; Ben Dama 211, 222; Benei Betera 144, 145, 147, 155, 156, 185?⚠2; Ben Stada⚠3 224?; Ben Temalion 210; Bar Kokhba, see above; Bar Nafli 215.",
    "notes": {
     "1": {
      "he": "בלגה בת כ\"נ",
-     "note": "abbreviation כ\"נ not clear (perhaps for כ\"ג); Bilgah, the priestly course"
+     "note": "כ\"נ = כהן: p. 107 reads 'בלגה בת כהן שהמירה דתה', 'Bilgah, a priest's daughter who changed her religion'. In Sukkah 56b she is Miriam bat Bilgah (מרים בת בילגה שהמירה דתה)."
     },
     "2": {
      "he": "185?",
@@ -391,6 +391,7 @@
  "report": "Index pages v1_13_01–09 (subjects pp. [228]–233, names pp. 233–236) done: two columns read right then left, one entry per line, letter marker as first line of each section paragraph; v1_13_01 has no printed page number, so no '@' line. The OCR had merged the two columns and reversed many number lists; every entry and page number was re-read from the image (typical fixes: נ/ג, ם/ס, ז/ו, lost and merged numbers), and the English page numbers match the Hebrew in order. The editor should check: several numbers are printed with '?' (219?, 287?, 185?, 224?, 230?, 45?, 193?, 237?), kept as printed; 'ההחבה' (p. 229) and 'לרדות הדצוקים' (p. 230) kept as misprinted; 'בן סטדא' and 'בלגה בת כ\"נ' are uncertain readings.",
  "edits": [
   "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)",
-  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)"
+  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_4.py)"
  ]
 }

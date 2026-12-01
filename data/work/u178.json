@@ -91,9 +91,13 @@
   {
    "page": "v2_08_02",
    "n": "1",
-   "en": "Many times Rabbi has been confused with his grandson R. Judah Nesi'ah, and this mixing of persons has caused confusion. Graetz has already treated this matter at length, vol. 4, 540, and R. Z. Frankel in *Darkhei ha-Mishnah* 192 and in *Mevo ha-Yerushalmi*. But Graetz's proofs go beyond measure. What is written, that \"the house of Rabbi\" always refers to R. Judah the Prince — and so R. Z. Frankel explained — still needs proof; for just as \"the house of Hillel\" refers to patriarchs after Hillel, and \"the house of Rabban Gamaliel\" also to Rabban Simeon ben Gamaliel, so \"the house of Rabbi\" may be said also of the patriarchs after Rabbi; and so it is implied in Yerushalmi Shekalim beginning of ch. 8 and Ḥallah 3:7; and see *He-Ḥalutz*, vol. 3, p. 124. And it seems to me that this confusion arose only in the words of the later authorities, but in his time they did not call R. Judah Nesi'ah \"Rabbi\"; and so the words of the Yerushalmi in Sanhedrin 11:10 indicate, which says, on what R. Simeon ben Menasya said, \"All the qualities that the sages counted in the righteous were fulfilled in Rabbi and his sons,\" and R. Abbahu said: \"Rabbi is R. Judah the Prince is Rabbenu\" — we see that \"Rabbi\" is only the first R. Judah. But however it may be, it is clear that R. Judah the Prince was sometimes confused with R. Judah Nesi'ah, both in the Bavli and in the Yerushalmi. One should further remark that many times things come in the name of \"Rabbi\" which are not his, but the name of the speaker was dropped, or it was written as the abbreviation RB\"Y, meaning some sage whose name begins with yod. As in Pesahim (61a), \"Rabbi says: the Syriac language,\" while in the Mekhilta Bo 3 the reading is R. Josiah, and so it is in the Yerushalmi 8:3; ibid., in the Mekhilta 6, \"Rabbi says: roasted whole,\" and one should read R. Ishmael. Sanhedrin (73a) and Pesahim (25b): \"it was taught in the school of Rabbi\" — it seems to me that one should read \"the school of R. Ishmael,\" as is proved in Mekhilta Mishpatim 13. And in Menahot (50b) Rabbi is confused with R. Judah, see Sifra Tzav 4; and in Yoma (42b) with R. Yose, see Parah 3:7. And likewise in Tosefta Ketubot 1, \"R. Eliezer⚠1: if she was secluded\" etc., one should read R. Yose, and so it is in Yevamot (111b). And in Tosefta Bekhorot 5, \"Rabbi disqualifies,\" one should read R. Yose, as is proved there; and see the Bavli (45b).",
+   "en": "Many times Rabbi has been confused with his grandson R. Judah Nesi'ah, and this mixing of persons has caused confusion. Graetz has already treated this matter at length, vol. 4, 540, and R. Z. Frankel in *Darkhei ha-Mishnah* 192 and in *Mevo ha-Yerushalmi*. But Graetz's proofs go beyond measure. What is written, that \"the house of Rabbi\" always refers to R. Judah the Prince — and so R. Z. Frankel explained — still needs proof; for just as \"the house of Hillel\" refers to patriarchs after Hillel, and \"the house of Rabban Gamaliel\" also to Rabban Simeon ben Gamaliel, so \"the house of Rabbi\" may be said also of the patriarchs after Rabbi; and so it is implied in Yerushalmi Shekalim beginning of ch. 8 and Ḥallah 3:7; and see *He-Ḥalutz*, vol. 3, p. 124. And it seems to me that this confusion arose only in the words of the later authorities, but in his time they did not call R. Judah Nesi'ah \"Rabbi\"; and so the words of the Yerushalmi in Sanhedrin 11:10⚠1 indicate, which says, on what R. Simeon ben Menasya said, \"All the qualities that the sages counted in the righteous were fulfilled in Rabbi and his sons,\" and R. Abbahu said: \"Rabbi is R. Judah the Prince is Rabbenu\" — we see that \"Rabbi\" is only the first R. Judah. But however it may be, it is clear that R. Judah the Prince was sometimes confused with R. Judah Nesi'ah, both in the Bavli and in the Yerushalmi. One should further remark that many times things come in the name of \"Rabbi\" which are not his, but the name of the speaker was dropped, or it was written as the abbreviation RB\"Y, meaning some sage whose name begins with yod. As in Pesahim (61a), \"Rabbi says: the Syriac language,\" while in the Mekhilta Bo 3 the reading is R. Josiah, and so it is in the Yerushalmi 8:3; ibid., in the Mekhilta 6, \"Rabbi says: roasted whole,\" and one should read R. Ishmael. Sanhedrin (73a) and Pesahim (25b): \"it was taught in the school of Rabbi\" — it seems to me that one should read \"the school of R. Ishmael,\" as is proved in Mekhilta Mishpatim 13. And in Menahot (50b) Rabbi is confused with R. Judah, see Sifra Tzav 4; and in Yoma (42b) with R. Yose, see Parah 3:7. And likewise in Tosefta Ketubot 1, \"R. Eliezer⚠2: if she was secluded\" etc., one should read R. Yose, and so it is in Yevamot (111b). And in Tosefta Bekhorot 5, \"Rabbi disqualifies,\" one should read R. Yose, as is proved there; and see the Bavli (45b).",
    "notes": {
     "1": {
+     "he": "בסנהדרין פי\"א ה\"י",
+     "note": "In Sefaria's text of the Yerushalmi the passage is Sanhedrin 11:3, where the words 'these seven qualities … were all fulfilled in Rabbi and his sons' are Rabban Simeon ben Gamaliel's."
+    },
+    "2": {
      "he": "ר\"א",
      "note": "The abbreviation may stand for R. Eliezer or R. Eleazar."
     }
@@ -145,7 +149,7 @@
    "notes": {
     "1": {
      "he": "ובתוספ' ע\"ז פ\"ה צ\"ע",
-     "note": "צ\"ע taken as 'requires study'; the sense of the abbreviation here is unclear."
+     "note": "צ\"ע = צריך עיון, 'requires examination'. Bava Batra 90b gives the permission to export wine, 'because it lessens frivolity', to R. Judah ben Betera, and then says of export to Syria 'and Rabbi permits'; in Tosefta Avodah Zarah 5:1 Rabbi himself says: 'I say that one may export wine to Syria, because it lessens frivolity'. The difference may be why Weiss marks the Tosefta."
     },
     "2": {
      "he": "פסחים (צ.)",
@@ -301,6 +305,7 @@
  "cost": 0.922,
  "edits": [
   "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)",
-  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_3.py)"
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_3.py)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_4.py)"
  ]
 }

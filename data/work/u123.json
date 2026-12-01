@@ -107,11 +107,11 @@
   {
    "page": "v2_05_18",
    "n": "2",
-   "en": "His explanations that are close to the plain sense are found at⚠1: Mekhilta Bo ch. 3; ibid. ch. 7; ibid. ch. 12; Shirah ch. 3; Vayassa ch. 3; Sifre Re'eh 117; Sifra Aḥarei ch. 1; Avodah Zarah (45a); Bava Batra (102a); Bava Kamma (109a)⚠2; Sifre Shofetim 148.",
+   "en": "His explanations that are close to the plain sense of Scripture are at⚠1: Mekhilta Bo ch. 3; ibid. ch. 7; ibid. ch. 12; Shirah ch. 3; Vayassa ch. 3; Sifre Re'eh 117; Sifra Aḥarei ch. 1; Avodah Zarah (45a); Bava Batra (102a); Bava Kamma (109a)⚠2; Sifre Shofetim 148.",
    "notes": {
     "1": {
      "he": "ש\"מ",
-     "note": "Abbreviation unclear (perhaps 'their places are'); rendered 'are found at'."
+     "note": "ש\"מ = של מקרא, 'of Scripture'; so also p. 129, note 1: וכלם דורש כפשוטו ש\"מ, 'in all of them he expounds according to the plain sense of Scripture'."
     },
     "2": {
      "he": "ב\"ק (קט.)",
@@ -176,6 +176,7 @@
  "seconds": 0,
  "cost": 0.796,
  "edits": [
-  "30-Nov-2026: corrections, notes and answers from Codex's review of parts 41-44 (scripts/fix_parts41_44_review.py)"
+  "30-Nov-2026: corrections, notes and answers from Codex's review of parts 41-44 (scripts/fix_parts41_44_review.py)",
+  "1-Dec-2026: notes rewritten from GPT's answers, checked on corpora/sefaria and the scans (scripts/apply_answers_gpt_4.py)"
  ]
 }
