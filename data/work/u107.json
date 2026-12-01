@@ -96,7 +96,7 @@
     },
     "2": {
      "he": "(גטין פ\"ד:)",
-     "note": "Weiss writes שיאכל, 'that he eat'. The case is on Gittin 84a, where a husband gives a divorce on condition that she eat pork; Rava distinguishes there between a condition that cannot be fulfilled and one that is forbidden but possible, with different effects, so the match with the Roman categories is less close than Weiss says."
+     "note": "Weiss writes שיאכל, 'that he eat'; in the Gemara the husband says to his wife 'on condition that you eat pork' (על מנת שתאכלי בשר חזיר). On Gittin 84a Abaye treats this like a condition that cannot be fulfilled; Rava distinguishes it, because she can eat and be flogged. The baraita at the top of 84b, which Weiss's reference may mean, gives the same condition and rules that if it is fulfilled the divorce is valid; the Gemara says that this fits Rava and not Abaye. So the match with the Roman categories is less close than Weiss says."
     },
     "3": {
      "he": "נכסי רטושין",
@@ -185,6 +185,7 @@
  "edits": [
   "30-Nov-2026: corrections and notes from an outside review, checked on the scan (scripts/fix_part33_review.py)",
   "30-Nov-2026: answers by Codex to QUESTIONS_FOR_MODELS.md (scripts/apply_answers_codex_1.py)",
-  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)"
+  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)",
+  "1-Dec-2026: four notes rewritten from GPT's answers, checked on corpora/sefaria (scripts/apply_answers_gpt_1.py)"
  ]
 }

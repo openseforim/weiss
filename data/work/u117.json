@@ -31,7 +31,7 @@
     },
     "5": {
      "he": "אמר בפירוש ראה",
-     "note": "In Mishnah Yadayim 4:3 'What was new?' is R. Eliezer's question; R. Yose only reports the vote, and the Mishnah says nothing of the people's custom."
+     "note": "In Mishnah Yadayim 4:3 'What new thing was there in the house of study today?' is R. Eliezer's question; R. Yose ben Durmaskit only reports the vote. R. Eliezer weeps and says that he has a tradition from Rabban Yoḥanan ben Zakkai, back to a halakhah of Moses from Sinai, that agrees with it ('do not doubt your vote'). The Mishnah says nothing of the people's custom; that it had been different is Weiss's inference from the need for a vote."
     }
    }
   },
@@ -225,6 +225,7 @@
  "cost": 0.774,
  "edits": [
   "30-Nov-2026: corrections and notes from an outside review of part 38 (scripts/fix_part38_review.py)",
-  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)"
+  "1-Dec-2026: המשיחיים rendered 'Christians' throughout (scripts/fix_meshihim.py)",
+  "1-Dec-2026: four notes rewritten from GPT's answers, checked on corpora/sefaria (scripts/apply_answers_gpt_1.py)"
  ]
 }

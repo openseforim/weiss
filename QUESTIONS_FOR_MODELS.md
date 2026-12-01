@@ -2105,7 +2105,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** (גטין פ"ד:)
 - **Our English:** …written in the Torah and a condition that cannot be fulfilled come under one category. And likewise the third kind of conditions is found, namely a condition that one is not permitted to fulfil, such as the condition “on condition that he eat pork” (Gittin 84b⚠12). With regard to the acquisition of fruits from property, the…
-- **Our note now:** Weiss writes שיאכל, 'that he eat'. The case is on Gittin 84a, where a husband gives a divorce on condition that she eat pork; Rava distinguishes there between a condition that cannot be fulfilled and one that is forbidden but possible, with different effects, so the match with the Roman categories is less close than Weiss says.
+- **Our note now:** Weiss writes שיאכל, 'that he eat'; in the Gemara the husband says to his wife 'on condition that you eat pork' (על מנת שתאכלי בשר חזיר). On Gittin 84a Abaye treats this like a condition that cannot be fulfilled; Rava distinguishes it, because she can eat and be flogged. The baraita at the top of 84b, which Weiss's reference may mean, gives the same condition and rules that if it is fulfilled the divorce is valid; the Gemara says that this fits Rava and not Abaye. So the match with the Roman categories is less close than Weiss says.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_02_29.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume202.pdf#page=29) · [reader](https://openseforim.org/weiss/part-33.html#n12)
 
 
@@ -2125,14 +2125,14 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** בתר רישא גופא אזיל
 - **Our English:** …needed his ordinance and that it was good for the whole nation. And it is self-evident that Rabban Gamaliel's opinion became law in Israel, since he was Patriarch and the people submitted to his authority, as they said: “the body follows the head” (Eruvin 41a⚠12). One of the greatest ordinances for the needs of his time wa…
-- **Our note now:** In Eruvin 41a the words are R. Yoḥanan ben Nuri's, after Rabban Gamaliel's death, when R. Joshua came to annul his rulings: 'I see that the body follows the head. All the days of Rabban Gamaliel we fixed the halakhah like him; now you seek to annul his words?'
+- **Our note now:** In Eruvin 41a the words are R. Yoḥanan ben Nuri's, after Rabban Gamaliel's death, when R. Joshua came to annul his ruling on fasts that fall on New Moons, Ḥanukkah and Purim: 'I see that the body follows the head. All the days of Rabban Gamaliel we fixed the halakhah like him; now you seek to annul his words?' The Gemara adds: 'in the generation of Rabban Gamaliel they did as Rabban Gamaliel, in the generation of R. Yose they did as R. Yose.' Weiss extends the saying to the Patriarch's authority in general.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=3) · [reader](https://openseforim.org/weiss/part-37.html#n12)
 
 #### P37-39 (vol. 2, p. 73; row 13)
 
 - **Hebrew:** בעצת אשתו
 - **Our English:** …from his loins" (Ḥagigah 14a⚠38). After his teacher's death he left Yavneh and went off to Emmaus at the advice of his wife, for she said: "You are a greater sage than they, and they will come after you" (Ecclesiastes Rabbah on "ki ha-oshek" [Ecclesiastes 7:7]⚠39). But what he hoped for did not come. He remained alone, and…
-- **Our note now:** In Ecclesiastes Rabbah 7:7 his wife does not let him go to the others: 'who needs whom? does the leather bag go to the mice, or the mice to the bag?' The story of his misreading (החרש היה לבם for החדש הזה לכם) is Shabbat 147b, which adds that the sages prayed for him and his learning returned.
+- **Our note now:** In Ecclesiastes Rabbah 7:7, after Rabban Yoḥanan ben Zakkai's death the other disciples go to Yavneh, and R. Eleazar ben Arakh goes to his wife at Emmaus and waits for them to come to him. When they do not come he wants to go to them, and only then does his wife stop him: 'Who needs whom?' It is he who answers 'They need me', and she replies: 'Does the leather bag go to the mice, or the mice to the bag?' He stays until he forgets his learning. Weiss puts her advice at the start and gives her the words that in the midrash are his. The story of his misreading (החרש היה לבם for החדש הזה לכם) is Shabbat 147b, which adds that the sages prayed for him and his learning returned.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=9) · [reader](https://openseforim.org/weiss/part-37.html#n39)
 
 #### P37-44 (vol. 2, p. 69; Weiss's note 3)
@@ -2149,7 +2149,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** אמר בפירוש ראה
 - **Our English:** …of that halakhah which R. Eliezer ascribed to a tradition from Sinai; and R. Yose ben Durmaskit, who told the matter to R. Eliezer, said explicitly that this was a new thing which they had innovated at the vote, and that the people's custom had not followed it⚠13; for had they always practiced so, what need was there for th…
-- **Our note now:** In Mishnah Yadayim 4:3 'What was new?' is R. Eliezer's question; R. Yose only reports the vote, and the Mishnah says nothing of the people's custom.
+- **Our note now:** In Mishnah Yadayim 4:3 'What new thing was there in the house of study today?' is R. Eliezer's question; R. Yose ben Durmaskit only reports the vote. R. Eliezer weeps and says that he has a tradition from Rabban Yoḥanan ben Zakkai, back to a halakhah of Moses from Sinai, that agrees with it ('do not doubt your vote'). The Mishnah says nothing of the people's custom; that it had been different is Weiss's inference from the need for a vote.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v2_04_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume2/dorvolume204.pdf#page=14) · [reader](https://openseforim.org/weiss/part-38.html#n13)
 
 #### P38-31 (vol. 2, p. 82; row 10)
