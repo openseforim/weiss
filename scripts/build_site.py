@@ -235,31 +235,47 @@ rendering, or where Weiss's history goes beyond his sources. The Hebrew was chec
     return len(units)
 
 
+VOL_DESC = {1: "From the beginnings of the Oral Law to the destruction of the Second Temple",
+            2: "The tannaim, from Yavneh to the Mishnah and the halakhic midrashim",
+            3: "The amoraim, the two Talmuds and the aggadic midrashim"}
+
+
+def toc_html():
+    """The contents: one block per volume (opens and closes), Books as small labels, one line per chapter.
+    Title pages, Weiss's tables of contents, corrections and indexes are listed apart, at the end."""
+    vols, extras = [], []
+    for v in sorted({p["vol"] for p in PARTS}):
+        parts = [p for p in PARTS if p["vol"] == v]
+        rows, n = [], 0
+        for p in parts:
+            if not p["title"].startswith("Chapter"):
+                extras.append(f'<li><a href="part-{p["num"]:02d}.html">{italics(e(re.sub(r"^Vol. \d: ", "", p["title"])))}</a> (vol. {v})</li>')
+                continue
+            if p["subtitle"].startswith("Book"):
+                if rows:
+                    rows.append("</ol>")
+                rows.append(f'<h3>{e(p["subtitle"].partition(":")[0])}</h3>\n<ol class="ch">')
+            n += 1
+            title = re.sub(r"^Chapter [A-Za-z-]+: ", "", p["title"])
+            rows.append(f'<li><a href="part-{p["num"]:02d}.html"><span class="n">{n}</span><span class="t">{italics(e(title))}</span></a></li>')
+        rows.append("</ol>")
+        vols.append(f'<details class="vol"{" open" if v == 1 else ""}><summary><span class="vt">Volume {v}</span>'
+                    f'<span class="vs">{e(VOL_DESC.get(v, ""))}</span></summary>\n' + "\n".join(rows) + "\n</details>")
+    return (f'<nav class="os-toc" aria-label="Contents">\n' + "\n".join(vols) +
+            '\n<p class="toc-note">Volumes 4–5 are not yet translated.</p>\n'
+            f'<details class="toc-extra"><summary>Title pages, Weiss\'s tables of contents, corrections and indexes</summary><ul>{"".join(extras)}</ul></details>\n</nav>')
+
+
 def index_page(counts):
-    def pages(p):
-        labs = [page_label(s) for s in p["pages"]]
-        return labs[0] if len(labs) == 1 else f"{labs[0]}–{labs[-1]}"
-    rows = "\n".join(f'<tr class="done"><td><a href="part-{p["num"]:02d}.html">{p["num"]}</a></td><td><a href="part-{p["num"]:02d}.html">{italics(e(p["title"]))}</a>'
-                     f'{(": " + italics(e(p["subtitle"]))) if p["subtitle"] else ""}</td><td>{p["vol"]}: {pages(p)}</td><td>{counts[p["num"]]} rows</td></tr>'
-                     for p in PARTS)
-    page = HEAD.format(title="Weiss, Dor Dor ve-Dorshav: Hebrew and English") + f"""<header>
+    page = HEAD.format(title="Weiss, Dor Dor ve-Dorshav: Hebrew and English") + f"""<header class="home">
 <h1>I. H. Weiss, <i>Dor Dor ve-Dorshav</i></h1>
-<p class="sub">The history of the Oral Law, with an English translation paragraph by paragraph · <span lang="he" dir="rtl">דור דור ודורשיו</span></p>
-<p class="meta">Isaac Hirsch Weiss (1815–1905), teacher of Talmud at the Vienna Bet ha-Midrash, wrote the first full
-history of the Oral Law in Hebrew, from the Bible to the end of the sixteenth century, in five volumes (Vienna 1871–91).
-It is still a standard work, and it has no English translation.
-<a href="introduction.html">Introduction: Weiss and his book →</a></p>
+<p class="sub">The history of the Oral Law, in Hebrew with an English translation · <span lang="he" dir="rtl">דור דור ודורשיו</span></p>
 </header>
 <article>
-<h2>Parts</h2>
-<div class="tablewrap">
-<table>
-<tr><th>Part</th><th>Contents</th><th>Vol.: pages</th><th>Size</th></tr>
-{rows}
-<tr><td></td><td>Vols. 4–5</td><td></td><td>OCR only, not checked or translated</td></tr>
-</table>
-</div>
+<p class="about-link"><a href="introduction.html">About the book →</a></p>
+{toc_html()}
 
+<details class="edition"><summary>About this edition: the Hebrew text, the method, other translations</summary>
 <h2>The Hebrew text</h2>
 <ul>
 <li><b>Base text:</b> the Daat virtual library
@@ -279,6 +295,7 @@ PDFs (an older OCR) is not used: its words are reversed and out of order.</li>
 
 <h2>Translations that exist</h2>
 <ul><li>None in English is known. Yiddish: <i>Di grinder un boyer fun Yudentum</i> (New York, 1920–22).</li></ul>
+</details>
 </article>
 </body>
 </html>
