@@ -1,0 +1,20 @@
+# Part 101: oversized pairs. Answer in part-101.refine.txt, one line per job:
+#   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
+
+======== J1  (u7, 5 E)
+Hebrew:
+הנה לא חשב ולא עלה על לבו לאמר כי כל מי שיבוא ויחלוק על גאון מן הגאונים ויחשוב כי החלטתו באיזו הלכה אין לה קיום יען יש לה סתירה מן הגמרא או מן הסברה שחולק כזה יהיה כחולק על ה' ועל תורתו, אמנם דבריו נכונו נגד הרוגנים אשר רבו בזמנו ודברו במעלת הישיבות בכלל ונתנו דופי בגזרות הגאונים אשר לא בראיות יסודן, ונגד אלה דבר כן בהפרזה, כי חשב שאלה שתי הישיבות הן במקום סנהדרין הגדולה שבלשכת הגזית, ובכח פקידתם של ראשי ישיבות הגאונים נתן להם החק לצוות ולגזור ולהורות, וחק התלמידים והעם הוא לשמוע ולהקשיב ולסור אל משמעתם, וכל הממרה את פיהם ומכחיש כח הוראתם אך עליו יאמר כי הוא כחולק על ה' ועל תורתו ואך לכונה הזאת יש לנו להבין כל דברי הפרזתו וכבר מצאנו כזה ממנו במקום אחר כי הוא עושה מעלת הפקודה גדולה ממעלת החכמה ויתרונה. 
+
+E1: He did not think, and it did not enter his mind, to say that everyone who comes and disputes one of the Geonim, and thinks that his ruling on some halakhah does not stand because it is contradicted by the Gemara or by reason, that such a disputant would be as one who disputes the Lord and His Torah.
+E2: Rather, his words were directed against the grumblers who multiplied in his time and spoke against the standing of the academies in general and cast blame on the decrees of the Geonim as not founded on proofs; and against these he spoke so, with exaggeration.
+E3: For he thought that these two academies stand in the place of the Great Sanhedrin in the Chamber of Hewn Stone, and by the force of the appointment of the heads of the academies, the Geonim, the law gave them [the right] to command, to decree and to instruct, and the duty of the students and the people is to hear, to listen and to obey them; and only of one who rebels against their word and denies the force of their instruction is it said that he is as one who disputes the Lord and His Torah.
+E4: Only in this sense are we to understand all his words of exaggeration.
+E5: And indeed we have found the like from him in another place, where he makes the standing of the appointment greater than the standing of wisdom and its excellence.
+
+======== J2  (u8, 3 E)
+Hebrew:
+ואף זה היה חלק התלמוד וגורל תורת חכמינו מאז כי חקקו חקים וגזרו גזרות למען הכות על קדקד מנגדיהם בראשונה בריבם עם הצדוקים ואחרי כן כשעמדו כתות אחרים וטענו על תורתם, ובקרב עדת הרבנים עצמה קמו בכל עת רוגנים אשר הקלו אותם ואת תורתם ועל כן בעתים שונות היו נאלצים לתקן דברים וחוקים למרות פני מנגדיהם, אף שאלה החקים מצד עצמם אינם מועילים לתקן המוסר ולהטבת המדות או להרים רוח הדת על כל פנים לדעתם היו מועילים לגדר הפרץ ולעצור בעד שטף ההתנגדות ואף מבחינה הזאת צריכים אנחנו להבין פעולות הגאונים וגזרותיהם וחומרותיהם, אף שהדברים מצד עצמם אינם מביאים לא לידי חכמה ולא לידי מוסר ולא לידי יראה יתרה, אבל התנגדות הקראים עשתה זאת, ואך לרגלה תקנו וגזרו כמה דברים כי היה צורך שעתם ומקומם. 
+
+E1: And this too was the lot of the Talmud and the portion of the teaching of our sages from of old: that they enacted statutes and decreed decrees in order to strike the crown of the head of their opponents, at first in their quarrel with the Sadducees, and afterwards when other sects arose and contended against their teaching; and within the community of the Rabbanites itself there arose at all times grumblers who made light of them and of their teaching; and therefore at various times they were compelled to enact matters and statutes in defiance of their opponents.
+E2: Even though these statutes in themselves do not serve to improve morals and to better the virtues, or to raise the spirit of religion, at any rate in their opinion they served to fence the breach and to hold back the flood of opposition.
+E3: From this point of view too we must understand the actions of the Geonim, their decrees and their stringencies: even though the matters in themselves lead neither to wisdom nor to morality nor to extra fear [of God], the opposition of the Karaites brought this about, and only on its account did they enact and decree several things, because it was the need of their time and place.

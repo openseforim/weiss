@@ -20,7 +20,8 @@ by paragraph, and the scripts that build the reader.
 | 85–89. Vol. 4: Books Fifteen and Sixteen, chapters 1–5 | vol. 4, pp. 1–54 | 1-Dec-2026 |
 | 90–94. Vol. 4: Book Sixteen, chapters 6–10 | vol. 4, pp. 55–94 | 1-Dec-2026 |
 | 95–99. Vol. 4: Books Sixteen and Seventeen, chapters 11–15 | vol. 4, pp. 94–137 | 1-Dec-2026 |
-| – | vol. 4 from chapter 16 (p. 137); vol. 5 | OCR only, not checked or translated |
+| 100–104. Vol. 4: Books Seventeen and Eighteen, chapters 16–20 | vol. 4, pp. 137–184 | 1-Dec-2026 |
+| – | vol. 4 from chapter 21 (p. 184); vol. 5 | OCR only, not checked or translated |
 
 Vol. 2 has 358 rows and 396 notes by Weiss. Its units 102–193 were proofread and translated by Claude Opus 5.5
 through the Anthropic API (`scripts/api_units.py`, Message Batches, the same brief), and units 140–143 by Claude Code
@@ -32,10 +33,18 @@ subagents of about five pages each (units 302–312), with `scripts/BRIEF.md` an
 Chapters 6–10 (pp. 55–94: 47 rows, 35 notes by Weiss, 77 uncertain renderings) were done the same way by 8 subagents
 (units 313–320). Chapters 11–15 (pp. 94–137: 55 rows, 67 notes by Weiss, 55 uncertain renderings) were done by
 9 subagents (units 321–329); the rows of chapter 11 on p. 94 were moved into unit 320, which owns that page.
-Unit 329 stops at the end of chapter 15 on p. 137 (`v4_07_11`, line 20): `data/he/v4_07_11.txt` holds body lines 1–20
-and all the footnotes of that page. The unit that begins chapter 16 must insert body lines 21 on before the `---` line
-and add its rows for that page to `u329.json` (the note is in `data/work/units-v4.json`, units 329 and 330); unit 330
-starts at `v4_07_12`.
+Chapters 16–20 (pp. 137–184: 54 rows, 77 notes by Weiss, 59 uncertain renderings) were done by 8 subagents of six
+pages each (units 330–337); the rows of chapter 16 on p. 137 were moved into unit 329. Unit 337 stops at the end of
+chapter 20 on p. 184 (`v4_09_08`, line 8): `data/he/v4_09_08.txt` holds body lines 1–8 and an empty note block (note 1
+of that page belongs to chapter 21). The unit that begins chapter 21 must insert the rest of the body before the `---`
+line, add note 1, and move its rows on that page into `u337.json` (the note is in `data/work/units-v4.json`, unit
+337); unit 338 starts at `v4_09_09`.
+
+Italics: transliterated words (a word Weiss discusses, a reading in brackets, technical terms such as *ḥalitzah*) are
+in italics in vol. 4 (524 marks added on 1-Dec-2026 by one subagent; only asterisks were added, checked by script);
+names, tractates and the common terms (halakhah, aggadah, Mishnah, Geonim ...) stay roman. Weiss's "sixth century" and
+"seventh century" of the fifth millennium have the brackets [c. late 8th–early 9th century CE] and [c. late
+9th–early 10th century CE].
 
 From p. 94 on, many Daat pages have heavy show-through from the other side of the leaf (on about 18 of pp. 94–137
 the OCR is useless). Those pages were read from a second scan, the copy of the Russian State Library

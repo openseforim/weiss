@@ -2093,5 +2093,112 @@
    "v4_07_10",
    "v4_07_11"
   ]
+ },
+ {
+  "num": 100,
+  "vol": 4,
+  "start": 163,
+  "end": 169,
+  "first_he": "פרק ששה עשר",
+  "title": "Chapter Sixteen: His decisions and rulings in halakhah",
+  "subtitle": "",
+  "pages": [
+   "v4_07_11",
+   "v4_07_12",
+   "v4_07_13",
+   "v4_07_14",
+   "v4_07_15",
+   "v4_07_16",
+   "v4_07_17"
+  ]
+ },
+ {
+  "num": 101,
+  "vol": 4,
+  "start": 169,
+  "end": 182,
+  "first_he": "פרק שבעה עשר",
+  "title": "Chapter Seventeen: The last Geonim of Pumbedita; Rav Sherira",
+  "subtitle": "",
+  "pages": [
+   "v4_07_17",
+   "v4_07_18",
+   "v4_07_19",
+   "v4_07_20",
+   "v4_07_21",
+   "v4_07_22",
+   "v4_07_23",
+   "v4_07_24",
+   "v4_07_25",
+   "v4_07_26",
+   "v4_07_27",
+   "v4_07_28",
+   "v4_07_29"
+  ]
+ },
+ {
+  "num": 102,
+  "vol": 4,
+  "start": 182,
+  "end": 200,
+  "first_he": "פרק שמונה עשר",
+  "title": "Chapter Eighteen: Rav Hai Gaon son of Rav Sherira",
+  "subtitle": "",
+  "pages": [
+   "v4_07_29",
+   "v4_08_02",
+   "v4_08_03",
+   "v4_08_04",
+   "v4_08_05",
+   "v4_08_06",
+   "v4_08_07",
+   "v4_08_08",
+   "v4_08_09",
+   "v4_08_10",
+   "v4_08_11",
+   "v4_08_12",
+   "v4_08_13",
+   "v4_08_14",
+   "v4_08_15",
+   "v4_08_16",
+   "v4_08_17"
+  ]
+ },
+ {
+  "num": 103,
+  "vol": 4,
+  "start": 200,
+  "end": 207,
+  "first_he": "פרק תשעה עשר",
+  "title": "Chapter Nineteen: Mar Rav Samuel bar Ḥofni",
+  "subtitle": "",
+  "pages": [
+   "v4_08_17",
+   "v4_08_18",
+   "v4_08_19",
+   "v4_08_20",
+   "v4_08_21",
+   "v4_08_22",
+   "v4_08_23"
+  ]
+ },
+ {
+  "num": 104,
+  "vol": 4,
+  "start": 207,
+  "end": 217,
+  "first_he": "ספר שמונה עשר.",
+  "title": "Chapter Twenty: The Enactments of the Geonim",
+  "subtitle": "Book Eighteen: The enactments of the Geonim; the literature of aggadah and Kabbalah; the science of the language and its grammar in the time of the Geonim; Masorah, vowel points and accents; Masorah, continued",
+  "pages": [
+   "v4_08_23",
+   "v4_09_02",
+   "v4_09_03",
+   "v4_09_04",
+   "v4_09_05",
+   "v4_09_06",
+   "v4_09_07",
+   "v4_09_08"
+  ]
  }
 ]
