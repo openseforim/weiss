@@ -2,6 +2,9 @@
  "stems": [
   "v4_01_01",
   "v4_01_02",
+  "v4_01_03",
+  "v4_01_04",
+  "v4_01_05",
   "v4_02_01",
   "v4_02_02",
   "v4_02_03",
@@ -1117,6 +1120,17 @@
     "v4_15_07"
    ],
    "next": null
+  },
+  {
+   "unit": 366,
+   "kind": "front",
+   "pages": [
+    "v4_01_03",
+    "v4_01_04",
+    "v4_01_05"
+   ],
+   "next": null,
+   "note": "Not in the Daat scan: the preface (pp. V-VI, signed Vienna 22 Sivan 5647) and the dedication, from the RSL copy (rsl_009-011). Added 2-Dec-2026."
   }
  ]
 }

@@ -23,6 +23,10 @@ DOCS = ROOT / "docs"
 e = html.escape
 DAAT = "https://www.daat.ac.il/daat/vl/dorvolume{v}/dorvolume{v}{f}.pdf#page={p}"
 TOK = re.compile(r"\{page:(v(\d)_(\d\d)_(\d{2,3}))\}")
+# vol. 4: pages whose Daat scan has heavy show-through, and the preface that Daat lacks, are shown from the Russian
+# State Library copy (Vilna 1904, same pages and lines): data/work/scan-rsl-v4.json {stem: rsl_NNN.jpg}
+RSL_PAGES = json.loads((ROOT / "data" / "work" / "scan-rsl-v4.json").read_text(encoding="utf-8"))
+RSL = "https://viewer.rsl.ru/ru/rsl01006639457?page={p}"
 TOKEN = re.compile(r"\{(v\d_\d\d_\d{2,3}):(\d{1,2}|\*)\}")  # footnote token in the English: {STEM:N}
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -94,8 +98,12 @@ def fmt_he(text, stem_for_calls):
     out = e(text, quote=False)
     def box(m):
         stem, v, f, p = m.group(1), m.group(2), m.group(3), int(m.group(4))
-        return (f'<a class="scanlink" href="{DAAT.format(v=v, f=f, p=p)}" data-scan-img="scans/{stem}.png" '
-                f'data-scan-label="p. {page_label(stem)}" title="Page {page_label(stem)} (Daat scan)">p. {page_label(stem)}</a>')
+        if stem in RSL_PAGES:
+            href, src = RSL.format(p=int(RSL_PAGES[stem][4:7])), "RSL scan, Vilna 1904"
+        else:
+            href, src = DAAT.format(v=v, f=f, p=p), "Daat scan"
+        return (f'<a class="scanlink" href="{href}" data-scan-img="scans/{stem}.png" '
+                f'data-scan-label="p. {page_label(stem)}" title="Page {page_label(stem)} ({src})">p. {page_label(stem)}</a>')
     out = TOK.sub(box, out)
     # footnote calls, renumbered through the part by parse_pages as ⟦n⟧
     return re.sub(r"⟦(\d+)⟧", lambda m: f'<sup class="fn"><a href="#fn-{m.group(1)}">{m.group(1)}</a></sup>', out)
@@ -278,6 +286,7 @@ def index_page(counts):
 (<a href="https://www.daat.ac.il/daat/vl/tohen.asp?id=349">vol. 1</a>), one PDF per chapter, about 300 dpi. For vol. 2, Daat also has a PDF of the whole volume; pp. 137–157 are taken from it, because no chapter PDF has them. Its title page has no imprint (Daat's stamp stands in its place). It is a later printing, not the first edition of 1871: vol. 1 cites vols. 4 and 5 of the work (1887–91) and a journal of 1889. The hidden text layer of the Daat
 PDFs (an older OCR) is not used: its words are reversed and out of order.</li>
 <li><b>OCR:</b> Kraken with the PP-OCRv6 model, line by line, then checked against the scan by eye (vol. 3: by Gemini 4 Argon, from the page images, line by line).</li>
+<li><b>Vol. 4, second scan:</b> the Russian State Library copy of the Vilna 1904 printing (<a href="https://viewer.rsl.ru/ru/rsl01006639457">rsl01006639457</a>), with the same pages and lines. The scan panel shows it for 41 pages where the Daat scan has heavy show-through, and it is the only source of Weiss's preface to vol. 4 (dated Vienna, 22 Sivan 5647 [1887]) and the dedication, which the Daat scan lacks.</li>
 <li><b>Other scans:</b> HathiTrust has the first edition (Columbia and California copies) and the Vilna 1904 and Berlin 1923 printings.</li>
 </ul>
 

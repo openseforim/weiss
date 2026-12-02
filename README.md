@@ -80,6 +80,7 @@ unit, and each footnote call has one note.
   ([vol. 1](https://www.daat.ac.il/daat/vl/tohen.asp?id=349)), one PDF per chapter, about 300 dpi. Page files are named
   `vV_FF_PP` (volume, Daat file, page in that file). The hidden text layer of the PDFs (an older OCR) is not used: its
   words are reversed and out of order.
+- **Vol. 4, second scan:** the Russian State Library copy of the Vilna 1904 printing ([rsl01006639457](https://viewer.rsl.ru/ru/rsl01006639457)), with the same pages and lines. The scan panel shows it for 41 pages where the Daat scan has heavy show-through (`data/work/scan-rsl-v4.json`), and it is the only source of Weiss's preface (pp. V–VI, dated Vienna, 22 Sivan 5647 [1887]) and the dedication, which the Daat scan lacks (unit 366, at the head of part 85).
 - **Other scans:** HathiTrust has the first edition (Columbia and California copies) and the Vilna 1904 and Berlin 1923
   printings.
 - **Translations that exist:** none in English is known. Yiddish: *Di grinder un boyer fun Yudentum* (New York, 1920–22).

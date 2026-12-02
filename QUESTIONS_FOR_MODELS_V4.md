@@ -58,7 +58,7 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 - **A. Readings: letters, words and figures that are unclear in the print** (153 questions)
 - **B. References: Weiss's citation does not fit the source as we find it** (1 questions)
 - **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (5 questions)
-- **D. Sense: phrases whose meaning or construction is uncertain** (13 questions)
+- **D. Sense: phrases whose meaning or construction is uncertain** (14 questions)
 
 
 ## A. Readings: letters, words and figures that are unclear in the print
@@ -66,12 +66,12 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 
 ### Part 85: Chapter One: The Saboraim and the first Geonim (vol. 4)
 
-#### P85-6 (vol. 4, p. 7; Weiss's note 10)
+#### P85-10 (vol. 4, p. 7; Weiss's note 10)
 
 - **Hebrew:** ה"ח
-- **Our English:** …betrothal. However, the Rosh, on chapter 2 of Yevamot, §3, did not write so, and he disagrees with Maimonides. But I have already said that before Maimonides there was not only the responsum of Rav Natronai, and the one who disagrees with him, which the H. Ḥ.⚠6, the Rosh and the Rif cited, but also the responsum before us…
+- **Our English:** …betrothal. However, the Rosh, on chapter 2 of Yevamot, §3, did not write so, and he disagrees with Maimonides. But I have already said that before Maimonides there was not only the responsum of Rav Natronai, and the one who disagrees with him, which the H. Ḥ.⚠10, the Rosh and the Rif cited, but also the responsum before us…
 - **Our note now:** Abbreviation unclear in the print (ה"ח); perhaps the halakhic work that cites Rav Natronai's responsum. Check. (RSL also unclear.)
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_02_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume402.pdf#page=7) · [reader](https://openseforim.org/weiss/part-85.html#n6) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=19)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_02_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume402.pdf#page=7) · [reader](https://openseforim.org/weiss/part-85.html#n10) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=19)
 
 
 ### Part 86: Chapter Two: The position of the Geonim in general (vol. 4)
@@ -1298,6 +1298,16 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 
 
 ## D. Sense: phrases whose meaning or construction is uncertain
+
+
+### Part 85: Chapter One: The Saboraim and the first Geonim (vol. 4)
+
+#### P85-3 (vol. 4, p. VI; row 16)
+
+- **Hebrew:** ומקראיה
+- **Our English:** Since the purpose of my work is only to describe the history of the Oral Law and of those who read it⚠3, I therefore limited my inquiry to it alone, and refrained fr…
+- **Our note now:** uncertain: 'its readers' or 'those called to it'; possibly 'its convocations' (מקראי קדש).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_01_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume401.pdf#page=4) · [reader](https://openseforim.org/weiss/part-85.html#n3)
 
 
 ### Part 90: Chapter Six: The Karaites to the end of the sixth century [of the fifth millennium, i.e. to c. 840 CE] (vol. 4)

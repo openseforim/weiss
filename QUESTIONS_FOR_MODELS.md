@@ -44,7 +44,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **A. Readings: letters, words and figures that are unclear in the print** (418 questions)
 - **B. References: Weiss's citation does not fit the source as we find it** (21 questions)
 - **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (10 questions)
-- **D. Sense: phrases whose meaning or construction is uncertain** (21 questions)
+- **D. Sense: phrases whose meaning or construction is uncertain** (22 questions)
 
 
 ## A. Readings: letters, words and figures that are unclear in the print
@@ -2084,12 +2084,12 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ### Part 85: Chapter One: The Saboraim and the first Geonim (vol. 4)
 
-#### P85-6 (vol. 4, p. 7; Weiss's note 10)
+#### P85-10 (vol. 4, p. 7; Weiss's note 10)
 
 - **Hebrew:** ה"ח
-- **Our English:** …betrothal. However, the Rosh, on chapter 2 of Yevamot, §3, did not write so, and he disagrees with Maimonides. But I have already said that before Maimonides there was not only the responsum of Rav Natronai, and the one who disagrees with him, which the H. Ḥ.⚠6, the Rosh and the Rif cited, but also the responsum before us…
+- **Our English:** …betrothal. However, the Rosh, on chapter 2 of Yevamot, §3, did not write so, and he disagrees with Maimonides. But I have already said that before Maimonides there was not only the responsum of Rav Natronai, and the one who disagrees with him, which the H. Ḥ.⚠10, the Rosh and the Rif cited, but also the responsum before us…
 - **Our note now:** Abbreviation unclear in the print (ה"ח); perhaps the halakhic work that cites Rav Natronai's responsum. Check. (RSL also unclear.)
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_02_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume402.pdf#page=7) · [reader](https://openseforim.org/weiss/part-85.html#n6) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=19)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_02_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume402.pdf#page=7) · [reader](https://openseforim.org/weiss/part-85.html#n10) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=19)
 
 
 ### Part 86: Chapter Two: The position of the Geonim in general (vol. 4)
@@ -3631,6 +3631,16 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …esis Rabbah, ch. 41), and transmitted several midrashim in his name (Yerushalmi Pe'ah 1:1; Bikkurim 1:7; Genesis Rabbah, ch. 1, and in several places). We also find that they gave him the title "*Abba*" instead of the title "Rabbi" (*Midrash Tehillim*, ch. 1);⚠18 sometimes R. Tanḥuma bi-Rabbi is also mentioned, and this too…
 - **Our note now:** Psalm 1: in Midrash Tehillim on Psalm 1 (Sefaria 1:18), 'Abba Tanḥuma said: to what are the righteous compared in this world?' (אבא תנחומא אמר).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v3_06_23.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume3/dorvolume306.pdf#page=23) · [reader](https://openseforim.org/weiss/part-69.html#n18)
+
+
+### Part 85: Chapter One: The Saboraim and the first Geonim (vol. 4)
+
+#### P85-3 (vol. 4, p. VI; row 16)
+
+- **Hebrew:** ומקראיה
+- **Our English:** Since the purpose of my work is only to describe the history of the Oral Law and of those who read it⚠3, I therefore limited my inquiry to it alone, and refrained fr…
+- **Our note now:** uncertain: 'its readers' or 'those called to it'; possibly 'its convocations' (מקראי קדש).
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_01_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume401.pdf#page=4) · [reader](https://openseforim.org/weiss/part-85.html#n3)
 
 
 ### Part 90: Chapter Six: The Karaites to the end of the sixth century [of the fifth millennium, i.e. to c. 840 CE] (vol. 4)

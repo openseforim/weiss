@@ -1,29 +1,45 @@
 {
   "1": {
+    "he": "וזה פרים",
+    "note": "read as פריָם / פרים 'their fruit' (cf. Isaiah 27:9 וזה כל פרי); 'its fruit' renders the sense."
+  },
+  "2": {
+    "he": "משקל הרעת",
+    "note": "printed הרעת; read הדעת ('the mind'), ד and ר being alike in this type."
+  },
+  "3": {
+    "he": "ומקראיה",
+    "note": "uncertain: 'its readers' or 'those called to it'; possibly 'its convocations' (מקראי קדש)."
+  },
+  "4": {
+    "he": "אמרי קדוש: ראוי לו לאדם שיחמול על דבורו",
+    "note": "the saying is not traced here; Weiss gives no source. Cf. Maimonides on Avot 1:17."
+  },
+  "5": {
     "he": "ונקרא שמו על בית מדרשו בפרוז שבור",
     "note": "Line v4_02_06:2 is garbled in the OCR; read from the image. Literally 'his name [i.e. Peroz Shabur's] was called upon his house of study'; the editor should confirm against the next unit's Hebrew."
   },
-  "2": {
+  "6": {
     "he": "(סנהדרין ח.)",
     "note": "The passage on taking permission (reshut) from the exilarch is at Sanhedrin 5a; reference kept as printed."
   },
-  "3": {
+  "7": {
     "he": "נעמוד",
     "note": "The print looks like נעמיד; read נעמוד, 'shall we stand'."
   },
-  "4": {
+  "8": {
     "he": "ר\"ח",
     "note": "The print looks like ד\"ח; read ר\"ח (R. Ḥananel), the usual siglum in Dikdukei Soferim."
   },
-  "5": {
+  "9": {
     "he": "בני'",
     "note": "RSL reads בני' clearly; the abbreviation is rendered by sense ('the text of')."
   },
-  "6": {
+  "10": {
     "he": "ה\"ח",
     "note": "Abbreviation unclear in the print (ה\"ח); perhaps the halakhic work that cites Rav Natronai's responsum. Check. (RSL also unclear.)"
   },
-  "7": {
+  "11": {
     "he": "ובמ\"ס שם אות ח'",
     "note": "מ\"ס = Middot Soferim, Weiss's commentary in his edition of the Mekhilta (Vienna 1865), which he cites elsewhere as 'my book Middot Soferim'."
   }

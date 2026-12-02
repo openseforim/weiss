@@ -138,7 +138,10 @@ def cut_parts(he):
             j = i
             while j > 0 and he[j - 1]["kind"] == "h":
                 j -= 1
-            if j > starts[-1]:
+            # vol. 4: the title page and the preface (added 2-Dec-2026, after parts 85 on were published) stay at the
+            # head of part 85, so that the published part numbers do not change
+            front4 = h["start"].startswith("v4_") and all(he[x]["start"].split("_")[1] == "01" for x in range(starts[-1], j))
+            if j > starts[-1] and not front4:
                 starts.append(j)
     return [(a, b) for a, b in zip(starts, starts[1:] + [len(he)])]
 

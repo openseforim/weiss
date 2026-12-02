@@ -19,15 +19,24 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "docs" / "scans"
 OUT.mkdir(parents=True, exist_ok=True)
 LO, HI = 40, 200
+import json  # noqa: E402
+_m = ROOT / "data" / "work" / "scan-rsl-v4.json"
+RSL_PAGES = json.loads(_m.read_text(encoding="utf-8")) if _m.exists() else {}
 LUT = [0 if v <= LO else 255 if v >= HI else round((v - LO) * 255 / (HI - LO)) for v in range(256)]
+LUT_RSL = [0 if v <= 80 else 255 if v >= 160 else round((v - 80) * 255 / 80) for v in range(256)]
 
 
 def make(stem, force=False):
     out = OUT / f"{stem}.png"
     if out.exists() and not force:
         return
-    im = Image.open(ROOT / "data" / "pages" / stem.split("_")[0] / f"{stem}.png").convert("L")
-    im = im.resize((900, round(im.height * 900 / im.width)), Image.LANCZOS).point(LUT)
+    # vol. 4: pages listed in data/work/scan-rsl-v4.json come from the RSL copy (Daat has show-through there, or lacks
+    # the page): data/pages/v4-rsl/rsl_NNN.jpg
+    rsl = RSL_PAGES.get(stem)
+    src = ROOT / "data" / "pages" / "v4-rsl" / rsl if rsl else ROOT / "data" / "pages" / stem.split("_")[0] / f"{stem}.png"
+    im = Image.open(src).convert("L")
+    # the RSL paper is grey (median about 176): levels 80-160 make it white (checked on rsl_133, 2-Dec-2026)
+    im = im.resize((900, round(im.height * 900 / im.width)), Image.LANCZOS).point(LUT_RSL if rsl else LUT)
     im.quantize(16, dither=Image.Dither.NONE).save(out, optimize=True)
     old = OUT / f"{stem}.jpg"
     if old.exists():
