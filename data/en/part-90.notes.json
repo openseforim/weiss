@@ -37,7 +37,7 @@
   },
   "10": {
     "he": "ושאר הספירים הבאים בתורה",
-    "note": "Printed הספירים; probably הספורים, 'narratives'. Rendered 'the other matters'."
+    "note": "Printed הספירים (both scans), which is not a word; read הספורים, \"narratives\": what the Torah holds besides the commandments, statutes, judgments and teachings named before."
   },
   "11": {
     "he": "סארסתני / סרסתאני",
@@ -60,42 +60,38 @@
     "note": "Printed so; read בדעתו, 'in his mind'."
   },
   "16": {
-    "he": "(רש\"פ שה)",
-    "note": "Siglum and figure as printed; read as R. Simḥah Pinsker, *Likkutei Kadmoniyyot*, p. 5 (שה = צד ה?)."
-  },
-  "17": {
     "he": "ובפתרונים נמוגים",
     "note": "The print is unclear (OCR נמונים); read נמוגים, 'melt away'. (RSL also unclear.)"
   },
-  "18": {
+  "17": {
     "he": "כי שער בנפשו",
     "note": "Literally 'he estimated by himself', i.e. he judged others by his own case."
   },
-  "19": {
+  "18": {
     "he": "ומנחם בעל הלכה וסברה מתוך דוחק המסרת והמקרא תפס דרך ישרה",
     "note": "The quoted sentence is incomplete as printed; rendered literally."
   },
-  "20": {
+  "19": {
     "he": "הערה 7",
     "note": "Note 7 on p. 61 does not name Neubauer. Weiss names this work in ch. 5, p. 52, note 14 (נייאבויער בחבורו Zur Geschichte des Karäismus, printed with Appiryon Asah, Leipzig 1866); the number 7 does not match."
   },
-  "21": {
+  "20": {
     "he": "כ\"י פ\"ב",
     "note": "Read as כתב יד פטרבורג (Neubauer, *Aus der Petersburger Bibliothek*)."
   },
-  "22": {
+  "21": {
     "he": "משבועת ותם",
     "note": "Printed so; ותם is unclear. The Mishnah (Bava Metzi'a 94a) has שומר חנם; perhaps a misprint for וחנם. RSL also reads ותם."
   },
-  "23": {
+  "22": {
     "he": "כ\"ש (ג' ע\"ג)",
     "note": "Printed so; כ\"ש unclear, perhaps a misprint for מ\"ב (*Mas'at Binyamin*). RSL also reads כ\"ש."
   },
-  "24": {
+  "23": {
     "he": "הערה 9",
     "note": "The small superscript figure is unclear in the scan; read 9. (RSL also unclear.)"
   },
-  "25": {
+  "24": {
     "he": "וכתותינו",
     "note": "Printed so, after וכתותיו on the page before; perhaps read וכתותיו, 'His hosts'."
   }

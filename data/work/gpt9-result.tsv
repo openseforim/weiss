@@ -1,0 +1,75 @@
+﻿id	Hebrew	decision	what changed	why
+P85-10	ה"ח	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P86-5	שרבן כהלכה לממ"ס	not applied	nothing changed	Reading שרבן kept by GPT; sense and responsum unknown. The faint 5) in RSL not needed (call already supplied)
+P86-9	ש"ה סי' ל"ט)	not applied	nothing changed	Daat prints ש"ה without the opening parenthesis (ה with a gap); RSL (ש"ת. Scans differ, Daat followed; note already gives the RSL reading
+P87-2	ותהי הזרע למחלוקת	applied	u306: 'a quarrel sometimes flared up ... and it became the seed of dispute'; ⚠ and note removed	Hebrew המריבה ותהי הזרע: the feminine subject is המריבה (Weiss's line, p. 24)
+P87-5	עקרי הגאונים	not applied	nothing changed	GPT only says retain עקרי; the sense question stays as our note has it
+P87-9	ציפורתא דצידין ליה בדבוקה בהר גפא	applied	u306 note 10: 'a bird that is caught with birdlime by one wing'; note rewritten (Hullin 52a)	Daat בהר, RSL בחר (crops); Hullin 52a on Sefaria: דבוק ... בחד גפא. Hebrew file kept (neither scan shows ד clearly); Arukh not needed
+P88-9	אגרות של רשות פסקי דרשואתא	applied	u308: 'letters of *reshut* [authority], [that is,] rulings of the authorities'; ⚠ removed	The gloss פסקי דרשואתא on Weiss's page explains רשות as authorities; Mishnah Mo'ed Katan 3:3 has אגרות של רשות (Sefaria)
+P88-13	באיכת רבתי	applied	u309: '"in the great Ikhat" [for "at the great *kallah*"]'; ⚠ removed	Weiss emends בבלה to בכלה in the same note and calls this reading an evident error
+P88-15	סי' ת'	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P88-16	עי' הערה 8	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check (read 18)
+P89-7	נספחות 4א	not applied	nothing changed	Both scans show 4 + small א; the same 4א recurs lower on p. 54 in RSL (נספחות 4א ג"ע). GPT's 84 not supported
+P89-8	דבר אלא ישתה מכל מקום מחולל	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P89-12	ר"ח קראי	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P89-18	דר"ח ור"א	partly	u311 note 11 rewritten: print דר ח ור"ה/ת, names in full in the line above	Both scans show ור"ה or ור"ת, not א (GPT says א); identification settled by דר' חייא ודר' אושעיא one line above. Our Hebrew file reads ור"א: editor to decide
+P90-1	הידוע בסתנאי ש־ גן המלך	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P90-2	פקודי גאון מחסיא	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P90-4	ועשה התורה סחרו	not applied	nothing changed	Daat letter damaged; RSL looks like סתרו (left foot). Not settled; note kept
+P90-10	ושאר הספירים הבאים בתורה	partly	u313: 'the other narratives'; note rewritten (read הספורים)	Both scans print הספירים clearly; the emendation stays an emendation, so ⚠ kept
+P90-13	בנספחות 1(!)	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P90-16	(רש"פ שה)	applied	Hebrew v4_04_24: (רש"פ שה) -> (רש"פ שם); u314: '(R. S. Pinsker, ibid.)'; ⚠ removed	Crops: the letter after ש is a closed ם (right stroke faint) in both scans; antecedent ל"ק כ"ב (Pinsker) in the sentence before
+P90-17	ובפתרונים נמוגים	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P90-22	משבועת ותם	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P90-23	כ"ש (ג' ע"ג)	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P90-24	הערה 9	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P90-25	וכתותינו	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P91-3	הם אתים ונהולים	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P91-4	(ר' ישועה בג"ע מ"ד ע"א)	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check (R. Jeshua as cited in Gan Eden); Gan Eden not on disk
+P91-5	ר"ע	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P91-6	מצדיית השליח	applied	u315: 'known from the intent of the Apostle'; note rewritten	Weiss's own list of Karaite terms, p. 91 n. 3 (v4_05_18:43): תכלית—צדייה
+P91-7	הקדמת כ"ת ד"מ ז' ע"א	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P92-2	ובפירוש אמר בעל המבחר (כ"ת)	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P92-4	נאמר כאן ורחץ בשרו במים ונאמר להלן ורחץ בשרו במים	partly	u317 note rewritten with the verses that have the phrase	Checked on Sefaria: ורחץ בשרו במים in Num 19:7-8; Lev 15:13 adds חיים; Num 19:19 ורחץ במים. GPT's pairing not certain, no reference added
+P92-5	אדרת ש' פי"א	applied	Hebrew v4_05_06: אדרת ש' -> אדרת שם; u317: '*Adderet*, ibid., ch. 11'; note rewritten	Daat damaged after ש; RSL shows שם (crop). Note says so
+P93-3	(שם ע' שבת פ"כ)	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P93-5	פסחים צ:	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check (91b)
+P94-5	ונצדקו קדש	partly	u320 note rewritten: adapts ונצדק קדש, Daniel 8:14; English kept	Daniel 8:14 on Sefaria; Weiss uses the phrase on pp. 91, 99, 108, 151 (grep of data/he)
+P94-6	תקף אמרתם	partly	u320: '"The boldness of their word, that they said that it is permitted ...'; note rewritten	The next word שאמרו is third person (Weiss's line, p. 93), so not 'you have said'. 'Boldness' for תקף is our choice; ⚠ kept
+P94-10	מיוחד—מושגל	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P95-2	(לקמן פי"א)	partly	u321 note rewritten: the ruling is discussed again in ch. 12, p. 104 (same words); read פי"ב	v4_06_06:13 (p. 104, ch. 12) repeats לנדותו ולהבדילו מקהל ישראל. Print kept
+P96-4	ח"ג סי' נ'	applied	u323: ⚠ and note removed on *Ḥemdah Genuzah* §50	Weiss uses ח"ג סי' for Ḥemdah Genuzah throughout these pages (pp. 101-114)
+P96-5	למלשינים מנדינו	partly	u323: 'the slanderers who cast us out'; note rewritten (Isaiah 66:5; alternative מן דינו)	Isaiah 66:5 מנדיכם on Sefaria; sense not certain, ⚠ kept
+P96-6	ועל כן הלא לכל נצדק קדש	applied	u323 note rewritten: both scans read לכל נצדק קדש; Daniel 8:14	RSL crop clear; Daniel 8:14 on Sefaria
+P96-9	ש"צ ח"א ש"ת סי' י"א	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P96-10	בט"ע של רא"ג	partly	u321 note rewritten: Weiss writes במ"ע for journals (p. 43); English already 'journal'	Letter ט/מ not clear in the scans; Hebrew file kept
+P96-11	והחלים היתרו בהנאה	not applied	nothing changed	GPT's והחליט not seen in either scan (GPT says so too); the syntax claim alone does not settle the sense
+P96-15	ומובאת בה"ג (פ"ז ע"ד)	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P96-16	ונחית מנית	applied	u323 note 20: 'and he stepped down from it'; note rewritten	Both scans print ונחית מנית; Epistle of Rav Sherira Gaon on Sefaria: ונחית מיניה. Print kept
+P97-5	י"ט ערכים	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P97-6	שבסי' ו' פי' מלת צררי	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check (§26)
+P99-6	העצמות	not applied	nothing changed	Claim rests on Saadia, Emunot ve-De'ot 6 (not on disk); English already 'bones'
+P99-12	להעביר רעת המכחישים	applied	u329: 'to remove the harm of the deniers [cf. Esther 8:3]'; ⚠ removed	Esther 8:3 להעביר את רעת המן on Sefaria
+P99-20	(פ"א פי' על תלפיות)	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check (Song 4:4)
+P99-22	שהגזרה שבועה	partly	u329: 'he proves from the Writings that a *gezerah* [decree] is an oath'; note rewritten	Grammar of Weiss's line (מוכיח שהגזרה שבועה מן הכתובים); Shevuot 35a and the responsum not checked, ⚠ kept
+P99-24	(צ"ו)	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check (Ketubot 93a)
+P100-2	ר"נ הכהן	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P100-3	סי' ג'	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P101-3	שחרם	partly	u331 note rewritten: echo of Isaiah 47:11 לא תדעי שחרה; English 'dawn' kept	Isaiah 47:11 on Sefaria; GPT's 'meaning' not adopted, the literal image fits 'spreads light'
+P101-4	יצדיקו קדש	partly	u332 note rewritten: Daniel 8:14, Weiss's other uses	Daniel 8:14 on Sefaria; grep of data/he
+P101-12	ונ"ד בב"מ	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P101-13	(סוטה כד:)	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check (Sotah 27b)
+P102-2	הקדמת מנה"מ	not applied	nothing changed	Aboab's Menorat ha-Ma'or not on Sefaria; Al-Nakawa's (downloaded) has no such passage
+P102-4	ולא נפינה	applied	u334: 'And we do not doubt that he also carried out his wish ...'; ⚠ removed	Both scans נפונה (Daat ו short); our file already reads ולא נפונה כי; Weiss's idiom לא נפונה כי occurs 7 times in vol. 4 and in vol. 3 (v3_07_15)
+P102-7	בס' הקבלה להרמ"א	not applied	nothing changed	Rests on an auction catalogue; not checkable
+P102-8	פ"ו	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P102-9	מרב הנינאי	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P102-14	סי' ט"ו	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P102-19	ר' שמואל בן אנור	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P103-3	הוה נבהל	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P103-4	הספרות	not applied	nothing changed	GPT agrees with our current reading and note; nothing new to check
+P103-5	סי' רמ"ז	not applied	nothing changed	Low; Brody article not on disk
+P104-7	ועל רה"ג	partly	u336 note rewritten: Tur EH §34 (Rosh): Nagid vs Rav Hai on ten for the betrothal blessing	Tur Even ha-Ezer 34 on Sefaria; reading רה"ג kept
+P104-10	מר"נ ור"מ	not applied	nothing changed	GPT gives no reading or source (unknown/low); nothing to check
+P104-12	כנתא כחלא וכברא	applied	Hebrew v4_09_04: וכברא -> וכבדא; u337: '*Kanta*, *kaḥla* [the udder] and *kevada* [the liver]'; note rewritten	RSL clear ד, Daat letter lost its stem (crops); Hullin 111a כבדא/כחלא on Sefaria
+P104-14	טור סי' רכ"א	applied	u337 note corrected: Kedushah of the Sabbath morning (בקדושה של שחרית), not Musaf; misprint for רפ"א	Tur OC 281 on Sefaria

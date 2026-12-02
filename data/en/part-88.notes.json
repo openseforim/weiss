@@ -32,34 +32,26 @@
     "note": "Print looks like וע\"ם; read וע\"ס, 'and to the end'."
   },
   "9": {
-    "he": "אגרות של רשות פסקי דרשואתא",
-    "note": "Rendering uncertain; the words gloss 'optional letters' (iggerot shel reshut) as decisions of the authorities."
-  },
-  "10": {
     "he": "בשו\"ת ג\"ק",
     "note": "Print reads נ\"ק; read ג\"ק = Teshuvot Ge'onim Kadmonim."
   },
-  "11": {
+  "10": {
     "he": "ר\"מ ב\"ק / רמב\"ק",
     "note": "Kept as initials. Weiss distinguishes R. M. b. K., who cites the responsum, from Rav Moses Gaon, whose responsum is quoted in it, and in the next lines speaks of \"all the responsa of רמב\"ק\" in the same collection. R. Meshullam ben Kalonymus of Lucca, whose responsa are part of *Teshuvot Ge'onim Kadmonim*, fits; not checked on that edition."
   },
-  "12": {
+  "11": {
     "he": "בנכייתא",
     "note": "בנכייתא: taking the produce of a pledged field with a deduction from the debt (Bava Metzia 67b: 'Rav Kahana, Rav Papa and Rav Ashi did not eat be-nakhyata; Ravina ate be-nakhyata'). The Ittur's 'according to Ravina' refers to that passage."
   },
-  "13": {
-    "he": "באיכת רבתי",
-    "note": "As printed; probably a corruption of בכלה רבתא."
-  },
-  "14": {
+  "12": {
     "he": "ר\"ה",
     "note": "Read as Rav Hai, whom the note named just before; the responsum is in Sha'arei Ẓedek."
   },
-  "15": {
+  "13": {
     "he": "סי' ת'",
     "note": "The print reads ת' (400), too high a number for this gate; perhaps ח' (8)."
   },
-  "16": {
+  "14": {
     "he": "עי' הערה 8",
     "note": "The print seems to read 8; the Constantinople Yuḥasin reading is discussed in note 18 (v4_03_18), so read 18. (RSL also unclear.)"
   }

@@ -12,70 +12,66 @@
     "note": "So printed (Daat and RSL); read דבגמרין / דבגמרא, 'in the Gemara'."
   },
   "4": {
-    "he": "ולא נפינה",
-    "note": "Print unclear on v4_08_14:17 (OCR נפינה); read as 'we do not know' (ולא ידענו / ולא נודע) from the sense."
-  },
-  "5": {
     "he": "רב סעדיה דנאן",
     "note": "Read as R. Saadia ibn Danan of Granada (15th century), not Saadia Gaon. Weiss cites his testimony, with Saadia Gaon's commentary on *Sefer Yeẓirah*, for Kallir's being much earlier than Saadia (by way of the introduction to *Teshuvot Talmidei Dunash*, p. XLVIII); so a saying of Hai Gaon in a text ascribed to Kallir by Botarel is an anachronism."
   },
-  "6": {
+  "5": {
     "he": "הו\"ל ר\"ז כ\"ט",
     "note": "Editor's initials as printed; not resolved."
   },
-  "7": {
+  "6": {
     "he": "בס' הקבלה להרמ\"א",
     "note": "Printed so in both scans; which work is meant is unclear."
   },
-  "8": {
+  "7": {
     "he": "פ\"ו",
     "note": "the second letter is broken in the Daat scan and small in RSL; read פ\"ו (86), possibly פ\"ז (87)."
   },
-  "9": {
+  "8": {
     "he": "מרב הנינאי",
     "note": "printed with he in both scans; probably Rav Ḥananai Gaon."
   },
-  "10": {
+  "9": {
     "he": "ש\"ת סי' מביא ראיה מבה\"ג",
     "note": "no section number is printed after סי' (both scans)."
   },
-  "11": {
+  "10": {
     "he": "שם סי' מביא תשובות רס\"ג",
     "note": "no section number is printed after סי' (both scans)."
   },
-  "12": {
+  "11": {
     "he": "כ\"ג",
     "note": "Daat shows a broken second letter (OCR כ\"צ); RSL reads כ\"ג."
   },
-  "13": {
+  "12": {
     "he": "באות מלת צורבא",
     "note": "both scans print באות; rendered as באור, “explanation of”."
   },
-  "14": {
+  "13": {
     "he": "סי' ט\"ו",
     "note": "first letter unclear in both scans (ט or מ); read ט\"ו (15)."
   },
-  "15": {
+  "14": {
     "he": "סי' ט\"ו",
     "note": "Daat looks like ט\"ן; RSL reads ט\"ו."
   },
-  "16": {
+  "15": {
     "he": "לית בכל מתענין חוץ",
     "note": "literally “there is not on all [days] they fast, except”; rendered by the sense of the exception."
   },
-  "17": {
+  "16": {
     "he": "ואל עוסק ס' מה\"נ תשימו יד מוראכם אל פיכם",
     "note": "an excerpt with ellipses; the syntax is broken and the rendering follows the words. ס' מה\"נ read as ספר מורה הנבוכים (Daat מה נ, RSL מה ג)."
   },
-  "18": {
+  "17": {
     "he": "לנגיד מ\"כ",
     "note": "abbreviation מ\"כ not resolved; left untranslated."
   },
-  "19": {
+  "18": {
     "he": "ר' שמואל בן אנור",
     "note": "Name as printed (Daat and RSL); not identified."
   },
-  "20": {
+  "19": {
     "he": "56.",
     "note": "Daat prints the figure damaged; RSL reads 156."
   }

@@ -25,7 +25,7 @@
   },
   "7": {
     "he": "ועל רה\"ג",
-    "note": "the letters look like רח\"ג/רה\"ג; possibly meant בה\"ג (Halakhot Gedolot), which the Rosh discusses with the She'iltot. Rendered Rav Hai Gaon."
+    "note": "Read רה\"ג, Rav Hai Gaon (the second letter is worn in Daat). The Tur, Even ha-Ezer §34, quoting the Rosh, gives the dispute: R. Samuel ha-Nagid held that the blessing of betrothal does not need ten, Rav Hai that it does (checked on the Sefaria text)."
   },
   "8": {
     "he": "חייב",
@@ -44,8 +44,8 @@
     "note": "The type is blurred (לבטל / לבעול); לבעול fits the subject (Tur Yoreh De'ah §194)."
   },
   "12": {
-    "he": "כנתא כחלא וכברא",
-    "note": "Aramaic terms kept as printed; their meaning (parts of an animal?) is not clear to me."
+    "he": "כנתא כחלא וכבדא",
+    "note": "RSL reads וכבדא clearly; in Daat the letter has lost its stem. כחלא, the udder, and כבדא, the liver, are treated together in Ḥullin 111a (checked on the Sefaria text). כנתא is left untranslated (cf. הדרא דכנתא, Ḥullin 48b, 113a)."
   },
   "13": {
     "he": "לרדות הקראים",
@@ -53,6 +53,6 @@
   },
   "14": {
     "he": "טור סי' רכ\"א",
-    "note": "Printed so; the words \"From Your place, our King\" stand in Tur Oraḥ Ḥayyim §281 (the Kedushah of the Sabbath Musaf), not §221 (blessings over rain); רכ\"א is likely a misprint for רפ\"א (checked on the Sefaria text)."
+    "note": "Printed so; the words \"From Your place, our King\" stand in Tur Oraḥ Ḥayyim §281, in the Kedushah of the Sabbath morning service (בקדושה של שחרית; the Tur cites Rav Natronai for the custom of the academies), not in §221 (blessings over rain); רכ\"א is a misprint for רפ\"א (checked on the Sefaria text)."
   }
 }

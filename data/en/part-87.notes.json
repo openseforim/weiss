@@ -4,42 +4,38 @@
     "note": "Print reads הצעת; read הצעה, 'setting out, presentation' (the two formulas with which a she'ilta is laid out)."
   },
   "2": {
-    "he": "ותהי הזרע למחלוקת",
-    "note": "Print reads הזרע; subject unclear (the stumbling block or the quarrel); rendered 'it became the seed of dispute'. RSL also reads הזרע."
-  },
-  "3": {
     "he": "רב רבא בן רב דואדי",
     "note": "Printed דואדי, a transposition of דודאי (as in the line before); rendered Dudai."
   },
-  "4": {
+  "3": {
     "he": "בח\"ג",
     "note": "Read ח\"ג as *Ḥemdah Genuzah*, the Geonic responsa collection; the siglum is not expanded in the text."
   },
-  "5": {
+  "4": {
     "he": "עקרי הגאונים",
     "note": "Print reads עקרי ('principles'); perhaps a misprint for a word meaning 'perverseness' (עקשות); rendered literally."
   },
-  "6": {
+  "5": {
     "he": "רב הונא הלוי",
     "note": "Print looks like הינא; read הונא (broken vav). (RSL also reads הינא.)"
   },
-  "7": {
+  "6": {
     "he": "לא כלו המינוי",
     "note": "Printed כלו; taken as כלה, 'was not completed'."
   },
-  "8": {
+  "7": {
     "he": "מאמר בכרת",
     "note": "Print reads בכרת; read בקרת, 'critique'."
   },
-  "9": {
+  "8": {
     "he": "ציפורתא דצידין ליה בדבוקה בהר גפא",
-    "note": "Aramaic quotation, print partly unclear (בהר for בהדי?); rendering tentative. (RSL also unclear.)"
+    "note": "Printed בדבוקה בהר גפא (Daat; RSL בחר). The ruling is that of Ḥullin 52a on a bird stuck [with birdlime], דבוק ... בחד גפא, by one wing, which is permitted (checked on the Sefaria text); read בחד, \"by one wing\"."
   },
-  "10": {
+  "9": {
     "he": "קציר",
     "note": "Read קצור, 'abridged'."
   },
-  "11": {
+  "10": {
     "he": "כתב העטור מובא ברא\"ש ... ואת התשובה",
     "note": "Print reads כתב העטור and ואת התשובה (read וזאת); the clause is elliptic; rendering tentative."
   }
