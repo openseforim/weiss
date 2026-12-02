@@ -246,7 +246,8 @@ rendering, or where Weiss's history goes beyond his sources. The Hebrew was chec
 VOL_DESC = {1: "From the beginnings of the Oral Law to the destruction of the Second Temple",
             2: "The tannaim, from Yavneh to the Mishnah and the halakhic midrashim",
             3: "The amoraim, the two Talmuds and the aggadic midrashim",
-            4: "The Saboraim, the Geonim and the Karaites, to the end of the fifth millennium"}
+            4: "The Saboraim, the Geonim and the Karaites, to the end of the fifth millennium",
+            5: "The Rishonim, from the sixth millennium (1240 CE) to the last expulsion from Spain"}
 
 
 def toc_html():
@@ -266,7 +267,7 @@ def toc_html():
             sections[-1]["items"].append({"href": f'part-{p["num"]:02d}.html', "n": n,
                                           "title": italics(e(re.sub(r"^Chapter [A-Za-z-]+: ", "", p["title"])))})
         groups.append({"title": f"Volume {v}", "desc": VOL_DESC.get(v, ""), "open": v == 1, "sections": sections})
-    return toc.render(groups, note="Volume 5 is not yet translated.",
+    return toc.render(groups, note="Volume 5: Books Twenty and Twenty-One (chapters 1–10) so far; the rest is not yet translated.",
                       extras=("Title pages, Weiss's tables of contents, corrections and indexes", extras))
 
 
@@ -295,7 +296,7 @@ PDFs (an older OCR) is not used: its words are reversed and out of order.</li>
 <li><b>Rows.</b> One row is one heading or one paragraph of the print. Weiss's footnotes follow the text of each part.</li>
 <li><b>English.</b> Close to the Hebrew; Weiss's references to sources are kept as he gives them. Weiss's term for the Christians, <span lang="he" dir="rtl">המשיחיים</span> ('the Messianists'), is rendered 'Christians', and <span lang="he" dir="rtl">היהודים המשיחיים</span> 'Jewish Christians'.</li>
 <li><b>Notes</b> have the mark ⚠ and stand at the end of the page: uncertain renderings, and, where it matters, what a source cited by Weiss says and where his history goes beyond it.</li>
-<li><b>Translator.</b> The translation is by Claude (Anthropic) for vols. 1–2 and vol. 4 (Claude Code subagents, about five pages each), and by Gemini 4 Argon (Google) for vol. 3, directed by Ezra Brand, who reviewed vols. 1–2.</li>
+<li><b>Translator.</b> The translation is by Claude (Anthropic) for vols. 1–2 and vols. 4–5 (Claude Code subagents, about five pages each), and by Gemini 4 Argon (Google) for vol. 3, directed by Ezra Brand, who reviewed vols. 1–2.</li>
 </ul>
 
 <h2>Translations that exist</h2>
@@ -336,7 +337,7 @@ def work_json():
     w = {"schema": 1, "slug": "weiss", "order": 35, "kind": "translation",
          "title": "I. H. Weiss, *Dor Dor ve-Dorshav*", "short_title": "*Dor Dor ve-Dorshav*", "title_he": "דור דור ודורשיו",
          "author": "Isaac Hirsch Weiss (1815–1905)",
-         "status_label": "In progress · vols. 1–4 of 5 complete",
+         "status_label": "In progress · vols. 1–4 of 5 complete, vol. 5 begun",
          "start": "part-01.html", "start_label": "Book One, chapter 1",
          "summary": "The classic history of the Oral Law, from the Bible to the sixteenth century, with an English translation paragraph by paragraph.",
          "base_edition": {"label": "Daat scan of a printing after 1891 (first edition Vienna 1871–91)", "scan_url": "https://www.daat.ac.il/daat/vl/tohen.asp?id=349"},

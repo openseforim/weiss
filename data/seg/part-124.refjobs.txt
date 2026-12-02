@@ -1,0 +1,11 @@
+# Part 124: oversized pairs. Answer in part-124.refine.txt, one line per job:
+#   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
+
+======== J1  (u6, 4 E)
+Hebrew:
+ונחשב כי לא מעט פעלו עליהם התלאות העצומות והן היו מעכבות את תרומת הרוח בצוק העתים ועבר עליהם כוס התרעלה זמן אחר זמן, דאגו ליום מחר פן תשתכח תורה מישראל, אז תשוקה עזה ונמרצה אחזה לבות החכמים לחפוש ממטמונים מעשה ידי כל חכם וחכם דינים ופסקים מכל הבא בידם בכתב יושר דברי אמת, ועם זה גם דברים אשר אין להם כל שורש בדברי קבלה רק במנהג ובחששות רחוקות שהמציאו זה או זה מן הרבנים את הכל אספו וחברו בילקוטים לבל ידח ממנו נדח ולבל תאבד אף חומרת יחיד אחת, ועל הדרך הזה עשו ספרים הרבה אין קץ ממין הדינים והפסקים במאה הראשונה הזאת, נוספים על הספרים הרבים ממין הזה אשר נתחברו בדורות לפני זה. 
+
+E1: And we think that the enormous hardships had no small effect on them, and that these held back the uplifting of the spirit.
+E2: In the straits of the times, as the cup of staggering [cf. Isaiah 51:17] passed over them time after time, they worried for the morrow, lest the Torah be forgotten from Israel; then a strong and vehement longing took hold of the hearts of the sages to search out from hiding places the work of the hands of every single sage, laws and decisions, from everything that came into their hands, words of truth written uprightly [cf. Ecclesiastes 12:10]; and together with these also things that have no root at all in the words of tradition, but only in custom and in far-fetched scruples that this or that rabbi had invented.
+E3: All of it they gathered and compiled in collections, so that not one outcast should be banished from it [cf. 2 Samuel 14:14] and not even one stringency of a single individual should be lost.
+E4: In this way they made books without end of the kind of laws and decisions in this first century [c. 1240–1340 CE], in addition to the many books of this kind that had been compiled in the generations before.

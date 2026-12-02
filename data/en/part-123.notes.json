@@ -1,0 +1,74 @@
+{
+  "1": {
+    "he": "אין אנו מחזירין לקבל",
+    "note": "Printed מחזירין (clear in the image); probably for מחויבין, 'obliged'. Literally 'we do not go back to accept'."
+  },
+  "2": {
+    "he": "לא רב את מריביו",
+    "note": "Printed מר ביו with a gap (a letter dropped in the print); read מריביו, 'his adversaries'."
+  },
+  "3": {
+    "he": "ברצונו או בלא רצות",
+    "note": "Printed רצות (v5_04_25:4); read רצונו, 'unwillingly'."
+  },
+  "4": {
+    "he": "שהיתה דת ה' ירושה להם",
+    "note": "The print is unclear (looks like דת רה); read דת ה', 'the law of the Lord'."
+  },
+  "5": {
+    "he": "אשר היה לחם האורים והתומים",
+    "note": "Printed לחם; read as להם, 'which was to them the Urim and Thummim'."
+  },
+  "6": {
+    "he": "ואמר עוד: כי מא האות והמופת",
+    "note": "Printed מא (clear in the scan); read perhaps as היא, 'that it is the sign and the proof'."
+  },
+  "7": {
+    "he": "לעשות אות ומופת וגזירות ומשלים",
+    "note": "The print looks like ונזירות; read as וגזירות, 'decrees'."
+  },
+  "8": {
+    "he": "הוא רק אותה החכמה לא יאבה אשר היא צרה לתורה ואם היא צרה לתורה",
+    "note": "As printed (אשר and ואם spaced for emphasis); the sense is that he rejects wisdom only where it is hostile to the Torah."
+  },
+  "9": {
+    "he": "למדינת שארו",
+    "note": "Printed spaced שארו (also בשארו in n. 9 of this page); the place is not identified, transliterated as printed."
+  },
+  "10": {
+    "he": "איש חלש ורפה כח",
+    "note": "The letter before ח is unclear (OCR רח); read as כח, 'feeble [of strength]'; perhaps רוח."
+  },
+  "11": {
+    "he": "מלת פילחץ",
+    "note": "Printed so; the Mishnah (Kelim 24:9, Sefaria text on disk) has הפחלץ."
+  },
+  "12": {
+    "he": "לכלים פ\"י",
+    "note": "In the Mishnah text on disk, Kelim has 'the House of Hillel retracted to rule like the House of Shammai' at 9:2, not in chapter 10; perhaps פ\"ט."
+  },
+  "13": {
+    "he": "שב\"ש אוסרין",
+    "note": "ב\"ש expanded as Beit Shammai (the dispute over a linen garment with ṣiṣit); not checked against the responsum."
+  },
+  "14": {
+    "he": "ברשימתו הנ\"ל",
+    "note": "The print looks like ברשימתי; read as ברשימתו, 'in his list' (Sachs's)."
+  },
+  "15": {
+    "he": "תשובות הטועים",
+    "note": "The print looks like השועים; read as הטועים, 'those who err'."
+  },
+  "16": {
+    "he": "ולפ\"ז נראה שבשנת ס\"ד כבר היה בספרד",
+    "note": "Printed ס\"ד (clear). After showing that the letters of (5)064 were written from Montpellier, one expects a later year, perhaps ס\"ה = (5)065 [1305], the year the text gives for his coming to Toledo; kept as printed."
+  },
+  "17": {
+    "he": "שמנין אלצפר הוא פחות ל\"ח ממנין הנהוג",
+    "note": "As printed; the Era of Safar runs 38 years ahead of the Christian era (1358 Safar = 1320 CE), so 'the usual reckoning' must mean the reckoning of the year 1320 from 1358."
+  },
+  "18": {
+    "he": "ה\"א פ' ודפח\"ח",
+    "note": "The abbreviation ודפח\"ח is not resolved; not translated. A date of (5)080 does not by itself support the text's (5)082 or (5)083."
+  }
+}

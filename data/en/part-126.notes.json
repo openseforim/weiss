@@ -1,0 +1,50 @@
+{
+  "1": {
+    "he": "אולם המזתי שלשת אבותי אלה",
+    "note": "Printed המזתי (clear in the scan, but not a known word); read as a misprint, probably for הזכרתי, 'I have mentioned'."
+  },
+  "2": {
+    "he": "רק למען הקל מעליהם מעט טורח",
+    "note": "No call 5) is printed on p. 87 (or p. 88), though note 5 stands on p. 87; its subject (the printed *Sefer Keritut* is incomplete, 'as I wrote in the text') fits this sentence, so the editor placed the call here (the Hebrew call after טורח is not in the print)."
+  },
+  "3": {
+    "he": "לא נחשבהו רק כמוני פטמין לבד",
+    "note": "Printed כמוני פטמין (clear). The phrase is from Mishnah Terumot 11:2 (the Jerusalem Talmud's text has כמוני פטמין): R. Joshua says the sages did not list the seven liquids 'like counters of spices', i.e. as a bare list. Rendered by context, 'a counter of names'."
+  },
+  "4": {
+    "he": "איש מחשובי אראגון",
+    "note": "Printed so (clear). The phrase may describe Zacut or Aboab (Aboab is usually counted to Castile)."
+  },
+  "5": {
+    "he": "ומספר הקבלה להראב\"ד",
+    "note": "Here הראב\"ד is R. Abraham ibn Daud, the author of *Sefer ha-Kabbalah*, not Raavad of Posquières."
+  },
+  "6": {
+    "he": "עדות מכונת",
+    "note": "Printed מכונת (clear); read as מכוונת/נכונה, 'reliable'."
+  },
+  "7": {
+    "he": "יוכל להמנות",
+    "note": "Printed להמנות (clear); the sense requires 'be made up, be compensated'."
+  },
+  "8": {
+    "he": "אחיו ר' מאיר משפירא",
+    "note": "Whose brother is not clear from the text (R. Makhir's or Rabbenu Gershom's, it seems)."
+  },
+  "9": {
+    "he": "סביב לתקופת האלף החמישי",
+    "note": "Literally so; it is not clear which point of the fifth millennium (240–1240 CE) is meant."
+  },
+  "10": {
+    "he": "כמה פלפולים אשר ל / כמנהגו",
+    "note": "The line ends with ל (the א of לא is not printed, or is lost at the margin); read אשר לא כמנהגו."
+  },
+  "11": {
+    "he": "ועשה בו י\"ג שנה כי בש' ל\"ח התחיל",
+    "note": "Printed so (clear), but (5)038 + 13 = (5)051, not (5)060; one of the figures is probably a misprint."
+  },
+  "12": {
+    "he": "גם הוא",
+    "note": "The first letter looks like ת in the print (תם הוא); read גם by sense."
+  }
+}

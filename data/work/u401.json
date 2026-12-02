@@ -1,0 +1,64 @@
+{
+ "unit": 401,
+ "pages": [
+  "v5_01_02"
+ ],
+ "rows": [
+  {
+   "start": "v5_01_02:1",
+   "kind": "h",
+   "en": "*Dor Dor ve-Dorshav*",
+   "notes": {}
+  },
+  {
+   "start": "v5_01_02:2",
+   "kind": "h",
+   "en": "Which is the book of",
+   "notes": {}
+  },
+  {
+   "start": "v5_01_02:3",
+   "kind": "h",
+   "en": "The History of the Oral Law",
+   "notes": {}
+  },
+  {
+   "start": "v5_01_02:4",
+   "kind": "h",
+   "en": "With the accounts of its scribes and its books",
+   "notes": {}
+  },
+  {
+   "start": "v5_01_02:5",
+   "kind": "h",
+   "en": "By",
+   "notes": {}
+  },
+  {
+   "start": "v5_01_02:6",
+   "kind": "h",
+   "en": "Isaac Hirsch Weiss",
+   "notes": {}
+  },
+  {
+   "start": "v5_01_02:7",
+   "kind": "h",
+   "en": "Lecturer at the Great *Beit ha-Midrash* in the city of Vienna.",
+   "notes": {}
+  },
+  {
+   "start": "v5_01_02:8",
+   "kind": "h",
+   "en": "Part Five",
+   "notes": {}
+  },
+  {
+   "start": "v5_01_02:9",
+   "kind": "h",
+   "en": "From the beginning of the sixth millennium [1240 CE] to the last expulsion from Spain.",
+   "notes": {}
+  }
+ ],
+ "footnotes": [],
+ "report": "Title page of vol. 5 (v5_01_02) done; v5_01_01 (blank leaf with the Daat stamp) not used, and Daat has no contents page. Fixed OCR וויים→ווייס, הנדול→הגדול, מתחלח→מתחלת; restored the line מאת, which the OCR lost (as in vol. 4, the starts are numbered by the printed lines, so input line 5 = row 6); dropped the ornaments (OCR 'g-e') and the Daat stamp lines."
+}

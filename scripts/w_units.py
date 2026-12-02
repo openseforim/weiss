@@ -82,4 +82,4 @@ if __name__ == "__main__":
     if sys.argv[2:] == ["status"]:
         status(vol)
     else:
-        make_units(vol, index_files={1: ("13",), 2: ("11",)}.get(vol, ()))
+        make_units(vol, index_files={1: ("13",), 2: ("11",), 5: ("15",)}.get(vol, ()))

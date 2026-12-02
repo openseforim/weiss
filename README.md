@@ -24,7 +24,9 @@ by paragraph, and the scripts that build the reader.
 | 105–109. Vol. 4: Books Eighteen and Nineteen, chapters 21–25 | vol. 4, pp. 184–244 | 1-Dec-2026 |
 | 110–115. Vol. 4: Book Nineteen, chapters 26–31 | vol. 4, pp. 244–314 | 2-Dec-2026 |
 | 116–117. Vol. 4: note on *Halakhot Gedolot* and *Halakhot Pesukot*; index | vol. 4, pp. 315–323 | 2-Dec-2026 |
-| – | vol. 5 | OCR only, not checked or translated |
+| 118–123. Vol. 5: title page; Book Twenty, chapters 1–6 | vol. 5, pp. 1–70 | 2-Dec-2026 |
+| 124–127. Vol. 5: Book Twenty-One, chapters 7–10 | vol. 5, pp. 70–106 | 2-Dec-2026 |
+| – | vol. 5, pp. 106–294 | OCR only, not checked or translated |
 
 Vol. 2 has 358 rows and 396 notes by Weiss. Its units 102–193 were proofread and translated by Claude Opus 5.5
 through the Anthropic API (`scripts/api_units.py`, Message Batches, the same brief), and units 140–143 by Claude Code
@@ -68,6 +70,15 @@ The OCR missed the headings of chapters 30 and 31 (pp. 296, 312); the agents fou
 On 2-Dec-2026 the 58 uncertain readings about legibility in chapters 1–10 (units 302–320, done before the RSL scan
 was found) were collated with RSL by one subagent: 44 settled (13 Hebrew and 9 English corrections, 32 ⚠ marks
 removed), 13 still unclear, 1 where RSL (1904) differs and Daat is kept (`data/work/collate-v4/result.tsv`).
+
+Vol. 5 (Vienna 1891), Books Twenty and Twenty-One (chapters 1–10, pp. 1–106) were done on 2-Dec-2026 by 22 Claude
+Code subagents (units 401–422, `data/work/units-v5.json`, `scripts/BRIEF.md` + `data/work/brief-v5-addendum.md`):
+139 rows, 131 notes by Weiss. The Daat set for vol. 5 has 308 page files, 296 unique pages (no second scan of the
+volume); v5_01_01 is a blank leaf, v5_01_02 the title page (no contents page), the index is file 15 (pp. 290–294).
+The OCR is clean (4–17% unknown words per page, no show-through). The print numbers two chapters "16" and goes from
+chapter 22 to 25; the numbers are kept as printed. Unit 415 stops at the end of Book Twenty (`v5_04_30`, OCR line 6)
+and unit 422 at the end of Book Twenty-One (`v5_06_22`, OCR line 16): the unit that begins Book Twenty-Two (unit 423,
+from `v5_07_02`) must complete `data/he/v5_06_22.txt` and move its rows on that page into `u422.json`.
 
 Vol. 1 has 415 rows, 238 notes by Weiss, and 406 uncertain renderings, each marked with ⚠ and a note. Pp. 4–236
 were done by 46 Claude subagents, each with about five pages. Each agent checked the Hebrew against the scan and
