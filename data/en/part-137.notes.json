@@ -9,7 +9,7 @@
   },
   "3": {
     "he": "(פ\"א פ\"ד)",
-    "note": "Printed so, with no treatise number; perhaps Treatise 1, ch. 1 or ch. 4."
+    "note": "Printed so, with no treatise number: Sefer ha-Ikkarim, Treatise I, chs. 1 and 4 (Sefaria text on disk). I.1: 'אין ביאת המשיח עקר לתורת משה ... כי כבר יצוייר מציאותה זולתו. ואמנם הוא עקר פרטי לדת הנוצרים שלא יצוייר מציאותה זולתו'; I.4: 'כי גם הנוצרים עושים ממנו עקר ... והוא עקר פרטי להם שלא יצוייר מציאות דתם זולתו'. Weiss says Albo 'hints' (רומז), but Albo names the Christians in both places."
   },
   "4": {
     "he": "והנה מחבר כל אלה הדרושים השונים הם כמו הקדמה",
@@ -33,10 +33,10 @@
   },
   "9": {
     "he": "פל\"ט",
-    "note": "The second letter is blurred; read ל (ch. 39), perhaps כ (ch. 29)."
+    "note": "The second letter is blurred in the print (the page file has ל, ch. 39). Read כ, ch. 29: Sefer ha-Ikkarim IV.29 (Sefaria text on disk) has the passage Weiss describes, 'ומכאן יצא לחכמי הקבלה דעת הגלגול', and it ends 'והשם יודע', as Weiss quotes."
   },
   "10": {
-    "he": "שבל\"ם",
-    "note": "Printed so (clear); the abbreviation is unclear to me; read as 'since' (perhaps שבלאו הכי, 'since in any case')."
+    "he": "שבל\"ס",
+    "note": "Page file had שבל\"ם; the scan (4x) shows a closed samekh: שבל\"ס = שבלי ספק, 'for doubtless'. Weiss uses בל\"ס so elsewhere (p. 244, 'והוא בל\"ס אותו ר\"פ'). Hebrew page line corrected."
   }
 }

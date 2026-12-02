@@ -41,7 +41,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ## Contents
 
-- **A. Readings: letters, words and figures that are unclear in the print** (100 questions)
+- **A. Readings: letters, words and figures that are unclear in the print** (92 questions)
 - **B. References: Weiss's citation does not fit the source as we find it** (1 questions)
 - **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (0 questions)
 - **D. Sense: phrases whose meaning or construction is uncertain** (4 questions)
@@ -482,20 +482,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** The middle letter of הספר is broken in the print (הס?ר); read הספר. אמר עם הספר is the phrase of Esther 9:25 (Sefaria text on disk), used for a written statement, as Weiss uses it on p. 130 (part 130). Not 'at the close of the book': for that Weiss writes בסוף הספר (same page, line 41).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_11_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume511.pdf#page=7) · [reader](https://openseforim.org/weiss/part-136.html#n5)
 
-#### P136-6 (vol. 5, p. 205; row 10)
-
-- **Hebrew:** נגה בשכלו
-- **Our English:** …cas influence the men of his generation, by his example, to abandon the ways of study in the Talmud and in the sciences and not to follow the method of Maimonides. Who was as wise as R. Ḥasdai in his generation, of whom they said that in his intellect he shone⚠6 above all the philosophers of his time (see above, ch. 14)? H…
-- **Our note now:** The print looks like נגה ('shone'); perhaps גבה ('towered'). Sense the same.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_11_08.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume511.pdf#page=8) · [reader](https://openseforim.org/weiss/part-136.html#n6)
-
-#### P136-7 (vol. 5, p. 205; row 10)
-
-- **Hebrew:** בבבותיהן
-- **Our English:** …t the reasons of the matters and their principles, and omitted mention of the disputes and of the chief places in which the matters are clarified and refined; so that he set his heart to compose a work comprising the commandments of the Torah in their sections⚠7 according to the material of their subjects, with a descripti…
-- **Our note now:** Unclear in the print (בבבותיהן or בכבותיהן); read as 'in their sections' (בבות).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_11_08.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume511.pdf#page=8) · [reader](https://openseforim.org/weiss/part-136.html#n7)
-
 #### P136-9 (vol. 5, p. 206; row 11)
 
 - **Hebrew:** רבי עמרם בן מרואם
@@ -509,13 +495,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …re had been a thousand householders (Tashbeẓ, part 1, §51), most of whom were killed or forcibly converted or exiled, there were even after the persecution distinguished rabbis, such as R. Mordecai Nagar; and there too lived the astronomer R. Anbashlom Ephraim⚠10, and other rabbis besides; and in Malaga was R. Ḥayyim ben Is…
 - **Our note now:** Spaced name, read אנבשלום (perhaps En Absalom); transliterated as printed.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_11_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume511.pdf#page=9) · [reader](https://openseforim.org/weiss/part-136.html#n10)
-
-#### P136-13 (vol. 5, p. 199; Weiss's note 2)
-
-- **Hebrew:** ר' שמעון הלוי הלורקי
-- **Our English:** …s to some of the sages of Israel to draw them after him: for example, to the physician R. Meir Alguadez, who was chief rabbi in all Castile, and the second, the physician R. Joseph Orabuena, rabbi in Navarre and physician to the king; and to the sage R. Simeon⚠13 ha-Levi of Lorca. The reply of this rabbi to him was printed…
-- **Our note now:** Printed so (clear); the editor may check the first name of ha-Lorki.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_11_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume511.pdf#page=2) · [reader](https://openseforim.org/weiss/part-136.html#n13)
 
 #### P136-18 (vol. 5, p. 207; Weiss's note 6)
 
@@ -534,33 +513,12 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Printed וההלה (clear in the scan), not a known word; perhaps for התלה or ההתול 'mockery', or הוללה. Rendered 'the mockery'.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_11_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume511.pdf#page=12) · [reader](https://openseforim.org/weiss/part-137.html#n1)
 
-#### P137-3 (vol. 5, p. 214; row 6)
-
-- **Hebrew:** (פ"א פ"ד)
-- **Our English:** …of the Messiah is not one of the principles of the religion because the existence of the Torah can be conceived without it, he hints that only for the religion of others is it a particular principle without which its existence cannot be conceived (ch. 1, ch. 4⚠3). Likewise the whole of chapter thirteen is aimed, by way of…
-- **Our note now:** Printed so, with no treatise number; perhaps Treatise 1, ch. 1 or ch. 4.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_11_17.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume511.pdf#page=17) · [reader](https://openseforim.org/weiss/part-137.html#n3)
-
 #### P137-7 (vol. 5, p. 213; Weiss's note 4)
 
 - **Hebrew:** ובלשון הה
 - **Our English:** …s not corporeal, he said that it is not a principle: although the truth is so, one who believes Him to be corporeal because he takes the language of the verses and the midrashim literally is not fit to be called a heretic. Thus he brought, and in this language⚠7, the words of Raavad in Hilkhot Teshuvah. But I found it expl…
 - **Our note now:** Printed 'ה ה' with a gap, unclear; read הזה 'in this language'; perhaps an abbreviation.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_11_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume511.pdf#page=16) · [reader](https://openseforim.org/weiss/part-137.html#n7)
-
-#### P137-9 (vol. 5, p. 218; Weiss's note 7)
-
-- **Hebrew:** פל"ט
-- **Our English:** …e studied Kabbalah, and his words show that he did not deny its existence; and although he warned against it except from the mouth of a wise Kabbalist, nevertheless in his opinion such a received wisdom exists. And greater than this: we find that in IV, ch. 39⚠9, he speaks of the opinions of sages on the matter of transmig…
-- **Our note now:** The second letter is blurred; read ל (ch. 39), perhaps כ (ch. 29).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_11_21.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume511.pdf#page=21) · [reader](https://openseforim.org/weiss/part-137.html#n9)
-
-#### P137-10 (vol. 5, p. 219; Weiss's note 8)
-
-- **Hebrew:** שבל"ם
-- **Our English:** …shbaẓ and R. Zeraḥiah ha-Levi the second (see above, ch. 17); and this was the style of Mahari ben Ḥabib, and we shall speak of it further. And perhaps what they thought to be for their good was for their harm, for their novellae did not merit to endure, since⚠10 the later pilpulists found no delight in them.…
-- **Our note now:** Printed so (clear); the abbreviation is unclear to me; read as 'since' (perhaps שבלאו הכי, 'since in any case').
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_11_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume511.pdf#page=22) · [reader](https://openseforim.org/weiss/part-137.html#n10)
 
 
 ### Part 138: Chapter Twenty: The last generations in Spain and Portugal (vol. 5)
@@ -578,13 +536,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …ught up into his book with love and received with a cheerful countenance, at times mentioning the name of the one who said it and at times without mentioning it. Was this not how he dealt with the book *Derekh Emunah* by the sage R. Abraham ben Shem Tov Bibago⚠5, whom the rabbi called "one of the sages of the philosophers…
 - **Our note now:** Printed ביבאגי here; note 5 of p. 226 has ביבאגו. Bibago either way.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_12_08.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume512.pdf#page=8) · [reader](https://openseforim.org/weiss/part-138.html#n5)
-
-#### P138-9 (vol. 5, p. 231; row 12)
-
-- **Hebrew:** (תולדות הרי"ע הנ"ל בהערה 13)
-- **Our English:** …ad in the year (5)242 [1482 CE], and R. Isaac Abravanel copied from them things and long passages in his commentary on the book of Deuteronomy; and this commentary, as is known, he wrote in that year (the biography of R. Isaac Arama mentioned above, in note 13⚠9). And in the sermons he further mentions a commentary on the…
-- **Our note now:** Printed 13 (clear). The biography of Arama by Pollak is cited in note 6 of this chapter (p. 227); 13 may be a misprint.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_12_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume512.pdf#page=12) · [reader](https://openseforim.org/weiss/part-138.html#n9)
 
 #### P138-11 (vol. 5, p. 222; Weiss's note 1)
 
@@ -621,15 +572,8 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** נדפס בקושט' שנת שס"ה
 - **Our English:** …ought in the book *Kevod Elohim* by R. Abraham mentioned in the text, and my friend Dr. D. Kaufmann copied it for me; this book, rare to find, is in his library. Its subject is sermons on the Torah; it was printed in Constantinople in the year (5)365 [1605 CE]⚠9.…
-- **Our note now:** Printed so (שס"ה = 1605). The usual date for *Kevod Elohim*, Constantinople, is (5)345 [1585]; not checked here.
+- **Our note now:** Printed so (שס"ה = 1605). GPT reports that the NLI catalogue and a Frankfurt collection catalogue date Kevod Elohim, Constantinople, (5)345 [1585]; not checked here (the NLI pages refused the request).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_12_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume512.pdf#page=15) · [reader](https://openseforim.org/weiss/part-139.html#n9)
-
-#### P139-10 (vol. 5, p. 235; Weiss's note 3)
-
-- **Hebrew:** מאיטאצק
-- **Our English:** …his students to learn and to teach in a logical way, that is, to investigate the rules and principles of the Gemara and to arrange the Oral Torah according to their time and the chain of their tradition.” And of R. Isaac Canpanton the Rav R. Joseph of Maitatzk⚠10 testified that he forbade to the people of Aragon the fat und…
-- **Our note now:** Printed so (clear); the place name is not identified.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_12_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume512.pdf#page=16) · [reader](https://openseforim.org/weiss/part-139.html#n10)
 
 #### P139-13 (vol. 5, p. 236; Weiss's note 5)
 
@@ -707,15 +651,15 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P140-25 (vol. 5, p. 244; Weiss's note 7)
 
 - **Hebrew:** מהר"ר דוד ודנק
-- **Our English:** …pears that his residence was in Schweidnitz, and it seems that this is the well-known R. David Schweidnitz, one of the great men of Silesia, whom Mahari Bruna (Responsa §§73, 281) called “my teacher and master.” And at that time there was also R. David Wardeck⚠25 in Nuremberg, and the brotherhood⚠26 of his companion R. Davi…
+- **Our English:** …pears that his residence was in Schweidnitz, and it seems that this is the well-known R. David Schweidnitz, one of the great men of Silesia, whom Mahari Bruna (Responsa §§73, 281) called “my teacher and master.” And at that time there was also R. David Wardeck⚠25 in Nuremberg, and of the circle of his friends [cf. Genesis 2…
 - **Our note now:** Name printed so (letter-spaced); the form is uncertain.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=6) · [reader](https://openseforim.org/weiss/part-140.html#n25)
 
 #### P140-26 (vol. 5, p. 244; Weiss's note 7)
 
 - **Hebrew:** ואחות מרעהו
-- **Our English:** …idnitz, and it seems that this is the well-known R. David Schweidnitz, one of the great men of Silesia, whom Mahari Bruna (Responsa §§73, 281) called “my teacher and master.” And at that time there was also R. David Wardeck⚠25 in Nuremberg, and the brotherhood⚠26 of his companion R. David Sprintz, and in the year (5)229 [14…
-- **Our note now:** Printed so; perhaps for ואחוה 'and in brotherhood with'.
+- **Our English:** …the well-known R. David Schweidnitz, one of the great men of Silesia, whom Mahari Bruna (Responsa §§73, 281) called “my teacher and master.” And at that time there was also R. David Wardeck⚠25 in Nuremberg, and of the circle of his friends [cf. Genesis 26:26]⚠26 R. David Sprintz, and in the year (5)229 [1469 CE] they were…
+- **Our note now:** Printed ואחות (clear in the scan; no ז). Probably for ואחזת מרעהו, Genesis 26:26 (Sefaria text on disk), which Onkelos renders וסיעת מרחמוהי and Rashi 'סיעת מאוהביו', 'a company of his friends' (Rashi also gives Ahuzzath as a personal name). The Hebrew page keeps ואחות.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=6) · [reader](https://openseforim.org/weiss/part-140.html#n26)
 
 #### P140-27 (vol. 5, p. 244; Weiss's note 7)

@@ -1,0 +1,11 @@
+﻿id	hebrew	status	evidence	what_changed
+P136-6	נגה בשכלו	applied	Weiss pp. 141-142 (ch. 14): כי גבה בשכלו על כל הפהילוסופים בזמנו; אשר גבה בשכלו; scan 4x: נגה printed	u442: 'he towered' (was 'shone'); note; Hebrew page kept נגה (misprint)
+P136-7	בבבותיהן	applied	Or ha-Shem introduction (he.wikisource): חיבור כולל מצוות התורה בסיבותיהן, לפי חומר נושאן; Weiss p. 139: בסבותיהם לפי חומר נושאם; scan 8x: second letter round and broken	u442: 'with their reasons' (was 'in their sections'); note; Hebrew page kept
+P136-13	ר' שמעון הלוי הלורקי	in part	Montefiore catalogue (Hirschfeld ms. 301): Letter from Joshua Lorki ... to the apostate Don Solomon ha-Levi (Pablo de Santa Maria); folio numbers not seen; Weiss pp. 207, 210 יהושע הלורקי	u441: note only (Joshua Lorki to Solomon ha-Levi = Pablo); English keeps 'Simeon'
+P137-3	"(פ""א פ""ד)"	applied	Sefer ha-Ikkarim I.1 and I.4 (Sefaria, fetched to disk): עקר פרטי לדת הנוצרים / עקר פרטי להם	u444: '([Treatise I,] ch. 1, ch. 4)'; note quotes I.1 and I.4; Albo names Christians
+P137-9	"פל""ט"	applied	Sefer ha-Ikkarim IV.29 (on disk): ומכאן יצא לחכמי הקבלה דעת הגלגול ... והשם יודע	u445: 'IV, ch. 29' (was 39); note; Hebrew page kept (blurred letter)
+P137-10	"שבל""ם"	applied	"scan 4x: closed samekh; Weiss p. 244 והוא בל""ס"	"u445: 'for doubtless' (was 'since'); note; v5_11_22 Hebrew שבל""ם -> שבל""ס"
+P138-9	"(תולדות הרי""ע הנ""ל בהערה 13)"	applied	ch. 20 notes run 1-10 (pp. 222-231); p. 227 n. 6: תולדות הרב בעל עקדה (Pollak)	u447: note only (read note 6, p. 227); English keeps 'note 13'
+P139-9	"נדפס בקושט' שנת שס""ה"	in part	NLI pages 403; Frankfurt PDF over 10 MB; not checked	u448: note hedged ('GPT reports ...; not checked'); English keeps 1605
+P139-10	מאיטאצק	applied	"Beit Yosef YD 64 (Sefaria, fetched to disk): מהר""ר יוסף טאיצ""ק ... בני ארגו""ן ... מהר""ר יצחק ליאון"	u448: 'R. Joseph Taitatzak' (was 'of Maitatzk'); note: BY names R. Isaac Leon
+P140-26	ואחות מרעהו	in part	scan 8x: ואחות, no ז (GPT's ואחוזת not in the print); Genesis 26:26, Onkelos, Rashi (on disk) סיעת מאוהביו	u450: 'and of the circle of his friends [cf. Genesis 26:26]' (was 'the brotherhood of his companion'); Hebrew page kept ואחות
