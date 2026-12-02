@@ -56,11 +56,12 @@ the last expulsion from Spain and the end of the sixteenth century):
 - The owner's rules (02-Dec-2026): Weiss's Edom (אדום) is Christendom: write "the Christians", "the Christian
   lands", "Christian [lit. Edomite]" for the language; "the kingdom of Edom" = "the Christian kingdoms"/"Christian
   rule". His Ishmaelites (ישמעאלים) are "Muslims" (religion, wine, rule) or "Arabs" (a people, an army, the sciences);
-  "the language of Ishmael" is "Arabic". (Biblical Edom and Ishmael stay.) The nations (העמים, הגוים) in context:
+  "the language of Ishmael" is "Arabic". (Biblical Edom and Ishmael stay.) Weiss's המשיחיים / הדת המשיחית / הכנסיה המשיחית are "the Christians" / "the Christian religion" / "the Christian Church" (never "messianic" or "messianists"; lower-case "messianic" only for the hope of the Messiah). The nations (העמים, הגוים) in context:
   "the gentiles". Book titles are transliterated, with the English as a plain gloss where it helps: *Sefer
   ha-Terumah*, *Toledot Adam ve-Ḥavah*, *Ḥovot ha-Levavot* [Duties of the Heart]. A North African is "a Maghrebi"
   (מערבי). Spell one name one way everywhere; when in doubt, use the form already used in `data\en\part-1*.en.txt`
   (grep it).
 - Footnote numbers: copy the numbers as printed (they may run through a chapter or restart on each page); a token
   for a call on the next unit's page uses the number printed there.
+- Names fixed on 02-Dec-2026, use them: Rivash (not Ribash); R. Isaac ben Sheshet Perfet; Rashbaẓ and *Tashbeẓ*; Canpanton; *Ner Miẓvah*; Solomon Petit; R. Isaac (Eisik) Tyrnau. A footnote printed "*6)" is written "6)" (the parser reads only "*)" or a number).
 - Do not run git and do not use the network. Write no other files than those the brief names.
