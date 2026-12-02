@@ -33,6 +33,13 @@ The brief was written for vol. 1. For vol. 4 (Vienna 1887):
 - Transliterated Hebrew, Aramaic, Arabic or Greek words (a word Weiss discusses, a reading, a term given in brackets)
   are in italics: `the word *mi*`, `[*ke-av*]`, `*ḥasin Yah*`. Not in italics: names of people and places, tractates,
   biblical books, and the common terms the main brief lists in plain roman (halakhah, aggadah, Mishnah, Geonim ...).
+- The owner's rules (02-Dec-2026): Weiss's Edom (אדום) in the Geonic and medieval chapters is Christendom: write
+  "the Christians", "the Christian lands", "Christian [lit. Edomite]" for the language. His Ishmaelites (ישמעאלים)
+  are "Muslims" (religion, wine, rule) or "Arabs" (a people, an army, the sciences); "the language of Ishmael" is
+  "Arabic". (Biblical Edom and Ishmael stay.) Book titles are transliterated, with the English as a plain gloss:
+  *Sefer Mekaḥ u-Mimkar* [on buying and selling]; *Hilkheta Gavrata*. A North African is "a Maghrebi" (מערבי) from
+  the first time on; the Westerners (בני מערבא) of the Talmud and the Masorah are the scholars of the Land of Israel.
+  Spell one name one way everywhere (מרון = Merwan).
 - Footnote numbers start again at 1 with each chapter; a token for a call on the next unit's page uses the number
   printed there.
 - Do not run git and do not use the network. Write no other files than those the brief names.

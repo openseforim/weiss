@@ -2334,7 +2334,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P96-10 (vol. 4, p. 101; Weiss's note 4)
 
 - **Hebrew:** והחלים היתרו בהנאה
-- **Our English:** …sponsum is also cited in *Ḥemdah Genuzah*, no. 113, attributed to Rav Tzemaḥ, and there is some hint that it is by Rav Sar Shalom, for at the end of the responsum he wrote against those who permit the wine of the Ishmaelites for drinking: "and the lenient ones⚠10 permitted it for benefit and forbade it for drinking." And I…
+- **Our English:** …s responsum is also cited in *Ḥemdah Genuzah*, no. 113, attributed to Rav Tzemaḥ, and there is some hint that it is by Rav Sar Shalom, for at the end of the responsum he wrote against those who permit the wine of the Muslims for drinking: "and the lenient ones⚠10 permitted it for benefit and forbade it for drinking." And I…
 - **Our note now:** והחלים is clear in both scans but its sense is uncertain; rendered as 'the lenient ones'. It may be a misprint (e.g. והחלו or והחולקים).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_06_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume406.pdf#page=3) · [reader](https://openseforim.org/weiss/part-96.html#n10) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=113)
 
@@ -2828,7 +2828,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P110-14 (vol. 4, p. 247; Weiss's note 5)
 
 - **Hebrew:** עמוד 7;
-- **Our English:** …he name of the book, *Hilkheta Gevireta*, and sometimes without mentioning its name. R. Isaac ibn Ghayyat in his *Halakhot* mentions the words of the Nagid in some places: see Hilkhot Kiddush, p. 2 and p. 40. And in *Sefer ha-Eshkol*, Hilkhot Sefer Torah, p. 7⚠14, and in many places; and in the *Ba'al ha-Ma'or*, Ketubbot, c…
+- **Our English:** …the name of the book, *Hilkheta Gavrata*, and sometimes without mentioning its name. R. Isaac ibn Ghayyat in his *Halakhot* mentions the words of the Nagid in some places: see Hilkhot Kiddush, p. 2 and p. 40. And in *Sefer ha-Eshkol*, Hilkhot Sefer Torah, p. 7⚠14, and in many places; and in the *Ba'al ha-Ma'or*, Ketubbot, c…
 - **Our note now:** The figure is followed by an unclear mark in both scans (';' or a damaged second digit).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=15) · [reader](https://openseforim.org/weiss/part-110.html#n14) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=259)
 
@@ -2894,7 +2894,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P111-15 (vol. 4, p. 260; Weiss's note 5)
 
 - **Hebrew:** המשגיעים בבני אדם
-- **Our English:** …of Edom, which keep this custom, although they are free of the diseases of the customs and opinions of the later ones and their ways, and have only matters fitting to the language of the Gemara." And on the matter of the writers of amulets who drive people mad⚠15 (Sotah 7:5); and he condemns the titles that they give in the…
+- **Our English:** …cities, which keep this custom, although they are free of the diseases of the customs and opinions of the later ones and their ways, and have only matters fitting to the language of the Gemara." And on the matter of the writers of amulets who drive people mad⚠15 (Sotah 7:5); and he condemns the titles that they give in the…
 - **Our note now:** Weiss paraphrases Maimonides' Commentary on the Mishnah, Sotah 7:5 (7:6 on Sefaria), on the Tetragrammaton: the Hebrew text there reads כותבי הקמיעות והמשוגעים מבני אדם, "the writers of amulets and the madmen among men" (checked on the Sefaria text). Weiss's המשגיעים בבני אדם is rendered "who drive people mad".
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=4) · [reader](https://openseforim.org/weiss/part-111.html#n15) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=272)
 
@@ -3540,7 +3540,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P90-6 (vol. 4, p. 57; row 4)
 
 - **Hebrew:** שלא כתורה לא היה ולא נברא, בארתים
-- **Our English:** …e] in inquiry and reasoning in every book and interpretation, Greek, Edomite,⚠5 Hebrew and Aramaic. And he adds further: "And I saw that I was keeping the commandments and the statutes not according to the Torah; [a thing that] never was and was never created,⚠6 I have explained them in clear speech, in pure language, in t…
+- **Our English:** …reasoning in every book and interpretation, Greek, Christian [lit. Edomite],⚠5 Hebrew and Aramaic. And he adds further: "And I saw that I was keeping the commandments and the statutes not according to the Torah; [a thing that] never was and was never created,⚠6 I have explained them in clear speech, in pure language, in t…
 - **Our note now:** The clause seems to begin a new sentence (something unprecedented that he explained); part of the quotation may be missing. Rendered literally.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_04_17.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume404.pdf#page=17) · [reader](https://openseforim.org/weiss/part-90.html#n6) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=69)
 
