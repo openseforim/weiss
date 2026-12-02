@@ -1,0 +1,8 @@
+﻿id	hebrew	status	evidence	what_changed
+P129-19	קראו ירוחם כמירי	applied	Maggid Mesharim, Vayakhel (he.wikisource): וקרינא ליה ירוחם טמירי דאיהו טמיר בגנתא דעדן (3 times ירוחם טמירי); scan 4x: first letter broken, not a clear כ	"u425: 'he [the maggid] called him ""Yeruḥam the Hidden""'; note; Hebrew page kept כמירי"
+P132-20	ולך מה יקרו רעים	applied	Teshuvot ha-Rivash §187 (on disk): ולך מה יקרו רעים לבאר תעלומות; Psalms 139:17 (on disk) ולי מה יקרו רעיך	u433: note only (source Rivash §187; adaptation of Ps 139:17); English kept
+P133-7	"(חולין פ' כ""ה)"	in part	Mishnah Ḥullin 8:1 (on disk) כל הבשר; Sha'arei Dura introduction PDF p. 33 n. 109: אגודה, חולין פרק ח' אות קכ' ושמעתי משם ... רבינו יצחק מדורא. Agudah itself not opened	u435: '(Ḥullin, ch. *Kol ha-Basar*)'; note gives Agudah item 120, not GPT's 102
+P136-5	ואמר עם הספר	in part	Esther 9:25 (on disk) אמר עם הספר; v5_11_07 line 41 בסוף הספר; line 18 ומודה בפיו	u442: 'And he wrote [cf. Esther 9:25]' (as P130-1); 'at the close of the book' removed; not 'acknowledged' (that is ומודה בפיו, next sentence)
+P140-4	לכל מבין עם תלמיד	applied	1 Chronicles 25:8 (on disk) כקטן כגדול מבין עם תלמיד	u449: 'by expert and student alike [cf. 1 Chronicles 25:8]'; note
+P140-7	ולכל פרווהא	applied	Ketubot 54a (on disk) בבל וכל פרוודהא; Rashi on Ketubot (on disk) כרכים הסמוכים לה	u450: 'and to all its surrounding towns'; note (פרובינצא removed)
+P140-17	"וכן דנתי קודם מהר""ש"	in part	Weiss's n. 4 (v5_13_03, scan): והחליף לפני בקודם ... קדם מלכא כמו לפני המלך; Daniel 2:11 (on disk) קדם מלכא; Maharil's Minhagim not checked	u449: note only (קודם = לפני, Weiss's own קדם מלכא); 'argued' kept, 'discussed' as option

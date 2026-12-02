@@ -41,7 +41,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ## Contents
 
-- **A. Readings: letters, words and figures that are unclear in the print** (103 questions)
+- **A. Readings: letters, words and figures that are unclear in the print** (100 questions)
 - **B. References: Weiss's citation does not fit the source as we find it** (1 questions)
 - **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (0 questions)
 - **D. Sense: phrases whose meaning or construction is uncertain** (4 questions)
@@ -96,13 +96,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …for through our sins the Torah will be forgotten from us"; the word *ve-khe-she-tizkor* is a scribal error, and one should read *ve-she-tokhaḥ* [and that you rebuke]. And so one should emend afterwards where he wrote "and your Torah will endure, *ve-tizzaher*⚠18 that you read": one should read *ve-tizkeh* [and you will mer…
 - **Our note now:** The corrupt word is unclear in the print (ותוהר / ותזהר).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_07_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume507.pdf#page=13) · [reader](https://openseforim.org/weiss/part-129.html#n18)
-
-#### P129-19 (vol. 5, p. 120; Weiss's note 6)
-
-- **Hebrew:** קראו ירוחם כמירי
-- **Our English:** v5_07_15:6) See *Shem ha-Gedolim* under his entry, and *Yad Malakhi*. In the *Maggid Mesharim* of R. Joseph Karo he called him "Yeruḥam כמירי"⚠19. See *Beit Yosef* Yoreh De'ah §24, in the name of R. Yeruḥam:…
-- **Our note now:** The word is unclear in the print (כמירי or טמירי); its sense is uncertain, kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_07_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume507.pdf#page=15) · [reader](https://openseforim.org/weiss/part-129.html#n19)
 
 #### P129-20 (vol. 5, p. 123; Weiss's note 9)
 
@@ -222,7 +215,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** ולך מה יקרו רעים
 - **Our English:** …eatly exalts his rank, and wrote to him: "Who does not know that not from my wisdom have you asked me ... what do we know that you do not know [Job 15:9]? By you the thoughts of the intellect are weighed [cf. 1 Samuel 2:3], and to you how precious are thoughts⚠20 [cf. Psalms 139:17], to explain hidden things and to reveal i…
-- **Our note now:** The first letter of רעים is unclear in the print (looks like ה); read רעים, as in Psalms 139:17.
+- **Our note now:** The first letter of רעים is unclear in the print (looks like ה). Read רעים: the quotation is from Rivash, Responsa §187 (Teshuvot ha-Rivash, Sefaria text on disk), 'ולך נתכנו מחשבות השכל ולך מה יקרו רעים לבאר תעלומות'. It adapts Psalms 139:17, 'ולי מה יקרו רעיך' (Sefaria text on disk).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_09_10.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume509.pdf#page=10) · [reader](https://openseforim.org/weiss/part-132.html#n20)
 
 #### P132-27 (vol. 5, p. 151; Weiss's note 1)
@@ -280,8 +273,8 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P133-7 (vol. 5, p. 171; row 12)
 
 - **Hebrew:** (חולין פ' כ"ה)
-- **Our English:** …t are taken from the *Mordekhai* without mention of the name of the source. He also mentions the *SeMaK* and the *Tashbeẓ*, the student of Maharam. And he cited a report that he heard in the name of our teacher the rabbi, Rabbenu Isaac of Düren (Ḥullin, ch. 25⚠7). From all this we can estimate that the author of the *Aguda…
-- **Our note now:** Printed so; Ḥullin has twelve chapters, so this is probably section 25 of the *Agudah* on Ḥullin.
+- **Our English:** …from the *Mordekhai* without mention of the name of the source. He also mentions the *SeMaK* and the *Tashbeẓ*, the student of Maharam. And he cited a report that he heard in the name of our teacher the rabbi, Rabbenu Isaac of Düren (Ḥullin, ch. *Kol ha-Basar*⚠7). From all this we can estimate that the author of the *Aguda…
+- **Our note now:** Printed פ' כ"ה = פרק כל הבשר, the eighth chapter of Ḥullin (Mishnah Ḥullin 8:1 opens כל הבשר, (Sefaria text on disk)); Ḥullin has twelve chapters, so not 'chapter 25'. The introduction to Sha'arei Dura (asif.co.il edition, PDF p. 33, n. 109) cites Agudah, Ḥullin ch. 8, item 120 (קכ'): 'ושמעתי משם מורינו הרב רבינו יצחק מדורא', on liver left in salt. (GPT gave item 102; the PDF has 120.) The Agudah itself not checked.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_09_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume509.pdf#page=22) · [reader](https://openseforim.org/weiss/part-133.html#n7)
 
 #### P133-10 (vol. 5, p. 173; row 13)
@@ -485,8 +478,8 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P136-5 (vol. 5, p. 204; row 8)
 
 - **Hebrew:** ואמר עם הספר
-- **Our English:** …orah, and that they seek true teaching in the great book—*Moreh Nevukhim*—whose rank and worth cannot be measured, and the like of which has not been composed to this day among our people, nor in any nation that ever was (ibid., p. 25). And he said in the book⚠5 that even he himself had not properly kept his word, since he…
-- **Our note now:** The middle letter of הספר is broken in the print (הס?ר); read 'in the book' (perhaps 'at the close of the book').
+- **Our English:** …nd that they seek true teaching in the great book—*Moreh Nevukhim*—whose rank and worth cannot be measured, and the like of which has not been composed to this day among our people, nor in any nation that ever was (ibid., p. 25). And he wrote [cf. Esther 9:25]⚠5 that even he himself had not properly kept his word, since he…
+- **Our note now:** The middle letter of הספר is broken in the print (הס?ר); read הספר. אמר עם הספר is the phrase of Esther 9:25 (Sefaria text on disk), used for a written statement, as Weiss uses it on p. 130 (part 130). Not 'at the close of the book': for that Weiss writes בסוף הספר (same page, line 41).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_11_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume511.pdf#page=7) · [reader](https://openseforim.org/weiss/part-136.html#n5)
 
 #### P136-6 (vol. 5, p. 205; row 10)
@@ -655,26 +648,12 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Printed so (clear); Verona is the plain reading of the place name, though a German town may be meant.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=2) · [reader](https://openseforim.org/weiss/part-140.html#n1)
 
-#### P140-4 (vol. 5, p. 241; row 6)
-
-- **Hebrew:** לכל מבין עם תלמיד
-- **Our English:** …shut up and sealed because of their brevity, and only after much study can we come to their meaning. And it is clear in our eyes that had he wished to set the matters forth so that they might be understood easily by every discerning one together with a student⚠4, he would have had to make them longer many times over than t…
-- **Our note now:** Printed so; perhaps 'every discerning one and [every] student'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=3) · [reader](https://openseforim.org/weiss/part-140.html#n4)
-
 #### P140-5 (vol. 5, p. 242; row 7)
 
 - **Hebrew:** ומהר"ר זלמן שט"ן
 - **Our English:** …Shanah, as an allusion to the field of apples known to the Kabbalists. And so his student related of him that when he was the cantor and was finishing the piyyut *Ha-Oḥez*, Maharil would linger very long and make the mention that he made; and R. Zalman Sh.T.N.⚠5 asked him to transmit that mention to him, but Maharil would…
 - **Our note now:** Printed as an abbreviation שט"ן; probably R. Zalman of St. Goar, the compiler of the *Minhagim*.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=4) · [reader](https://openseforim.org/weiss/part-140.html#n5)
-
-#### P140-7 (vol. 5, p. 242; row 8)
-
-- **Hebrew:** ולכל פרווהא
-- **Our English:** …§190), and further ordinances and other rulings (*Dinim va-Halakhot* §§41, 68, 66). And it seems that his net was spread far. For so he relates in one of his responsa (§49) that he sent a trustworthy man of his to the land of the Neckar and to all the province⚠7 to examine the slaughterers and the inspectors; and without d…
-- **Our note now:** Printed so (clear); probably a form of 'province' (פרובינצא); rendered 'the province'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=4) · [reader](https://openseforim.org/weiss/part-140.html#n7)
 
 #### P140-11 (vol. 5, p. 246; row 10)
 
@@ -694,7 +673,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** וכן דנתי קודם מהר"ש
 - **Our English:** …s,” and he uses the word *mazag* [to pour] for the concept of a gift, because in German they say *schenken* both for a gift and for pouring the cup. And in the *Minhagim* I found, in the order of the Haggadah near its beginning, this language: “and so I argued⚠17 *kodem* Maharash,” and he substituted *kodem* for *lifnei* [b…
-- **Our note now:** The verb is unclear in the print; read דנתי, 'I argued'.
+- **Our note now:** The verb is unclear in the print; read דנתי, 'I argued' (perhaps only 'I discussed [the matter]'; the passage in Maharil's Minhagim not checked). קודם = לפני, 'before, in the presence of': Weiss says so in this note and compares Aramaic קדם מלכא, 'before the king' (Daniel 2:11 and elsewhere, (Sefaria text on disk)).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=3) · [reader](https://openseforim.org/weiss/part-140.html#n17)
 
 #### P140-18 (vol. 5, p. 242; Weiss's note 5)
