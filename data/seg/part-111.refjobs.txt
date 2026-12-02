@@ -1,10 +1,2 @@
 # Part 111: oversized pairs. Answer in part-111.refine.txt, one line per job:
 #   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
-
-======== J1  (u5, 3 E)
-Hebrew:
-לא כביר אחרי נתפשט הספר בכל המדינות והנה גם בארצות אדום חפשוהו כמטמונים ואצילי עיר מרשיליא ורבניה וחכמיה קראו את ר' יהודה בן שלמה אלחריזי להעתיק להם את הפירוש מהערבי ללשון הקודש (הקדמה לס' זרעים) אך הוא לא השלים המלאכה, והשלים הסדר ממסכת תרומות והלאה ר' יוסף ב"ר יצחק בן אלפואל לערך ששים שנה אחרי מות רבנו במצות הרב ר' שלמה בן אדרת (הקדמה למס' תרומות) והוא אשר העתיק גם כל סדר מועד לבקשת הקהל הגדול שברומי, והעתיק ר' יעקב ב"ר משה בן עכסאי הבדרשי סדר נשים בעזרת ר' חיים ב"ר שלמה הרופא בן בקא (הקדמת נשים) והרופא ר' שלמה בן יוסף בן יעקב סדר נזיקין חוץ מסכת אבות ופרק חלק מסנהדרין שהעתיק ר' שמואל אבן תבון (שם והק' נזיקין) והרופא ר' נתנאל ב"ר יוסי בן אלמלי כל סדר קדשים (הק' קדשים) והעתקת טהרות לא נודעה למי. 
-
-E1: Not long afterwards the book spread in all the lands, and behold, in the Christian lands too they sought it as hidden treasures, and the nobles of the city of Marseille, its rabbis and its sages called upon R. Judah ben Solomon al-Ḥarizi to translate the commentary for them from Arabic into Hebrew (preface to Seder Zera'im).
-E2: But he did not complete the work; the order from tractate Terumot onward was completed by R. Joseph ben Isaac ibn al-Fawwal about sixty years after the death of our master, at the command of the master R. Solomon ben Adret (preface to tractate Terumot), and it was he who also translated the whole of Seder Mo'ed, at the request of the great community in Rome.
-E3: R. Jacob ben Moses ibn Akhsai⚠3 of Béziers translated Seder Nashim with the help of R. Ḥayyim ben Solomon the physician, ibn Bakka (preface to Nashim); the physician R. Solomon ben Joseph ben Jacob translated Seder Nezikin, except tractate Avot and chapter Ḥelek of Sanhedrin, which R. Samuel ibn Tibbon translated (there, and preface to Nezikin); and the physician R. Nethanel ben Yose ibn al-Malli the whole of Seder Kodashim (preface to Kodashim); by whom Tohorot was translated is not known.
