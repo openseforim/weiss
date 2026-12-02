@@ -1,0 +1,44 @@
+﻿id	decision	what changed	why
+E1	partly	u361 note on תרמ"ו (p. 300 n. 9) rewritten: RSL clear תרמ"ו, Daat letter filled in like ס, year 5646 (preface dated 1887)	Scans checked; the printing of the Daat scan is still not identified; catalogue data (Ohel Barukh, Vilna 1911, Berlin 1924) not on disk, left out
+E2	not applied (report only)	nothing changed	RSL viewer p. 10 (p. VI): signed וויען כ"ב סיון ה"א תרמ"ז, אייזיק הירש ווייס = Vienna 22 Sivan 5647 (1887); p. 9 (p. V) opens עד כה עזרני ה' לכלות החלק הרביעי; p. 11 dedication אל אשתי ... הנדה בת ... בער אפפענהיים, signed המחבר. So the preface was written for the 1887 volume
+E8	applied	u359 note 2: passage = Rosh, Mo'ed Katan 2:7 (רש"י פי' בלשון אחר); 1:8 is Rashi's own second explanation	Checked on Rosh on Moed Katan (Sefaria, downloaded); wrong reference kept in English
+P103-1	applied	u335: 'Milveh, fol. 80a' -> 'Milveh al peh [an oral loan]'; ⚠ dropped	מלוה ע"פ = מלוה על פה, an entry of Ha-Ittur letter mem; folio would be written otherwise
+P112-3	applied	u354 note: Sifre Deut. §80 (on Deut. 12:29) + Sanhedrin 32b	Both checked on Sefaria; printed §159 kept
+P113-5	applied	u360: ⚠ on Oẓar Neḥmad dropped	Weiss writes אוצר נחמד in full on pp. 295-296 (v4_13_19:18, v4_13_20:4, n. 38); page of the responsum not needed
+P88-11	partly	u308 note rewritten: Weiss distinguishes R. M. b. K. from Rav Moses Gaon; Meshullam b. Kalonymus fits, not checked	Teshuvot Ge'onim Kadmonim not on disk; initials kept
+P89-5	not applied	-	Answer repeats the current note
+P93-4	not applied	-	Low confidence; English already does not supply a first name; no new evidence
+P99-9	not applied	-	Answer is 'unknown'
+P108-10	applied	u345: 'in part 3 [of this work] ... at the end of the book [vol. 3, p. 285]'; ⚠ dropped	Weiss uses ח"ג for vol. 3 of this work; v3_12_23 (p. 285) = הוספות לספר, מאמר א, on the differences in custom between the Land of Israel and Babylonia
+P109-7	not applied	-	Medium; no evidence for 'disgrace on themselves' over the current note
+P113-18	partly	u360: 'Responsa of Maharam [of Rothenburg]'; note rewritten	Weiss writes מהר"ם מר"ב on pp. 279, 283, 308, 309; letter blurred in both scans (RSL ט or מ), so the Hebrew file (פר"ב) not changed
+P114-14	partly	= E1	see E1
+P114-17	applied	u361: 'S. Y. [*Sefer ha-Yashar*]'; ⚠ dropped	The note opens בסה"י; ס"י refers back
+P117-13	applied	u365: 'Samuel of Paris'; ⚠ dropped	p. 308 n. 24: ר' שמואל מפאריס שלח אליו שאלה; same note writes פארים; Hebrew kept as printed (מפרים)
+P86-6	applied	u304: 'the ox chews the cud and the ass does not chew the cud'; ⚠ dropped	Kol Bo §91 has the same saying (דשור פשר וחמור לא פשר); Hadar Zekenim on Deut. 22:10 gives the cud reason; both checked on Sefaria
+P87-11	applied	u306: 'our R. Ḥananiah [bar Mesharsheya, the subject of this note]'; ⚠ dropped	Note 11 is attached to מר רב חנניה בן רב משרשיה (p. 24)
+P90-6	not applied	-	Answer leaves the middle clause and its subject unknown; nothing to change
+P90-8	not applied	-	No source for what the two works are; current note stands
+P92-7	not applied	-	English already 'he speaks of'; בדבר can be read as printed ('concerning'); no evidence for the emendation
+P93-1	not applied	-	Answer keeps the word flagged, as now
+P94-11	partly	u320: '*Ḥinnukh* [training]'; note rewritten (Gen. 33:14)	First letter ת/ח in both scans, so Hebrew file not changed; reading kept flagged
+P101-14	not applied	-	Same as current English; no scan evidence for the first word
+P102-1	partly	u332 note rewritten: allusion to Bava Metzia 85a (תורה מחזרת על אכסניא שלה)	Checked on Sefaria; literal English kept
+P104-3	applied	u336: 'nor [did it stop] in any of its branches'; note rewritten	Context: learning went on in spite of the evils
+P105-13	not applied	-	'Pinsker MS in the bet midrash' cannot be checked
+P106-7	not applied	-	Free re-rendering, medium; only סרעף gloss (Ps. 94:19 שרעפי) is checkable; whole passage not re-translated
+P106-12	not applied	-	Medium, no parallel given for המחליק על = 'takes issue with'
+P108-1	not applied	-	Rendering hardly differs from the current one
+P108-4	not applied	-	Expansion כבוד הרב still 'probable'; current note says so
+P108-9	applied	u347: 'their [the scholars'] work won their [the Geonim's] favor [cf. Proverbs 18:22]'; ⚠ dropped	הפיק רצון = obtain favor (Prov. 18:22, checked); subject from context
+P108-16	not applied	-	Same as P108-4
+P108-18	applied	u346: ⚠ on p. 56 dropped	Both scans read 56 (second digit faint but not 0)
+P110-12	not applied	-	Answer calls its reading interpretive
+P111-15	partly	u353 note: source Rambam, Comm. on Mishnah Sotah 7:5 (Sefaria 7:6): כותבי הקמיעות והמשוגעים מבני אדם	Checked on Sefaria (downloaded); English kept
+P112-4	applied	u355: ⚠ on הקליר שלו dropped	Rapoport made the additions to his own Toledot ha-Kalir; file already reads שלו. Bikkurei ha-Ittim not checked
+P114-22	applied	u362: 'and if there is substance [in your words], ask your master'; note rewritten	ממ"ש read as the word ממש; fits the rhymed text. Ḥida's quotation not checked, left out
+P114-23	applied	u362: 'I have not heard you concede [a point]'; ⚠ dropped	RSL clear מודה; Ḥida's מורה not checked, left out
+P114-24	not applied	-	Answer leaves חבר unexplained
+P117-6	partly	u364: '236, [2]89'; note rewritten	p. 289 is on Rashi's rules (כללים); both scans show a gap/trace, not a clear 2, so Hebrew file not changed
+P117-8	partly	u364: 'Surgu' -> 'Surgo' (as in the text, p. 5); note rewritten	p. 5-6 מארי בנו של רב דימי סורגו; epithet still unexplained
+P117-11	applied	u365 'Solomon Saporta', ⚠ dropped; u354 (p. 267) 'R. Solomon Saporta', note rewritten	p. 267 ר' שלמה ספורטה (Kevuẓat Mikhtavim p. 83); Saporta is the usual form of the family name

@@ -72,7 +72,7 @@
    "notes": {
     "1": {
      "he": "תרמ\"ו",
-     "note": "RSL clearly תרמ\"ו; Daat's binarized glyph looks like תרס\"ו, which cannot be right for a book of 1887. Kept תרמ\"ו."
+     "note": "Printed תרמ\"ו, clearly, in the RSL copy (Vilna 1904). In the Daat scan the inner strokes of the letter have filled in and it looks like ס (תרס\"ו, 1906). The year is 5646 [1885/86]: Weiss refers to the annual *Ha-Asif* of that year, in a volume first printed in Vienna in 1887 (the preface is dated 22 Sivan 5647)."
     }
    }
   },
@@ -125,13 +125,8 @@
   {
    "page": "v4_14_08",
    "n": "16",
-   "en": "In the *Sefer ha-Yashar* it is written with the initials \"R. P.\", and I have resolved them as R. Peter, and not R. Peretz the Tosafist, whose tosafot were a separate work (see *Shem ha-Gedolim*, s.v. *Tosafot*), who was a student of R. Samuel of Évreux (Nazir 59b, in the Tosafot) and later than the author of S. Y.⚠1",
-   "notes": {
-    "1": {
-     "he": "למחבר ס\"י",
-     "note": "Abbreviation not expanded; probably Sefer ha-Yashar (elsewhere סה\"י), possibly Sefer Yere'im."
-    }
-   }
+   "en": "In the *Sefer ha-Yashar* it is written with the initials \"R. P.\", and I have resolved them as R. Peter, and not R. Peretz the Tosafist, whose tosafot were a separate work (see *Shem ha-Gedolim*, s.v. *Tosafot*), who was a student of R. Samuel of Évreux (Nazir 59b, in the Tosafot) and later than the author of S. Y. [*Sefer ha-Yashar*]",
+   "notes": {}
   },
   {
    "page": "v4_14_09",

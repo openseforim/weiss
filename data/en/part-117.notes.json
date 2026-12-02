@@ -21,7 +21,7 @@
   },
   "6": {
     "he": "236, 89",
-    "note": "Daat shows ' 89' with a gap after 236, the RSL copy seems to show 289; probably 289."
+    "note": "Printed 89 after a gap: a digit has dropped out (a trace in RSL, nothing in Daat). Read 289: p. 289 is on the rules (כללים) in Rashi's commentary (note 19 there: כל מיני הכללים)."
   },
   "7": {
     "he": "מגלת סתרים מרש\"ג",
@@ -29,7 +29,7 @@
   },
   "8": {
     "he": "סורגו",
-    "note": "Unclear epithet, transliterated."
+    "note": "So in the text, pp. 5–6: \"Mar Rav Mari, the son of Rav Dimi Surgo\" (מארי בנו של רב דימי סורגו); Weiss does not explain the epithet. Transliterated."
   },
   "9": {
     "he": "ספרי זכרוני דבה\"י",
@@ -40,30 +40,22 @@
     "note": "Printed פירושים ('commentaries'); its place between פסיקתא and פרס shows פרושים, Pharisees (p. 2)."
   },
   "11": {
-    "he": "שלמה ספורטא",
-    "note": "Name form uncertain (Sporta / Esporta); kept as a transliteration."
-  },
-  "12": {
     "he": "שלום ב\"ר חישאל גאון",
     "note": "Printed חישאל in both scans; the gaon is usually called Shalom bar Mishael."
   },
-  "13": {
-    "he": "שמואל מפרים",
-    "note": "Reading מפרים is clear in RSL (Daat could be מפדים); the place is not identified."
-  },
-  "14": {
+  "12": {
     "he": "שרירא גאון ב\"ר הנינא",
     "note": "Printed הנינא (RSL clear; Daat broken), for חנינא."
   },
-  "15": {
+  "13": {
     "he": "תרשא מדרש",
     "note": "Printed תרשא (RSL; Daat unclear), for תדשא, Midrash Tadshe."
   },
-  "16": {
+  "14": {
     "he": "בתלמוד שמועות ולא נדע מקומם",
     "note": "Printed with בתלמוד in bold as the head word, though it stands under ת."
   },
-  "17": {
+  "15": {
     "he": "תרגום ארמי חובא",
     "note": "Printed חובא (RSL clear; Daat looks like הובא, 'cited'); read as חובה, 'an obligation'."
   }
