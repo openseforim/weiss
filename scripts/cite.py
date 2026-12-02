@@ -104,6 +104,9 @@ def a(ref, text):
 
 def _sub(m):
     g = m.group
+    # "Hilkhot Nedarim 3:5" is the Mishneh Torah, not the Mishnah (2-Dec-2026: 11 such links went to the Mishnah)
+    if re.search(r"Hilkhot\s+$", m.string[:m.start()]):
+        return m.group(0)
     if g("rab"):
         return a(f"{RABBAH[g('rab').split()[0]]} Rabbah.{g('rabloc').replace(':', '.')}", m.group(0))
     if g("pre"):
