@@ -1,0 +1,78 @@
+{
+  "1": {
+    "he": "בן זמנו של ר' אליהו הזקן גיסו של רב האי גאון והיה חולק עמו פה אל פה",
+    "note": "The sentence is ambiguous: it can also be read as 'R. Elijah the Elder, the brother-in-law of Rav Hai Gaon'. Read as: Tov Elem was a contemporary of his brother-in-law R. Elijah the Elder and of Hai Gaon, and disputed with Elijah in person."
+  },
+  "2": {
+    "he": "הם המחזיקים יהם המקיימים",
+    "note": "The word after המחזיקים is printed יהם (so Daat and RSL); no clear sense. Perhaps יחד 'together'; rendered without it."
+  },
+  "3": {
+    "he": "(תענית פ' סי')",
+    "note": "Printed so in RSL (Daat unreadable here): the chapter and section numbers of the Rosh's Pesakim on Ta'anit are missing."
+  },
+  "4": {
+    "he": "(מ\"ק פ\"ה ה\"ח)",
+    "note": "Printed פ\"ה (ch. 5); Mo'ed Katan has only three chapters, so ch. 3 is meant, as in the next reference (פ\"ג סי' נ\"ח)."
+  },
+  "5": {
+    "he": "תשו' רש\"י בא\"נ",
+    "note": "Read בא\"נ as באוצר נחמד (Oẓar Neḥmad), cited twice just before; the abbreviation is not certain."
+  },
+  "6": {
+    "he": "גרעץ ח\"ח צד 547",
+    "note": "Both scans print ח\"ח (vol. 8); Graetz treats Rabbenu Gershom in vol. 5, so this may be an error for ח\"ה. Kept as printed."
+  },
+  "7": {
+    "he": "שכתב ר' מ\"ע",
+    "note": "The initials after ר' are unclear in both scans (מ\"ע or ט\"ע); the name is not resolved."
+  },
+  "8": {
+    "he": "רבנו ששון תמורת",
+    "note": "Spaced letters, read alike in Daat and RSL; the last letter may be ה (תמורה). Name kept as printed."
+  },
+  "9": {
+    "he": "יזו\"י",
+    "note": "Blessing abbreviation as printed (OCR read ינמ\"י); expansion uncertain, kept in transliteration."
+  },
+  "10": {
+    "he": "מפני לעני שפה",
+    "note": "Printed לעני שפה (perhaps for לעגי שפה, Isaiah 28:11, 'stammering lips'); sense uncertain."
+  },
+  "11": {
+    "he": "שם (סח.",
+    "note": "Folio letter unclear in RSL (סח / מח); read סח."
+  },
+  "12": {
+    "he": "מנחות (נט:",
+    "note": "Folio letter unclear (נט / נס); read נט."
+  },
+  "13": {
+    "he": "ב\"ק (מז.)",
+    "note": "Folio letter unclear (מז / סז / טז); read מז."
+  },
+  "14": {
+    "he": "וזבחים (קט\"ו:)",
+    "note": "The second letter is unclear in both scans (ט or מ); read קט\"ו, since Zevaḥim has only 120 folios."
+  },
+  "15": {
+    "he": "פסחים (קיבז)",
+    "note": "Printed so in both scans; read as קי\"ב: (112b)."
+  },
+  "16": {
+    "he": "בתולדות צד 8?",
+    "note": "The second digit of the page number is broken in RSL and unreadable in Daat (show-through)."
+  },
+  "17": {
+    "he": "ועי' בה\"ז",
+    "note": "The second letter looks like ח in RSL; read בה\"ז, the abbreviation of ברכת הזבח named in the line before."
+  },
+  "18": {
+    "he": "שו\"ת מהר\"ם פר\"ב",
+    "note": "פר\"ב is unclear (on RSL it may also be טר\"ב); perhaps a sign for the Prague edition of Maharam of Rothenburg's responsa. Left untranslated."
+  },
+  "19": {
+    "he": "בראב\"ן ה' אבל",
+    "note": "The letter before אבל can be read ה' or ח'; read as ה' (הלכות) אבל, Laws of Mourning."
+  }
+}

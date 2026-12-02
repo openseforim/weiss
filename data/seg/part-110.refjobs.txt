@@ -1,0 +1,11 @@
+# Part 110: oversized pairs. Answer in part-110.refine.txt, one line per job:
+#   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
+
+======== J1  (u15, 4 E)
+Hebrew:
+כותבי קורותיו יספרו נפלאות ממדותיו כי היה מופלג בענוה רחב לב ומטיב לכל ומופת לדורו בחכמה ונאמנה לנו מאד עדות הרב רבנו משה בן מיימון אשר אמר עליו: לב האיש ההוא מבעית בתלמוד למי שיסתכל בדבריו ועומק שכלו בעיון עד אשר כמעט נאמר בו וכמוהו לא היה לפניו מלך כמנהגו ודרכו (פתיחה לפי' המשנה) מפרי חכמתו אך מעט נתקיים לדורות ואך הגיעו אלינו פירושים על שתי מסכתות — בבא בתרא, שבועות — ודרך הפירוש בהן, כפירושו של רבנו חננאל לא פירוש כל דבור ודבור כענין פירושו של רש"י, כי אם יקבץ יחד כל המשא ומתן של הגמרא ויציגהו לפנינו בלשון ברור כדרך רוב המחברים הספרדים ויוסיף דברים ליתרון באור עד שכל הסוגיא מתפרשת על נכון, לפעמים מביא על דבר אחד שני פירושים או יותר. 
+
+E1: The writers of his history tell wonders of his qualities: that he was exceedingly humble, generous of heart, kind to all, and a marvel to his generation in wisdom.
+E2: Very trustworthy to us is the testimony of the master Rabbenu Moses ben Maimon, who said of him: "The heart of that man in the Talmud is awe-inspiring to whoever looks into his words and the depth of his understanding in study, so that we could almost say of him, 'And like him there was no king before him' [2 Kings 23:25] in his manner and his way" (introduction to the *Commentary on the Mishnah*).
+E3: Of the fruit of his wisdom only a little has survived for the generations; there have reached us only commentaries on two tractates, Bava Batra and Shevu'ot.
+E4: The method of commentary in them is like the commentary of Rabbenu Ḥananel: not an explanation of every single expression in the manner of Rashi's commentary, but he gathers together all the give-and-take of the Gemara and sets it before us in clear language, in the manner of most of the Spanish authors, and adds words for further clarity, until the whole *sugya* is properly explained; at times he brings two or more explanations of one matter.

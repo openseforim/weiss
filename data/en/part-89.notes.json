@@ -25,7 +25,7 @@
   },
   "7": {
     "he": "נספחות 4א",
-    "note": "The print shows 4 and a sign like א (or a broken 8, as in 'Appendices 84' below). Read 4a."
+    "note": "The print shows 4 and a sign like א (or a broken 8, as in 'Appendices 84' below). Read 4a. (RSL also unclear.)"
   },
   "8": {
     "he": "דבר אלא ישתה מכל מקום מחולל",
@@ -48,35 +48,27 @@
     "note": "Abbreviated name left as printed; perhaps R. Ḥanina Kara (the Bible reader)."
   },
   "13": {
-    "he": "במדרשו",
-    "note": "Small type, unclear in the scan; read במדרשו."
-  },
-  "14": {
     "he": "לס' פלס באור המצות",
     "note": "Title as printed (פלס); the closing parenthesis after the reference to Likkutei Kadmoniyot is missing in the print."
   },
-  "15": {
+  "14": {
     "he": "כמו מובא",
     "note": "the image shows כמנו; read as כמו"
   },
-  "16": {
-    "he": "הנותרים",
-    "note": "letters damaged (OCR חניתדים); read as הנותרים"
-  },
-  "17": {
+  "15": {
     "he": "שנת ?",
     "note": "the year is not printed; a mark like a question mark stands after שנת"
   },
-  "18": {
+  "16": {
     "he": "רפב\"י",
     "note": "abbreviation not resolved"
   },
-  "19": {
-    "he": "והכם בספר בריתא שלו הנק' מחוצה, מספרת באר היטב",
-    "note": "small type damaged; והכם and בריתא uncertain, rendering tentative"
+  "17": {
+    "he": "והכם בספר ברייתא שלו הנק' מחוצה, מספרת באר היטב",
+    "note": "RSL and Daat read ברייתא clearly; והכם so printed in both; rendering tentative."
   },
-  "20": {
+  "18": {
     "he": "דר\"ח ור\"א",
-    "note": "print damaged (looks like דר ח ור\"ה); read as R. Ḥiyya and R. Oshaya"
+    "note": "print damaged (looks like דר ח ור\"ה); read as R. Ḥiyya and R. Oshaya (RSL also unclear.)"
   }
 }

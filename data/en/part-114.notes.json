@@ -1,0 +1,110 @@
+{
+  "1": {
+    "he": "(עי' לעיל פכ\"ט)",
+    "note": "Printed so in RSL (Daat unreadable here). These pages are themselves in ch. 29, so 'above' points to an earlier page of this chapter; check the chapter number."
+  },
+  "2": {
+    "he": "מ\"ר יעקב",
+    "note": "Abbreviation not expanded by the author; read as מורנו רבי or מפי רבנו, 'from our master Jacob'."
+  },
+  "3": {
+    "he": "(סי' שצ\"ח — ק\"ט)",
+    "note": "Printed so (RSL; Daat unreadable): the range runs downward from 398 to 109. Kept as printed; perhaps a misprint."
+  },
+  "4": {
+    "he": "(סה\"י פ\"ה ע\"ג)",
+    "note": "Read as folio 85, column 3 of the old edition of Sefer ha-Yashar; elsewhere Weiss cites folio and side (ע\"ח ע\"א)."
+  },
+  "5": {
+    "he": "רבות החומרות ועשות גזרות",
+    "note": "Printed ועשות (clear in RSL); rendered 'the making of decrees'. Possibly a misprint for ועשרות ('and tens of decrees')."
+  },
+  "6": {
+    "he": "(עי' שו\"ת סי' כ\"ט)",
+    "note": "No author named; probably the Responsa of Maharshal §29, cited in the paragraph before and in note 26. Kept as printed."
+  },
+  "7": {
+    "he": "רבנו אליעזר בן שלמה ממיץ",
+    "note": "Printed בן שלמה (clear in RSL); R. Eliezer of Metz is usually known as ben Samuel. Kept as printed."
+  },
+  "8": {
+    "he": "התעודד",
+    "note": "Read התעודד; rendered 'undertook'."
+  },
+  "9": {
+    "he": "שם לווין",
+    "note": "Read שם לווין (on the next unit's page); rendered 'byname'."
+  },
+  "10": {
+    "he": "ס' חסידים כ\"י חנוך היהודים לר\"מ גידעמאן 290",
+    "note": "read כ\"י as 'manuscript' of Sefer Hasidim, quoted in Güdemann's book; the reference is compressed in the print."
+  },
+  "11": {
+    "he": "שם צד 154",
+    "note": "last digit of the page number is faint in both scans; 154 fits the range pp. 153–168 given in note 31."
+  },
+  "12": {
+    "he": "סי' פ\"ח ס\"ט",
+    "note": "ס\"ט may be a second section number (69) or an abbreviation (e.g. סעיף ט); kept as printed."
+  },
+  "13": {
+    "he": "של פ\"ד סדר",
+    "note": "Read as שלפ\"ד = שלפי דעתי (\"who in my opinion\"); both scans print של פ\"ד with a space."
+  },
+  "14": {
+    "he": "תרמ\"ו",
+    "note": "RSL clearly תרמ\"ו; Daat's binarized glyph looks like תרס\"ו, which cannot be right for a book of 1887. Kept תרמ\"ו."
+  },
+  "15": {
+    "he": "תני'",
+    "note": "Abbreviation read as תניא, a baraita."
+  },
+  "16": {
+    "he": "ד\"ה תוח",
+    "note": "Caption printed תוח; transliterated as printed."
+  },
+  "17": {
+    "he": "למחבר ס\"י",
+    "note": "Abbreviation not expanded; probably Sefer ha-Yashar (elsewhere סה\"י), possibly Sefer Yere'im."
+  },
+  "18": {
+    "he": "של\"ט",
+    "note": "Last letter unclear in both scans (ט or ם); read של\"ט, 339."
+  },
+  "19": {
+    "he": "הגברת גדולה",
+    "note": "Pointed word in small type, read הַגְּבָרַת; rendered 'a great stringency' (lit. 'a great intensification')."
+  },
+  "20": {
+    "he": "גט מוטר",
+    "note": "Read מוטר in RSL (small type); the sense is unclear, perhaps a misprint (גט מוטעה?)."
+  },
+  "21": {
+    "he": "חבל תשובות",
+    "note": "Printed חבל (also in Daat); rendered 'a chain [series]'. Possibly a misprint."
+  },
+  "22": {
+    "he": "ויש ממ\"ש שאל לרבך",
+    "note": "The abbreviation ממ\"ש is unclear to me; left untranslated."
+  },
+  "23": {
+    "he": "מודה לא שמעתיך",
+    "note": "Read מודה in RSL; perhaps מורה ('I have not heard you as a teacher')."
+  },
+  "24": {
+    "he": "וערבב חבר",
+    "note": "Read וערבב חבר (perhaps 'חבר ורע'); rendered 'mixed one up with the other'."
+  },
+  "25": {
+    "he": "שאין ערה נגעלת בישראל על אדם כמותו",
+    "note": "Small type, first word unclear (ערה / עורה / פרה); the sense seems to be 'there is none like him in Israel'."
+  },
+  "26": {
+    "he": "ומגואלנו הוא המקים",
+    "note": "Word unclear in RSL (ומגואלנו or וסגואלנו); quotation left close to the letters."
+  },
+  "27": {
+    "he": "במכתב רש\"ל רפ\"פ",
+    "note": "read as R. Solomon (Judah) Leib Rapoport, whose letter opens Cassel's Teshuvot Geonim Kadmonim (1848)."
+  }
+}

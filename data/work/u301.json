@@ -1,0 +1,71 @@
+{
+ "unit": 301,
+ "pages": [
+  "v4_01_01",
+  "v4_01_02"
+ ],
+ "rows": [
+  {
+   "start": "v4_01_01:1",
+   "kind": "h",
+   "en": "*Dor Dor ve-Dorshav*",
+   "notes": {}
+  },
+  {
+   "start": "v4_01_02:1",
+   "kind": "h",
+   "en": "*Dor Dor ve-Dorshav*",
+   "notes": {}
+  },
+  {
+   "start": "v4_01_02:2",
+   "kind": "h",
+   "en": "Which is the book of",
+   "notes": {}
+  },
+  {
+   "start": "v4_01_02:3",
+   "kind": "h",
+   "en": "The History of the Oral Law",
+   "notes": {}
+  },
+  {
+   "start": "v4_01_02:4",
+   "kind": "h",
+   "en": "With the accounts of its scribes and its books",
+   "notes": {}
+  },
+  {
+   "start": "v4_01_02:5",
+   "kind": "h",
+   "en": "By",
+   "notes": {}
+  },
+  {
+   "start": "v4_01_02:6",
+   "kind": "h",
+   "en": "Isaac Hirsch Weiss",
+   "notes": {}
+  },
+  {
+   "start": "v4_01_02:7",
+   "kind": "h",
+   "en": "Lecturer at the Great *Beit ha-Midrash* in the city of Vienna.",
+   "notes": {}
+  },
+  {
+   "start": "v4_01_02:8",
+   "kind": "h",
+   "en": "Part Four",
+   "notes": {}
+  },
+  {
+   "start": "v4_01_02:9",
+   "kind": "h",
+   "en": "From the sealing of the Talmud to the end of the fifth millennium [1240 CE].",
+   "notes": {}
+  }
+ ],
+ "footnotes": [],
+ "report": "Front matter of vol. 4 done: half-title (v4_01_01, vertical type, OCR only noise) and title page (v4_01_02); fixed OCR קורית→קורות, וויים→ווייס, הנדול→הגדול, הזמישי→החמישי, restored the line מאת (blank in OCR, input line 6), dropped the ornaments and the Daat stamp. Daat file 01 has only these two pages: there is no table of contents and no preface in Daat (the end of the Daat volume, v4_15_01–07, is the index only), so no contents rows. The RSL copy (Vilna 1904) has more front matter: half-title (rsl_005), German title page (rsl_006), a Hebrew title page with מאתי, the added line בן אאמ\"ו הר\"ר מאיר ז\"ל, 'fourth edition, corrected with many additions' and the Goldenberg (Elisavetgrad) / Romm (Vilna) imprint (rsl_007), a censor's leaf (rsl_008), a preface הקדמה pp. V–VI signed by Weiss in Vienna (rsl_009–010), and a dedication to his wife Hinde (rsl_011); none of these was transcribed."
+}

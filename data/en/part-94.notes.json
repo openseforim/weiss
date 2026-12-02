@@ -8,70 +8,42 @@
     "note": "after Job 16:4 'I could heap up words against you'; Hadassi's rhymed phrase is cut off by Weiss's ellipsis."
   },
   "3": {
-    "he": "(סהל בן מצליח בנספחות (!))",
-    "note": "the sign after בנספחות is blurred in the scan, perhaps (!) or a page number; no page is given."
+    "he": "(סהל בן מצליח בנספחות 1(!))",
+    "note": "RSL reads בנספחות 1(!) clearly, as on p. 60; no further page number is given."
   },
   "4": {
     "he": "סלסול תיקונם",
-    "note": "obscure rhymed phrase of Hadassi, blurred in the scan (OCR סלסול); rendered by sense."
+    "note": "RSL reads סלסול תיקונם clearly; an obscure rhymed phrase of Hadassi, rendered by sense."
   },
   "5": {
     "he": "ונצדקו קדש",
     "note": "So printed (v4_05_18); the verb is odd. Read as 'were held [justified as] holy'; perhaps a misprint for ונחשבו or ונקדשו."
   },
   "6": {
-    "he": "תועבות רבותינו",
-    "note": "v4_05_20 has heavy show-through from the verso; the word may also be read הועלות. Read תועבות by sense; check the scan."
+    "he": "תקף אמרתם",
+    "note": "RSL reads תקף clearly (Daat unreadable under the show-through); sense uncertain, rendered 'you have indeed said'."
   },
   "7": {
-    "he": "הלא אמרתם",
-    "note": "First word of the quotation is unreadable under the show-through (OCR תק, letters like ה?ק?ט); read הלא by sense."
+    "he": "אשר עברו / ונסתרו",
+    "note": "RSL reads אשר עברו / ונסתרו clearly; rendering tentative."
   },
   "8": {
-    "he": "אשר עברו / חמש נסתרו",
-    "note": "Line end and start of the next line are unreadable under the show-through (OCR אשר\"עברי / חמשנסתרו). Not translated; check a clean copy of Eshkol ha-Kofer 138b."
-  },
-  "9": {
     "he": "מאיר אלהיך",
     "note": "So printed; Hadassi appends this to Zechariah 11:17. Rendered 'from the light of your God'."
   },
-  "10": {
-    "he": "ומעשקו",
-    "note": "So in the scan (show-through); perhaps ומעסקו 'his business'. Rendered 'his dealings'."
-  },
-  "11": {
-    "he": "הפרוד התכים",
-    "note": "התכים is unclear (show-through); rendered 'complete' as if התמים. Check the scan."
-  },
-  "12": {
-    "he": "כי יושם",
-    "note": "First word of the last line of v4_05_20 is damaged; read כי יושם ('that attention be paid')."
-  },
-  "13": {
-    "he": "האשם",
-    "note": "First word of v4_05_21 (from a different, bolder scan) is broken: ?אשם. The catchword of v4_05_20 is כן, which ends the previous sentence. Read האשם 'the fault'; it may be ראשם or ואשמם."
-  },
-  "14": {
-    "he": "אולי",
-    "note": "first letters blurred in the scan (OCR אילו); אולי fits the sense."
-  },
-  "15": {
-    "he": "עוד רבן של כל הקראים",
-    "note": "first word read עוד from a damaged print; 'moreover' fits the sense."
-  },
-  "16": {
+  "9": {
     "he": "ספק—פוגה",
     "note": "Scan reads פוגה (OCR סוגה is also possible); transliterated as printed."
   },
-  "17": {
+  "10": {
     "he": "מיוחד—מושגל",
     "note": "Scan reads מושגל; perhaps מוסגל (from סגולה). Transliterated as read."
   },
-  "18": {
+  "11": {
     "he": "תנוך—נהול לאט",
     "note": "First term read תנוך; perhaps חנוך. Left untranslated."
   },
-  "19": {
+  "12": {
     "he": "ושכחו כי מעוברה",
     "note": "The scan reads ושכחו, 'and they forgot': the Karaite critics forgot that the Sages' מעוברה is good biblical Hebrew (from עבר, Job 21:10)."
   }

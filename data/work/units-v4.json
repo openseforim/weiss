@@ -937,7 +937,7 @@
     "v4_11_17"
    ],
    "next": "v4_11_18",
-   "note": "Chapter 26 begins at v4_11_12:19 (page of unit 349): see that unit's note."
+   "note": "Chapter 26 begins at v4_11_12:19 (OCR line; page of unit 349): this unit completes data/he/v4_11_12.txt (inserts the rest of the body before '---') and its rows for that page go to u349.json."
   },
   {
    "unit": 351,
@@ -1091,27 +1091,27 @@
     "v4_14_16",
     "v4_14_17",
     "v4_14_18",
-    "v4_14_19"
+    "v4_14_19",
+    "v4_14_20",
+    "v4_14_21"
    ],
-   "next": "v4_14_20"
+   "next": null
   },
   {
    "unit": 364,
-   "kind": "text",
+   "kind": "index",
    "pages": [
-    "v4_14_20",
-    "v4_14_21",
     "v4_15_01",
     "v4_15_02",
-    "v4_15_03"
+    "v4_15_03",
+    "v4_15_04"
    ],
-   "next": "v4_15_04"
+   "next": null
   },
   {
    "unit": 365,
-   "kind": "text",
+   "kind": "index",
    "pages": [
-    "v4_15_04",
     "v4_15_05",
     "v4_15_06",
     "v4_15_07"

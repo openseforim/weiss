@@ -5,7 +5,7 @@
   },
   "2": {
     "he": "ותהי הזרע למחלוקת",
-    "note": "Print reads הזרע; subject unclear (the stumbling block or the quarrel); rendered 'it became the seed of dispute'."
+    "note": "Print reads הזרע; subject unclear (the stumbling block or the quarrel); rendered 'it became the seed of dispute'. RSL also reads הזרע."
   },
   "3": {
     "he": "רב רבא בן רב דואדי",
@@ -20,38 +20,30 @@
     "note": "Print reads עקרי ('principles'); perhaps a misprint for a word meaning 'perverseness' (עקשות); rendered literally."
   },
   "6": {
-    "he": "נעצב",
-    "note": "Print damaged and marked by hand; read נעצב, 'grieved'."
+    "he": "רב הונא הלוי",
+    "note": "Print looks like הינא; read הונא (broken vav). (RSL also reads הינא.)"
   },
   "7": {
-    "he": "רב הונא הלוי",
-    "note": "Print looks like הינא; read הונא (broken vav)."
-  },
-  "8": {
     "he": "לא כלו המינוי",
     "note": "Printed כלו; taken as כלה, 'was not completed'."
   },
-  "9": {
+  "8": {
     "he": "מאמר בכרת",
     "note": "Print reads בכרת; read בקרת, 'critique'."
   },
-  "10": {
-    "he": "כתיב הכא לחם יומים",
-    "note": "Print unclear (הבא/הכא להם); read הכא לחם יומים, the phrase of Exodus 16:29."
-  },
-  "11": {
+  "9": {
     "he": "ציפורתא דצידין ליה בדבוקה בהר גפא",
-    "note": "Aramaic quotation, print partly unclear (בהר for בהדי?); rendering tentative."
+    "note": "Aramaic quotation, print partly unclear (בהר for בהדי?); rendering tentative. (RSL also unclear.)"
   },
-  "12": {
+  "10": {
     "he": "קציר",
     "note": "Read קצור, 'abridged'."
   },
-  "13": {
+  "11": {
     "he": "ואפשר שהוא ר\"ח דנן",
     "note": "Sense: the Rav Ḥananiah of this responsum may be ours, since it cites Rav Yehudai; the syntax is compressed."
   },
-  "14": {
+  "12": {
     "he": "כתב העטור מובא ברא\"ש ... ואת התשובה",
     "note": "Print reads כתב העטור and ואת התשובה (read וזאת); the clause is elliptic; rendering tentative."
   }

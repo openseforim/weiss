@@ -1,0 +1,82 @@
+{
+  "1": {
+    "he": "ד\"א תתקצ\"ה",
+    "note": "Printed תתקצ\"ה (= 4995) in both scans; note 1 gives (4)895 [1135 CE], which is meant. Kept as printed."
+  },
+  "2": {
+    "he": "שלשת הקבלה",
+    "note": "Printed שלשת הקבלה; read *Shalshelet ha-Kabbalah* (שלשלת)."
+  },
+  "3": {
+    "he": "להעביר רעת הצדוקים",
+    "note": "printed רעת in Daat and RSL; perhaps a misprint for דעת, 'the opinion of the Sadducees'"
+  },
+  "4": {
+    "he": "בן עכסאי",
+    "note": "so printed; the translator is usually called Jacob ibn Abbasi (עבאסי); kept the printed form"
+  },
+  "5": {
+    "he": "לשפות רפאות",
+    "note": "printed לשפית רפאית / לשפות רפאות (unclear letters); rendered 'to bring healing'"
+  },
+  "6": {
+    "he": "וחבר הלכות בשנת תתקל\"ו",
+    "note": "the name of the laws is missing in print (Daat and RSL); from the sentence before, the Laws of the Sabbatical Year in the Book of Seeds"
+  },
+  "7": {
+    "he": "תעלנה בתהו באותיות",
+    "note": "so printed in Daat and RSL; the phrase is unclear; rendered by sense"
+  },
+  "8": {
+    "he": "ואין לך כל שאין כמוה חיה יותר מזה",
+    "note": "so printed in Daat and RSL; the wording seems corrupt; rendered by sense"
+  },
+  "9": {
+    "he": "לעשות דעותיה אם מנגדות עם יסודי החכמה, לדעות יחידים שאינן הלכה",
+    "note": "Daat prints a damaged word that looks like דעוריה; RSL shows דעותיה. Read as 'to make its [the Gemara's] views, if they conflict with science, into views of individuals that are not halakhah'."
+  },
+  "10": {
+    "he": "ר' שלמה ספורטה",
+    "note": "Name as printed (both scans); identity not checked."
+  },
+  "11": {
+    "he": "פאריז תרכ\"ה",
+    "note": "The last letter of the year is unclear in both scans (ה or ח, 1865 or 1868); read תרכ\"ה with the OCR."
+  },
+  "12": {
+    "he": "לנזיר פ\"ה מ\"ה",
+    "note": "The chapter letter is unclear in both scans (ה or ח)."
+  },
+  "13": {
+    "he": "צד 88",
+    "note": "The figure is blurred in both scans (88 or 38)."
+  },
+  "14": {
+    "he": "ושביעית פ\"ה מ\"ו",
+    "note": "The phrase אילן שנפשח is in Shevi'it 4:6 in Sefaria's count; printed פ\"ה (5:6). Kept as printed."
+  },
+  "15": {
+    "he": "המשגיעים בבני אדם",
+    "note": "rendered 'who drive people mad'; perhaps 'who lead people astray'"
+  },
+  "16": {
+    "he": "ששם ספ\"י",
+    "note": "read as סוף פרק י, 'end of chapter 10'"
+  },
+  "17": {
+    "he": "בשם רא\"ג",
+    "note": "so in RSL (Daat blurred); the abbreviation is not resolved"
+  },
+  "18": {
+    "he": "הר\"ר שזח\"ה",
+    "note": "kept as printed; probably S. Z. H. Halberstam"
+  },
+  "19": {
+    "he": "גזירות פ\"ד הי\"ד",
+    "note": "The print looks like גזירות; there are no Hilkhot Gezerot, so read נזירות (Hilkhot Nezirut)."
+  },
+  "20": {
+    "he": "הרמב\"ם מקורטבה",
+    "note": "As printed in both scans (spaced type, as a name). It cannot be Maimonides himself, who is 'our master' in the same sentence; perhaps another Cordoban scholar whose acronym was printed so. Check Maimonides' Responsa §26."
+  }
+}

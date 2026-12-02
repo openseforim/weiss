@@ -22,7 +22,9 @@ by paragraph, and the scripts that build the reader.
 | 95–99. Vol. 4: Books Sixteen and Seventeen, chapters 11–15 | vol. 4, pp. 94–137 | 1-Dec-2026 |
 | 100–104. Vol. 4: Books Seventeen and Eighteen, chapters 16–20 | vol. 4, pp. 137–184 | 1-Dec-2026 |
 | 105–109. Vol. 4: Books Eighteen and Nineteen, chapters 21–25 | vol. 4, pp. 184–244 | 1-Dec-2026 |
-| – | vol. 4 from chapter 26 (p. 244); vol. 5 | OCR only, not checked or translated |
+| 110–115. Vol. 4: Book Nineteen, chapters 26–31 | vol. 4, pp. 244–314 | 2-Dec-2026 |
+| 116–117. Vol. 4: note on *Halakhot Gedolot* and *Halakhot Pesukot*; index | vol. 4, pp. 315–323 | 2-Dec-2026 |
+| – | vol. 5 | OCR only, not checked or translated |
 
 Vol. 2 has 358 rows and 396 notes by Weiss. Its units 102–193 were proofread and translated by Claude Opus 5.5
 through the Anthropic API (`scripts/api_units.py`, Message Batches, the same brief), and units 140–143 by Claude Code
@@ -55,9 +57,17 @@ From p. 94 on, many Daat pages have heavy show-through from the other side of th
 the OCR is useless). Those pages were read from a second scan, the copy of the Russian State Library
 ([rsl01006639457](https://viewer.rsl.ru/ru/rsl01006639457), 867×1343 JPEG, RSL page = printed page + 12), kept in
 `data/pages/v4-rsl/` (not in git) with `MAP.tsv`. Its title page says Vilna (Romm) 1904, "fourth edition, corrected
-with many additions"; on pp. 94–137 its pages and lines are the same as those of the Daat scan. Weiss's ח"ג with a bare section number is *Ḥemdah Genuzah*;
+with many additions"; on pp. 1–323 its pages and lines are the same as those of the Daat scan (a few figures and words differ; Daat is followed). Weiss's ח"ג with a bare section number is *Ḥemdah Genuzah*;
 with a gate (ש"צ ח"ג ש"א) it is part 3 of *Sha'arei Ẓedek*.
-The title page and contents of vol. 4 (unit 301) are not done yet.
+Chapters 26–31 and the appendix note (pp. 244–316: 83 rows, 126 notes by Weiss, 92 uncertain renderings) were done
+by 14 subagents (units 350–363), the index (pp. 317–323, 23 rows) by 2 (units 364–365), and the title page (unit
+301; Daat has no contents page for vol. 4) by one more; the title page stands at the head of part 85, so that the
+part numbers already published do not change. Vol. 4 is complete: 31 chapters in Books Fifteen to Nineteen.
+The OCR missed the headings of chapters 30 and 31 (pp. 296, 312); the agents found them in the scans.
+
+On 2-Dec-2026 the 58 uncertain readings about legibility in chapters 1–10 (units 302–320, done before the RSL scan
+was found) were collated with RSL by one subagent: 44 settled (13 Hebrew and 9 English corrections, 32 ⚠ marks
+removed), 13 still unclear, 1 where RSL (1904) differs and Daat is kept (`data/work/collate-v4/result.tsv`).
 
 Vol. 1 has 415 rows, 238 notes by Weiss, and 406 uncertain renderings, each marked with ⚠ and a note. Pp. 4–236
 were done by 46 Claude subagents, each with about five pages. Each agent checked the Hebrew against the scan and

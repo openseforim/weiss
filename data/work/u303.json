@@ -87,7 +87,7 @@
    "notes": {
     "1": {
      "he": "ה\"ח",
-     "note": "Abbreviation unclear in the print (ה\"ח); perhaps the halakhic work that cites Rav Natronai's responsum. Check."
+     "note": "Abbreviation unclear in the print (ה\"ח); perhaps the halakhic work that cites Rav Natronai's responsum. Check. (RSL also unclear.)"
     }
    }
   },
@@ -100,13 +100,9 @@
   {
    "page": "v4_02_08",
    "n": "12",
-   "en": "Raavad also cites R. Isaac bar Yishai, and this is a scribal error; it should read Tzadok instead of Isaac. And I found in *Sefer ha-Eshkol* that it cites this explanation, on the words \"letters of permission,\" in the name of Rav Tzadok. But since this explanation is found in *Halakhot Gedolot* in the wording \"and the Rabbis explain,\" it is explicit that this is an early Gaon; and we have not found a Gaon named Tzadok except Rav Tzadok bar Ashi, and he is later than *Halakhot Gedolot*. However, the error⚠1 between Tzadok and Isaac is common; see *Mekhilta*, Yitro, chapter 1, and the *Middot Soferim*⚠2 there, note 8.",
+   "en": "Raavad also cites R. Isaac bar Yishai, and this is a scribal error; it should read Tzadok instead of Isaac. And I found in *Sefer ha-Eshkol* that it cites this explanation, on the words \"letters of permission,\" in the name of Rav Tzadok. But since this explanation is found in *Halakhot Gedolot* in the wording \"and the Rabbis explain,\" it is explicit that this is an early Gaon; and we have not found a Gaon named Tzadok except Rav Tzadok bar Ashi, and he is later than *Halakhot Gedolot*. However, the error between Tzadok and Isaac is common; see *Mekhilta*, Yitro, chapter 1, and the *Middot Soferim*⚠1 there, note 8.",
    "notes": {
     "1": {
-     "he": "הטעות",
-     "note": "Print damaged (OCR השעית); read הטעות, 'the error'."
-    },
-    "2": {
      "he": "ובמ\"ס שם אות ח'",
      "note": "מ\"ס = Middot Soferim, Weiss's commentary in his edition of the Mekhilta (Vienna 1865), which he cites elsewhere as 'my book Middot Soferim'."
     }

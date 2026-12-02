@@ -1,0 +1,59 @@
+﻿unit	item	decision	old_reading	new_reading	remark
+u302	f0⚠1	a	"וה""נ"	"וה""נ"	⚠ removed
+u302	f5⚠1	a	בני'	בני'	RSL clear; note rewritten (abbreviation rendered by sense)
+u303	f1⚠1	b	"ה""ח"	"ה""ח"	RSL also unclear (ה/ח)
+u303	f3⚠1	a	הטעות	הטעות	⚠ removed
+u304	f4⚠1	a	"שרבן כהלכה לממ""ס"	שרבן	RSL also reads שרבן; sense note kept
+u305	f1⚠2	a	והחליף	וחלף	Hebrew והחליף corrected to וחלף; English unchanged; ⚠ removed
+u305	f3⚠2	a	נחשון בן ברכיה	ברכיה	⚠ removed
+u305	f3⚠3	c	"ש""ה סי' ל""ט)"	"ש""ה סי' ל""ט)"	"Daat clearly ש""ה without '('; RSL (Vilna 1904) reads (ש""ת סי' ל""ט); note kept, RSL reading added"
+u306	r3⚠1	a	ותהי הזרע למחלוקת	הזרע	RSL also reads הזרע; sense note kept
+u306	f8⚠1	a	כתיב הכא לחם יומים	הכא לחם יומים	⚠ removed
+u306	f9⚠1	b	ציפורתא דצידין ליה בדבוקה בהר גפא	בהר גפא	RSL also unclear
+u307	r0⚠1	a	נעצב	נעצב	⚠ removed
+u307	r0⚠2	b	רב הונא הלוי	הינא	RSL also shows הינא; read הונא
+u307	f3⚠1	a	"ש""ד סי' ס""ט"	"ש""ד"	⚠ removed
+u307	f8⚠1	a	"וסוף פכ""ב"	וסוף	⚠ removed
+u308	f1⚠3	a	שם 58	53	Hebrew and English 58 -> 53; ⚠ removed
+u308	f7⚠1	a	אגרות של רשות פסקי דרשואתא	same text	RSL clear; note about rendering left unchanged
+u309	r2⚠1	b	ריש כלה	כלי	RSL also reads כלי
+u309	r2⚠2	a	"האשכול ח""א 1"	91	"Hebrew and English ח""א 1 -> 91; ⚠ removed"
+u309	f3⚠2	a	בחכם שמת הכל קרוביו	הכל	⚠ removed
+u309	f4⚠1	b	עי' הערה 8	8?	RSL also unclear (single broken figure)
+u310	r5⚠1	a	בא ברע	ברע	RSL clear; sense note left unchanged
+u310	f0⚠1	a	ומקראיהם	ומקראיהם	RSL clear; sense note left unchanged
+u310	f4⚠1	a	במדרשו	במדרשו	⚠ removed
+u311	f0⚠2	a	הנותרים	הנותרים	⚠ removed
+u311	f1⚠3	a	והכם בספר בריתא שלו הנק' מחוצה, מספרת באר היטב	ברייתא	Hebrew בריתא -> ברייתא (RSL and Daat); והכם same in both; note rewritten
+u311	f4⚠1	b	"דר""ח ור""א"	"דר ח ור""ה"	RSL also damaged
+u312	r2⚠3	b	נספחות 4א	4א	RSL shows the same sign
+u312	r2⚠4	a	דבר אלא ישתה מכל מקום מחולל	same text	print clear; sense note left unchanged
+u313	r2⚠1	b	הידוע בסתנאי ש־ גן המלך	ש־ גן	RSL has the same gap
+u313	r2⚠2	a	פקודי גאון מחסיא	פקודי	RSL clear; note rewritten, sense still unclear
+u313	r3⚠1	b	ועשה התורה סחרו	סחרו/סתרו	RSL also unclear between ח and ת
+u313	r3⚠5	a	ובתוספות גדולות ותוספות קטנות	same text	sense note left unchanged
+u313	r5⚠3	b	בנספחות 1(!)	1(!)	RSL: ! faint; p. 89 has the same 1(!)
+u313	f2⚠1	b	ובפתרונים נמוגים	נמוגים/נמונים	RSL also unclear
+u314	f2⚠1	a	משבועת ותם	ותם	RSL also reads ותם; misprint note kept
+u314	f2⚠2	a	"כ""ש (ג' ע""ג)"	"כ""ש"	"RSL also reads כ""ש; misprint note kept"
+u314	f4⚠1	b	הערה 9	9?	RSL also unclear
+u315	r0⚠1	a	הם אתים ונהולים	אתים ונהולים	RSL reads the same; sense note kept
+u315	r1⚠1	a	בעבור נדע מרחק	מדתם	Hebrew מרחק -> מדתם; English adds 'their measure'; ⚠ removed
+u315	r3⚠1	a	מצדיית השליח	מצדיית	RSL reads the same; sense note kept
+u315	f4⚠2	a	"(מ""ק כו)"	"(מ""ק כ.)"	Hebrew כו -> כ.; English Mo'ed Katan 26 -> 20a; ⚠ removed
+u317	r1⚠2	b	"אדרת ש' פי""א"	ש?	RSL also unclear (looks like שז)
+u317	r2⚠1	a	"ס' אפריון עש' ח""ב כ""י"	עשה	Hebrew עש' -> עשה; ⚠ removed
+u318	f0⚠1	a	"אפריון עשה ח""א, א""ע ח""ב כ""י"	"א""ע"	⚠ removed
+u318	f1⚠1	a	פסחים צ:	צ:	RSL also reads צ:; reference note kept
+u318	f5⚠2	a	"וצד ר""י"	"ר""י"	⚠ removed
+u319	r4⚠1	a	(סהל בן מצליח בנספחות (!))	בנספחות 1(!)	Hebrew and English add the figure 1; note rewritten
+u319	r5⚠1	a	סלסול תיקונם	סלסול תיקונם	RSL clear; note rewritten (obscure phrase)
+u319	f0⚠1	a	אולי	אולי	⚠ removed
+u319	f1⚠1	a	עוד רבן של כל הקראים	עוד	⚠ removed
+u320	r1⚠2	a	תועבות רבותינו	תועבות	⚠ removed
+u320	r1⚠3	a	הלא אמרתם	תקף אמרתם	Hebrew הלא -> תקף; English 'Did you not say' -> 'You have indeed said'; note rewritten
+u320	r1⚠4	a	אשר עברו / חמש נסתרו	אשר עברו / ונסתרו	Hebrew חמש נסתרו -> ונסתרו; English '...' -> 'transgressed and hid themselves'; note rewritten
+u320	r2⚠1	a	ומעשקו	ומעשהו	Hebrew ומעשקו -> ומעשהו; English 'dealings' -> 'conduct'; ⚠ removed
+u320	r2⚠2	a	הפרוד התכים	התמים	Hebrew התכים -> התמים; ⚠ removed
+u320	r2⚠3	a	כי יושם	כי יושם	⚠ removed
+u320	r2⚠4	a	האשם	ואשמו	Hebrew האשם -> ואשמו; English 'the fault [was theirs]' -> 'and they were at fault'; ⚠ removed; catchword כן not repeated on p. 94

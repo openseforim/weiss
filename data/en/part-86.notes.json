@@ -17,7 +17,7 @@
   },
   "5": {
     "he": "שרבן כהלכה לממ\"ס",
-    "note": "שרבן so printed, sense unclear (perhaps a misprint, e.g. שדנן 'which judged it'); the responsum is not identified. The number 5) is not visible in the print; supplied from the call in the text."
+    "note": "שרבן so printed, sense unclear (perhaps a misprint, e.g. שדנן 'which judged it'); the responsum is not identified. The number 5) is not visible in the print; supplied from the call in the text. RSL also reads שרבן."
   },
   "6": {
     "he": "דשור פשר וחמור לא פשר",
@@ -32,22 +32,14 @@
     "note": "the last word is clear in the scan but odd; read as 'responsa of importance' (חשיב = counted, of weight)."
   },
   "9": {
-    "he": "והחליף",
-    "note": "scan blurred (והלף); read והחליף, 'changed'."
-  },
-  "10": {
     "he": "בתולדות ר\"נ",
     "note": "scan reads ר\"ג or ר\"נ; read ר\"נ (Rapoport's biography of R. Nissim)."
   },
-  "11": {
-    "he": "נחשון בן ברכיה",
-    "note": "the first letter of the second name is damaged in the scan (ורכיה); best reading ברכיה."
-  },
-  "12": {
+  "10": {
     "he": "ש\"ה סי' ל\"ט)",
-    "note": "abbreviation unclear and the opening parenthesis is missing in print; possibly ש\"ת (Sha'arei Teshuvah)."
+    "note": "abbreviation unclear and the opening parenthesis is missing in print; possibly ש\"ת (Sha'arei Teshuvah). RSL (Vilna 1904) reads (ש\"ת סי' ל\"ט), i.e. *Sha'arei Teshuvah*."
   },
-  "13": {
+  "11": {
     "he": "בבראשית דרם הושעיה",
     "note": "דרם as printed; read as an abbreviation for R. (Rabbi/Rabbah) Hoshaiah."
   }

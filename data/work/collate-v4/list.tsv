@@ -1,0 +1,59 @@
+unit	item	pages	printed	rsl	he	note
+u302	f0⚠1	v4_02_03,v4_02_04,v4_02_05	3,4,5	rsl_015.jpg,rsl_016.jpg,rsl_017.jpg	וה"נ	Print unclear (וה"נ / וח"נ); read as והכי נמי, 'and so it reads'.
+u302	f5⚠1	v4_02_05	5	rsl_017.jpg	בני'	Abbreviation unclear in the print; rendered by sense ('the text of').
+u303	f1⚠1	v4_02_07,v4_02_08,v4_02_09	7,8,9	rsl_019.jpg,rsl_020.jpg,rsl_021.jpg	ה"ח	Abbreviation unclear in the print (ה"ח); perhaps the halakhic work that cites Rav Natronai's responsum. Check.
+u303	f3⚠1	v4_02_08,v4_02_09,v4_02_10	8,9,10	rsl_020.jpg,rsl_021.jpg,rsl_022.jpg	הטעות	Print damaged (OCR השעית); read הטעות, 'the error'.
+u304	f4⚠1	v4_02_14,v4_02_15	14,15	rsl_026.jpg,rsl_027.jpg	שרבן כהלכה לממ"ס	שרבן so printed, sense unclear (perhaps a misprint, e.g. שדנן 'which judged it'); the responsum is not identified. The number 5) is not visible in the print; supplied from the call in the text.
+u305	f1⚠2	v4_02_16,v4_02_17,v4_02_18	16,17,18	rsl_028.jpg,rsl_029.jpg,rsl_030.jpg	והחליף	scan blurred (והלף); read והחליף, 'changed'.
+u305	f3⚠2	v4_02_18,v4_02_19,v4_02_20	18,19,20	rsl_030.jpg,rsl_031.jpg,rsl_032.jpg	נחשון בן ברכיה	the first letter of the second name is damaged in the scan (ורכיה); best reading ברכיה.
+u305	f3⚠3	v4_02_18,v4_02_19,v4_02_20	18,19,20	rsl_030.jpg,rsl_031.jpg,rsl_032.jpg	ש"ה סי' ל"ט)	abbreviation unclear and the opening parenthesis is missing in print; possibly ש"ת (Sha'arei Teshuvah).
+u306	r3⚠1	v4_03_05,v4_03_06	24,25	rsl_036.jpg,rsl_037.jpg	ותהי הזרע למחלוקת	Print reads הזרע; subject unclear (the stumbling block or the quarrel); rendered 'it became the seed of dispute'.
+u306	f8⚠1	v4_03_04,v4_03_05,v4_03_06	23,24,25	rsl_035.jpg,rsl_036.jpg,rsl_037.jpg	כתיב הכא לחם יומים	Print unclear (הבא/הכא להם); read הכא לחם יומים, the phrase of Exodus 16:29.
+u306	f9⚠1	v4_03_05,v4_03_06	24,25	rsl_036.jpg,rsl_037.jpg	ציפורתא דצידין ליה בדבוקה בהר גפא	Aramaic quotation, print partly unclear (בהר for בהדי?); rendering tentative.
+u307	r0⚠1	v4_03_07,v4_03_08,v4_03_09	26,27,28	rsl_038.jpg,rsl_039.jpg,rsl_040.jpg	נעצב	Print damaged and marked by hand; read נעצב, 'grieved'.
+u307	r0⚠2	v4_03_07,v4_03_08,v4_03_09	26,27,28	rsl_038.jpg,rsl_039.jpg,rsl_040.jpg	רב הונא הלוי	Print looks like הינא; read הונא (broken vav).
+u307	f3⚠1	v4_03_09,v4_03_10,v4_03_11	28,29,30	rsl_040.jpg,rsl_041.jpg,rsl_042.jpg	ש"ד סי' ס"ט	The gate number is unclear in the print (ש"ר / ש"ד); read ש"ד, gate 4.
+u307	f8⚠1	v4_03_11	30	rsl_042.jpg	וסוף פכ"ב	Print damaged at the start of the line; read וסוף, 'and the end of'.
+u308	f1⚠3	v4_03_12,v4_03_13,v4_03_14	31,32,33	rsl_043.jpg,rsl_044.jpg,rsl_045.jpg	שם 58	Figure blurred in the scan; 58 or 53.
+u308	f7⚠1	v4_03_16	35	rsl_047.jpg	אגרות של רשות פסקי דרשואתא	Rendering uncertain; the words gloss 'optional letters' (iggerot shel reshut) as decisions of the authorities.
+u309	r2⚠1	v4_03_19,v4_03_20,v4_03_21	38,39,40	rsl_050.jpg,rsl_051.jpg,rsl_052.jpg	ריש כלה	The print reads כלי, a broken ה; read ריש כלה (resh kallah).
+u309	r2⚠2	v4_03_19,v4_03_20,v4_03_21	38,39,40	rsl_050.jpg,rsl_051.jpg,rsl_052.jpg	האשכול ח"א 1	The page number after ח"א is partly broken in the print (1 followed by a mark); check the scan.
+u309	f3⚠2	v4_03_18,v4_03_19,v4_03_20	37,38,39	rsl_049.jpg,rsl_050.jpg,rsl_051.jpg	בחכם שמת הכל קרוביו	Print unclear (חכל); read הכל, 'all are his relatives', i.e. all mourn a sage.
+u309	f4⚠1	v4_03_19,v4_03_20,v4_03_21	38,39,40	rsl_050.jpg,rsl_051.jpg,rsl_052.jpg	עי' הערה 8	The print seems to read 8; the Constantinople Yuḥasin reading is discussed in note 18 (v4_03_18), so read 18.
+u310	r5⚠1	v4_03_22,v4_04_02,v4_04_03	41,42,43	rsl_053.jpg,rsl_054.jpg,rsl_055.jpg	בא ברע	Reading of the print is ברע; sense taken as 'came into ill repute / declined'.
+u310	f0⚠1	v4_03_22,v4_04_02,v4_04_03	41,42,43	rsl_053.jpg,rsl_054.jpg,rsl_055.jpg	ומקראיהם	Read as מקריהם, 'their happenings'; a reading 'their Scriptures' is less likely.
+u310	f4⚠1	v4_04_04,v4_04_05	44,45	rsl_056.jpg,rsl_057.jpg	במדרשו	Small type, unclear in the scan; read במדרשו.
+u311	f0⚠2	v4_04_06,v4_04_07,v4_04_08	46,47,48	rsl_058.jpg,rsl_059.jpg,rsl_060.jpg	הנותרים	letters damaged (OCR חניתדים); read as הנותרים
+u311	f1⚠3	v4_04_07,v4_04_08,v4_04_09	47,48,49	rsl_059.jpg,rsl_060.jpg,rsl_061.jpg	והכם בספר בריתא שלו הנק' מחוצה, מספרת באר היטב	small type damaged; והכם and בריתא uncertain, rendering tentative
+u311	f4⚠1	v4_04_10	50	rsl_062.jpg	דר"ח ור"א	print damaged (looks like דר ח ור"ה); read as R. Ḥiyya and R. Oshaya
+u312	r2⚠3	v4_04_13,v4_04_14	53,54	rsl_065.jpg,rsl_066.jpg	נספחות 4א	The print shows 4 and a sign like א (or a broken 8, as in 'Appendices 84' below). Read 4a.
+u312	r2⚠4	v4_04_13,v4_04_14	53,54	rsl_065.jpg,rsl_066.jpg	דבר אלא ישתה מכל מקום מחולל	Print clear but sense unclear: אלא = שלא, and מחולל read as 'from any source'; perhaps a misprint.
+u313	r2⚠1	v4_04_15,v4_04_16,v4_04_17	55,56,57	rsl_067.jpg,rsl_068.jpg,rsl_069.jpg	הידוע בסתנאי ש־ גן המלך	Printed with a gap, ש־ גן; the word (perhaps a form of 'son-in-law of the king' or a corrupt word in the quoted source) is unclear. Left untranslated as '...'.
+u313	r2⚠2	v4_04_15,v4_04_16,v4_04_17	55,56,57	rsl_067.jpg,rsl_068.jpg,rsl_069.jpg	פקודי גאון מחסיא	פקודי is unclear; rendered 'appointed'. It may be part of a name or title in the quoted source.
+u313	r3⚠1	v4_04_16,v4_04_17,v4_04_18	56,57,58	rsl_068.jpg,rsl_069.jpg,rsl_070.jpg	ועשה התורה סחרו	The print is unclear between סחרו ('his merchandise') and סתרו ('his hiding place', OCR); read סחרו.
+u313	r3⚠5	v4_04_16,v4_04_17,v4_04_18	56,57,58	rsl_068.jpg,rsl_069.jpg,rsl_070.jpg	ובתוספות גדולות ותוספות קטנות	Literally 'Great Additions (Tosafot) and Small Additions', from Nissi's list; not the medieval Tosafot. The works meant are unclear.
+u313	r5⚠3	v4_04_19,v4_04_20	59,60	rsl_071.jpg,rsl_072.jpg	בנספחות 1(!)	Printed so, with an exclamation mark in parentheses; the page reference is unclear.
+u313	f2⚠1	v4_04_17,v4_04_18,v4_04_19	57,58,59	rsl_069.jpg,rsl_070.jpg,rsl_071.jpg	ובפתרונים נמוגים	The print is unclear (OCR נמונים); read נמוגים, 'melt away'.
+u314	f2⚠1	v4_04_22,v4_04_23,v4_04_24	62,63,64	rsl_074.jpg,rsl_075.jpg,rsl_076.jpg	משבועת ותם	Printed so; ותם is unclear. The Mishnah (Bava Metzi'a 94a) has שומר חנם; perhaps a misprint for וחנם.
+u314	f2⚠2	v4_04_22,v4_04_23,v4_04_24	62,63,64	rsl_074.jpg,rsl_075.jpg,rsl_076.jpg	כ"ש (ג' ע"ג)	Printed so; כ"ש unclear, perhaps a misprint for מ"ב (*Mas'at Binyamin*).
+u314	f4⚠1	v4_04_23,v4_04_24,v4_04_25	63,64,65	rsl_075.jpg,rsl_076.jpg,rsl_077.jpg	הערה 9	The small superscript figure is unclear in the scan; read 9.
+u315	r0⚠1	v4_04_26,v4_04_27,v4_04_28	66,67,68	rsl_078.jpg,rsl_079.jpg,rsl_080.jpg	הם אתים ונהולים	Read as printed; the words are unclear in the scan and in sense. Perhaps a misprint (for example שמעיות ונהוגות, 'received and customary'). Rendered 'signs and customs' as a guess.
+u315	r1⚠1	v4_04_27,v4_04_28,v4_04_29	67,68,69	rsl_079.jpg,rsl_080.jpg,rsl_081.jpg	בעבור נדע מרחק	The word after נדע is unclear in the scan (OCR מרתם); read מרחק, 'from afar'. Left untranslated as a filler.
+u315	r3⚠1	v4_04_29,v4_04_30	69,70	rsl_081.jpg,rsl_082.jpg	מצדיית השליח	Read as printed in the scan (OCR the same); the word is unclear, perhaps מצדקת or a misprint. 'The Apostle' is Moses in Karaite usage.
+u315	f4⚠2	v4_04_28,v4_04_29,v4_04_30	68,69,70	rsl_080.jpg,rsl_081.jpg,rsl_082.jpg	(מ"ק כו)	As printed (the figure is unclear in the scan); the derivation from Amos 8:10 is in Mo'ed Katan 20a.
+u317	r1⚠2	v4_05_05,v4_05_06,v4_05_07	78,79,80	rsl_090.jpg,rsl_091.jpg,rsl_092.jpg	אדרת ש' פי"א	The letter after ש in the image is unclear (a smudge, perhaps ש"נ or a section name). Section left unnamed.
+u317	r2⚠1	v4_05_06,v4_05_07	79,80	rsl_091.jpg,rsl_092.jpg	ס' אפריון עש' ח"ב כ"י	Image: עש followed by an unclear mark; read as the title *Appiryon Asah*.
+u318	f0⚠1	v4_05_09,v4_05_10,v4_05_11	82,83,84	rsl_094.jpg,rsl_095.jpg,rsl_096.jpg	אפריון עשה ח"א, א"ע ח"ב כ"י	Abbreviation unclear; read א"ע as Appiryon Asah, part 2 in manuscript.
+u318	f1⚠1	v4_05_10,v4_05_11,v4_05_12	83,84,85	rsl_095.jpg,rsl_096.jpg,rsl_097.jpg	פסחים צ:	Printed צ: (90b). The dispute whether women's Passover offering is obligatory or optional is at Pesaḥim 91b; perhaps צא: with the alef lost.
+u318	f5⚠2	v4_05_12	85	rsl_097.jpg	וצד ר"י	The second letter is worn: ר"י (210) or ד"י; read 210.
+u319	r4⚠1	v4_05_16,v4_05_17	89,90	rsl_101.jpg,rsl_102.jpg	(סהל בן מצליח בנספחות (!))	the sign after בנספחות is blurred in the scan, perhaps (!) or a page number; no page is given.
+u319	r5⚠1	v4_05_17	90	rsl_102.jpg	סלסול תיקונם	obscure rhymed phrase of Hadassi, blurred in the scan (OCR סלסול); rendered by sense.
+u319	f0⚠1	v4_05_15,v4_05_16,v4_05_17	88,89,90	rsl_100.jpg,rsl_101.jpg,rsl_102.jpg	אולי	first letters blurred in the scan (OCR אילו); אולי fits the sense.
+u319	f1⚠1	v4_05_17	90	rsl_102.jpg	עוד רבן של כל הקראים	first word read עוד from a damaged print; 'moreover' fits the sense.
+u320	r1⚠2	v4_05_18,v4_05_19,v4_05_20	91,92,93	rsl_103.jpg,rsl_104.jpg,rsl_105.jpg	תועבות רבותינו	v4_05_20 has heavy show-through from the verso; the word may also be read הועלות. Read תועבות by sense; check the scan.
+u320	r1⚠3	v4_05_18,v4_05_19,v4_05_20	91,92,93	rsl_103.jpg,rsl_104.jpg,rsl_105.jpg	הלא אמרתם	First word of the quotation is unreadable under the show-through (OCR תק, letters like ה?ק?ט); read הלא by sense.
+u320	r1⚠4	v4_05_18,v4_05_19,v4_05_20	91,92,93	rsl_103.jpg,rsl_104.jpg,rsl_105.jpg	אשר עברו / חמש נסתרו	Line end and start of the next line are unreadable under the show-through (OCR אשר"עברי / חמשנסתרו). Not translated; check a clean copy of Eshkol ha-Kofer 138b.
+u320	r2⚠1	v4_05_20,v4_05_21	93,94	rsl_105.jpg,rsl_106.jpg	ומעשקו	So in the scan (show-through); perhaps ומעסקו 'his business'. Rendered 'his dealings'.
+u320	r2⚠2	v4_05_20,v4_05_21	93,94	rsl_105.jpg,rsl_106.jpg	הפרוד התכים	התכים is unclear (show-through); rendered 'complete' as if התמים. Check the scan.
+u320	r2⚠3	v4_05_20,v4_05_21	93,94	rsl_105.jpg,rsl_106.jpg	כי יושם	First word of the last line of v4_05_20 is damaged; read כי יושם ('that attention be paid').
+u320	r2⚠4	v4_05_20,v4_05_21	93,94	rsl_105.jpg,rsl_106.jpg	האשם	First word of v4_05_21 (from a different, bolder scan) is broken: ?אשם. The catchword of v4_05_20 is כן, which ends the previous sentence. Read האשם 'the fault'; it may be ראשם or ואשמם.
