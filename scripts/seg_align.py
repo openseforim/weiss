@@ -50,7 +50,9 @@ def cuts(text, lang):
             depth += 1
         elif c in CLOSE:
             depth = max(0, depth - 1)
-        elif c == "*" and lang == "en":
+        elif c == "*" and lang == "en" and text[i - 1:i] != ":":
+            # not the star of a footnote token {STEM:*} (2-Dec-2026: it was read as italics and the rest of the row
+            # got no cuts; part 133 u4)
             ital = not ital
         elif c in ".?!" and depth == 0 and not ital:
             j = i + 1

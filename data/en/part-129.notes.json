@@ -1,0 +1,98 @@
+{
+  "1": {
+    "he": "ו' יהודה",
+    "note": "Printed ו' (the ר of ור' is missing in the print); read ור' יהודה."
+  },
+  "2": {
+    "he": "ומהר\"ם מרוטנבורג",
+    "note": "The place name is damaged in the print (it looks like מקטנבורג); read מרוטנבורג."
+  },
+  "3": {
+    "he": "בעניני הכמות",
+    "note": "Printed הכמות (clear); read החכמות, 'the sciences', by sense."
+  },
+  "4": {
+    "he": "לקנות שם מערבב בעלי הגמרא",
+    "note": "Printed so (clear), quoting the testament; the sense of מערבב is uncertain ('one who confounds', or 'one who mixes among')."
+  },
+  "5": {
+    "he": "על בריה",
+    "note": "Printed so; read על בוריה, 'in its exactness'."
+  },
+  "6": {
+    "he": "כן פעל משלו של הרא\"ש",
+    "note": "Printed משלו (clear); read as 'his example' (or 'his rule, influence')."
+  },
+  "7": {
+    "he": "בשנת ששים וחמש",
+    "note": "Printed so (clear). Maharam of Rothenburg died in (50)53 [1293 CE] and Rosh came to Toledo in (50)65 [1305 CE]; the year fits Rosh's arrival rather than the charge against Maharam."
+  },
+  "8": {
+    "he": "שו\"ת סי' ע ט",
+    "note": "The number is broken in the print (v5_07_18); read ע\"ט = 79."
+  },
+  "9": {
+    "he": "כבר רב נחמן בנהרדעא ענש בקציצת היד",
+    "note": "Printed so. In Sanhedrin 58b (Sefaria text on disk) it is Rav Huna who cut off a hand (רב הונא קץ ידא), also cited in Niddah 13b."
+  },
+  "10": {
+    "he": "ועל כן יאמר למ[...] שרצו",
+    "note": "The end of the word is lost at the cut left edge of the scan; read למי 'to those who'."
+  },
+  "11": {
+    "he": "ליתן לנו טובה לצדקה",
+    "note": "Printed in spaced letters; the first letter looks like מ (מובה). Read טובה by sense."
+  },
+  "12": {
+    "he": "אף אם לא יוכל להעצים הדברים",
+    "note": "Printed להעצים (clear), 'to strengthen'; rendered 'support' (perhaps for להעמיד)."
+  },
+  "13": {
+    "he": "(מ\"א ב\"א פל\"א)",
+    "note": "The print looks like ב\"א; read כ\"א (rule 1), as in the other references to this book."
+  },
+  "14": {
+    "he": "בח\"מ סי' פ\"ז",
+    "note": "Printed פ\"ז (clear). The laws of the release of debts in the Tur are in Ḥoshen Mishpat §67, so this may be a misprint for ס\"ז (not checked on disk)."
+  },
+  "15": {
+    "he": "וכ\"כ בקוה\"ד",
+    "note": "Abbreviation unclear (a book or a section of the Tur); kept as printed."
+  },
+  "16": {
+    "he": "ותחלת או\"ח ותחלת י\"ד מן השני",
+    "note": "Printed so (clear); Oraḥ Ḥayyim is named twice, so one of the two may be a misprint for another part."
+  },
+  "17": {
+    "he": "שנת ד' תכ\"י",
+    "note": "Print unclear (תכ\"י or חכ\"י); read as year 4, p. 430."
+  },
+  "18": {
+    "he": "ותזהר שתקרא",
+    "note": "The corrupt word is unclear in the print (ותוהר / ותזהר)."
+  },
+  "19": {
+    "he": "קראו ירוחם כמירי",
+    "note": "The word is unclear in the print (כמירי or טמירי); its sense is uncertain, kept as printed."
+  },
+  "20": {
+    "he": "קציצת הרגלים והבהונות של הנכבשים",
+    "note": "Printed והבהינות or והבחינות (unclear); read והבהונות, the thumbs and great toes (cf. Judges 1:6-7)."
+  },
+  "21": {
+    "he": "והוא ראהו בכתב יד",
+    "note": "The last word is lost at the cut left edge of the scan; read בכתב יד."
+  },
+  "22": {
+    "he": "צד 750",
+    "note": "The last digit is blurred in the print; 750 or 759."
+  },
+  "23": {
+    "he": "מר' אברהם מריווים",
+    "note": "Printed so (clear); the place name is uncertain (מריווים, perhaps a misprint)."
+  },
+  "24": {
+    "he": "ועדיין אולי.",
+    "note": "Printed so, ending with a full stop; the sentence seems cut short ('the matter is still open, perhaps')."
+  }
+}

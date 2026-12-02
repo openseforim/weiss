@@ -2,6 +2,7 @@
 identifications and history), as questions for outside models, in the form of maagal-tov/QUESTIONS_FOR_MODELS*.md.
 
   py -3.13 -I scripts/make_questions.py      -> QUESTIONS_FOR_MODELS.md (rewritten from the current notes)
+  py -3.13 -I scripts/make_questions.py --vol 5 --from 128  -> QUESTIONS_FOR_MODELS_V5_FROM_PART_128.md
 
 A note is "open" if its text says that something is unclear, uncertain, probable or not identified (OPEN below).
 Each question has an id P<part>-<note>, e.g. P38-4 = part 38, ⚠4, so an answer can be matched to the note."""
@@ -55,13 +56,16 @@ def main():
     about = {1: "vol. 1 (from the Bible to the destruction of the Second Temple)",
              2: "vol. 2 (from the destruction to the close of the Mishnah and the Tannaitic midrashim)",
              3: "vol. 3 (the Amoraim and the Talmud)",
-             4: "vol. 4 (the Saboraim, the Geonim and the Karaites, to the end of the fifth millennium)"}
+             4: "vol. 4 (the Saboraim, the Geonim and the Karaites, to the end of the fifth millennium)",
+             5: "vol. 5 (the Rishonim, from 1240 CE to the expulsion from Spain and after)"}
     done = ", ".join(about[v] for v in sorted(vols) if v in about)
     qs = {k: [] for k, _, _ in KINDS}
     only = int(sys.argv[sys.argv.index("--vol") + 1]) if "--vol" in sys.argv else None
+    # --from N: only parts N on (a new batch, when the earlier parts' questions were already answered)
+    first = int(sys.argv[sys.argv.index("--from") + 1]) if "--from" in sys.argv else 0
     for part in parts:
         num, v = part["num"], part["vol"]
-        if only and v != only:
+        if (only and v != only) or num < first:
             continue
         notes = json.loads((EN / f"part-{num:02d}.notes.json").read_text(encoding="utf-8"))
         rows = blocks(EN / f"part-{num:02d}.en.txt")
@@ -161,6 +165,8 @@ refer to it, and keep the question id (e.g. **P38-4**).
                        + (f" · [RSL second scan]({RSL.format(p=int(q['page']) + 12)})" if q["vol"] == 4 and str(q["page"]).isdigit() else "")
                        + "\n")
     name = f"QUESTIONS_FOR_MODELS_V{only}.md" if only else "QUESTIONS_FOR_MODELS.md"
+    if first:
+        name = name.replace(".md", f"_FROM_PART_{first}.md")
     pre = ROOT / "data" / "work" / f"questions-v{only}-preface.md"
     if only and pre.exists():  # the editor's own questions, put before the contents
         out[0] = out[0].rstrip().removesuffix("## Contents").rstrip() + "\n"

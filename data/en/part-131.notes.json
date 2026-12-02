@@ -1,0 +1,98 @@
+{
+  "1": {
+    "he": "במקרה",
+    "note": "One letter is broken in the print (במק-ה); read במקרה by sense."
+  },
+  "2": {
+    "he": "ביבש",
+    "note": "Printed letter-spaced ב י ב ש; the vocalization (Bibas / Bibash) is not certain."
+  },
+  "3": {
+    "he": "כבוד השרים",
+    "note": "Next page (v5_08_15:12): the OCR and the print look like השרים (princes); read השדים (demons) by sense, as the following sentence (like men and like ministering angels, cf. Ḥagigah 16a) shows."
+  },
+  "4": {
+    "he": "מפני תקון עמי",
+    "note": "Printed so (clear); read as 'a reform of the people', i.e. a public reform."
+  },
+  "5": {
+    "he": "אנפריד שולדין",
+    "note": "Name printed so (clear); vocalization of the Spanish name uncertain."
+  },
+  "6": {
+    "he": "בן מרואס",
+    "note": "The body prints מרואם, the note on p. 146 מרואס (samekh and final mem alike in this type); read Merwas."
+  },
+  "7": {
+    "he": "דכאו מאשר חפצתי צדקו",
+    "note": "Wording from Isaiah 53:10 and Job 33:32; rendering of the quotation's sense uncertain."
+  },
+  "8": {
+    "he": "ומלאים מצות כרמון (נ\"ז שם)",
+    "note": "Printed so (clear). The phrase is from Berakhot 57a (and Eruvin 19a); “נ\"ז” is presumably the leaf 57, but “שם” (ibid.) has no tractate before it on this page."
+  },
+  "9": {
+    "he": "(שם סי')",
+    "note": "The print has no number after סי' (clear in the image); the reference is incomplete as printed."
+  },
+  "10": {
+    "he": "1) ואת ההגדה",
+    "note": "The note number is broken in the print; read 1, since the chapter's notes start again from 1 (the text call and the next notes, 2 and 3, agree)."
+  },
+  "11": {
+    "he": "שיושג",
+    "note": "The print looks like שיושב; read שיושג (be attained) by sense."
+  },
+  "12": {
+    "he": "(ח\"ד צד 9)",
+    "note": "The print reads ח\"ד (vol. 4), and a digit before the 9 seems broken off; Crescas is treated in Graetz vol. 8 (the text above cites ח\"ח), so vol. 4 may be a misprint. Kept as printed."
+  },
+  "13": {
+    "he": "בטורין",
+    "note": "The first letter looks like פ in the print (בפורין); read טורין (Turin) by sense."
+  },
+  "14": {
+    "he": "ח\"ח",
+    "note": "The print looks like ח\"ה (vol. 5); read ח\"ח (vol. 8) as in note 6, since Graetz treats this period in vol. 8."
+  },
+  "15": {
+    "he": "צד 83",
+    "note": "First digit blurred in the print; read 83."
+  },
+  "16": {
+    "he": "מש' 1882",
+    "note": "The print looks like 1832, impossible for the Monatsschrift (founded 1851); read 1882."
+  },
+  "17": {
+    "he": "ר\"א אטלאס",
+    "note": "The print reads אטלאם (final mem and samekh alike); read Atlas, the editor of ha-Kerem."
+  },
+  "18": {
+    "he": "צד 2—5",
+    "note": "First figure blurred; read 2."
+  },
+  "19": {
+    "he": "סי' ל\"ח",
+    "note": "The print looks like ל\"ת, which is not a number; read ל\"ח (38). The body cites §158 for the same letter to R. Amram."
+  },
+  "20": {
+    "he": "ובשו\"ת תשב\"ץ ח\"א",
+    "note": "Printed so, with no section number."
+  },
+  "21": {
+    "he": "לר\"ע הנ\"ל",
+    "note": "Printed so (clear). No R. ʿA. is named on this page; the addressee meant by “mentioned above” is not clear from these pages."
+  },
+  "22": {
+    "he": "ש\"ם",
+    "note": "The gershayim are broken in the print (ש ם); read ש\"ם = 340."
+  },
+  "23": {
+    "he": "שמסי' קפ\"ז ואילך הן תשובות ספרד",
+    "note": "Printed so (clear). One might expect the later numbers to be the responsa from the Maghreb; kept as printed."
+  },
+  "24": {
+    "he": "תל\"ב, תמ\"ה, תמ\"ו, תמ\"ד",
+    "note": "In the small type the first letter of these four numbers looks like ה; read ת (400s) by sense. The order is as printed."
+  }
+}
