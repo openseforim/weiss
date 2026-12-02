@@ -1,0 +1,13 @@
+﻿id	hebrew	status	what_changed	evidence
+P128-9	"ולפי ספור ד""ה"	in part	"u423: 'according to R. Hillel's account'; note: read ר""ה (Hebrew page kept ד""ה)"	Note opens מאגרת ר' הלל (v5_07_02); scan: ד/ר not clear in the small type, leans to ר
+P128-10	"הנדפס בליפסיא תרל""א"	in part	"v5_07_02 Hebrew תרל""א -> תרכ""א; u423: Leipzig (5)621 [1861]; note: 1859 edition, GPT's fol. 23a not checked"	"Scan: תרכ""א clear (GPT and we had read תרל""א); Weiss pp. 21, 103 (v5_03_02, v5_06_19) also תרכ""א; Iggerot Kena'ot on disk: Leipzig 1859. Marvin not opened"
+P129-14	"בח""מ סי' פ""ז"	in part	u425: note (refcheck §67 kept) adds Perishah on (50)89 vs (50)87; English kept	"Prisha on Tur ḤM 67 (fetched to corpora): לרש""י בשנת פ""ז ... במקצת ספרים ... פ""ט כי ט""ס; Tur on disk prints פ""ט"
+P129-16	"ותחלת או""ח ותחלת י""ד מן השני"	applied	u425: note: both Oraḥ Ḥayyim right (misprint suggestion removed)	"Scan and syntax: רוב או""ח מן הראשון vs תחלת או""ח ... מן השני"
+P129-17	"שנת ד' תכ""י"	applied	"v5_07_13 Hebrew תכ""י -> הכ""י; u425: 'year 4; the manuscript from which'; '[p.] 430' removed"	"Scan 8x: no foot of ת; same form as ה in הטורים/הו""ל on the line; sense: הכ""י אשר ממנו העתיק מלא טעיות"
+P129-24	ועדיין אולי.	applied	u427: 'yet it remains only a possibility'; note: nothing lost	Page file and print: ועדיין אולי. with full stop
+P130-1	וכה אמר עם הספר	applied	u427: 'And thus he wrote [cf. Esther 9:25]'; note: עם kept	Esther 9:25 אמר עם הספר (on disk); print עם הספר
+P130-12	"עם הוספת ז""ל הכ""ם"	applied	u428: 'of blessed memory, may I be an atonement for his resting place'; note	"Scan: ז""ל הכ""ם; Kiddushin 31b (on disk): הריני כפרת משכבו ... תוך שנים עשר חדש"
+P131-7	דכאו מאשר חפצתי צדקו	applied	u430: 'vindicate him [cf. Isaiah 53:10; Job 33:32]'; note: source found	Teshuvot ha-Rivash §101 (fetched to corpora): יותר הייתי חפץ דכאו מאשר חפצתי צדקו; Isaiah 53:10, Job 33:32 on disk
+P132-14	שניהם חיו ופעלו גם רבו בולינציה	applied	u432: 'and also quarrelled [with each other] in Valencia'; note	"p. 156 (v5_09_07): ריבותיו עם החכם ר""ע, Rivash §445 rebuke"
+P140-14	"והקשה אליו דודו מהרי""ג"	applied	v5_13_02 Hebrew רודף -> דודך; u449: 'your uncle, the little one, Jacob ha-Levi' + new note; note 1 rewritten	Scan: final ך; Teshuvot Maharil §40 (fetched to corpora), Ḥanukkah lamp, ends דודך הקטן יעקב הלוי תלמיד
+P141-3	"עד שמהרי""א פשעו בפניו יענה לאמר"	applied	u451: 'confronted him with his transgression to his face, answering'; '[setting]' removed	v5_13_13: פשעו בפניו יענה לאמר: הרפה ידך

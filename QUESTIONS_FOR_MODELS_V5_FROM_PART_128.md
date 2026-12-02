@@ -41,10 +41,10 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ## Contents
 
-- **A. Readings: letters, words and figures that are unclear in the print** (112 questions)
+- **A. Readings: letters, words and figures that are unclear in the print** (103 questions)
 - **B. References: Weiss's citation does not fit the source as we find it** (1 questions)
-- **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (1 questions)
-- **D. Sense: phrases whose meaning or construction is uncertain** (6 questions)
+- **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (0 questions)
+- **D. Sense: phrases whose meaning or construction is uncertain** (4 questions)
 
 
 ## A. Readings: letters, words and figures that are unclear in the print
@@ -55,15 +55,15 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P128-9 (vol. 5, p. 107; Weiss's note 1)
 
 - **Hebrew:** ולפי ספור ד"ה
-- **Our English:** …ys of Rashba, so that they sent Solomon Shlit⚠7 to all the lands and gave into his hand letters of accusation speaking arrogantly [cf. Psalms 31:19] against Maimonides, and to cut into the hide⚠8 of the *Moreh Nevukhim*. And according to the account of *D. H.*⚠9 he went as far as Acre and stirred up strife in their communi…
-- **Our note now:** Abbreviation kept as printed; perhaps דברי הימים (a chronicle) or a misprint for ר"ה (R. Hillel). Not resolved.
+- **Our English:** …days of Rashba, so that they sent Solomon Petit⚠7 to all the lands and gave into his hand letters of accusation speaking arrogantly [cf. Psalms 31:19] against Maimonides, and to cut into the hide⚠8 of the *Moreh Nevukhim*. And according to R. Hillel's account⚠9 he went as far as Acre and stirred up strife in their communi…
+- **Our note now:** Page file ד"ה; in the scan the first letter may be ר (ד and ר are hard to part in this small type). Read ר"ה, R. Hillel: the note opens with his letter (מאגרת ר' הלל הנ"ל) and tells Solomon's mission from it; no chronicle (דברי הימים) is named.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_07_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume507.pdf#page=2) · [reader](https://openseforim.org/weiss/part-128.html#n9)
 
 #### P128-10 (vol. 5, p. 107; Weiss's note 1)
 
-- **Hebrew:** הנדפס בליפסיא תרל"א
-- **Our English:** …ther with the rabbis of Acre laid on the aforementioned Solomon, who had returned to the Land of Israel and began to multiply controversies; and this was in the year (5)046 [1286 CE]. See all this in the book *Iggerot Kena'ot*, printed in Leipzig (5)631 [1871]⚠10.…
-- **Our note now:** Kept as printed. The Iggerot Kena'ot on disk (Sefaria, Iggerot HaRambam) are from Kovetz Teshuvot ha-Rambam, Leipzig 1859 (תרי"ט); תרל"א may be a misprint.
+- **Hebrew:** הנדפס בליפסיא תרכ"א
+- **Our English:** …ther with the rabbis of Acre laid on the aforementioned Solomon, who had returned to the Land of Israel and began to multiply controversies; and this was in the year (5)046 [1286 CE]. See all this in the book *Iggerot Kena'ot*, printed in Leipzig (5)621 [1861]⚠10.…
+- **Our note now:** Printed תרכ"א (scan; the page file had תרל"א), the year Weiss gives this book also on p. 21 (לפסיא תרכ"א) and p. 103 (ליפסיא תרכ"א). The Iggerot Kena'ot on disk (Sefaria, Iggerot HaRambam) are from Kovetz Teshuvot ha-Rambam, Leipzig 1859 (תרי"ט), so (5)621 [1861] is not its title year. GPT reports (from T. R. Marvin's dissertation) that the letters on Solomon Petit are at fol. 23a ff. of that edition; not checked.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_07_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume507.pdf#page=2) · [reader](https://openseforim.org/weiss/part-128.html#n10)
 
 
@@ -83,33 +83,12 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Printed להעצים (clear), 'to strengthen'; rendered 'support' (perhaps for להעמיד).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_07_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume507.pdf#page=20) · [reader](https://openseforim.org/weiss/part-129.html#n12)
 
-#### P129-14 (vol. 5, p. 117; Weiss's note 1)
-
-- **Hebrew:** בח"מ סי' פ"ז
-- **Our English:** v5_07_12:1) *Yuḥasin* writes that R. Jacob wrote the *Turim* in the years (50)89 and (50)99 [1329 and 1339 CE], and we do not know the source; and without doubt he judged so because he found in Ḥoshen Mishpat §87⚠14 that the year of release [*shemitah*] according to Ri was in…
-- **Our note now:** Printed פ"ז (clear). The laws of the release of debts in the Tur are in Ḥoshen Mishpat §67, so this may be a misprint for ס"ז (not checked on disk).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_07_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume507.pdf#page=12) · [reader](https://openseforim.org/weiss/part-129.html#n14)
-
 #### P129-15 (vol. 5, p. 117; Weiss's note 1)
 
 - **Hebrew:** וכ"כ בקוה"ד
 - **Our English:** …§87⚠14 that the year of release [*shemitah*] according to Ri was in the year (50)88 and according to Rashi in (50)89. And again, in Oraḥ Ḥayyim §426 he wrote: "If you wish to know in which cycle the year (5)100 [1340 CE] falls," etc., and so he wrote in קוה"ד⚠15. But from this there is a proof that the year in which he sto…
 - **Our note now:** Abbreviation unclear (a book or a section of the Tur); kept as printed.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_07_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume507.pdf#page=12) · [reader](https://openseforim.org/weiss/part-129.html#n15)
-
-#### P129-16 (vol. 5, p. 118; Weiss's note 3)
-
-- **Hebrew:** ותחלת או"ח ותחלת י"ד מן השני
-- **Our English:** v5_07_13:3) The first of the commentators on the *Tur* is R. Isaac Aboab, and the second R. Jacob ibn Ḥabib; and the rabbi the *Beit Yosef* had most of Oraḥ Ḥayyim from the first, and the beginning of Oraḥ Ḥayyim⚠16 and the beginning of Yoreh De'ah from the second. After that…
-- **Our note now:** Printed so (clear); Oraḥ Ḥayyim is named twice, so one of the two may be a misprint for another part.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_07_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume507.pdf#page=13) · [reader](https://openseforim.org/weiss/part-129.html#n16)
-
-#### P129-17 (vol. 5, p. 118; Weiss's note 4)
-
-- **Hebrew:** שנת ד' תכ"י
-- **Our English:** v5_07_13:4) The testament of R. Jacob, the author of the *Turim*, was published by the scholar R. Shneur Zalman Schechter in *Beit Talmud*, year 4, [p.] 430⚠17; the copy from which he copied it was full of errors that cor…
-- **Our note now:** Print unclear (תכ"י or חכ"י); read as year 4, p. 430.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_07_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume507.pdf#page=13) · [reader](https://openseforim.org/weiss/part-129.html#n17)
 
 #### P129-18 (vol. 5, p. 118; Weiss's note 4)
 
@@ -135,26 +114,19 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P129-23 (vol. 5, p. 127; Weiss's note 1)
 
 - **Hebrew:** מר' אברהם מריווים
-- **Our English:** v5_07_22:1) Dr. Kaufmann drew my attention to the words of Zunz in his book on the liturgical poets, p. 750⚠22, who wrote that this stricture against Recanati is not from the book but is an addition by R. Abraham of Riwwim⚠23; and still, perhaps⚠24.…
+- **Our English:** v5_07_22:1) Dr. Kaufmann drew my attention to the words of Zunz in his book on the liturgical poets, p. 750⚠22, who wrote that this stricture against Recanati is not from the book but is an addition by R. Abraham of Riwwim⚠23; yet it remains only a possibility⚠24.…
 - **Our note now:** Printed so (clear); the place name is uncertain (מריווים, perhaps a misprint).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_07_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume507.pdf#page=22) · [reader](https://openseforim.org/weiss/part-129.html#n23)
 
 #### P129-24 (vol. 5, p. 127; Weiss's note 1)
 
 - **Hebrew:** ועדיין אולי.
-- **Our English:** v5_07_22:1) Dr. Kaufmann drew my attention to the words of Zunz in his book on the liturgical poets, p. 750⚠22, who wrote that this stricture against Recanati is not from the book but is an addition by R. Abraham of Riwwim⚠23; and still, perhaps⚠24.…
-- **Our note now:** Printed so, ending with a full stop; the sentence seems cut short ('the matter is still open, perhaps').
+- **Our English:** v5_07_22:1) Dr. Kaufmann drew my attention to the words of Zunz in his book on the liturgical poets, p. 750⚠22, who wrote that this stricture against Recanati is not from the book but is an addition by R. Abraham of Riwwim⚠23; yet it remains only a possibility⚠24.…
+- **Our note now:** Printed ועדיין אולי. (full stop): nothing is lost; Weiss's reservation on Zunz's attribution, 'and it is still [only] a perhaps'.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_07_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume507.pdf#page=22) · [reader](https://openseforim.org/weiss/part-129.html#n24)
 
 
 ### Part 130: Chapter Thirteen: The authors of novellae in the second century [c. 1340–1440 CE] (vol. 5)
-
-#### P130-1 (vol. 5, p. 130; row 5)
-
-- **Hebrew:** וכה אמר עם הספר
-- **Our English:** …n a fine order; and in each and every set of laws he showed that the order of law after law is likewise not accidental, but that it was his will and a special intention to compose them so and to bind them as cause is bound to effect. And so he says on the book⚠1: "Beyond our master having been wise in the laws of the Torah…
-- **Our note now:** Printed עם הספר (clear); read as על הספר, 'on the book' (or בעל הספר?). The quotation is from the Maggid Mishneh's introduction to the Book of Seasons.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_08_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume508.pdf#page=3) · [reader](https://openseforim.org/weiss/part-130.html#n1)
 
 #### P130-3 (vol. 5, p. 132; row 7)
 
@@ -183,13 +155,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …Rivash, who had been asked about the matter when he was in Saragossa, and had decided the case and sent his responsum to the Ran, and the Ran informed him of his view on the question (Rivash §382). The incident about which he was asked took place in Briviesca⚠11, fifteen parasangs beyond Burgos; and who knows how much time…
 - **Our note now:** Printed ברונייאש; read as Briviesca by the distance from Burgos given; uncertain.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_08_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume508.pdf#page=9) · [reader](https://openseforim.org/weiss/part-130.html#n11)
-
-#### P130-12 (vol. 5, p. 136; Weiss's note 11)
-
-- **Hebrew:** עם הוספת ז"ל הכ"ם
-- **Our English:** …o the Ran and when he answered. And I have seen in the annual *ha-Kerem*, where Mr. A. Atlas wrote (there, p. 11) that in this same incident Rivash had a dispute with R. Ḥasdai ben Solomon, and that Rivash mentions the Ran with the addition “of blessed memory”⚠12; and he concluded from this that the death of the Ran was in…
-- **Our note now:** The last abbreviation is unclear in the print (הכ"ם, perhaps בכ"מ 'in several places'); left out of the English.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_08_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume508.pdf#page=9) · [reader](https://openseforim.org/weiss/part-130.html#n12)
 
 
 ### Part 131: Chapter Fourteen: R. Ḥasdai Crescas and R. Isaac ben Sheshet Perfet (vol. 5)
@@ -253,13 +218,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Printed so (clear) but unclear; read as מקרותיו/קורותיו, 'his experiences'.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_09_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume509.pdf#page=5) · [reader](https://openseforim.org/weiss/part-132.html#n10)
 
-#### P132-13 (vol. 5, p. 156; row 9)
-
-- **Hebrew:** (סי' תע"ח)
-- **Our English:** …od-fearing and perfect men and men great in Torah. And if we wish to picture to ourselves their standing, let us look at what the Rivash wrote to the *mukdamim*: "I am not worthy that you sent to me, but this is how the opinion of your disciple inclines" (§478⚠13). And behold, one specially distinguished among the *mukdamim…
-- **Our note now:** Printed תע"ח; footnote 6 on this page cites the same letter to the mukdamim as סי' תע"ה. One of the two may be a misprint.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_09_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume509.pdf#page=7) · [reader](https://openseforim.org/weiss/part-132.html#n13)
-
 #### P132-20 (vol. 5, p. 159; row 12)
 
 - **Hebrew:** ולך מה יקרו רעים
@@ -304,13 +262,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 
 ### Part 133: Chapter Sixteen: France, Ashkenaz and Italy (vol. 5)
-
-#### P133-2 (vol. 5, p. 164; row 4)
-
-- **Hebrew:** (שם סי' שס"ט)
-- **Our English:** …thout anyone to support and uphold him, and in his compassion for him he raised him and supported him and taught him Torah until he grew stronger in Torah; and in return for this he kicked at him and did not acknowledge the good he had done him (ibid., no. 369⚠2). How long the days of his office in Paris were, and in what…
-- **Our note now:** Printed so; the other references to this affair are to Rivash nos. 269–272, so שס"ט (369) may be a misprint for רס"ט (269).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_09_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume509.pdf#page=15) · [reader](https://openseforim.org/weiss/part-133.html#n2)
 
 #### P133-3 (vol. 5, p. 167; row 8)
 
@@ -513,13 +464,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …and Rashbash, and they made it a statute that shall not pass away [cf. Psalms 148:6] to mention them for good every single year at the evening prayer of the night of the Day of Atonement. So it is set out in the Algiers *Maḥzor* (in the possession of R. D. K.⚠14): "And it is the custom to make a memorial prayer [*hashkavah…
 - **Our note now:** Printed so. רד"ק here is the owner of a manuscript in Weiss's time, probably Dr. David Kaufmann, not R. David Kimḥi; left as initials.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_10_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume510.pdf#page=22) · [reader](https://openseforim.org/weiss/part-135.html#n14)
-
-#### P135-15 (vol. 5, p. 191; Weiss's note 4)
-
-- **Hebrew:** במקום אחר והוא בח"א ס' א'
-- **Our English:** …per that a thing learned by the thirteen rules should enter into the count of the commandments; and he learned that this is the view of Maimonides from his manner of speaking. And know that, according to what I have explained elsewhere, namely in part 1, no. 1⚠15, these are the very words of Maimonides himself in a responsu…
-- **Our note now:** Printed so; probably the *Tashbeẓ* part 1, no. 1 (the place is not otherwise named).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_10_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume510.pdf#page=16) · [reader](https://openseforim.org/weiss/part-135.html#n15)
 
 
 ### Part 136: Chapter Eighteen: The remnant of Israel in Spain after the persecution of (5)151 [1391 CE] (vol. 5)
@@ -739,85 +683,78 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Printed so; the sense of זמן here is unclear (perhaps 'the Tosafot of the time').
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_08.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=8) · [reader](https://openseforim.org/weiss/part-140.html#n11)
 
-#### P140-15 (vol. 5, p. 240; Weiss's note 3)
+#### P140-16 (vol. 5, p. 240; Weiss's note 3)
 
 - **Hebrew:** גם בסי' ס"ט
-- **Our English:** …his Maharil answered: “But what you wrote in the name of the holy one, may God avenge his blood” etc. (§140, Cracow edition (5)641 [1881 CE]). From this it is clear that he was killed in the lifetime of Maharil; and in this language he mentions him also in §69⚠15; and it appears that he wrote these responsa in his old age,…
+- **Our English:** …his Maharil answered: “But what you wrote in the name of the holy one, may God avenge his blood” etc. (§140, Cracow edition (5)641 [1881 CE]). From this it is clear that he was killed in the lifetime of Maharil; and in this language he mentions him also in §69⚠16; and it appears that he wrote these responsa in his old age,…
 - **Our note now:** The number is blurred in the print; it may be ס"ט or פ"ט.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=2) · [reader](https://openseforim.org/weiss/part-140.html#n15)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=2) · [reader](https://openseforim.org/weiss/part-140.html#n16)
 
-#### P140-16 (vol. 5, p. 241; Weiss's note 4)
+#### P140-17 (vol. 5, p. 241; Weiss's note 4)
 
 - **Hebrew:** וכן דנתי קודם מהר"ש
-- **Our English:** …s,” and he uses the word *mazag* [to pour] for the concept of a gift, because in German they say *schenken* both for a gift and for pouring the cup. And in the *Minhagim* I found, in the order of the Haggadah near its beginning, this language: “and so I argued⚠16 *kodem* Maharash,” and he substituted *kodem* for *lifnei* [b…
+- **Our English:** …s,” and he uses the word *mazag* [to pour] for the concept of a gift, because in German they say *schenken* both for a gift and for pouring the cup. And in the *Minhagim* I found, in the order of the Haggadah near its beginning, this language: “and so I argued⚠17 *kodem* Maharash,” and he substituted *kodem* for *lifnei* [b…
 - **Our note now:** The verb is unclear in the print; read דנתי, 'I argued'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=3) · [reader](https://openseforim.org/weiss/part-140.html#n16)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=3) · [reader](https://openseforim.org/weiss/part-140.html#n17)
 
-#### P140-17 (vol. 5, p. 242; Weiss's note 5)
+#### P140-18 (vol. 5, p. 242; Weiss's note 5)
 
 - **Hebrew:** רבי זלמן שטן מאופנהיים
-- **Our English:** …ng only, only by conjecture. In the Responsa §86: “R. Samuel Spira of blessed memory told me that he judged before Maharam of blessed memory”; and this Maharam is perhaps R. Moses ha-Levi, whom Maharil called “my lord, my teacher” (ibid. §18). R. Zalman Shatan⚠17 of Oppenheim is cited in many places in the *Minhagim* and in…
+- **Our English:** …ng only, only by conjecture. In the Responsa §86: “R. Samuel Spira of blessed memory told me that he judged before Maharam of blessed memory”; and this Maharam is perhaps R. Moses ha-Levi, whom Maharil called “my lord, my teacher” (ibid. §18). R. Zalman Shatan⚠18 of Oppenheim is cited in many places in the *Minhagim* and in…
 - **Our note now:** Printed שטן here and שט"ן in the body (p. 242); the form of the name is uncertain.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=4) · [reader](https://openseforim.org/weiss/part-140.html#n17)
-
-#### P140-19 (vol. 5, p. 242; Weiss's note 5)
-
-- **Hebrew:** משוטינווערא
-- **Our English:** …man of Erfurt seems to have been his student, and there are questions from him in the *Minhagim*; see the Laws of Rosh Hashanah; and he copied glosses on some words in the prayers of Rosh Ḥodesh and the Day of Atonement and handed them to R. Zalman of St. Goar⚠19, who was the arranger of the *Minhagim* and also a student of…
-- **Our note now:** Printed so; the compiler of *Minhagei Maharil* is known as R. Zalman of St. Goar; the print is unclear.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=4) · [reader](https://openseforim.org/weiss/part-140.html#n19)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=4) · [reader](https://openseforim.org/weiss/part-140.html#n18)
 
 #### P140-20 (vol. 5, p. 242; Weiss's note 5)
 
-- **Hebrew:** אורווילא
-- **Our English:** …nement and handed them to R. Zalman of St. Goar⚠19, who was the arranger of the *Minhagim* and also a student of Maharil. R. Seligmann seems to have been his student; see the Responsa §250; and likewise R. Ḥayyim of Augsburg, see §174, and R. Isaac of Oberweil⚠20, see §108. And you will find in his responsa many more sages…
-- **Our note now:** Printed so; place uncertain, rendered 'Oberweil'.
+- **Hebrew:** משוטינווערא
+- **Our English:** …man of Erfurt seems to have been his student, and there are questions from him in the *Minhagim*; see the Laws of Rosh Hashanah; and he copied glosses on some words in the prayers of Rosh Ḥodesh and the Day of Atonement and handed them to R. Zalman of St. Goar⚠20, who was the arranger of the *Minhagim* and also a student of…
+- **Our note now:** Printed so; the compiler of *Minhagei Maharil* is known as R. Zalman of St. Goar; the print is unclear.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=4) · [reader](https://openseforim.org/weiss/part-140.html#n20)
 
-#### P140-23 (vol. 5, p. 244; Weiss's note 7)
+#### P140-21 (vol. 5, p. 242; Weiss's note 5)
 
-- **Hebrew:** ר"ג
-- **Our English:** …hall mention here a few of the great men of the generation who asked him on a matter of halakhah: R. Zalman ha-Kohen of Nuremberg, in many places, and we mentioned him in note 5. R. Nathan, to whom Mahariv wrote “our master and our teacher” (§4); §§78, 85, 203⚠23 (§138). R. Abraham ha-Kohen, in many places, and it seems tha…
-- **Our note now:** Printed so; above (p. 244) Weiss counts 193 items in Mahariv's responsa, so §203 cannot be right; perhaps ק"ג (103).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=6) · [reader](https://openseforim.org/weiss/part-140.html#n23)
+- **Hebrew:** אורווילא
+- **Our English:** …nement and handed them to R. Zalman of St. Goar⚠20, who was the arranger of the *Minhagim* and also a student of Maharil. R. Seligmann seems to have been his student; see the Responsa §250; and likewise R. Ḥayyim of Augsburg, see §174, and R. Isaac of Oberweil⚠21, see §108. And you will find in his responsa many more sages…
+- **Our note now:** Printed so; place uncertain, rendered 'Oberweil'.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=4) · [reader](https://openseforim.org/weiss/part-140.html#n21)
 
 #### P140-24 (vol. 5, p. 244; Weiss's note 7)
 
-- **Hebrew:** מהר"ר דוד ודנק
-- **Our English:** …pears that his residence was in Schweidnitz, and it seems that this is the well-known R. David Schweidnitz, one of the great men of Silesia, whom Mahari Bruna (Responsa §§73, 281) called “my teacher and master.” And at that time there was also R. David Wardeck⚠24 in Nuremberg, and the brotherhood⚠25 of his companion R. Davi…
-- **Our note now:** Name printed so (letter-spaced); the form is uncertain.
+- **Hebrew:** ר"ג
+- **Our English:** …hall mention here a few of the great men of the generation who asked him on a matter of halakhah: R. Zalman ha-Kohen of Nuremberg, in many places, and we mentioned him in note 5. R. Nathan, to whom Mahariv wrote “our master and our teacher” (§4); §§78, 85, 203⚠24 (§138). R. Abraham ha-Kohen, in many places, and it seems tha…
+- **Our note now:** Printed so; above (p. 244) Weiss counts 193 items in Mahariv's responsa, so §203 cannot be right; perhaps ק"ג (103).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=6) · [reader](https://openseforim.org/weiss/part-140.html#n24)
 
 #### P140-25 (vol. 5, p. 244; Weiss's note 7)
 
-- **Hebrew:** ואחות מרעהו
-- **Our English:** …idnitz, and it seems that this is the well-known R. David Schweidnitz, one of the great men of Silesia, whom Mahari Bruna (Responsa §§73, 281) called “my teacher and master.” And at that time there was also R. David Wardeck⚠24 in Nuremberg, and the brotherhood⚠25 of his companion R. David Sprintz, and in the year (5)229 [14…
-- **Our note now:** Printed so; perhaps for ואחוה 'and in brotherhood with'.
+- **Hebrew:** מהר"ר דוד ודנק
+- **Our English:** …pears that his residence was in Schweidnitz, and it seems that this is the well-known R. David Schweidnitz, one of the great men of Silesia, whom Mahari Bruna (Responsa §§73, 281) called “my teacher and master.” And at that time there was also R. David Wardeck⚠25 in Nuremberg, and the brotherhood⚠26 of his companion R. Davi…
+- **Our note now:** Name printed so (letter-spaced); the form is uncertain.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=6) · [reader](https://openseforim.org/weiss/part-140.html#n25)
 
 #### P140-26 (vol. 5, p. 244; Weiss's note 7)
 
-- **Hebrew:** סי' רע"ז
-- **Our English:** …v brings without further detail. One of the greatest of the questioners was R. Peretz (in many places), and he is without doubt the same R. P. who imposed the punishment of a ban on R. A. Passa for having protested against R. Elijah of Prague; see Mahariv §277⚠26. And many more like these in all the communities of Ashkenaz,…
-- **Our note now:** Printed so; above the 193 items of Mahariv's responsa; perhaps another collection or a misprint.
+- **Hebrew:** ואחות מרעהו
+- **Our English:** …idnitz, and it seems that this is the well-known R. David Schweidnitz, one of the great men of Silesia, whom Mahari Bruna (Responsa §§73, 281) called “my teacher and master.” And at that time there was also R. David Wardeck⚠25 in Nuremberg, and the brotherhood⚠26 of his companion R. David Sprintz, and in the year (5)229 [14…
+- **Our note now:** Printed so; perhaps for ואחוה 'and in brotherhood with'.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=6) · [reader](https://openseforim.org/weiss/part-140.html#n26)
 
-#### P140-27 (vol. 5, p. 247; Weiss's note 10)
+#### P140-27 (vol. 5, p. 244; Weiss's note 7)
+
+- **Hebrew:** סי' רע"ז
+- **Our English:** …v brings without further detail. One of the greatest of the questioners was R. Peretz (in many places), and he is without doubt the same R. P. who imposed the punishment of a ban on R. A. Passa for having protested against R. Elijah of Prague; see Mahariv §277⚠27. And many more like these in all the communities of Ashkenaz,…
+- **Our note now:** Printed so; above the 193 items of Mahariv's responsa; perhaps another collection or a misprint.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=6) · [reader](https://openseforim.org/weiss/part-140.html#n27)
+
+#### P140-28 (vol. 5, p. 247; Weiss's note 10)
 
 - **Hebrew:** סי' ע"ם
-- **Our English:** v5_13_09:10) Perhaps this R. Elijah, who commanded him to write the year (5)256 [1496 CE] in a get, is R. Elijah of Prague, who discussed matters with Mahari Bruna; see his Responsa §ʿ"m⚠27 and §166; and he is found in many places in the *Pesakim u-Kh…
+- **Our English:** v5_13_09:10) Perhaps this R. Elijah, who commanded him to write the year (5)256 [1496 CE] in a get, is R. Elijah of Prague, who discussed matters with Mahari Bruna; see his Responsa §ʿ"m⚠28 and §166; and he is found in many places in the *Pesakim u-Kh…
 - **Our note now:** Printed so (ע"ם, not a number); perhaps a misprint for ע"ט (79) or ש"ם; left as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=9) · [reader](https://openseforim.org/weiss/part-140.html#n27)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=9) · [reader](https://openseforim.org/weiss/part-140.html#n28)
 
 
 ### Part 141: Chapter Twenty-Five: Rabbi Isserlein of Neustadt and Mahari Bruna (vol. 5)
-
-#### P141-3 (vol. 5, p. 251; row 6)
-
-- **Hebrew:** עד שמהרי"א פשעו בפניו יענה לאמר
-- **Our English:** …ons for his own gain, and did not refrain from attaining his extortion through the power of the government, and he made them fear that if they did not do his will he would hand them over to the government; until Mahari'a, [setting] his transgression before him⚠3, answers saying: "Withdraw your hand from such things, and ma…
-- **Our note now:** Printed so (clear); the sense of פשעו בפניו is uncertain: 'his transgression to his face', i.e. rebuking him to his face.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=13) · [reader](https://openseforim.org/weiss/part-141.html#n3)
 
 #### P141-4 (vol. 5, p. 253; row 8)
 
@@ -865,7 +802,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** מה שתלה היראתי בהרמב"ם
 - **Our English:** v5_13_14:4) As for what the Yerati⚠15 attributed to Maimonides, writing that it appears from his wo…
-- **Our note now:** Printed היראתי (clear); the subject is the author of the responsum (R. Israel Isserlein, Pesakim §96); the word may be a misprint. Literal rendering kept.
+- **Our note now:** Printed היראתי (clear); the subject is the author of the responsum, Terumat ha-Deshen, Pesakim §96 (Sefaria text on disk, Part II §96: 'אין כאן רק איסור עשה דתמים תהיה כדכתב רמב"ם... נראה מדבריו דאין איסור ממש קאמר'); the word may be a misprint. Literal rendering kept.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=14) · [reader](https://openseforim.org/weiss/part-141.html#n15)
 
 #### P141-16 (vol. 5, p. 253; Weiss's note 5)
@@ -894,28 +831,8 @@ refer to it, and keep the question id (e.g. **P38-4**).
 ## C. Identifications and history: people, books, places, events, and Weiss's historical claims
 
 
-### Part 140: Chapter Twenty-Two: Maharil and Mahari Weil and their contemporaries (vol. 5)
-
-#### P140-14 (vol. 5, p. 239; Weiss's note 2)
-
-- **Hebrew:** והקשה אליו דודו מהרי"ג
-- **Our English:** …also had an “uncle by the name of R. Jacob Gillenhausen,” on the basis of what he found in the *Minhagim* at the beginning of the laws of Ḥanukkah, on the matter of “all the turnings that you turn” etc. with regard to the Ḥanukkah lamp: “and his uncle Mahari"g⚠14 raised the difficulty to him: whence is this? and he answered…
-- **Our note now:** The Hebrew can be read either way ('his uncle raised to Mahari"g' or 'Mahari"g raised to his uncle'); Weiss's point is that Maharil (Jacob ha-Levi) was the uncle and Mahari"g the nephew.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_01.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=1) · [reader](https://openseforim.org/weiss/part-140.html#n14)
-
-
 
 ## D. Sense: phrases whose meaning or construction is uncertain
-
-
-### Part 131: Chapter Fourteen: R. Ḥasdai Crescas and R. Isaac ben Sheshet Perfet (vol. 5)
-
-#### P131-7 (vol. 5, p. 147; row 9)
-
-- **Hebrew:** דכאו מאשר חפצתי צדקו
-- **Our English:** …truth. He spoke truth in his heart [Psalms 15:2] and acknowledged the truth. In a letter that he wrote to R. Shem Tov ha-Levi in Bougie in the Maghreb [he said]: “Although, for what R. Duran did to me, I would have wished more to crush him than to justify him⚠7, with all this I shall not make my Torah a falsehood ... for…
-- **Our note now:** Wording from Isaiah 53:10 and Job 33:32; rendering of the quotation's sense uncertain.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_08_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume508.pdf#page=20) · [reader](https://openseforim.org/weiss/part-131.html#n7)
 
 
 ### Part 132: Chapter Fifteen: The sages in the time of the Rivash (vol. 5)
@@ -926,13 +843,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** …law and judgment [cf. Esther 1:13] and to support them according to his strength; and the far ones who come from the north have become near ... and my tongue all the day will speak their praise [cf. Psalms 35:28] ... and when he plans a wall of iron to fortify⚠11 with the honor of its students, he will speak at length even…
 - **Our note now:** Quoted florid phrase, unclear; rendered literally.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_09_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume509.pdf#page=7) · [reader](https://openseforim.org/weiss/part-132.html#n11)
-
-#### P132-14 (vol. 5, p. 157; row 9)
-
-- **Hebrew:** שניהם חיו ופעלו גם רבו בולינציה
-- **Our English:** …indeed elected to be one of the *mukdamim*, but the head over them was always R. Amram. These are the fragments of the history of two sages, each of whom rose in his wisdom according to his own way; both lived and worked, and both served as rabbis⚠14, in Valencia — gleaned and gathered from hints in the words o…
-- **Our note now:** Read גם רבו as 'and also served as rabbis'; it could also mean 'and also grew great'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_09_08.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume509.pdf#page=8) · [reader](https://openseforim.org/weiss/part-132.html#n14)
 
 #### P132-18 (vol. 5, p. 158; row 11)
 

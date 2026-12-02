@@ -25,7 +25,7 @@
   },
   "7": {
     "he": "את שלמה שלי\"ט",
-    "note": "Printed שלי\"ט, as on p. 105 (unit 422); the manuscript reads שלמה פטיט, Solomon Petit."
+    "note": "Printed שלי\"ט; Weiss's שליט of p. 22 (from the Leipzig edition of this letter); the manuscript reads שלמה פטיט, Solomon Petit (see the note on p. 22)."
   },
   "8": {
     "he": "ולגזור בעורו של ס' מ\"נ",
@@ -33,11 +33,11 @@
   },
   "9": {
     "he": "ולפי ספור ד\"ה",
-    "note": "Abbreviation kept as printed; perhaps דברי הימים (a chronicle) or a misprint for ר\"ה (R. Hillel). Not resolved."
+    "note": "Page file ד\"ה; in the scan the first letter may be ר (ד and ר are hard to part in this small type). Read ר\"ה, R. Hillel: the note opens with his letter (מאגרת ר' הלל הנ\"ל) and tells Solomon's mission from it; no chronicle (דברי הימים) is named."
   },
   "10": {
-    "he": "הנדפס בליפסיא תרל\"א",
-    "note": "Kept as printed. The Iggerot Kena'ot on disk (Sefaria, Iggerot HaRambam) are from Kovetz Teshuvot ha-Rambam, Leipzig 1859 (תרי\"ט); תרל\"א may be a misprint."
+    "he": "הנדפס בליפסיא תרכ\"א",
+    "note": "Printed תרכ\"א (scan; the page file had תרל\"א), the year Weiss gives this book also on p. 21 (לפסיא תרכ\"א) and p. 103 (ליפסיא תרכ\"א). The Iggerot Kena'ot on disk (Sefaria, Iggerot HaRambam) are from Kovetz Teshuvot ha-Rambam, Leipzig 1859 (תרי\"ט), so (5)621 [1861] is not its title year. GPT reports (from T. R. Marvin's dissertation) that the letters on Solomon Petit are at fol. 23a ff. of that edition; not checked."
   },
   "11": {
     "he": "היא באנגולעש",

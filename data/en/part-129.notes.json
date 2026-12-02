@@ -53,7 +53,7 @@
   },
   "14": {
     "he": "בח\"מ סי' פ\"ז",
-    "note": "Printed פ\"ז (clear). The laws of the release of debts in the Tur are in Ḥoshen Mishpat §67, so this may be a misprint for ס\"ז (not checked on disk)."
+    "note": "Printed פ\"ז (clear). The passage on the year of release (according to Ri in (50)88, according to Rashi in (50)89) stands in Tur Ḥoshen Mishpat §67 (Sefaria text on disk), not in §87; פ\"ז is a misprint for ס\"ז. The date (50)89 for Rashi is kept: it is what the Tur text on disk prints; Perishah on §67 (Sefaria text on disk) reads 'לרש\"י בשנת פ\"ז' and says some printings have פ\"ט here and in Yoreh De'ah §331, a misprint. Weiss follows those printings."
   },
   "15": {
     "he": "וכ\"כ בקוה\"ד",
@@ -61,11 +61,11 @@
   },
   "16": {
     "he": "ותחלת או\"ח ותחלת י\"ד מן השני",
-    "note": "Printed so (clear); Oraḥ Ḥayyim is named twice, so one of the two may be a misprint for another part."
+    "note": "Printed so (clear), and right: most of Oraḥ Ḥayyim from the first commentator (Aboab), the beginning of Oraḥ Ḥayyim and of Yoreh De'ah from the second (ibn Ḥabib); the two commentaries overlapped. Kept."
   },
   "17": {
-    "he": "שנת ד' תכ\"י",
-    "note": "Print unclear (תכ\"י or חכ\"י); read as year 4, p. 430."
+    "he": "שנת ד' הכ\"י",
+    "note": "Printed הכ\"י (the page file had תכ\"י): in the enlarged scan the first letter has no foot of ת and has the form of ה in הטורים and הו\"ל on the same line. הכ\"י = 'the manuscript', subject of אשר ממנו העתיק מלא טעיות; there is no page number."
   },
   "18": {
     "he": "ותזהר שתקרא",
@@ -93,6 +93,6 @@
   },
   "24": {
     "he": "ועדיין אולי.",
-    "note": "Printed so, ending with a full stop; the sentence seems cut short ('the matter is still open, perhaps')."
+    "note": "Printed ועדיין אולי. (full stop): nothing is lost; Weiss's reservation on Zunz's attribution, 'and it is still [only] a perhaps'."
   }
 }

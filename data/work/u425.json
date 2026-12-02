@@ -85,7 +85,7 @@
    "notes": {
     "1": {
      "he": "בח\"מ סי' פ\"ז",
-     "note": "Printed פ\"ז (clear). The laws of the release of debts in the Tur are in Ḥoshen Mishpat §67, so this may be a misprint for ס\"ז (not checked on disk)."
+     "note": "Printed פ\"ז (clear). The passage on the year of release (according to Ri in (50)88, according to Rashi in (50)89) stands in Tur Ḥoshen Mishpat §67 (Sefaria text on disk), not in §87; פ\"ז is a misprint for ס\"ז. The date (50)89 for Rashi is kept: it is what the Tur text on disk prints; Perishah on §67 (Sefaria text on disk) reads 'לרש\"י בשנת פ\"ז' and says some printings have פ\"ט here and in Yoreh De'ah §331, a misprint. Weiss follows those printings."
     },
     "2": {
      "he": "וכ\"כ בקוה\"ד",
@@ -106,18 +106,18 @@
    "notes": {
     "1": {
      "he": "ותחלת או\"ח ותחלת י\"ד מן השני",
-     "note": "Printed so (clear); Oraḥ Ḥayyim is named twice, so one of the two may be a misprint for another part."
+     "note": "Printed so (clear), and right: most of Oraḥ Ḥayyim from the first commentator (Aboab), the beginning of Oraḥ Ḥayyim and of Yoreh De'ah from the second (ibn Ḥabib); the two commentaries overlapped. Kept."
     }
    }
   },
   {
    "page": "v5_07_13",
    "n": "4",
-   "en": "The testament of R. Jacob, the author of the *Turim*, was published by the scholar R. Shneur Zalman Schechter in *Beit Talmud*, year 4, [p.] 430⚠1; the copy from which he copied it was full of errors that corrupt the sense, and the publisher corrected a few corruptions. And one may add: already at the head of the piece, \"The admonition of R. Jacob ben Rosh to his sons\", it seems to me that one should read \"to his son\" instead of \"to his sons\", for in the whole testament he speaks in the singular, as one speaking to one son. At the end of the testament he wrote: \"And be careful in the study of Torah for its own sake, so that you may know the commandments and guard yourself from transgressions, *ve-khe-she-tizkor* [and when you remember] by them the people of your generation, for through our sins the Torah will be forgotten from us\"; the word *ve-khe-she-tizkor* is a scribal error, and one should read *ve-she-tokhaḥ* [and that you rebuke]. And so one should emend afterwards where he wrote \"and your Torah will endure, *ve-tizzaher*⚠2 that you read\": one should read *ve-tizkeh* [and you will merit].",
+   "en": "The testament of R. Jacob, the author of the *Turim*, was published by the scholar R. Shneur Zalman Schechter in *Beit Talmud*, year 4; the manuscript⚠1 from which he copied it was full of errors that corrupt the sense, and the publisher corrected a few corruptions. And one may add: already at the head of the piece, \"The admonition of R. Jacob ben Rosh to his sons\", it seems to me that one should read \"to his son\" instead of \"to his sons\", for in the whole testament he speaks in the singular, as one speaking to one son. At the end of the testament he wrote: \"And be careful in the study of Torah for its own sake, so that you may know the commandments and guard yourself from transgressions, *ve-khe-she-tizkor* [and when you remember] by them the people of your generation, for through our sins the Torah will be forgotten from us\"; the word *ve-khe-she-tizkor* is a scribal error, and one should read *ve-she-tokhaḥ* [and that you rebuke]. And so one should emend afterwards where he wrote \"and your Torah will endure, *ve-tizzaher*⚠2 that you read\": one should read *ve-tizkeh* [and you will merit].",
    "notes": {
     "1": {
-     "he": "שנת ד' תכ\"י",
-     "note": "Print unclear (תכ\"י or חכ\"י); read as year 4, p. 430."
+     "he": "שנת ד' הכ\"י",
+     "note": "Printed הכ\"י (the page file had תכ\"י): in the enlarged scan the first letter has no foot of ת and has the form of ה in הטורים and הו\"ל on the same line. הכ\"י = 'the manuscript', subject of אשר ממנו העתיק מלא טעיות; there is no page number."
     },
     "2": {
      "he": "ותזהר שתקרא",

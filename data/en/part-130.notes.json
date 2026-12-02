@@ -1,11 +1,11 @@
 {
   "1": {
     "he": "וכה אמר עם הספר",
-    "note": "Printed עם הספר (clear); read as על הספר, 'on the book' (or בעל הספר?). The quotation is from the Maggid Mishneh's introduction to the Book of Seasons."
+    "note": "Printed עם הספר (clear), kept: the phrase of Esther 9:25, אמר עם הספר, 'he commanded by letter' (Sefaria text on disk), used for a written statement. The quotation is from the Maggid Mishneh's introduction to the Book of Seasons."
   },
   "2": {
     "he": "(הל' יו\"ט הי\"ב)",
-    "note": "Printed so: the chapter number of the Laws of Yom Tov is missing."
+    "note": "Printed הי\"ב with no chapter number. The passage (אין אומרין למי שלא ראה את החדש יבא ויעיד אלא למי שראה את החדש, on the reading רבינו ז\"ל ראה) is the Maggid Mishneh on Hilkhot Yom Tov 2:12 (Sefaria text on disk), so read פ\"ב הי\"ב."
   },
   "3": {
     "he": "יען כי אצל הרמב\"ם היה הרי\"ף איתן ההוראה",
@@ -45,6 +45,6 @@
   },
   "12": {
     "he": "עם הוספת ז\"ל הכ\"ם",
-    "note": "The last abbreviation is unclear in the print (הכ\"ם, perhaps בכ\"מ 'in several places'); left out of the English."
+    "note": "Printed ז\"ל הכ\"ם (scan). הכ\"ם = הריני כפרת משכבו, the formula used within twelve months of a father's death (Kiddushin 31b, (Sefaria text on disk)); hence Atlas's inference that the Ran had died shortly before."
   }
 }

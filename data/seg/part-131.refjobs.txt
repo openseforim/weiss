@@ -1,11 +1,2 @@
 # Part 131: oversized pairs. Answer in part-131.refine.txt, one line per job:
 #   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
-
-======== J1  (u6, 4 E)
-Hebrew:
-הם לא נתנו דופי בפהילוסופיא כי אם בעוסקים בה ותועים מדרך התורה אבל הוא נלחם בפהילוסופיא עצמה בדרך פהילוסופיא, הוא מכזיב מופתיה ומראה שעל כלם יש תשובה, והדרך הזה יותר נאות להסיר מאחריה מכל החרמות, ואמת הדבר כי גם בחלק השני „נר מצוה" אשר חשב לעשות היה מעמד זמנו נגד עיניו, והיתה דעתו כי אין טוב רק להשיב את דרך הדרישה בתורה על איתנה הראשון אשר היה לה מימי קדם, וכל תלונתו על הרמב"ם היתה כי מה שבמשנה תורה חתם תורה בלמודים וחשב כי הוא כלל התורה ולצדו אין צורך לספר אחר דומה מעט בעיניו לבטול תורה, ולבבו יחשב אם בכל עת לא יעשה כן בישראל לרפות ידים מן הלמוד במקורי התורה שבעל פה, בעתות הרעות ההן ראוי עוד יותר להחזיק את התורה ללמוד וללמד כימים הראשונים ולהשיבה על כנה כקדם. 
-
-E1: They found no fault in philosophy, but only in those who occupied themselves with it and strayed from the way of the Torah; but he fought philosophy itself by way of philosophy: he refutes its proofs and shows that there is an answer to all of them; and this way is more suitable than all the bans for turning [people] away from it.
-E2: And the truth of the matter is that in the second part too, *Ner Miẓvah*, which he planned to make, the situation of his time was before his eyes.
-E3: His opinion was that there is nothing good but to restore the way of expounding the Torah to its first strength [cf. Exodus 14:27], which it had had since days of old.
-E4: And his whole complaint against Maimonides was that his sealing up the Torah among the disciples [cf. Isaiah 8:16] in the *Mishneh Torah*, and his thinking that it is the sum of the Torah and that beside it there is no need for another book, seemed to him a little like a neglect of Torah; and his heart reasoned: if at all times such a thing should not be done in Israel, to slacken the hands from the study of the sources of the Oral Torah, then in those evil times it was all the more fitting to strengthen the Torah, to learn and to teach as in the first days, and to restore it to its place as of old.
