@@ -1,7 +1,7 @@
 {
   "1": {
     "he": "אין אנו מחזירין לקבל",
-    "note": "Printed מחזירין (clear in the image); probably for מחויבין, 'obliged'. Literally 'we do not go back to accept'."
+    "note": "Printed מחזירין (clear in the image), as in Teshuvot ha-Rosh 100:2: 'ואין אנו מחזירין לקבל הלכה למשה מסיני שכתב המחבר' (checked on the Sefaria text); Weiss quotes his source exactly. Rendered by the sense, 'we are not obliged', as the next words there show: 'היינו צריכים לקבלם'."
   },
   "2": {
     "he": "לא רב את מריביו",
@@ -13,7 +13,7 @@
   },
   "4": {
     "he": "שהיתה דת ה' ירושה להם",
-    "note": "The print is unclear (looks like דת רה); read דת ה', 'the law of the Lord'."
+    "note": "The print is unclear (looks like דת רה); read דת ה', 'the law of the Lord'. Teshuvot ha-Rosh 20:20 has 'שהיתה התורה ירושה להם מאבותיהם מימות החרבן' (checked on the Sefaria text): Weiss gives the sense, not the words."
   },
   "5": {
     "he": "אשר היה לחם האורים והתומים",
@@ -21,7 +21,7 @@
   },
   "6": {
     "he": "ואמר עוד: כי מא האות והמופת",
-    "note": "Printed מא (clear in the scan); read perhaps as היא, 'that it is the sign and the proof'."
+    "note": "Printed מא (clear in the scan); read בא: Teshuvot ha-Rosh 55:9 has 'כי בא האות והמופת להדיח האדם מיראת השם ותורתו' (checked on the Sefaria text), after Deuteronomy 13:3, ובא האות והמופת."
   },
   "7": {
     "he": "לעשות אות ומופת וגזירות ומשלים",
@@ -45,11 +45,11 @@
   },
   "12": {
     "he": "לכלים פ\"י",
-    "note": "In the Mishnah text on disk, Kelim has 'the House of Hillel retracted to rule like the House of Shammai' at 9:2, not in chapter 10; perhaps פ\"ט."
+    "note": "Kelim 10:1 is right: Melekhet Shelomo there says the mishnah was taught 'לאחר חזרה שחזרו ב\"ה להורות כדברי ב\"ש' and has 'וזה מוסר גדול שמן הראוי לכל אדם להחמיר', and cites the Rosh (or-breslev.co.il, מלאכת שלמה על משנה כלים, פרק י, משנה א). The retraction itself is in Mishnah 9:2."
   },
   "13": {
     "he": "שב\"ש אוסרין",
-    "note": "Teshuvot ha-Rosh 2:8 (checked on Sefaria): the Rosh cites R. Tam against Alfasi on the linen tallit, on Rashi's reading of 'סדין בציצית ב\"ש פוטרין' — Beit Shammai. So ב\"ש = Beit Shammai."
+    "note": "Teshuvot ha-Rosh 2:8 (checked on Sefaria): 'אבל בנדון זה אין כאן תקנה אלא ב\"ש אוסרין משום גזירה וכיון דהשתא לא שייכא הך גזירה שרי ממילא'; ב\"ש = Beit Shammai."
   },
   "14": {
     "he": "ברשימתו הנ\"ל",

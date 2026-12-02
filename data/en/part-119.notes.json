@@ -1,7 +1,7 @@
 {
   "1": {
     "he": "ר' הלל מפיררה",
-    "note": "Printed מפיררה (Ferrara?). The letter is 'אגרת ר' הלל החסיד אל ר' יצחק הרופא' in Iggerot Kena'ot in Sefaria's Iggerot HaRambam (from Kovetz Teshuvot ha-Rambam, Leipzig 1859) (§65–71); §71 has 'וכל מי שפער פיו נגדו קיבל דין שמים עליו'. Its author is known as R. Hillel ben Samuel of Verona; the heading there names no town. Given as printed."
+    "note": "Printed מפיררה. The letter is 'אגרת ר' הלל החסיד אל ר' יצחק הרופא' in Iggerot Kena'ot in Sefaria's Iggerot HaRambam (from Kovetz Teshuvot ha-Rambam, Leipzig 1859) (§65–71); §71 has 'וכל מי שפער פיו נגדו קיבל דין שמים עליו'. Its author is known as R. Hillel ben Samuel of Verona; the heading names no town. In §69 Hillel writes that he lives in Forlì (הנני גר בעיר פורלין) and that Solomon of Ashkenaz came to Ferrara (בפררא). Weiss places Hillel in Ferrara also on p. 103 (ומצאנוהו גם בפיררה). Given as printed."
   },
   "2": {
     "he": "באגרות קנאות לפסיא תרכ\"א",
@@ -16,50 +16,54 @@
     "note": "Printed איני ('I do not'); the saying (Bava Kamma 60a) has אינו, 'it does not distinguish'. Translated as אינו."
   },
   "5": {
+    "he": "את הקנאי שלמה שליט",
+    "note": "Printed שליט here and in n. 3 (p. 105: שלי\"ט), as in the Leipzig 1859 edition of R. Hillel's letter to R. Isaac the physician (Sefaria, Iggerot Kena'ot §69: 'אחד מאשכנז שמו שלמה שליט'). The manuscript of the letter, London Beth Din MS 28, fol. 102b, reads 'אחד מאשכנז שמו שלמה פטיט' (Yad Ben-Zvi, Sefer ha-Yishuv III, Acre no. 49: ybz.org.il/wp-content/uploads/2021/11/עכו-41-50.pdf): Solomon Petit, the zealot against Maimonides who went to Acre. Given as Solomon Petit."
+  },
+  "6": {
     "he": "כי רמו עיניו והביט נפלאות",
     "note": "Printed רמו ('were lifted up'), clear in the scan; the echo of Psalms 119:18 (גל עיני) suggests 'his eyes were opened'. Translated as printed."
   },
-  "6": {
+  "7": {
     "he": "וסוף וקנין",
     "note": "Printed וקנין, clear; 'possession' is uncertain in this list (perhaps for בנין, 'structure'). Quoted from the Roke'aḥ, not checked."
   },
-  "7": {
+  "8": {
     "he": "וכבר מצאני",
     "note": "Printed מצאני (clear), probably for מצאנו ('we have found'); also at v5_03_09:4."
   },
-  "8": {
+  "9": {
     "he": "מצאו און להם",
     "note": "און as in Hosea 12:9 ('wealth, strength'): they found support for themselves."
   },
-  "9": {
+  "10": {
     "he": "כלים או מלבושים",
     "note": "The print is broken (looks like א:); read או ('or')."
   },
-  "10": {
+  "11": {
     "he": "תלוים בהשלשלות",
     "note": "Printed בהשלשלות; read as בהשתלשלות ('development')."
   },
-  "11": {
+  "12": {
     "he": "מתלמידי הרמב\"ן והרשב\"א מכללם אחזו בה",
     "note": "Read as 'of the disciples of Naḥmanides, and Rashba among them' (Rashba was Naḥmanides' disciple); the subject 'many' is implied."
   },
-  "12": {
+  "13": {
     "he": "דבר א' כתב מעט",
     "note": "Printed דבר א'; read 'one word' (דבר אחד), i.e. 'a word or a little'."
   },
-  "13": {
+  "14": {
     "he": "המתרחקים ממנה 6)",
     "note": "The call figure is faint in the scan (only a trace after ממנה); placed here because note 6 fits this sentence."
   },
-  "14": {
+  "15": {
     "he": "וכמה עוורי השכל",
     "note": "The last letter of the first word is unclear in the print (עוורו or עוורי); read עוורי, \"blind of intellect\"."
   },
-  "15": {
-    "he": "וע' קנת חכמה",
-    "note": "Print unclear: קנת or קנה חכמה; read קנת חכמה."
-  },
   "16": {
+    "he": "וע' קנת חכמה",
+    "note": "Print unclear: קנת or קנה חכמה. *Shem ha-Gedolim* (Books, letter ק) has no entry קנת חכמה: §71 קנה (the *Sefer ha-Kanah*), §72 קנה בינה (ascribed to Kanah ben Avigdor), §73 קנה חכמה (sermons of R. Leib Pukhovitser; he.wikisource.org, שם הגדולים (קרענגיל)/חלק ב/ק). Read קנה חכמה; that entry is not on the *Kanah*, so §72 קנה בינה may be meant."
+  },
+  "17": {
     "he": "בדף מ\"ח ע\"ב",
     "note": "The second letter is unclear in the print (מ\"ח or מ\"ת); read מ\"ח, fol. 48b."
   }

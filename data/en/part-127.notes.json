@@ -1,81 +1,73 @@
 {
   "1": {
-    "he": "דברי חכמה והי מעריה",
-    "note": "Printed והי מעריה (clear); the phrase is unclear, probably a misprint. Rendered by sense 'and its exponents'."
-  },
-  "2": {
     "he": "ש\"ג סנהדרין פ\"ו",
     "note": "Printed פ\"ו; the Talmud's discussion of divination (nihush) is in Sanhedrin ch. 7 (65b–66a), so ch. 7 may be meant. Kept as printed."
   },
-  "3": {
+  "2": {
     "he": "אשר על כן קרא את רבי יהודה אחי השני",
     "note": "Printed so: Weiss takes 'my second brother' (a kinsman of the second degree) as the term for an uncle; R. Benjamin's other son R. Zedekiah is called 'his second brother' in the next sentence. Rendered literally."
   },
-  "4": {
+  "3": {
     "he": "ובהיותו בורר לו דרך קצרה",
     "note": "The print looks like בורה; read as בורר, 'because he chose'."
   },
-  "5": {
+  "4": {
     "he": "(שיר בכ\"י האלברשטאמם)",
     "note": "Printed so; perhaps a rhymed preface found in a manuscript owned by S. J. Halberstam. Rendered literally."
   },
-  "6": {
+  "5": {
     "he": "להיות מצרי עין",
     "note": "Printed מצרי עין (clear in the scan); read as צרי עין, 'narrow-eyed'."
   },
-  "7": {
+  "6": {
     "he": "אבל רע עליני המעשה",
     "note": "Printed עליני; read as עלי, 'the matter is grievous to me' [cf. Ecclesiastes 2:17]."
   },
-  "8": {
+  "7": {
     "he": "לר' ישמעאל ב\"א",
     "note": "Printed ב\"א; read as בן אלישע, 'ben Elisha' (perhaps ב\"ג, the High Priest)."
   },
-  "9": {
+  "8": {
     "he": "באוצר נחמד ח\"ב מכתב ט\"ו",
     "note": "Printed ט\"ו; footnote 21 gives Kirchheim's letter as סי' מ\"ו. Kept as printed."
   },
-  "10": {
-    "he": "ומצאנוהו גם בפיררה",
-    "note": "Printed בפיררה (letters unclear in the scan); read as Ferrara."
-  },
-  "11": {
+  "9": {
     "he": "שהן מלין תפילין כלי מלח ותבלין",
     "note": "Printed תפילין; read as תפלין, 'insipid words' (cf. Job 6:6)."
   },
-  "12": {
+  "10": {
     "he": "שלמה שלי\"ט מאשכנז",
-    "note": "Printed שלי\"ט; kept as printed, perhaps a surname or an abbreviation."
+    "note": "Printed שלי\"ט; Weiss's שליט of p. 22 (from the Leipzig edition of this letter); the manuscript reads שלמה פטיט, Solomon Petit (see the note on p. 22)."
   },
-  "13": {
+  "11": {
     "he": "צד 109",
-    "note": "The first digit is damaged in the print (?09); 109 or 309."
+    "note": "The first digit is damaged in the print (?09). Weiss's R. Isaiah the Elder is in vol. 4, pp. 274–276 (index to vol. 4: ישעיה מטרני הזקן 276—274; p. 274: רבנו ישעיה ב\"ר מלי מטרני המכונה הזקן); the printed figure does not fit these pages."
   },
-  "14": {
+  "12": {
     "he": "סמני",
     "note": "The print looks like במני; read סמני ('signs') by sense (ב/ס)."
   },
-  "15": {
+  "13": {
     "he": "כן הכלי מלת",
     "note": "Printed כן (clear), perhaps for כמו or בענין; the sense is 'namely'."
   },
-  "16": {
+  "14": {
     "he": "ועתה מאן ספין ומאן רקיע",
     "note": "An Aramaic idiom from Moed Katan 28a (מאן חשיב, מאן ספין, מאן רקיע, said of who counts as an important person); lit. 'who plasters and who beats flat', i.e. 'who could venture'; rendered literally."
   },
-  "17": {
+  "15": {
     "he": "לתת מקום למינים לרדות",
-    "note": "Printed לרדות ('to rule'); perhaps for לרדות in the sense 'to scoff' or for לטעות; rendered 'to hold sway'."
+    "note": "Printed לרדות. The phrase is Rashi's on Genesis 1:26: 'ויש מקום למינים לרדות' (checked on the Sefaria text): a wording that gives the heretics a hold for their objections."
   },
-  "18": {
+  "16": {
     "he": "בענין את מלאכי אשלח",
-    "note": "Quoted so; no verse reads exactly so. The nearest are Exodus 23:23 and 32:34 (מלאכי ילך לפניך) and Malachi 3:1 (הנני שלח מלאכי); Exodus 23:20 and 33:2 have מלאך. Not identified."
+    "note": "Quoted so; no verse reads exactly so. The verse meant is probably Exodus 23:20, הנה אנכי שלח מלאך לפניך (checked on the Sefaria text); Recanati on this verse (Mishpatim) says 'והמלאך הזה הוא מלאך הגואל' (or-breslev.co.il, רקנאטי על התורה, משפטים), the interpretation Weiss names."
   },
-  "19": {
+  "17": {
     "he": "באו\"נ ח\"ג מכתב ע'",
     "note": "The volume letter could be read ח\"נ or ח\"ג; read ח\"ג (vol. 3), and ע' as the number 70."
   },
-  "20": {
+  "18": {
     "he": "אין פה המקום להאריך",
     "note": "The word is blurred in the scan (OCR המכוה); read המקום."
   }

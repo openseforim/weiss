@@ -5,7 +5,7 @@
   },
   "2": {
     "he": "ענגדים",
-    "note": "So the print (clear in the image); probably for ענודים, 'bound, adorned'."
+    "note": "So the print (clear in the image); probably for ענודים, 'bound, adorned', as in Proverbs 6:21, ענדם על גרגרתך (checked on the Sefaria text)."
   },
   "3": {
     "he": "נגדה לכל העמים",
@@ -20,38 +20,34 @@
     "note": "The place or year of the edition is left blank in the print."
   },
   "6": {
-    "he": "הר\"ד ק\"מ",
-    "note": "Unclear in the scan; read הר\"ד ק\"מ, probably R. David Kaufmann."
-  },
-  "7": {
     "he": "וחילו",
     "note": "So the print (or ותלו); taken as \"and derived it.\""
   },
-  "8": {
+  "7": {
     "he": "הר\"ד ק\"מ",
     "note": "Blurred in the scan; read as the same friend as in note 1."
   },
-  "9": {
+  "8": {
     "he": "רס\"ח",
     "note": "Unclear in the scan: רס\"ח or רס\"ת; read רס\"ח (268)."
   },
-  "10": {
+  "9": {
     "he": "תתק\"ג",
     "note": "Unclear in the scan (it looks like התה\"ג); read תתק\"ג (903)."
   },
-  "11": {
+  "10": {
     "he": "בפסקי מהרי\"א",
     "note": "So the print; perhaps the *Pesakim* of R. Israel Isserlein (מהרא\"י)."
   },
-  "12": {
+  "11": {
     "he": "לשבש כל כך עברים",
     "note": "The first word of the last line is unclear (עברים / עבדים); read as עדים, \"witnesses.\""
   },
-  "13": {
+  "12": {
     "he": "ליתא אלא מהורתא כדאמרן",
-    "note": "So the print (מהורתא); perhaps for מהדורא, 'a recension'. What 'as we said' refers to is not clear."
+    "note": "Printed מהורתא (so in the scan); read מחוורתא, the Talmudic formula ליתא ... אלא מחוורתא כדאמרן, 'it is not there; rather, it is clear, as we said' (ח and ה are alike in this type): the two authors are not one person."
   },
-  "14": {
+  "13": {
     "he": "והגמיי'",
     "note": "Abbreviation as printed, read as הגהות מיימוני."
   }
