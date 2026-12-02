@@ -8,74 +8,66 @@
     "note": "Printed שלשת הקבלה; read *Shalshelet ha-Kabbalah* (שלשלת)."
   },
   "3": {
-    "he": "להעביר רעת הצדוקים",
-    "note": "printed רעת in Daat and RSL; perhaps a misprint for דעת, 'the opinion of the Sadducees'"
-  },
-  "4": {
     "he": "בן עכסאי",
     "note": "so printed; the translator is usually called Jacob ibn Abbasi (עבאסי); kept the printed form"
   },
-  "5": {
+  "4": {
     "he": "לשפות רפאות",
-    "note": "printed לשפית רפאית / לשפות רפאות (unclear letters); rendered 'to bring healing'"
+    "note": "RSL prints לשפית רפאית (the vav short, like a yod); read לשפות רפאות, \"to set on remedies\", with שפת as in 2 Kings 4:38, שפת הסיר, \"set on the pot\" ((checked on the Sefaria text)). Rendered \"to bring healing\"."
   },
-  "6": {
+  "5": {
     "he": "וחבר הלכות בשנת תתקל\"ו",
     "note": "the name of the laws is missing in print (Daat and RSL); from the sentence before, the Laws of the Sabbatical Year in the Book of Seeds"
   },
-  "7": {
+  "6": {
     "he": "תעלנה בתהו באותיות",
-    "note": "so printed in Daat and RSL; the phrase is unclear; rendered by sense"
+    "note": "Printed so in Daat and RSL. באותיות read as \"in the things to come\", after האתיות of Isaiah 41:23 ((checked on the Sefaria text)); תעלנה בתהו, \"would go up into chaos\", that is, come to nothing. The quotation that follows (\"that in times to come ...\") fits this sense."
   },
-  "8": {
+  "7": {
     "he": "ואין לך כל שאין כמוה חיה יותר מזה",
     "note": "so printed in Daat and RSL; the wording seems corrupt; rendered by sense"
   },
-  "9": {
+  "8": {
     "he": "לעשות דעותיה אם מנגדות עם יסודי החכמה, לדעות יחידים שאינן הלכה",
     "note": "Daat prints a damaged word that looks like דעוריה; RSL shows דעותיה. Read as 'to make its [the Gemara's] views, if they conflict with science, into views of individuals that are not halakhah'."
   },
-  "10": {
+  "9": {
     "he": "ר' שלמה ספורטה",
     "note": "Printed ספורטה (both scans); Saporta is the usual form of this family name. The person is not identified further here."
   },
-  "11": {
+  "10": {
     "he": "פאריז תרכ\"ה",
     "note": "The last letter of the year is unclear in both scans (ה or ח, 1865 or 1868); read תרכ\"ה with the OCR."
   },
-  "12": {
+  "11": {
     "he": "לנזיר פ\"ה מ\"ה",
     "note": "The chapter letter is unclear in both scans (ה or ח)."
   },
-  "13": {
+  "12": {
     "he": "צד 88",
     "note": "The figure is blurred in both scans (88 or 38)."
   },
-  "14": {
+  "13": {
     "he": "ושביעית פ\"ה מ\"ו",
     "note": "The phrase אילן שנפשח is in Shevi'it 4:6 in Sefaria's count; printed פ\"ה (5:6). Kept as printed."
   },
-  "15": {
+  "14": {
     "he": "המשגיעים בבני אדם",
     "note": "Weiss paraphrases Maimonides' Commentary on the Mishnah, Sotah 7:5 (7:6 on Sefaria), on the Tetragrammaton: the Hebrew text there reads כותבי הקמיעות והמשוגעים מבני אדם, \"the writers of amulets and the madmen among men\" (checked on the Sefaria text). Weiss's המשגיעים בבני אדם is rendered \"who drive people mad\"."
   },
-  "16": {
+  "15": {
     "he": "ששם ספ\"י",
     "note": "read as סוף פרק י, 'end of chapter 10'"
   },
-  "17": {
+  "16": {
     "he": "בשם רא\"ג",
     "note": "so in RSL (Daat blurred); the abbreviation is not resolved"
   },
-  "18": {
-    "he": "הר\"ר שזח\"ה",
-    "note": "kept as printed; probably S. Z. H. Halberstam"
-  },
-  "19": {
+  "17": {
     "he": "גזירות פ\"ד הי\"ד",
     "note": "The print looks like גזירות; there are no Hilkhot Gezerot, so read נזירות (Hilkhot Nezirut)."
   },
-  "20": {
+  "18": {
     "he": "הרמב\"ם מקורטבה",
     "note": "Printed so in both scans. Weiss follows Maimonides' responsum to the sages of Lunel on the order of the passages in the tefillin, as quoted in *Kesef Mishneh* on Hilkhot Tefillin 3:5: there the author of the treatise on tefillin that misled Maimonides is called \"R. Moses bar Maimon of Cordova\" (checked on the Sefaria text); Karo already asks whether this is a namesake or an error in the responsum."
   }

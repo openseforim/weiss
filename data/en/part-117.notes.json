@@ -9,11 +9,11 @@
   },
   "3": {
     "he": "יהודה הפסי",
-    "note": "Printed הפסי; perhaps Judah ha-Parsi (the Persian), the Karaite."
+    "note": "Printed הפסי, Karaite, 57. Judah the Persian (יהודה הפרסי), whom Weiss says the Karaites wrongly counted among their early sages, is discussed on p. 59; p. 57 names only Judah Hadassi. Read הפרסי, and probably 59."
   },
   "4": {
     "he": "יקר אבי רבו של רש\"י 378",
-    "note": "The text of the volume ends before p. 317; 378 is probably a misprint for 278. Kept as printed."
+    "note": "Printed 378 (both scans); the text of the volume ends before p. 317. P. 278 has the passage: רבנו יקר אבי רבנו יעקב רבו הזקן של רש\"י; read 278."
   },
   "5": {
     "he": "כלב בן שרגרי",
@@ -24,38 +24,34 @@
     "note": "Printed 89 after a gap: a digit has dropped out (a trace in RSL, nothing in Daat). Read 289: p. 289 is on the rules (כללים) in Rashi's commentary (note 19 there: כל מיני הכללים)."
   },
   "7": {
-    "he": "מגלת סתרים מרש\"ג",
-    "note": "As printed (Rav Sherira Gaon). *Megillat Setarim* is known as R. Nissim's (next entry); p. 153 is in the chapter on Rav Saadia, so מרס\"ג may be meant."
-  },
-  "8": {
     "he": "סורגו",
     "note": "So in the text, pp. 5–6: \"Mar Rav Mari, the son of Rav Dimi Surgo\" (מארי בנו של רב דימי סורגו); Weiss does not explain the epithet. Transliterated."
   },
-  "9": {
+  "8": {
     "he": "ספרי זכרוני דבה\"י",
     "note": "Read as books of records (זכרונות) and chronicles (דברי הימים); the printed form זכרוני is unusual."
   },
-  "10": {
+  "9": {
     "he": "פירושים 2",
     "note": "Printed פירושים ('commentaries'); its place between פסיקתא and פרס shows פרושים, Pharisees (p. 2)."
   },
-  "11": {
+  "10": {
     "he": "שלום ב\"ר חישאל גאון",
     "note": "Printed חישאל in both scans; the gaon is usually called Shalom bar Mishael."
   },
-  "12": {
+  "11": {
     "he": "שרירא גאון ב\"ר הנינא",
     "note": "Printed הנינא (RSL clear; Daat broken), for חנינא."
   },
-  "13": {
+  "12": {
     "he": "תרשא מדרש",
     "note": "Printed תרשא (RSL; Daat unclear), for תדשא, Midrash Tadshe."
   },
-  "14": {
+  "13": {
     "he": "בתלמוד שמועות ולא נדע מקומם",
     "note": "Printed with בתלמוד in bold as the head word, though it stands under ת."
   },
-  "15": {
+  "14": {
     "he": "תרגום ארמי חובא",
     "note": "Printed חובא (RSL clear; Daat looks like הובא, 'cited'); read as חובה, 'an obligation'."
   }

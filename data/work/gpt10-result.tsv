@@ -1,0 +1,80 @@
+﻿id	hebrew	status	what_changed	why
+P105-1	צד 283	applied	u337: ⚠ and note removed	RSL prints 283 clearly; Daat's last figure is a worn 3
+P105-7	לא ישערו	not		GPT gives no reading or source; the rendering is already 'will not move'
+P105-10	"למה זכר הקב""ה"	not		Agrees with our note (זכר for גזר)
+P106-8	צד 3	not		Agrees with our note; second figure unknown
+P106-9	בין המדרש והמעשה	partly	u341: 'the fact' -> 'practice'; note cites Weiss's next words הפשט לבד והדרוש לבד	Weiss's own alternative wording is on the same line; ⚠ kept
+P106-10	ככורה אחר כורה	not		Agrees with our reading and sense
+P106-11	גדולים רגעי ארץ	partly	u342: note rewritten with Psalm 35:20	Phrase checked on Sefaria; GPT's 'quiet ones' does not fit Weiss's contrast, so rendering kept
+P106-14	"בשנת תק""ם"	not		Graetz not on disk; agrees with our note
+P106-15	צונץ ג. פ.	applied	u341: *G. P.* -> *G. V.*; ⚠ removed	ג. פ. is Weiss's abbreviation for Zunz's Gottesdienstliche Vorträge on pp. 167, 169, 176 etc. (rendered G. V. in u307-u340)
+P106-16	נכדו ותלמידו	not		Agrees with our note
+P106-17	שם צד 17	not		Agrees with our note; nothing new
+P107-1	מעניני המסרה וחומרה	not		'its material' not checkable; our note already offers it
+P107-6	שמסבל הירושה הם להם	applied	u345: 'the burden of the inheritance' -> *sevel ha-yerushah* [the inherited tradition]; ⚠ removed	Karaite term in Weiss's own list (p. 89) and index (p. 69)
+P107-7	"בפל""ו"	not		"Agrees with our reading ל""ו"
+P107-9	צד 209	not		Digit still unknown
+P107-11	או המעתיק הוא שעיות	applied	u345: 'the translator is at fault' -> 'it is the translator who distorted [it]'; ⚠ removed	שעיות = ש + עִוֵּת (defective spelling); sense fits
+P107-14	דברים ו' ז'	not		Already in our note (6:6)
+P108-2	בקריות	not		Nothing new
+P108-6	האדון כסדורי הפרסי	not		Nothing new
+P108-9	א' ירמיה, למערבאי כרתו עצה	partly	u345: 'Jeremiah [6:6]'; note rewritten	Jeremiah 6:6 checked; Daat seems to print כרתי, GPT says כרתו in both; ⚠ kept
+P108-16	"שגם לב""נ מ""י"	partly	"u347: note rewritten (מ""י probably מלא יו""ד)"	Fits Weiss's following words; not certain; ⚠ kept
+P109-5	"עי' בס' הישר לר""ת ע""ד ר'"	not		Abbreviation still unknown
+P109-6	"תולדות ר""נ ה' 49"	not		Nothing new
+P109-9	"רפ""פ הערה ."	not		Nothing new; scans show no number
+P109-11	"וכש""כ בפנים"	not		Expansion unknown
+P109-12	"ור""ח ז""ל"	not		"No text on disk decides ר""ח / ר""ה"
+P109-13	פסחים (טו.)	not		Nothing checkable beyond our note
+P109-15	ובשבת (קנה:)	applied	u349: ⚠ and note removed	Shabbat ends at 157b (Sefaria), so קנח (158) is impossible; 155b stands
+P109-16	סכין משכתו למה שתון	applied	u349: quotation translated 'the knife draws them to what they are'; note rewritten	Zevaḥim 6b and Shevu'ot 12b checked; print confirmed in RSL (משכתו למה שתון); Arukh not used
+P109-17	"מקינ""ש"	not		Nothing new
+P109-18	"סי' תר""י"	applied	u349: ⚠ and note removed	"RSL reads תר""י clearly (short yod), Daat alike"
+P110-1	ותחיימו גם יחד	applied	u349: 'and but one spirit animated the two together'; ⚠ removed	ותחיימו = ותְּחַיֵּמוֹ, subject רוח אחד; grammatical as printed
+P110-4	(הקדמת הפרחין)	partly	u350: '(introduction of [Ibn] Parḥon)'; note rewritten	Both scans print הפרחין (short letter, yod or worn vav); RSL does not clearly show ו; p. 153 names שלמה הפרחון; ⚠ kept
+P110-5	רב פריגורס	not		Nothing new
+P110-9	ה' נדה 79	not		Agrees with our reading 79
+P110-11	"א""ז"	not		Agrees with our note
+P110-13	"ש""ת סי' ח'"	not		Agrees with our note
+P110-14	עמוד 7;	not		Digit unknown
+P110-15	"ג""כ עיקרית פירוש רויחא"	not		Nothing new
+P110-16	"בספר י""ם הזה"	not		Expansion unknown
+P111-3	להעביר רעת הצדוקים	applied	u353: '[cf. Esther 8:3]'; ⚠ removed	Esther 8:3 להעביר את רעת המן checked; as P99-12
+P111-5	לשפות רפאות	partly	u353: note rewritten with 2 Kings 4:38	RSL prints לשפית רפאית; שפת הסיר checked; ⚠ kept
+P111-7	תעלנה בתהו באותיות	partly	u353: 'would come to nothing in time to come'; note rewritten	Isaiah 41:23 האתיות checked; sense probable; ⚠ kept
+P111-10	ר' שלמה ספורטה	not		Nothing new
+P111-11	"פאריז תרכ""ה"	not		Nothing new
+P111-12	"לנזיר פ""ה מ""ה"	not		Nothing new
+P111-15	המשגיעים בבני אדם	not		Already in our note
+P111-18	"הר""ר שזח""ה"	applied	u353: 'R. S. Z. Ḥ. H[alberstam]'; ⚠ removed	Same initials expanded so in u341 and u354 (same book, p. 267)
+P111-20	"הרמב""ם מקורטבה"	not		Already in our note
+P112-2	שפמיים	partly	u354: 'Shefamayim' -> 'Pamias'; note rewritten	Both scans print שפמיים with final ם; ש + place name fits; פמייס in Bekhorot 55a; ⚠ kept
+P112-3	"ספרי ראה פ' קנ""ט"	not		Already in our note
+P112-5	"שבפ""ה מפאה"	not		Nothing new
+P113-2	הם המחזיקים יהם המקיימים	applied	v4_13_07 line 18 יהם -> והם; u357 'and they are the ones who maintain'; ⚠ removed	RSL והם clear; Daat's ו has lost its stem
+P113-4	"(מ""ק פ""ה ה""ח)"	not		Already in our note
+P113-5	"גרעץ ח""ח צד 547"	not		Graetz not on disk
+P113-6	"שכתב ר' מ""ע"	applied	"v4_13_03 line 45 מ""ע -> ט""ע; u356 'R. [Joseph] T[ov] E[lem]'; ⚠ removed"	"Both scans show ט; p. 282 n. 9 quotes the same Tosafot Menaḥot 34b with ריט""ע"
+P113-7	רבנו ששון תמורת	not		Identity unknown
+P113-8	"יזו""י"	applied	u357: ⚠ and note removed	"Weiss prints the expansion himself (p. 283, Daat): יזו""י יראה זרע ויאריך ימים"
+P113-9	מפני לעני שפה	not		Kept with query (recheck agrees)
+P113-10	שם (סח.	not		Nothing checkable beyond our reading
+P113-11	מנחות (נט:	not		Nothing checkable beyond our reading
+P113-12	"ב""ק (מז.)"	not		Nothing checkable beyond our reading
+P113-13	"וזבחים (קט""ו:)"	not		Already in our note
+P114-1	"(עי' לעיל פכ""ט)"	not		Nothing new
+P114-3	"(סי' שצ""ח — ק""ט)"	not		Range unknown
+P114-5	רבות החומרות ועשות גזרות	not		Agrees with our reading
+P114-6	"(עי' שו""ת סי' כ""ט)"	not		Already in our note
+P114-11	שם צד 154	not		Agrees with our note
+P114-12	"סי' פ""ח ס""ט"	not		Agrees with our English (§§88, 69)
+P114-17	"של""ט"	not		Agrees with our reading
+P114-19	גט מוטר	not		Term unknown
+P114-20	חבל תשובות	applied	u362: 'a series [lit. band] of responsa'; ⚠ removed	חבל נבאים, 1 Samuel 10:5, checked
+P114-23	שאין ערה נגעלת בישראל על אדם כמותו	partly	u362: 'the [Temple] court is not closed in Israel upon any man like him'; note rewritten	Mishnah Eduyot 5:6 checked; RSL ע.רה נגעלת (letter worn), Daat unreadable; Hebrew file not changed; ⚠ kept
+P114-24	ומגואלנו הוא המקים	partly	u362: 'and he is one of our kinsmen [cf. Ruth 2:20]; may *ha-mekim* prolong his days'; note rewritten	RSL ומגואלנו (מ as in ומזכירו); Ruth 2:20 checked; המקים unresolved; ⚠ kept
+P115-1	אשר פעלו מראות	not		Agrees with our reading
+P117-3	יהודה הפסי	partly	u364: note rewritten (Judah the Persian, p. 59)	GPT's duplicate-of-Hadassi claim is wrong: p. 59 names יהודה הפרסי; p. 57 has only Hadassi; ⚠ kept
+P117-4	"יקר אבי רבו של רש""י 378"	partly	u364: note rewritten (p. 278 has the passage)	p. 278 (v4_13_02:26) checked; entry kept as printed
+P117-7	"מגלת סתרים מרש""ג"	applied	u364: ⚠ and note removed	p. 153 is in the Sherira chapter and names his מגילת סתרים; our note was wrong
+P117-13	תרשא מדרש	not		Already in our note

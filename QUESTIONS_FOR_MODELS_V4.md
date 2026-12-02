@@ -1,4 +1,4 @@
-# Hard questions on I. H. Weiss, *Dor Dor ve-Dorshav*, vols. 1–4: a request for help
+# Hard questions on I. H. Weiss, *Dor Dor ve-Dorshav*, vols. 1–5: a request for help
 
 **For:** frontier models (GPT, Gemini, Codex). **From:** Ezra Brand, Open Seforim (openseforim.org/weiss/),
 02-Dec-2026.
@@ -8,7 +8,7 @@
 Isaac Hirsch Weiss (1815–1905), *Dor Dor ve-Dorshav*, the first full history of the Oral Law in Hebrew (Vienna
 1871–91, five volumes). Our base text is the Daat virtual library scan of a later printing (vol. 1 cites vols. 4–5,
 so after 1891). We OCR'd it with Kraken, proofread every line against the scan, and translated it paragraph by
-paragraph. Done: vol. 1 (from the Bible to the destruction of the Second Temple), vol. 2 (from the destruction to the close of the Mishnah and the Tannaitic midrashim), vol. 3 (the Amoraim and the Talmud), vol. 4 (the Saboraim, the Geonim and the Karaites, to the end of the fifth millennium); 118 parts.
+paragraph. Done: vol. 1 (from the Bible to the destruction of the Second Temple), vol. 2 (from the destruction to the close of the Mishnah and the Tannaitic midrashim), vol. 3 (the Amoraim and the Talmud), vol. 4 (the Saboraim, the Geonim and the Karaites, to the end of the fifth millennium); 128 parts.
 
 **The type.** A small, worn square type, smaller still in Weiss's footnotes. The letters most easily confused are
 **ג/נ**, **ר/ד**, **ח/ה/ת**, **ז/ו**, **ט/מ**, **ס/ם**, **ב/כ**. Talmud folios are printed in Hebrew numerals with
@@ -55,7 +55,7 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 
 ## Contents of the questions from the notes
 
-- **A. Readings: letters, words and figures that are unclear in the print** (138 questions)
+- **A. Readings: letters, words and figures that are unclear in the print** (122 questions)
 - **B. References: Weiss's citation does not fit the source as we find it** (1 questions)
 - **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (5 questions)
 - **D. Sense: phrases whose meaning or construction is uncertain** (15 questions)
@@ -533,26 +533,19 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 
 ### Part 105: Chapter Twenty-One: The literature of the aggadah and of the Kabbalah (vol. 4)
 
-#### P105-1 (vol. 4, p. 185; row 4)
-
-- **Hebrew:** צד 283
-- **Our English:** …ho pays attention and does not understand from the composition of the midrash and its style that it is late? Perhaps they named it after Rav Kahana because the first *piska* of the twelve haftarot begins in the name of R. Abba bar Kahana (above, vol. 3, p. 283⚠1). And although the printed *Pesikta* (the edition of S. Buber…
-- **Our note now:** The last figure is not clear in the Daat scan; 283 or 288.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=9) · [reader](https://openseforim.org/weiss/part-105.html#n1) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=197)
-
-#### P105-7 (vol. 4, p. 187; Weiss's note 3)
+#### P105-6 (vol. 4, p. 187; Weiss's note 3)
 
 - **Hebrew:** לא ישערו
-- **Our English:** …idrashim and the diction of the later ones, will understand that the *Tanḥuma* in the new edition can in no way be compared in its manner of diction to the diction of old midrashim, and all the conjectures in the world and all imagined reasonings will not move⚠7 this truth from its place. As a whole it shows a beautified l…
+- **Our English:** …idrashim and the diction of the later ones, will understand that the *Tanḥuma* in the new edition can in no way be compared in its manner of diction to the diction of old midrashim, and all the conjectures in the world and all imagined reasonings will not move⚠6 this truth from its place. As a whole it shows a beautified l…
 - **Our note now:** So printed; the sense requires 'will not move', perhaps a misprint for a verb such as יזיזו.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=11) · [reader](https://openseforim.org/weiss/part-105.html#n7) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=199)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=11) · [reader](https://openseforim.org/weiss/part-105.html#n6) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=199)
 
-#### P105-10 (vol. 4, p. 192; Weiss's note 14)
+#### P105-9 (vol. 4, p. 192; Weiss's note 14)
 
 - **Hebrew:** למה זכר הקב"ה
-- **Our English:** …even those who say [it is] with an instrument decided on trumpets. And in ch. 15: "Why did the Holy One, blessed be He, decree that a woman who bears a male is impure seven days, and if a female, two weeks?" etc. "Why did the Holy One, blessed be He, remember⚠10 that the woman who bears a male comes to the Sanctuary after…
+- **Our English:** …even those who say [it is] with an instrument decided on trumpets. And in ch. 15: "Why did the Holy One, blessed be He, decree that a woman who bears a male is impure seven days, and if a female, two weeks?" etc. "Why did the Holy One, blessed be He, remember⚠9 that the woman who bears a male comes to the Sanctuary after…
 - **Our note now:** Both prints have זכר ('remember'); probably a misprint for גזר ('decree'), as in the question before it.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=16) · [reader](https://openseforim.org/weiss/part-105.html#n10) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=204)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=16) · [reader](https://openseforim.org/weiss/part-105.html#n9) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=204)
 
 
 ### Part 106: Chapter Twenty-Two: The style of the holy tongue and its grammar in the time of the Geonim (vol. 4)
@@ -563,13 +556,6 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 - **Our English:** …ing and joining [letters] in *Sefer Yeẓirah*, according to how its commentators explained it. The foundation of foundations in the book concerns the roots of words: that there is a root of one letter, and of two, three, four and five (ibid., letter *bet*, p. 3⚠8). On this system the whole *Maḥberet* is built from beginning…
 - **Our note now:** Both scans show 3 with a damaged mark after it; possibly 39 (letter bet would fall between p. 10 and p. 69). Kept as printed.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_28.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=28) · [reader](https://openseforim.org/weiss/part-106.html#n8) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=216)
-
-#### P106-9 (vol. 4, p. 204; row 11)
-
-- **Hebrew:** בין המדרש והמעשה
-- **Our English:** …: not to turn right or left from the grammar of the language; and in his plain explanations he paid no attention to what the midrash says; and perhaps he was the first to perceive this distinction, that one ought to distinguish between the midrash and the fact⚠9 (Shadal in *Beit ha-Oẓar*), or let us say that he was the fir…
-- **Our note now:** Printed so in Daat and RSL; perhaps 'between the midrash and the plain sense' was meant. Rendered literally.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_28.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=28) · [reader](https://openseforim.org/weiss/part-106.html#n9) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=216)
 
 #### P106-10 (vol. 4, p. 205; row 12)
 
@@ -582,7 +568,7 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 
 - **Hebrew:** גדולים רגעי ארץ
 - **Our English:** …jealous man, troubling, provoking and vexing others, and his desire was always to annul their opinion and to establish his own by force. Before the humble of the earth and the broken-hearted he put on pride and haughtiness, but before the great and the mighty⚠11 of the earth he was a flatterer crawling in the dust. He sent…
-- **Our note now:** Printed so in both scans; רגעי is not clear (perhaps for ורמי, 'the high ones'); rendered by the sense.
+- **Our note now:** Printed so in both scans. רגעי ארץ is the phrase of Psalm 35:20 (ועל רגעי ארץ, "the quiet in the land"; (checked on the Sefaria text)), here set beside גדולים, "the great", against "the humble of the earth" before it; rendered by the sense.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_32.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=32) · [reader](https://openseforim.org/weiss/part-106.html#n11) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=220)
 
 #### P106-14 (vol. 4, p. 197; Weiss's note 1)
@@ -592,26 +578,19 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 - **Our note now:** Printed תק"ם in both scans; check against Graetz's dating.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_21.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=21) · [reader](https://openseforim.org/weiss/part-106.html#n14) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=209)
 
-#### P106-15 (vol. 4, p. 200; Weiss's note 6)
-
-- **Hebrew:** צונץ ג. פ.
-- **Our English:** v4_09_24:6) See Zunz, *G. P.*,⚠15 p. 379, note a, who arranged several verses in the Writings i…
-- **Our note now:** Abbreviation as printed in both scans; not resolved (perhaps Zunz's work on synagogue poetry).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=24) · [reader](https://openseforim.org/weiss/part-106.html#n15) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=212)
-
-#### P106-16 (vol. 4, p. 203; Weiss's note 9)
+#### P106-15 (vol. 4, p. 203; Weiss's note 9)
 
 - **Hebrew:** נכדו ותלמידו
-- **Our English:** …ckoners of birth dates, and we will not be strict over a few years more or less if the matter is not changed thereby. But this is clear, that he was advanced in years at the death of Rav Saadia Gaon. And Dunash, who was younger than he, boasted that he was his⚠16 grandson and pupil.…
+- **Our English:** …ckoners of birth dates, and we will not be strict over a few years more or less if the matter is not changed thereby. But this is clear, that he was advanced in years at the death of Rav Saadia Gaon. And Dunash, who was younger than he, boasted that he was his⚠15 grandson and pupil.…
 - **Our note now:** 'His' = Rav Saadia's; נכדו ('his grandson') as printed in both scans, probably figurative.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_27.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=27) · [reader](https://openseforim.org/weiss/part-106.html#n16) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=215)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_27.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=27) · [reader](https://openseforim.org/weiss/part-106.html#n15) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=215)
 
-#### P106-17 (vol. 4, p. 204; Weiss's note 11)
+#### P106-16 (vol. 4, p. 204; Weiss's note 11)
 
 - **Hebrew:** שם צד 17
-- **Our English:** …the one in the copy that R. Ephraim Deinard made from a manuscript and printed in *Ha-Ẓofeh le-ha-Maggid* of the year (5)633 [1873], p. 287, and according to it the initial letters of the last rhymes yield the name Menahem ben Saruq. See further there, p. 17,⚠17 the remark of the scholar R. S. Z. Ḥ. H[alberstam] on this; a…
+- **Our English:** …the one in the copy that R. Ephraim Deinard made from a manuscript and printed in *Ha-Ẓofeh le-ha-Maggid* of the year (5)633 [1873], p. 287, and according to it the initial letters of the last rhymes yield the name Menahem ben Saruq. See further there, p. 17,⚠16 the remark of the scholar R. S. Z. Ḥ. H[alberstam] on this; a…
 - **Our note now:** Printed 17 in both scans; after p. 287 a later page would be expected (perhaps 317). Kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_28.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=28) · [reader](https://openseforim.org/weiss/part-106.html#n17) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=216)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_28.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=28) · [reader](https://openseforim.org/weiss/part-106.html#n16) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=216)
 
 
 ### Part 107: Chapter Twenty-Three: The Masorah and the vocalization (vol. 4)
@@ -623,40 +602,26 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 - **Our note now:** Printed so in both scans; the sense of וחומרה is unclear (perhaps 'and its matter', חומרה); rendered literally.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_10_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume410.pdf#page=3) · [reader](https://openseforim.org/weiss/part-107.html#n1) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=224)
 
-#### P107-6 (vol. 4, p. 222; row 14)
-
-- **Hebrew:** שמסבל הירושה הם להם
-- **Our English:** …d [words] as an exception to the rule. And indeed the Karaites themselves never thought, nor did it enter their heart, to ascribe to themselves the merit of instituting the pointing. They say that they have them from the burden of the inheritance,⚠6 and that the writing of God engraved on the tablets was with…
-- **Our note now:** As printed in both scans; perhaps for מסבלת (from the tradition of the inheritance). Rendered literally.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_10_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume410.pdf#page=13) · [reader](https://openseforim.org/weiss/part-107.html#n6) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=234)
-
-#### P107-7 (vol. 4, p. 213; Weiss's note 6)
+#### P107-6 (vol. 4, p. 213; Weiss's note 6)
 
 - **Hebrew:** בפל"ו
-- **Our English:** v4_10_04:6) In Avot de-Rabbi Natan, version B, which my pupil, the learned and well-read rabbi R. Solomon Zalman Schechter, published from a manuscript, this [statement of the] Sifrei is also cited, in ch. 36⚠7; and he rightly remarked, on the basis of *Seder Olam*, ch. 2…
+- **Our English:** v4_10_04:6) In Avot de-Rabbi Natan, version B, which my pupil, the learned and well-read rabbi R. Solomon Zalman Schechter, published from a manuscript, this [statement of the] Sifrei is also cited, in ch. 36⚠6; and he rightly remarked, on the basis of *Seder Olam*, ch. 2…
 - **Our note now:** The chapter number is unclear in both scans (ל"ו or ל"ז); read ל"ו with the OCR.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_10_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume410.pdf#page=4) · [reader](https://openseforim.org/weiss/part-107.html#n7) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=225)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_10_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume410.pdf#page=4) · [reader](https://openseforim.org/weiss/part-107.html#n6) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=225)
 
-#### P107-9 (vol. 4, p. 214; Weiss's note 10)
+#### P107-8 (vol. 4, p. 214; Weiss's note 10)
 
 - **Hebrew:** צד 209
-- **Our English:** v4_10_05:10) See above, vol. 3, p. 209⚠9, note 1, what I wrote on their derashah on *ṭṭft*, *ṭwṭft*, *…
+- **Our English:** v4_10_05:10) See above, vol. 3, p. 209⚠8, note 1, what I wrote on their derashah on *ṭṭft*, *ṭwṭft*, *…
 - **Our note now:** The middle digit is broken in both scans (2?9); read 209.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_10_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume410.pdf#page=5) · [reader](https://openseforim.org/weiss/part-107.html#n9) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=226)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_10_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume410.pdf#page=5) · [reader](https://openseforim.org/weiss/part-107.html#n8) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=226)
 
-#### P107-11 (vol. 4, p. 220; Weiss's note 18)
-
-- **Hebrew:** או המעתיק הוא שעיות
-- **Our English:** …e journal *Magazin* published by R. A. Berliner, see there vol. 6, of the year 1879, pp. 255–265. And according to what seems to me from his words, this scholar did not see Pinsker's words, and therefore did not mention him; or else the translator is at fault.⚠11…
-- **Our note now:** שעיות as printed in both scans (not a known word); read as a misprint, perhaps for שגה or שגיאות, 'erred'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_10_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume410.pdf#page=11) · [reader](https://openseforim.org/weiss/part-107.html#n11) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=232)
-
-#### P107-14 (vol. 4, p. 222; Weiss's note 21)
+#### P107-12 (vol. 4, p. 222; Weiss's note 21)
 
 - **Hebrew:** דברים ו' ז'
-- **Our English:** …1, "And God spoke all these words, saying": *et* has a disjunctive accent, in order to hint at "all these words," which according to their midrash were all said in one utterance. Four times in the Torah is found "which I command you this day": Deuteronomy 6:7,⚠14 7:11, 8:1, 28:13; and in all of them *meẓavvekha* has the acc…
+- **Our English:** …1, "And God spoke all these words, saying": *et* has a disjunctive accent, in order to hint at "all these words," which according to their midrash were all said in one utterance. Four times in the Torah is found "which I command you this day": Deuteronomy 6:7,⚠12 7:11, 8:1, 28:13; and in all of them *meẓavvekha* has the acc…
 - **Our note now:** Printed ו' ז' in Daat (RSL unclear); the verse with על לבבך that he discusses is Deuteronomy 6:6. Kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_10_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume410.pdf#page=13) · [reader](https://openseforim.org/weiss/part-107.html#n14) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=234)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_10_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume410.pdf#page=13) · [reader](https://openseforim.org/weiss/part-107.html#n12) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=234)
 
 
 ### Part 108: Chapter Twenty-Four: The Masorah, continued from the preceding [chapter] (vol. 4)
@@ -678,15 +643,15 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 #### P108-9 (vol. 4, p. 224; Weiss's note 3)
 
 - **Hebrew:** א' ירמיה, למערבאי כרתו עצה
-- **Our English:** v4_10_15:3) Two of the differences are in the pointing. First, Jeremiah:⚠9 for the *Ma'arbai* *karetu eẓah*, for the *Madinḥai* *karetu…
-- **Our note now:** No verse given; the words are faint in both scans (Daat may read כרתי for the Ma'arbai). Kept as read.
+- **Our English:** v4_10_15:3) Two of the differences are in the pointing. First, Jeremiah [6:6]:⚠9 for the *Ma'arbai* *karetu eẓah*, for the *Madinḥai* *karetu…
+- **Our note now:** Jeremiah 6:6, כרתו עצה ((checked on the Sefaria text)); the difference is whether the ה of עצה has a *mappik*, as the *Madinḥai* read. Daat seems to print כרתי for the *Ma'arbai* (the last letter short); read כרתו, as the verse has.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_10_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume410.pdf#page=15) · [reader](https://openseforim.org/weiss/part-108.html#n9) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=236)
 
 #### P108-16 (vol. 4, p. 230; Weiss's note 10)
 
 - **Hebrew:** שגם לב"נ מ"י
 - **Our English:** …en Asher; and see *Riqmah*, p. 171, and there, p. 28, he explains that Ben Asher has וייף with a sheva under the first yod and a ḥiriq under the second, and Ben Naftali וייף on the pattern of *va-yyez*; and it appears from this that Ben Naftali too has the yod⚠16, except that it is quiescent. Psalms 45:10: Ben Asher *be-yiq…
-- **Our note now:** the abbreviation מ"י is unclear in both scans; read as 'has the yod' from the sense
+- **Our note now:** The initials מ"י are printed so in both scans; probably מלא יו"ד, "[written] with a full yod", which fits the words that follow, "except that it is quiescent" (אלא שהיא נחה). Rendered "has the yod".
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_10_21.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume410.pdf#page=21) · [reader](https://openseforim.org/weiss/part-108.html#n16) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=242)
 
 
@@ -734,165 +699,130 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 - **Our note now:** The folio letter is unclear in both scans: טו or מו.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_08.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=8) · [reader](https://openseforim.org/weiss/part-109.html#n13) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=252)
 
-#### P109-15 (vol. 4, p. 241; Weiss's note 14)
+#### P109-15 (vol. 4, p. 242; Weiss's note 16)
 
-- **Hebrew:** ובשבת (קנה:)
-- **Our English:** v4_11_09:14) See his commentary in Eruvin (41a), cited also in the Tosafot there, a tradition about R. Akiva. In Shabbat (155b)⚠15, on the leadership of Rav Huna, Rav Judah and Rabbah. See the…
-- **Our note now:** The folio letter is unclear in both scans: קנה or קנח.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=9) · [reader](https://openseforim.org/weiss/part-109.html#n15) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=253)
+- **Hebrew:** סכין משכתו למה שתון
+- **Our English:** …he order of Kodashim. See Arakhin (10b), Tosafot s.v. *Yod-ḥet yamim*: his explanation of the baraita in the Gemara of Ta'anit, “an individual does not begin, etc.” In Zevaḥim (6b), Tosafot s.v. *Sakkin*, on their saying “the knife draws them to what they are”⚠15, that it is in Shevu'ot, chapter 1. In Menaḥot (31a), Tosafot…
+- **Our note now:** Printed סכין משכתו למה שתון (both scans). The saying is Samuel's in Zevaḥim 6b and Shevu'ot 12b (ch. 1, as Weiss says): קרבנות צבור – סכין מושכתן למה שהן, "public offerings: the knife draws them to what they are", that is, the slaughter fixes which offering each animal is (checked on the Sefaria text); translated so.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_10.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=10) · [reader](https://openseforim.org/weiss/part-109.html#n15) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=254)
 
 #### P109-16 (vol. 4, p. 242; Weiss's note 16)
 
-- **Hebrew:** סכין משכתו למה שתון
-- **Our English:** …tractates of the order of Kodashim. See Arakhin (10b), Tosafot s.v. *Yod-ḥet yamim*: his explanation of the baraita in the Gemara of Ta'anit, “an individual does not begin, etc.” In Zevaḥim (6b), Tosafot s.v. *Sakkin*, on their saying “a knife, משכתו למה שתון”⚠16, that it is in Shevu'ot, chapter 1. In Menaḥot (31a), Tosafot…
-- **Our note now:** The quoted words are unclear in the print and their sense uncertain; left in Hebrew.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_10.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=10) · [reader](https://openseforim.org/weiss/part-109.html#n16) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=254)
-
-#### P109-17 (vol. 4, p. 242; Weiss's note 16)
-
 - **Hebrew:** מקינ"ש
-- **Our English:** …dual does not begin, etc.” In Zevaḥim (6b), Tosafot s.v. *Sakkin*, on their saying “a knife, משכתו למה שתון”⚠16, that it is in Shevu'ot, chapter 1. In Menaḥot (31a), Tosafot s.v. *Shiddah*, it is written: “But R. Ḥananel explained *alokṭemim* as large *mokins*⚠17 on which the jesters walk for a novelty, and they are not sus…
+- **Our English:** …begin, etc.” In Zevaḥim (6b), Tosafot s.v. *Sakkin*, on their saying “the knife draws them to what they are”⚠15, that it is in Shevu'ot, chapter 1. In Menaḥot (31a), Tosafot s.v. *Shiddah*, it is written: “But R. Ḥananel explained *alokṭemim* as large *mokins*⚠16 on which the jesters walk for a novelty, and they are not sus…
 - **Our note now:** A foreign (probably Old French) word for stilts or high shoes; transliterated as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_10.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=10) · [reader](https://openseforim.org/weiss/part-109.html#n17) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=254)
-
-#### P109-18 (vol. 4, p. 243; Weiss's note 17)
-
-- **Hebrew:** סי' תר"י
-- **Our English:** …rather it is an addition of the disciple who arranged it. §115, on the cantor of the synagogue against whom they murmur, and he brings a responsum of Rav Yehudai Gaon. §606: written in a responsum of the Geonim, on the ḥaliẓah of the wife of an apostate. §610⚠18: written in *Sefer ha-Mikẓo'ot*, the reading of the Yerushalm…
-- **Our note now:** The section number is unclear in both scans (תר"י or תר"ו); the order of the list requires a number between 606 and 612.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=11) · [reader](https://openseforim.org/weiss/part-109.html#n18) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=255)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_10.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=10) · [reader](https://openseforim.org/weiss/part-109.html#n16) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=254)
 
 
 ### Part 110: Chapter Twenty-Six: Spain and Provence (vol. 4)
 
-#### P110-1 (vol. 4, p. 244; row 3)
-
-- **Hebrew:** ותחיימו גם יחד
-- **Our English:** …priests, who were called to enlighten and to do good to their people, did not let even one thin ray of light break through the thick cloud, and its kings did even worse than they, for at all times they depended on the will of the priests, and the two together⚠1 had but one spirit: to crush the people of Israel until it pe…
-- **Our note now:** So printed in Daat and RSL; the verb form is unclear (perhaps a misprint); rendered by sense: 'the two together had'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=12) · [reader](https://openseforim.org/weiss/part-110.html#n1) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=256)
-
-#### P110-4 (vol. 4, p. 247; row 6)
+#### P110-3 (vol. 4, p. 247; row 6)
 
 - **Hebrew:** (הקדמת הפרחין)
-- **Our English:** …he books of R. Judah Ḥayyuj, who had been his teacher, and exposed his errors and his oversights; and the matter was evil in the eyes of the Nagid, that he dared to speak against his teacher, and he strove to answer his criticisms (introduction to *ha-Peraḥin*⚠4). All these noble qualities, in Torah and in wisdom, in rheto…
-- **Our note now:** So printed in both scans; the work 'ha-Peraḥin' is not identified; perhaps a misprint for another title.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=15) · [reader](https://openseforim.org/weiss/part-110.html#n4) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=259)
+- **Our English:** …he books of R. Judah Ḥayyuj, who had been his teacher, and exposed his errors and his oversights; and the matter was evil in the eyes of the Nagid, that he dared to speak against his teacher, and he strove to answer his criticisms (introduction of [Ibn] Parḥon⚠3). All these noble qualities, in Torah and in wisdom, in rheto…
+- **Our note now:** Printed הפרחין (both scans; the letter before ן is short, a yod or a worn vav). Weiss names מחברת הערוך מרבי שלמה הפרחון on p. 153, so the introduction of Solomon ibn Parḥon (to his *Maḥberet he-Arukh*) is meant.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=15) · [reader](https://openseforim.org/weiss/part-110.html#n3) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=259)
 
-#### P110-5 (vol. 4, p. 249; row 7)
+#### P110-4 (vol. 4, p. 249; row 7)
 
 - **Hebrew:** רב פריגורס
-- **Our English:** …their aim at composing collections of halakhot, he strove to work at the critical study of the Talmud and its explanation. And it seems very likely that the reason for this is that his teacher, from whom he had most of his Torah, was a Frenchman, Rav Perigors⚠5, who came from France to Cordova, and he led him to the way o…
+- **Our English:** …their aim at composing collections of halakhot, he strove to work at the critical study of the Talmud and its explanation. And it seems very likely that the reason for this is that his teacher, from whom he had most of his Torah, was a Frenchman, Rav Perigors⚠4, who came from France to Cordova, and he led him to the way o…
 - **Our note now:** Name as printed (Perigors, perhaps from Périgord); kept.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_17.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=17) · [reader](https://openseforim.org/weiss/part-110.html#n5) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=261)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_17.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=17) · [reader](https://openseforim.org/weiss/part-110.html#n4) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=261)
 
-#### P110-9 (vol. 4, p. 254; row 13)
+#### P110-8 (vol. 4, p. 254; row 13)
 
 - **Hebrew:** ה' נדה 79
-- **Our English:** …e writer, R. Isaac ben Merwan ha-Levi said" (ibid., p. 17); but this is no clear proof that he was the teacher of the [author of the] *Eshkol*, for he may have heard things from his mouth even if he was not his teacher. And in another place (Laws of Niddah, 79⚠9) he wrote of a certain reading in the books: "It is a gloss t…
+- **Our English:** …e writer, R. Isaac ben Merwan ha-Levi said" (ibid., p. 17); but this is no clear proof that he was the teacher of the [author of the] *Eshkol*, for he may have heard things from his mouth even if he was not his teacher. And in another place (Laws of Niddah, 79⚠8) he wrote of a certain reading in the books: "It is a gloss t…
 - **Our note now:** The page number is unclear in both scans (Daat smudged, RSL 7 with a damaged second figure); read 79.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=22) · [reader](https://openseforim.org/weiss/part-110.html#n9) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=266)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=22) · [reader](https://openseforim.org/weiss/part-110.html#n8) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=266)
 
-#### P110-11 (vol. 4, p. 257; row 15)
+#### P110-10 (vol. 4, p. 257; row 15)
 
 - **Hebrew:** א"ז
-- **Our English:** …ich he wrote in Arabic and which were translated into the Holy Tongue; some of them were gathered in a separate work (printed Salonika (5)547 [1787 CE]⚠10), and some are scattered in the books of other authors (Responsa of Maimonides; *Tamim De'im*; *Or Zarua*⚠11; and elsewhere). This is what we know of his life, his teachi…
+- **Our English:** …hich he wrote in Arabic and which were translated into the Holy Tongue; some of them were gathered in a separate work (printed Salonika (5)547 [1787 CE]⚠9), and some are scattered in the books of other authors (Responsa of Maimonides; *Tamim De'im*; *Or Zarua*⚠10; and elsewhere). This is what we know of his life, his teachi…
 - **Our note now:** Printed א"ז; probably *Or Zarua* (או"ז). Kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_25.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=25) · [reader](https://openseforim.org/weiss/part-110.html#n11) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=269)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_25.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=25) · [reader](https://openseforim.org/weiss/part-110.html#n10) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=269)
 
-#### P110-13 (vol. 4, p. 246; Weiss's note 2)
+#### P110-12 (vol. 4, p. 246; Weiss's note 2)
 
 - **Hebrew:** ש"ת סי' ח'
-- **Our English:** …and that through R. Nissim he received all the teaching of Rav Hai Gaon and of the Geonim. The Nagid also had another son, named Judah. And I think that he is the same Rav Judah son of the Nagid whom Rav Hai Gaon mentioned in his responsum, *Sha'arei Teshuvah*⚠13, no. 8, and his words there to those who asked him: “for if a…
+- **Our English:** …and that through R. Nissim he received all the teaching of Rav Hai Gaon and of the Geonim. The Nagid also had another son, named Judah. And I think that he is the same Rav Judah son of the Nagid whom Rav Hai Gaon mentioned in his responsum, *Sha'arei Teshuvah*⚠12, no. 8, and his words there to those who asked him: “for if a…
 - **Our note now:** Read as Sha'arei Teshuvah; it could also stand for She'elot u-Teshuvot.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=14) · [reader](https://openseforim.org/weiss/part-110.html#n13) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=258)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=14) · [reader](https://openseforim.org/weiss/part-110.html#n12) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=258)
 
-#### P110-14 (vol. 4, p. 247; Weiss's note 5)
+#### P110-13 (vol. 4, p. 247; Weiss's note 5)
 
 - **Hebrew:** עמוד 7;
-- **Our English:** …the name of the book, *Hilkheta Gavrata*, and sometimes without mentioning its name. R. Isaac ibn Ghayyat in his *Halakhot* mentions the words of the Nagid in some places: see Hilkhot Kiddush, p. 2 and p. 40. And in *Sefer ha-Eshkol*, Hilkhot Sefer Torah, p. 7⚠14, and in many places; and in the *Ba'al ha-Ma'or*, Ketubbot, c…
+- **Our English:** …the name of the book, *Hilkheta Gavrata*, and sometimes without mentioning its name. R. Isaac ibn Ghayyat in his *Halakhot* mentions the words of the Nagid in some places: see Hilkhot Kiddush, p. 2 and p. 40. And in *Sefer ha-Eshkol*, Hilkhot Sefer Torah, p. 7⚠13, and in many places; and in the *Ba'al ha-Ma'or*, Ketubbot, c…
 - **Our note now:** The figure is followed by an unclear mark in both scans (';' or a damaged second digit).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=15) · [reader](https://openseforim.org/weiss/part-110.html#n14) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=259)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_15.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=15) · [reader](https://openseforim.org/weiss/part-110.html#n13) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=259)
 
-#### P110-15 (vol. 4, p. 251; Weiss's note 13)
+#### P110-14 (vol. 4, p. 251; Weiss's note 13)
 
 - **Hebrew:** ג"כ עיקרית פירוש רויחא
-- **Our English:** …ch there is no doubt, and that it is the true law and a halakhah [given] to Moses at Sinai, and he explained it in Arabic at the end of the tractate. And further there, in the case of the mother of Rami bar Ḥama "on one day," where he likewise gave a principal⚠15, broad explanation in Arabic at the end of the tractate. And…
+- **Our English:** …ch there is no doubt, and that it is the true law and a halakhah [given] to Moses at Sinai, and he explained it in Arabic at the end of the tractate. And further there, in the case of the mother of Rami bar Ḥama "on one day," where he likewise gave a principal⚠14, broad explanation in Arabic at the end of the tractate. And…
 - **Our note now:** עיקרית is printed so in both scans; rendered "principal"; the sense of the word here is unclear.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_19.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=19) · [reader](https://openseforim.org/weiss/part-110.html#n15) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=263)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_19.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=19) · [reader](https://openseforim.org/weiss/part-110.html#n14) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=263)
 
-#### P110-16 (vol. 4, p. 254; Weiss's note 17)
+#### P110-15 (vol. 4, p. 254; Weiss's note 17)
 
 - **Hebrew:** בספר י"ם הזה
-- **Our English:** v4_11_22:17) I have already said that, according to my aim in this book⚠16, I need not speak of things that are outside the knowledge of…
+- **Our English:** v4_11_22:17) I have already said that, according to my aim in this book⚠15, I need not speak of things that are outside the knowledge of…
 - **Our note now:** The letters after בספר are unclear in both scans (י"ם or י"ט); read as "in this book".
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=22) · [reader](https://openseforim.org/weiss/part-110.html#n16) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=266)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_22.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=22) · [reader](https://openseforim.org/weiss/part-110.html#n15) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=266)
 
 
 ### Part 111: Chapter Twenty-Seven: Continuation of the preceding (vol. 4)
 
-#### P111-3 (vol. 4, p. 260; row 5)
-
-- **Hebrew:** להעביר רעת הצדוקים
-- **Our English:** …nides in the *Iggeret ha-Kena'ot*). And already at the beginning of his coming to Egypt, while he was still busy composing the Commentary on the Mishnah and had not yet completed it, he strove with all the efforts of his strength to remove the evil⚠3 of the Sadducees and their customs, which had broken out even…
-- **Our note now:** printed רעת in Daat and RSL; perhaps a misprint for דעת, 'the opinion of the Sadducees'
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=4) · [reader](https://openseforim.org/weiss/part-111.html#n3) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=272)
-
-#### P111-5 (vol. 4, p. 262; row 7)
+#### P111-4 (vol. 4, p. 262; row 7)
 
 - **Hebrew:** לשפות רפאות
-- **Our English:** …the duties of his office burdened him (to occupy himself with the needs of the community, religious and civil, to spread Torah among the students, to give rulings to those who asked from all lands, and, being a physician of renown among many, to bring healing⚠5 to the sick who sought his help from near and far): all these…
-- **Our note now:** printed לשפית רפאית / לשפות רפאות (unclear letters); rendered 'to bring healing'
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=6) · [reader](https://openseforim.org/weiss/part-111.html#n5) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=274)
+- **Our English:** …the duties of his office burdened him (to occupy himself with the needs of the community, religious and civil, to spread Torah among the students, to give rulings to those who asked from all lands, and, being a physician of renown among many, to bring healing⚠4 to the sick who sought his help from near and far): all these…
+- **Our note now:** RSL prints לשפית רפאית (the vav short, like a yod); read לשפות רפאות, "to set on remedies", with שפת as in 2 Kings 4:38, שפת הסיר, "set on the pot" ((checked on the Sefaria text)). Rendered "to bring healing".
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=6) · [reader](https://openseforim.org/weiss/part-111.html#n4) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=274)
 
-#### P111-7 (vol. 4, p. 263; row 8)
+#### P111-6 (vol. 4, p. 263; row 8)
 
 - **Hebrew:** תעלנה בתהו באותיות
-- **Our English:** …e beginning not to heed the disparagement of the jealous and the contempt of the proud, for his heart was full of the knowledge of the value of his work and its worth; therefore he was firm and sure that the disparagement and the jealousy would come to nothing⚠7, and this confidence kept him alive: "that in times to come .…
-- **Our note now:** so printed in Daat and RSL; the phrase is unclear; rendered by sense
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=7) · [reader](https://openseforim.org/weiss/part-111.html#n7) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=275)
+- **Our English:** …to heed the disparagement of the jealous and the contempt of the proud, for his heart was full of the knowledge of the value of his work and its worth; therefore he was firm and sure that the disparagement and the jealousy would come to nothing in time to come⚠6, and this confidence kept him alive: "that in times to come .…
+- **Our note now:** Printed so in Daat and RSL. באותיות read as "in the things to come", after האתיות of Isaiah 41:23 ((checked on the Sefaria text)); תעלנה בתהו, "would go up into chaos", that is, come to nothing. The quotation that follows ("that in times to come ...") fits this sense.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=7) · [reader](https://openseforim.org/weiss/part-111.html#n6) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=275)
 
-#### P111-10 (vol. 4, p. 267; row 14)
+#### P111-9 (vol. 4, p. 267; row 14)
 
 - **Hebrew:** ר' שלמה ספורטה
-- **Our English:** …already used it in his book (*Iggeret ha-Rambam*; and in the *Ittur*, Ma'amar 1, "Zeman"). The work also spread to the island of Sicily, as it had spread in the East and the West and in the land of Yemen (*Iggeret ha-Rambam* to Marseilles). R. Solomon Saporta⚠10 (*Kevuẓat Mikhtavim*, ed. S. Z. H. [Halberstam], p. 83) wrote…
+- **Our English:** …already used it in his book (*Iggeret ha-Rambam*; and in the *Ittur*, Ma'amar 1, "Zeman"). The work also spread to the island of Sicily, as it had spread in the East and the West and in the land of Yemen (*Iggeret ha-Rambam* to Marseilles). R. Solomon Saporta⚠9 (*Kevuẓat Mikhtavim*, ed. S. Z. H. [Halberstam], p. 83) wrote…
 - **Our note now:** Printed ספורטה (both scans); Saporta is the usual form of this family name. The person is not identified further here.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=11) · [reader](https://openseforim.org/weiss/part-111.html#n10) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=279)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=11) · [reader](https://openseforim.org/weiss/part-111.html#n9) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=279)
 
-#### P111-11 (vol. 4, p. 258; Weiss's note 1)
+#### P111-10 (vol. 4, p. 258; Weiss's note 1)
 
 - **Hebrew:** פאריז תרכ"ה
-- **Our English:** v4_12_02:1) At the beginning of his commentary on Rosh ha-Shanah (Paris (5)625⚠11 [1865 CE]), copied from the manuscript of his grandson R. Dav…
+- **Our English:** v4_12_02:1) At the beginning of his commentary on Rosh ha-Shanah (Paris (5)625⚠10 [1865 CE]), copied from the manuscript of his grandson R. Dav…
 - **Our note now:** The last letter of the year is unclear in both scans (ה or ח, 1865 or 1868); read תרכ"ה with the OCR.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=2) · [reader](https://openseforim.org/weiss/part-111.html#n11) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=270)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=2) · [reader](https://openseforim.org/weiss/part-111.html#n10) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=270)
 
-#### P111-12 (vol. 4, p. 259; Weiss's note 3)
+#### P111-11 (vol. 4, p. 259; Weiss's note 3)
 
 - **Hebrew:** לנזיר פ"ה מ"ה
-- **Our English:** v4_12_03:3) In my *Toldot ha-Rambam* I remarked on the author of *Tosafot Yom Tov* on Nazir 5:5⚠12, on *Yad Malakhi* in the Rules of Maimonides, on *Darkhei ha-…
+- **Our English:** v4_12_03:3) In my *Toldot ha-Rambam* I remarked on the author of *Tosafot Yom Tov* on Nazir 5:5⚠11, on *Yad Malakhi* in the Rules of Maimonides, on *Darkhei ha-…
 - **Our note now:** The chapter letter is unclear in both scans (ה or ח).
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=3) · [reader](https://openseforim.org/weiss/part-111.html#n12) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=271)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=3) · [reader](https://openseforim.org/weiss/part-111.html#n11) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=271)
 
-#### P111-15 (vol. 4, p. 260; Weiss's note 5)
+#### P111-14 (vol. 4, p. 260; Weiss's note 5)
 
 - **Hebrew:** המשגיעים בבני אדם
-- **Our English:** …cities, which keep this custom, although they are free of the diseases of the customs and opinions of the later ones and their ways, and have only matters fitting to the language of the Gemara." And on the matter of the writers of amulets who drive people mad⚠15 (Sotah 7:5); and he condemns the titles that they give in the…
+- **Our English:** …cities, which keep this custom, although they are free of the diseases of the customs and opinions of the later ones and their ways, and have only matters fitting to the language of the Gemara." And on the matter of the writers of amulets who drive people mad⚠14 (Sotah 7:5); and he condemns the titles that they give in the…
 - **Our note now:** Weiss paraphrases Maimonides' Commentary on the Mishnah, Sotah 7:5 (7:6 on Sefaria), on the Tetragrammaton: the Hebrew text there reads כותבי הקמיעות והמשוגעים מבני אדם, "the writers of amulets and the madmen among men" (checked on the Sefaria text). Weiss's המשגיעים בבני אדם is rendered "who drive people mad".
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=4) · [reader](https://openseforim.org/weiss/part-111.html#n15) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=272)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=4) · [reader](https://openseforim.org/weiss/part-111.html#n14) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=272)
 
-#### P111-18 (vol. 4, p. 262; Weiss's note 8)
-
-- **Hebrew:** הר"ר שזח"ה
-- **Our English:** …second edition. Of this R. A. ha-Levi ibn Ḥasdai a letter on the quarrel over the books of Maimonides is cited; see *Ḥemdah Genuzah* by R. Ẓevi Edelmann, in the critical essay, p. XXIV, note 3, and in full in the *Kevuẓat Mikhtavim* published by R. S. Z. Ḥ. H.⚠18, no. 3, p. 32; and see *Oẓar Neḥmad*, part 2, p. 72, which co…
-- **Our note now:** kept as printed; probably S. Z. H. Halberstam
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=6) · [reader](https://openseforim.org/weiss/part-111.html#n18) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=274)
-
-#### P111-20 (vol. 4, p. 268; Weiss's note 14)
+#### P111-18 (vol. 4, p. 268; Weiss's note 14)
 
 - **Hebrew:** הרמב"ם מקורטבה
-- **Our English:** …he sages of Spain and Provence who lived in his time and a little before him, such as R. Judah al-Bargeloni, Raavad the author of *ha-Eshkol*, R. Zeraḥiah ha-Levi, Raavad the author of the glosses, and others. In his time or near it there also lived: ha-RaMBaM⚠20 of Cordoba, whom our master cites in his Responsa §26, who co…
+- **Our English:** …he sages of Spain and Provence who lived in his time and a little before him, such as R. Judah al-Bargeloni, Raavad the author of *ha-Eshkol*, R. Zeraḥiah ha-Levi, Raavad the author of the glosses, and others. In his time or near it there also lived: ha-RaMBaM⚠18 of Cordoba, whom our master cites in his Responsa §26, who co…
 - **Our note now:** Printed so in both scans. Weiss follows Maimonides' responsum to the sages of Lunel on the order of the passages in the tefillin, as quoted in *Kesef Mishneh* on Hilkhot Tefillin 3:5: there the author of the treatise on tefillin that misled Maimonides is called "R. Moses bar Maimon of Cordova" (checked on the Sefaria text); Karo already asks whether this is a namesake or an error in the responsum.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=12) · [reader](https://openseforim.org/weiss/part-111.html#n20) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=280)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=12) · [reader](https://openseforim.org/weiss/part-111.html#n18) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=280)
 
 
 ### Part 112: Chapter Twenty-Eight: Italy (vol. 4)
@@ -900,8 +830,8 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 #### P112-2 (vol. 4, p. 269; Weiss's note 2)
 
 - **Hebrew:** שפמיים
-- **Our English:** …attia ben Ḥeresh to Rome" (Sanhedrin 32b); and likewise "I asked R. Simeon ben Yoḥai in Rome" (Me'ilah 17a) means that he asked in the Rome of the Land of Israel, for who would have brought R. Simeon ben Yoḥai to the Rome abroad? He conjectures that Shefamayim⚠2 or Caesarea is the Rome of the Land of Israel. These words ar…
-- **Our note now:** Place name as printed; not identified.
+- **Our English:** …R. Mattia ben Ḥeresh to Rome" (Sanhedrin 32b); and likewise "I asked R. Simeon ben Yoḥai in Rome" (Me'ilah 17a) means that he asked in the Rome of the Land of Israel, for who would have brought R. Simeon ben Yoḥai to the Rome abroad? He conjectures that Pamias⚠2 or Caesarea is the Rome of the Land of Israel. These words ar…
+- **Our note now:** Printed שפמיים (both scans, with a final mem). Read ש + פמיים, "that Pamias", the relative particle before the place name, as the sentence requires: probably Paneas (Banias), spelled פמייס in the Talmud (Bekhorot 55a; (checked on the Sefaria text)); in this type ס and ם are much alike.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=13) · [reader](https://openseforim.org/weiss/part-112.html#n2) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=281)
 
 #### P112-3 (vol. 4, p. 269; Weiss's note 2)
@@ -921,82 +851,61 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 
 ### Part 113: Chapter Twenty-Nine: France and Germany (vol. 4)
 
-#### P113-2 (vol. 4, p. 283; row 9)
-
-- **Hebrew:** הם המחזיקים יהם המקיימים
-- **Our English:** …an the greatness of their Torah, it was their piety that acquired them an everlasting memorial. The strengthening of the small customs together with the great ones was their work. They, all the great men of their land with them, they are the ones who hold fast⚠2 and maintain the rule that has prevailed through all the gene…
-- **Our note now:** The word after המחזיקים is printed יהם (so Daat and RSL); no clear sense. Perhaps יחד 'together'; rendered without it.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=7) · [reader](https://openseforim.org/weiss/part-113.html#n2) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=295)
-
-#### P113-4 (vol. 4, p. 294; row 20)
+#### P113-3 (vol. 4, p. 294; row 20)
 
 - **Hebrew:** (מ"ק פ"ה ה"ח)
-- **Our English:** …commentaries in the name of the Kuntres that are neither in this one nor in that one. Whoever examines the Tosafot well will find by himself clear proofs of all this (see my *Toledot Rashi*, note 73). And in the *Pesakim* of our master Asher (Mo'ed Katan ch. 5⚠4, § 8) he cites "another version that Rashi explained," and in…
+- **Our English:** …commentaries in the name of the Kuntres that are neither in this one nor in that one. Whoever examines the Tosafot well will find by himself clear proofs of all this (see my *Toledot Rashi*, note 73). And in the *Pesakim* of our master Asher (Mo'ed Katan ch. 5⚠3, § 8) he cites "another version that Rashi explained," and in…
 - **Our note now:** Printed פ"ה ה"ח (ch. 5, § 8); Mo'ed Katan has only three chapters, and the pair is repeated by mistake from the reference three lines below (*Hagahot Maimuniyyot*, Hilkhot Evel 5:8). The passage meant is the Rosh on Mo'ed Katan 2:7 (Vilna numbering), on contractors who took on a mourner's work: "Rashi explained it in another version" (רש"י פי' בלשון אחר; checked on the Sefaria text). The only other such place in the Rosh on this tractate (1:8) gives the second explanation that is in Rashi's own commentary.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=18) · [reader](https://openseforim.org/weiss/part-113.html#n4) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=306)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=18) · [reader](https://openseforim.org/weiss/part-113.html#n3) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=306)
 
-#### P113-5 (vol. 4, p. 278; Weiss's note 1)
+#### P113-4 (vol. 4, p. 278; Weiss's note 1)
 
 - **Hebrew:** גרעץ ח"ח צד 547
-- **Our English:** v4_13_02:1) See Graetz, vol. 8,⚠5 p. 547, who cited from a commentary on the Maḥzor in manuscri…
+- **Our English:** v4_13_02:1) See Graetz, vol. 8,⚠4 p. 547, who cited from a commentary on the Maḥzor in manuscri…
 - **Our note now:** Both scans print ח"ח (vol. 8); Graetz treats Rabbenu Gershom in vol. 5, so this may be an error for ח"ה. Kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=2) · [reader](https://openseforim.org/weiss/part-113.html#n5) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=290)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=2) · [reader](https://openseforim.org/weiss/part-113.html#n4) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=290)
 
-#### P113-6 (vol. 4, p. 279; Weiss's note *)
-
-- **Hebrew:** שכתב ר' מ"ע
-- **Our English:** …mark because he knows that the ancients said *katav* for the notion of copying, as is made clear in Bava Batra (15a). However, it seems to me that the later authorities too said *katav* for the notion of copying, as in “the responsa of the Geonim that R. M. E.⚠6 wrote” (see Tosafot Ḥullin 47a, and Tosafot Menaḥot (34b), an…
-- **Our note now:** The initials after ר' are unclear in both scans (מ"ע or ט"ע); the name is not resolved.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=3) · [reader](https://openseforim.org/weiss/part-113.html#n6) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=291)
-
-#### P113-7 (vol. 4, p. 281; Weiss's note 7)
+#### P113-5 (vol. 4, p. 281; Weiss's note 7)
 
 - **Hebrew:** רבנו ששון תמורת
-- **Our English:** v4_13_05:7) In Raavan, §239, I found R. Judah son of R. Barukh, a disciple of R. Gershom, and so it is in *Or Zarua*, part 1, §411. And I found mention of him in *Likkutei ha-Pardes*, on the matter of Yom Kippur. And Rabbenu Sasson Temurat⚠7 is mentioned in the company of the sages of Lothair (*Or Zaru…
+- **Our English:** v4_13_05:7) In Raavan, §239, I found R. Judah son of R. Barukh, a disciple of R. Gershom, and so it is in *Or Zarua*, part 1, §411. And I found mention of him in *Likkutei ha-Pardes*, on the matter of Yom Kippur. And Rabbenu Sasson Temurat⚠5 is mentioned in the company of the sages of Lothair (*Or Zaru…
 - **Our note now:** Spaced letters, read alike in Daat and RSL; the last letter may be ה (תמורה). Name kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=5) · [reader](https://openseforim.org/weiss/part-113.html#n7) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=293)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=5) · [reader](https://openseforim.org/weiss/part-113.html#n5) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=293)
 
-#### P113-8 (vol. 4, p. 282; Weiss's note 10)
-
-- **Hebrew:** יזו"י
-- **Our English:** …3_06:10) See the *Responsa of the Sages of France and Lothair* published by R. Joel Müller; see there §47, questions from R. Isaac bar Isaac to the master R. Isaac, of blessed memory, and to our teacher and master the Gaon R. Solomon son of R. Samson, *yzv"y*,⚠8 may he see offspring and prolong his days [Isaiah 53:10]. And…
-- **Our note now:** Blessing abbreviation as printed (OCR read ינמ"י); expansion uncertain, kept in transliteration.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=6) · [reader](https://openseforim.org/weiss/part-113.html#n8) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=294)
-
-#### P113-9 (vol. 4, p. 283; Weiss's note 11)
+#### P113-6 (vol. 4, p. 283; Weiss's note 11)
 
 - **Hebrew:** מפני לעני שפה
-- **Our English:** …te in *Toledot Rashi*, p. 15, that this R. David was still alive in the days of Rashi, and that Rashi asked him three questions (*Issur ve-Hetter*, manuscript, laws of the knife), and that Rashi refrained from ruling on one matter because of an unclear wording⚠9 until R. David ha-Levi found support for his words (*Issur ve…
+- **Our English:** …te in *Toledot Rashi*, p. 15, that this R. David was still alive in the days of Rashi, and that Rashi asked him three questions (*Issur ve-Hetter*, manuscript, laws of the knife), and that Rashi refrained from ruling on one matter because of an unclear wording⚠6 until R. David ha-Levi found support for his words (*Issur ve…
 - **Our note now:** Printed לעני שפה (perhaps for לעגי שפה, Isaiah 28:11, 'stammering lips'); sense uncertain.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=7) · [reader](https://openseforim.org/weiss/part-113.html#n9) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=295)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=7) · [reader](https://openseforim.org/weiss/part-113.html#n6) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=295)
 
-#### P113-10 (vol. 4, p. 287; Weiss's note 15)
+#### P113-7 (vol. 4, p. 287; Weiss's note 15)
 
 - **Hebrew:** שם (סח.
-- **Our English:** v4_13_11:15) On the editions, see Avodah Zarah (58b, s.v. *samkhu*); ibid. (68a⚠10, s.v. *elohim*); Eruvin (68b, s.v. *de-ata* and s.v. *ikla'u*…
+- **Our English:** v4_13_11:15) On the editions, see Avodah Zarah (58b, s.v. *samkhu*); ibid. (68a⚠7, s.v. *elohim*); Eruvin (68b, s.v. *de-ata* and s.v. *ikla'u*…
 - **Our note now:** Folio letter unclear in RSL (סח / מח); read סח.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=11) · [reader](https://openseforim.org/weiss/part-113.html#n10) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=299)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=11) · [reader](https://openseforim.org/weiss/part-113.html#n7) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=299)
 
-#### P113-11 (vol. 4, p. 287; Weiss's note 15)
+#### P113-8 (vol. 4, p. 287; Weiss's note 15)
 
 - **Hebrew:** מנחות (נט:
-- **Our English:** v4_13_11:15) On the editions, see Avodah Zarah (58b, s.v. *samkhu*); ibid. (68a⚠10, s.v. *elohim*); Eruvin (68b, s.v. *de-ata* and s.v. *ikla'u*); Yoma (20b, s.v. *ella*); Bekhorot (41a, Tosafot s.v. *i*); and in Tosafot Shabbat (116b), Tosafot Menaḥot (59b⚠11, s.v. *ve-teḥevei*), Tosafot Ḥagigah (20b, s.v. *de-tanya*);…
+- **Our English:** v4_13_11:15) On the editions, see Avodah Zarah (58b, s.v. *samkhu*); ibid. (68a⚠7, s.v. *elohim*); Eruvin (68b, s.v. *de-ata* and s.v. *ikla'u*); Yoma (20b, s.v. *ella*); Bekhorot (41a, Tosafot s.v. *i*); and in Tosafot Shabbat (116b), Tosafot Menaḥot (59b⚠8, s.v. *ve-teḥevei*), Tosafot Ḥagigah (20b, s.v. *de-tanya*);…
 - **Our note now:** Folio letter unclear (נט / נס); read נט.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=11) · [reader](https://openseforim.org/weiss/part-113.html#n11) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=299)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=11) · [reader](https://openseforim.org/weiss/part-113.html#n8) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=299)
 
-#### P113-12 (vol. 4, p. 287; Weiss's note 15)
+#### P113-9 (vol. 4, p. 287; Weiss's note 15)
 
 - **Hebrew:** ב"ק (מז.)
-- **Our English:** …him*); Eruvin (68b, s.v. *de-ata* and s.v. *ikla'u*); Yoma (20b, s.v. *ella*); Bekhorot (41a, Tosafot s.v. *i*); and in Tosafot Shabbat (116b), Tosafot Menaḥot (59b⚠11, s.v. *ve-teḥevei*), Tosafot Ḥagigah (20b, s.v. *de-tanya*); and see further Bava Kamma (47a⚠12) in *Shiṭṭah Mekubbeẓet*, s.v. *ella le-olam*. I have pointed…
+- **Our English:** …ohim*); Eruvin (68b, s.v. *de-ata* and s.v. *ikla'u*); Yoma (20b, s.v. *ella*); Bekhorot (41a, Tosafot s.v. *i*); and in Tosafot Shabbat (116b), Tosafot Menaḥot (59b⚠8, s.v. *ve-teḥevei*), Tosafot Ḥagigah (20b, s.v. *de-tanya*); and see further Bava Kamma (47a⚠9) in *Shiṭṭah Mekubbeẓet*, s.v. *ella le-olam*. I have pointed…
 - **Our note now:** Folio letter unclear (מז / סז / טז); read מז.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=11) · [reader](https://openseforim.org/weiss/part-113.html#n12) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=299)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=11) · [reader](https://openseforim.org/weiss/part-113.html#n9) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=299)
 
-#### P113-13 (vol. 4, p. 290; Weiss's note 22)
+#### P113-10 (vol. 4, p. 290; Weiss's note 22)
 
 - **Hebrew:** וזבחים (קט"ו:)
-- **Our English:** v4_13_14:22) See Berakhot (2b), ibid. (6a), ibid. (7a), Shabbat (63a), Gittin (90a), Shabbat (37b), Ḥagigah (12b), Bekhorot (45b), Sotah (37b), ibid. (38b), Berakhot (62b), Ḥagigah (6b), Yoma (52b) and Zevaḥim (115b)⚠13; and see my *Toledot Rashi*, note 59.…
+- **Our English:** v4_13_14:22) See Berakhot (2b), ibid. (6a), ibid. (7a), Shabbat (63a), Gittin (90a), Shabbat (37b), Ḥagigah (12b), Bekhorot (45b), Sotah (37b), ibid. (38b), Berakhot (62b), Ḥagigah (6b), Yoma (52b) and Zevaḥim (115b)⚠10; and see my *Toledot Rashi*, note 59.…
 - **Our note now:** The second letter is unclear in both scans (ט or מ); read קט"ו, since Zevaḥim has only 120 folios.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=14) · [reader](https://openseforim.org/weiss/part-113.html#n13) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=302)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=14) · [reader](https://openseforim.org/weiss/part-113.html#n10) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=302)
 
 
 ### Part 114: Chapter Thirty: Continuation of the preceding (vol. 4)
@@ -1057,26 +966,19 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 - **Our note now:** Read מוטר in RSL (small type); the sense is unclear, perhaps a misprint (גט מוטעה?).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_14_10.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume414.pdf#page=10) · [reader](https://openseforim.org/weiss/part-114.html#n19) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=317)
 
-#### P114-20 (vol. 4, p. 307; Weiss's note 22)
+#### P114-22 (vol. 4, p. 308; Weiss's note 24)
 
-- **Hebrew:** חבל תשובות
-- **Our English:** v4_14_12:22) See *Sefer ha-Yashar* from fol. 72, col. c, to fol. 75, col. c: a chain⚠20 of responsa from R. Tam to R. Meshullam; and further there, f…
-- **Our note now:** Printed חבל (also in Daat); rendered 'a chain [series]'. Possibly a misprint.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_14_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume414.pdf#page=12) · [reader](https://openseforim.org/weiss/part-114.html#n20) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=319)
+- **Hebrew:** שאין ערה נגעלת בישראל על אדם כמותו
+- **Our English:** …the sages who asked him their questions and were not his disciples, we mention R. Elijah of Paris (*Sefer ha-Yashar* §251). R. Meshullam mentions him in a responsum to R. Tam and says of him that the [Temple] court is not closed in Israel upon any man like him⚠22 in humility and fear of Heaven; and R. Tam said: "and he is o…
+- **Our note now:** Printed ע.רה נגעלת (RSL; the second letter worn; Daat unreadable under the show-through). The words adapt Mishnah Eduyot 5:6, שאין עזרה ננעלת בפני כל אדם מישראל בחכמה וביראת חטא כעקביא בן מהללאל ((checked on the Sefaria text)): read עזרה ננעלת, "the Temple court is not closed", that is, no one in Israel equals him.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_14_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume414.pdf#page=13) · [reader](https://openseforim.org/weiss/part-114.html#n22) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=320)
 
 #### P114-23 (vol. 4, p. 308; Weiss's note 24)
 
-- **Hebrew:** שאין ערה נגעלת בישראל על אדם כמותו
-- **Our English:** v4_14_13:24) Of the sages who asked him their questions and were not his disciples, we mention R. Elijah of Paris (*Sefer ha-Yashar* §251). R. Meshullam mentions him in a responsum to R. Tam and says of him that there is none⚠23 in Israel to equal him in humility and fear of Heaven; and R.…
-- **Our note now:** Small type, first word unclear (ערה / עורה / פרה); the sense seems to be 'there is none like him in Israel'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_14_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume414.pdf#page=13) · [reader](https://openseforim.org/weiss/part-114.html#n23) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=320)
-
-#### P114-24 (vol. 4, p. 308; Weiss's note 24)
-
 - **Hebrew:** ומגואלנו הוא המקים
-- **Our English:** …ns and were not his disciples, we mention R. Elijah of Paris (*Sefer ha-Yashar* §251). R. Meshullam mentions him in a responsum to R. Tam and says of him that there is none⚠23 in Israel to equal him in humility and fear of Heaven; and R. Tam said: "and our ...⚠24 is the one who establishes, may he live long" (*Sefer ha-Yash…
-- **Our note now:** Word unclear in RSL (ומגואלנו or וסגואלנו); quotation left close to the letters.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_14_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume414.pdf#page=13) · [reader](https://openseforim.org/weiss/part-114.html#n24) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=320)
+- **Our English:** …r* §251). R. Meshullam mentions him in a responsum to R. Tam and says of him that the [Temple] court is not closed in Israel upon any man like him⚠22 in humility and fear of Heaven; and R. Tam said: "and he is one of our kinsmen [cf. Ruth 2:20]; may *ha-mekim*⚠23 prolong his days" (*Sefer ha-Yashar*, fol. 74b); and in *Or Z…
+- **Our note now:** ומגואלנו in RSL (its מ is shaped like the מ of ומזכירו in the line above; Daat unreadable): "and he is of our kinsmen", after Ruth 2:20, מגאלנו הוא ((checked on the Sefaria text)). המקים is printed so; perhaps for המקום, "may the Omnipresent prolong his days"; not resolved.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_14_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume414.pdf#page=13) · [reader](https://openseforim.org/weiss/part-114.html#n23) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=320)
 
 
 ### Part 115: Chapter Thirty-One: The conclusion of the book (vol. 4)
@@ -1095,29 +997,15 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 
 - **Hebrew:** יהודה הפסי
 - **Our English:** [Yod.] Josiah ben Saul, Karaite 61, 76; the *Yad ha-Ḥazakah* and the reason for its composition 262; Yehudai Gaon bar Rav Naḥman 28–36; Judah Hadassi, Karaite 57, 66, 89; Judah ha-Pasi⚠3, Karaite 57; Judah ben Isaac Sir Leon 308; Judah bar Rav Samu…
-- **Our note now:** Printed הפסי; perhaps Judah ha-Parsi (the Persian), the Karaite.
+- **Our note now:** Printed הפסי, Karaite, 57. Judah the Persian (יהודה הפרסי), whom Weiss says the Karaites wrongly counted among their early sages, is discussed on p. 59; p. 57 names only Judah Hadassi. Read הפרסי, and probably 59.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=3) · [reader](https://openseforim.org/weiss/part-117.html#n3) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=331)
 
-#### P117-4 (vol. 4, p. 319; row 11)
-
-- **Hebrew:** יקר אבי רבו של רש"י 378
-- **Our English:** …to 276; Isaac bar Rav Avun 278; Isaac bar Rav Joseph 281; Isaac ben Mordecai (Rivam) 308; Isaac bar Rav Menaḥem 281, 310; Isaac ben Asher 298; Isaac ben Meir 299; *Yeẓirah*, the book, and its commentaries 19, 123, 132, 193; Yakar, father of Rashi's teacher 378⚠4; inheritance among those who have left the faith 105, 116; Je…
-- **Our note now:** The text of the volume ends before p. 317; 378 is probably a misprint for 278. Kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=3) · [reader](https://openseforim.org/weiss/part-117.html#n4) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=331)
-
-#### P117-7 (vol. 4, p. 320; row 14)
-
-- **Hebrew:** מגלת סתרים מרש"ג
-- **Our English:** Mem. Meir ben Samuel, son-in-law of Rashi 298; Meir ha-Levi Abulafia 231, 258, 268; Meir ben Barukh of Rothenburg 312; Mevasser Gaon 123; *Megillat Setarim* of Rav Sherira Gaon⚠7 153; *Megillat Setarim* of R. Nissim 237; the rules by which…
-- **Our note now:** As printed (Rav Sherira Gaon). *Megillat Setarim* is known as R. Nissim's (next entry); p. 153 is in the chapter on Rav Saadia, so מרס"ג may be meant.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=4) · [reader](https://openseforim.org/weiss/part-117.html#n7) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=332)
-
-#### P117-13 (vol. 4, p. 323; row 23)
+#### P117-12 (vol. 4, p. 323; row 23)
 
 - **Hebrew:** תרשא מדרש
-- **Our English:** Tav. Midrash Tadshe⚠13 192; Tosafot 292–312; The Oral Law 2, 43, 99, 124, 231, 289,…
+- **Our English:** Tav. Midrash Tadshe⚠12 192; Tosafot 292–312; The Oral Law 2, 43, 99, 124, 231, 289,…
 - **Our note now:** Printed תרשא (RSL; Daat unclear), for תדשא, Midrash Tadshe.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=7) · [reader](https://openseforim.org/weiss/part-117.html#n13) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=335)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=7) · [reader](https://openseforim.org/weiss/part-117.html#n12) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=335)
 
 
 
@@ -1261,12 +1149,12 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 
 ### Part 105: Chapter Twenty-One: The literature of the aggadah and of the Kabbalah (vol. 4)
 
-#### P105-13 (vol. 4, p. 195; Weiss's note 21)
+#### P105-12 (vol. 4, p. 195; Weiss's note 21)
 
 - **Hebrew:** בבה"מ ול"ק צד 19
-- **Our English:** …, the version that was printed in *Beit ha-Midrash*, vol. 3, pp. 155–160, is not the same version that was before the Karaite Salmon ben Jeroham, the contemporary of Rav Saadia Gaon; for in the copies of Salmon b. J. (Pinsker's manuscript, in *Beit ha-Midrash*⚠13 and *Likkutei Kadmoniyyot*, p. 19) he brings several charms a…
+- **Our English:** …, the version that was printed in *Beit ha-Midrash*, vol. 3, pp. 155–160, is not the same version that was before the Karaite Salmon ben Jeroham, the contemporary of Rav Saadia Gaon; for in the copies of Salmon b. J. (Pinsker's manuscript, in *Beit ha-Midrash*⚠12 and *Likkutei Kadmoniyyot*, p. 19) he brings several charms a…
 - **Our note now:** Abbreviation unclear: perhaps a library or appendix siglum before Pinsker's *Likkutei Kadmoniyyot*.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_19.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=19) · [reader](https://openseforim.org/weiss/part-105.html#n13) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=207)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_09_19.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume409.pdf#page=19) · [reader](https://openseforim.org/weiss/part-105.html#n12) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=207)
 
 
 ### Part 106: Chapter Twenty-Two: The style of the holy tongue and its grammar in the time of the Geonim (vol. 4)
@@ -1312,20 +1200,20 @@ title leaf, a colophon or another variant identify the Daat impression? ([Daat p
 
 ### Part 110: Chapter Twenty-Six: Spain and Provence (vol. 4)
 
-#### P110-12 (vol. 4, p. 245; Weiss's note 1)
+#### P110-11 (vol. 4, p. 245; Weiss's note 1)
 
 - **Hebrew:** טענתו על ר"ח מפני גדולתו וחכמתו
-- **Our English:** …_11_13:1) Rav Joseph was jealous of Rav Ḥanokh and disputed the rabbinate with him. All the days of Ḥisdai, he [Ḥisdai] was his protector; after his death the dispute grew stronger. His complaint against R. Ḥanokh was on account of his greatness and his wisdom⚠12. Most of the community were on the side of R. Ḥanokh, and the…
+- **Our English:** …_11_13:1) Rav Joseph was jealous of Rav Ḥanokh and disputed the rabbinate with him. All the days of Ḥisdai, he [Ḥisdai] was his protector; after his death the dispute grew stronger. His complaint against R. Ḥanokh was on account of his greatness and his wisdom⚠11. Most of the community were on the side of R. Ḥanokh, and the…
 - **Our note now:** Whose greatness is meant (Joseph's or Ḥanokh's) is not clear from the Hebrew; rendered literally.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=13) · [reader](https://openseforim.org/weiss/part-110.html#n12) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=257)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_11_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume411.pdf#page=13) · [reader](https://openseforim.org/weiss/part-110.html#n11) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=257)
 
 
 ### Part 114: Chapter Thirty: Continuation of the preceding (vol. 4)
 
-#### P114-22 (vol. 4, p. 307; Weiss's note 23)
+#### P114-21 (vol. 4, p. 307; Weiss's note 23)
 
 - **Hebrew:** וערבב חבר
-- **Our English:** …ion to *Shibbolei ha-Leket*, published by R. Solomon Buber, under the entry "Ephraim," that he attributes five halakhot that are found in *Shibbolei ha-Leket* in his name to R. Ephraim the disciple of Rif (see there note 61), and he mixed one up with the other⚠22; and §38 in *Shibbolei ha-Leket*, which counts them together,…
+- **Our English:** …ion to *Shibbolei ha-Leket*, published by R. Solomon Buber, under the entry "Ephraim," that he attributes five halakhot that are found in *Shibbolei ha-Leket* in his name to R. Ephraim the disciple of Rif (see there note 61), and he mixed one up with the other⚠21; and §38 in *Shibbolei ha-Leket*, which counts them together,…
 - **Our note now:** Read וערבב חבר (perhaps 'חבר ורע'); rendered 'mixed one up with the other'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_14_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume414.pdf#page=12) · [reader](https://openseforim.org/weiss/part-114.html#n22) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=319)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_14_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume414.pdf#page=12) · [reader](https://openseforim.org/weiss/part-114.html#n21) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=319)
 

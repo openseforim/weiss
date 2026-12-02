@@ -4,70 +4,58 @@
     "note": "So Weiss: Elijah the Elder was the brother-in-law of Rav Hai Gaon and disputed with him in person (he cites *Or Zarua*, part 1, §19); the print has no conjunction between the two names. The kinship itself is Weiss's statement."
   },
   "2": {
-    "he": "הם המחזיקים יהם המקיימים",
-    "note": "The word after המחזיקים is printed יהם (so Daat and RSL); no clear sense. Perhaps יחד 'together'; rendered without it."
-  },
-  "3": {
     "he": "(תענית פ' סי')",
     "note": "Printed so in RSL (Daat unreadable here): the chapter and section numbers of the Rosh's Pesakim on Ta'anit are missing."
   },
-  "4": {
+  "3": {
     "he": "(מ\"ק פ\"ה ה\"ח)",
     "note": "Printed פ\"ה ה\"ח (ch. 5, § 8); Mo'ed Katan has only three chapters, and the pair is repeated by mistake from the reference three lines below (*Hagahot Maimuniyyot*, Hilkhot Evel 5:8). The passage meant is the Rosh on Mo'ed Katan 2:7 (Vilna numbering), on contractors who took on a mourner's work: \"Rashi explained it in another version\" (רש\"י פי' בלשון אחר; checked on the Sefaria text). The only other such place in the Rosh on this tractate (1:8) gives the second explanation that is in Rashi's own commentary."
   },
-  "5": {
+  "4": {
     "he": "גרעץ ח\"ח צד 547",
     "note": "Both scans print ח\"ח (vol. 8); Graetz treats Rabbenu Gershom in vol. 5, so this may be an error for ח\"ה. Kept as printed."
   },
-  "6": {
-    "he": "שכתב ר' מ\"ע",
-    "note": "The initials after ר' are unclear in both scans (מ\"ע or ט\"ע); the name is not resolved."
-  },
-  "7": {
+  "5": {
     "he": "רבנו ששון תמורת",
     "note": "Spaced letters, read alike in Daat and RSL; the last letter may be ה (תמורה). Name kept as printed."
   },
-  "8": {
-    "he": "יזו\"י",
-    "note": "Blessing abbreviation as printed (OCR read ינמ\"י); expansion uncertain, kept in transliteration."
-  },
-  "9": {
+  "6": {
     "he": "מפני לעני שפה",
     "note": "Printed לעני שפה (perhaps for לעגי שפה, Isaiah 28:11, 'stammering lips'); sense uncertain."
   },
-  "10": {
+  "7": {
     "he": "שם (סח.",
     "note": "Folio letter unclear in RSL (סח / מח); read סח."
   },
-  "11": {
+  "8": {
     "he": "מנחות (נט:",
     "note": "Folio letter unclear (נט / נס); read נט."
   },
-  "12": {
+  "9": {
     "he": "ב\"ק (מז.)",
     "note": "Folio letter unclear (מז / סז / טז); read מז."
   },
-  "13": {
+  "10": {
     "he": "וזבחים (קט\"ו:)",
     "note": "The second letter is unclear in both scans (ט or מ); read קט\"ו, since Zevaḥim has only 120 folios."
   },
-  "14": {
+  "11": {
     "he": "פסחים (קיבז)",
     "note": "Printed so in both scans; read as קי\"ב: (112b)."
   },
-  "15": {
+  "12": {
     "he": "בתולדות צד 8?",
     "note": "The second digit of the page number is broken in RSL and unreadable in Daat (show-through)."
   },
-  "16": {
+  "13": {
     "he": "ועי' בה\"ז",
     "note": "The second letter looks like ח in RSL; read בה\"ז, the abbreviation of ברכת הזבח named in the line before."
   },
-  "17": {
+  "14": {
     "he": "שו\"ת מהר\"ם פר\"ב",
     "note": "Our file reads מהר\"ם פר\"ב; the letter before ר\"ב is blurred in both scans (in RSL it looks like ט or מ). Weiss writes מהר\"ם מר\"ב, Maharam of Rothenburg, elsewhere in this volume (pp. 279, 283, 308, 309)."
   },
-  "18": {
+  "15": {
     "he": "בראב\"ן ה' אבל",
     "note": "The letter before אבל can be read ה' or ח'; read as ה' (הלכות) אבל, Laws of Mourning."
   }

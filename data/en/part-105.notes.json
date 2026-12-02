@@ -1,61 +1,57 @@
 {
   "1": {
-    "he": "צד 283",
-    "note": "The last figure is not clear in the Daat scan; 283 or 288."
-  },
-  "2": {
     "he": "לא יתננו",
     "note": "The print looks like יתגנו; read יתננו ('does not let us'), which the sense requires."
   },
-  "3": {
+  "2": {
     "he": "הכניסו עמי לבית הועד",
     "note": "Both prints have עמי ('with me'); in a third-person story one expects עמו ('with him'). Kept as printed."
   },
-  "4": {
+  "3": {
     "he": "באו משני כחות",
     "note": "Literally 'came from two forces'; rendered 'two sources'."
   },
-  "5": {
+  "4": {
     "he": "נסי נהרונאי",
     "note": "Printed נהרונאי (clear in Daat and RSL); the name is kept as printed."
   },
-  "6": {
+  "5": {
     "he": "י\"ה שור",
     "note": "The print looks like י\"ת; read י\"ה, Joshua Heschel Schorr."
   },
-  "7": {
+  "6": {
     "he": "לא ישערו",
     "note": "So printed; the sense requires 'will not move', perhaps a misprint for a verb such as יזיזו."
   },
-  "8": {
+  "7": {
     "he": "ממ\"ה",
     "note": "The print looks like ממ\"ת; read ממ\"ה (מלך מלכי המלכים)."
   },
-  "9": {
+  "8": {
     "he": "במבוא סי'",
     "note": "No section number is printed after סי'."
   },
-  "10": {
+  "9": {
     "he": "למה זכר הקב\"ה",
     "note": "Both prints have זכר ('remember'); probably a misprint for גזר ('decree'), as in the question before it."
   },
-  "11": {
+  "10": {
     "he": "מנחות (כט.)",
     "note": "The story of Moses ascending on high stands in Menaḥot 29b; kept as printed."
   },
-  "12": {
+  "11": {
     "he": "ומפיים",
     "note": "Both prints read ומפיים; read ומפייט, 'turns into poetry'."
   },
-  "13": {
+  "12": {
     "he": "בבה\"מ ול\"ק צד 19",
     "note": "Abbreviation unclear: perhaps a library or appendix siglum before Pinsker's *Likkutei Kadmoniyyot*."
   },
-  "14": {
+  "13": {
     "he": "ודאי הדבר עדינו",
     "note": "Printed עדינו (clear in Daat); read as 'with us'."
   },
-  "15": {
+  "14": {
     "he": "ובטהרה",
     "note": "Second letter partly broken in Daat (OCR ובמהרה); read ובטהרה."
   }

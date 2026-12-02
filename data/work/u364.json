@@ -84,11 +84,11 @@
    "notes": {
     "1": {
      "he": "יהודה הפסי",
-     "note": "Printed הפסי; perhaps Judah ha-Parsi (the Persian), the Karaite."
+     "note": "Printed הפסי, Karaite, 57. Judah the Persian (יהודה הפרסי), whom Weiss says the Karaites wrongly counted among their early sages, is discussed on p. 59; p. 57 names only Judah Hadassi. Read הפרסי, and probably 59."
     },
     "2": {
      "he": "יקר אבי רבו של רש\"י 378",
-     "note": "The text of the volume ends before p. 317; 378 is probably a misprint for 278. Kept as printed."
+     "note": "Printed 378 (both scans); the text of the volume ends before p. 317. P. 278 has the passage: רבנו יקר אבי רבנו יעקב רבו הזקן של רש\"י; read 278."
     }
    }
   },
@@ -116,13 +116,9 @@
   {
    "start": "v4_15_04:28",
    "kind": "p",
-   "en": "Mem. Meir ben Samuel, son-in-law of Rashi 298; Meir ha-Levi Abulafia 231, 258, 268; Meir ben Barukh of Rothenburg 312; Mevasser Gaon 123; *Megillat Setarim* of Rav Sherira Gaon⚠1 153; *Megillat Setarim* of R. Nissim 237; the rules by which the Karaites expounded 74; *Midrash Aggadah* 185; the Midrash on Song of Songs [*Ḥazit*], Lamentations, Ruth, Esther, Ecclesiastes 186; Midrash *Shoḥer Tov*, Midrash Proverbs 187; Midrash Leviticus Rabbah, Exodus Rabbah, Deuteronomy Rabbah, Samuel 191; the midrash of the sages after the Talmud 14; editions [*mahadurot*] in books 287, 294, 301; *Musar Haskel* of Rav Hai Gaon, and his liturgical poems 161, 169; Moḥah and his son Moses 59, 226; *Maḥzor Vitry* 296, 298; Muhammad and the Qur'an 6, 44, 51, 102; disputes in the academy 24, 44, 120–142; disputes of opinion in religion 44; the heretics [*minim*] 104; Malka bar Rav Aḥa 25; customs 97; Menaḥem ben Joseph 117; Menaḥem ben Saruq and his method 203–210; Manasseh ben Joseph Gaon 25; the Masorah, the vowel points and the accents 211–233; the Masorah in the Talmud 212; the Masorah disagrees with the Talmud 215; the Masorah of the Easterners and the Westerners, the Assyrian and the Tiberian vocalization 220, 223–227; a Masorah in the handwriting of Rabbenu Gershom 279; the minor tractates, Soferim 184, 305; the *Sefer ha-Mitzvot* of Anan the Karaite 51; Maẓliaḥ ben al-Baṣaq 272; the sources of *Halakhot Gedolot* 35; Mar Zutra son of Mar Zutra 2, 270; Mari bar Rav Huna 5; Mari bar Rav Dimi Surgo⚠2 5; Mari ha-Levi Gaon 37; Moses ben Abraham of Pontoise 310; Moses the Spaniard and his son R. Ḥanokh 12, 235, 245; Moses Gaon 25, 40, 75; Moses ben Amram the Persian 60; Moses Dar'i 65; Moses of Évreux 310; Moses Gikatilla 210; Moses ha-Nakdan 227; Moses ha-Darshan 254, 273; Moses ben Maimon 257; Moses ben Joseph of Narbonne 253; Moses Kalfo 272; Moses of Pavia 272; Moses ben Naḥman 268; Moses ibn Ezra 249; Moses bar Rav Solomon, disciple of Rabbenu Tam 304; Mishawayh al-'Ukbari, al-Baalbeki 60, 61; Meshullam ben Jacob of Lunel 305; Meshullam ben Moses 255; Meshullam ben Nathan of Narbonne 307; the order of the two academies 12; Mattathias Gaon 25, 117.",
+   "en": "Mem. Meir ben Samuel, son-in-law of Rashi 298; Meir ha-Levi Abulafia 231, 258, 268; Meir ben Barukh of Rothenburg 312; Mevasser Gaon 123; *Megillat Setarim* of Rav Sherira Gaon 153; *Megillat Setarim* of R. Nissim 237; the rules by which the Karaites expounded 74; *Midrash Aggadah* 185; the Midrash on Song of Songs [*Ḥazit*], Lamentations, Ruth, Esther, Ecclesiastes 186; Midrash *Shoḥer Tov*, Midrash Proverbs 187; Midrash Leviticus Rabbah, Exodus Rabbah, Deuteronomy Rabbah, Samuel 191; the midrash of the sages after the Talmud 14; editions [*mahadurot*] in books 287, 294, 301; *Musar Haskel* of Rav Hai Gaon, and his liturgical poems 161, 169; Moḥah and his son Moses 59, 226; *Maḥzor Vitry* 296, 298; Muhammad and the Qur'an 6, 44, 51, 102; disputes in the academy 24, 44, 120–142; disputes of opinion in religion 44; the heretics [*minim*] 104; Malka bar Rav Aḥa 25; customs 97; Menaḥem ben Joseph 117; Menaḥem ben Saruq and his method 203–210; Manasseh ben Joseph Gaon 25; the Masorah, the vowel points and the accents 211–233; the Masorah in the Talmud 212; the Masorah disagrees with the Talmud 215; the Masorah of the Easterners and the Westerners, the Assyrian and the Tiberian vocalization 220, 223–227; a Masorah in the handwriting of Rabbenu Gershom 279; the minor tractates, Soferim 184, 305; the *Sefer ha-Mitzvot* of Anan the Karaite 51; Maẓliaḥ ben al-Baṣaq 272; the sources of *Halakhot Gedolot* 35; Mar Zutra son of Mar Zutra 2, 270; Mari bar Rav Huna 5; Mari bar Rav Dimi Surgo⚠1 5; Mari ha-Levi Gaon 37; Moses ben Abraham of Pontoise 310; Moses the Spaniard and his son R. Ḥanokh 12, 235, 245; Moses Gaon 25, 40, 75; Moses ben Amram the Persian 60; Moses Dar'i 65; Moses of Évreux 310; Moses Gikatilla 210; Moses ha-Nakdan 227; Moses ha-Darshan 254, 273; Moses ben Maimon 257; Moses ben Joseph of Narbonne 253; Moses Kalfo 272; Moses of Pavia 272; Moses ben Naḥman 268; Moses ibn Ezra 249; Moses bar Rav Solomon, disciple of Rabbenu Tam 304; Mishawayh al-'Ukbari, al-Baalbeki 60, 61; Meshullam ben Jacob of Lunel 305; Meshullam ben Moses 255; Meshullam ben Nathan of Narbonne 307; the order of the two academies 12; Mattathias Gaon 25, 117.",
    "notes": {
     "1": {
-     "he": "מגלת סתרים מרש\"ג",
-     "note": "As printed (Rav Sherira Gaon). *Megillat Setarim* is known as R. Nissim's (next entry); p. 153 is in the chapter on Rav Saadia, so מרס\"ג may be meant."
-    },
-    "2": {
      "he": "סורגו",
      "note": "So in the text, pp. 5–6: \"Mar Rav Mari, the son of Rav Dimi Surgo\" (מארי בנו של רב דימי סורגו); Weiss does not explain the epithet. Transliterated."
     }

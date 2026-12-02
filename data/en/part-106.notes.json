@@ -33,7 +33,7 @@
   },
   "9": {
     "he": "בין המדרש והמעשה",
-    "note": "Printed so in Daat and RSL; perhaps 'between the midrash and the plain sense' was meant. Rendered literally."
+    "note": "Printed so in Daat and RSL (Weiss gives it in the name of Shadal). Rendered \"practice\" (*ma'aseh*); Weiss's alternative in the next words is that he was the first to think \"the plain sense is one thing and the homily another\" (הפשט לבד והדרוש לבד)."
   },
   "10": {
     "he": "ככורה אחר כורה",
@@ -41,7 +41,7 @@
   },
   "11": {
     "he": "גדולים רגעי ארץ",
-    "note": "Printed so in both scans; רגעי is not clear (perhaps for ורמי, 'the high ones'); rendered by the sense."
+    "note": "Printed so in both scans. רגעי ארץ is the phrase of Psalm 35:20 (ועל רגעי ארץ, \"the quiet in the land\"; (checked on the Sefaria text)), here set beside גדולים, \"the great\", against \"the humble of the earth\" before it; rendered by the sense."
   },
   "12": {
     "he": "ענן המחליק על תלמידי רבנן",
@@ -56,38 +56,34 @@
     "note": "Printed תק\"ם in both scans; check against Graetz's dating."
   },
   "15": {
-    "he": "צונץ ג. פ.",
-    "note": "Abbreviation as printed in both scans; not resolved (perhaps Zunz's work on synagogue poetry)."
-  },
-  "16": {
     "he": "נכדו ותלמידו",
     "note": "'His' = Rav Saadia's; נכדו ('his grandson') as printed in both scans, probably figurative."
   },
-  "17": {
+  "16": {
     "he": "שם צד 17",
     "note": "Printed 17 in both scans; after p. 287 a later page would be expected (perhaps 317). Kept as printed."
   },
-  "18": {
+  "17": {
     "he": "סי' קנ",
     "note": "Printed קנ without the gershayim; read as no. 150."
   },
-  "19": {
+  "18": {
     "he": "החכם רד\"ק הנ\"ל",
     "note": "So printed ('mentioned above'), though Kaufmann's name first appears at the top of the next page and in note 14 below."
   },
-  "20": {
+  "19": {
     "he": "משנת 188",
     "note": "The last digit of the year is missing in both scans (Daat and RSL)."
   },
-  "21": {
+  "20": {
     "he": "מחברת הפתרון",
     "note": "The small type may read הפרחון; read as הפתרון."
   },
-  "22": {
+  "21": {
     "he": "עת נשברת בלב ימים אמר והנכון היות נשברת",
     "note": "The two words differ only in their printed vowel points (the Masoretic form against Dunash's form); the transliteration follows the sense. The verse quoted mixes Ezekiel 27:34 (עת נשברת מימים) and 27:26 (בלב ימים)."
   },
-  "23": {
+  "22": {
     "he": "אמר ר' אדונים",
     "note": "A gap with only vowel points stands after ר' and after אש in both scans (pointed words that did not print). ר' אדונים = Dunash (Adonim) ben Labrat."
   }

@@ -76,26 +76,22 @@
     "note": "Read מוטר in RSL (small type); the sense is unclear, perhaps a misprint (גט מוטעה?)."
   },
   "20": {
-    "he": "חבל תשובות",
-    "note": "Printed חבל (also in Daat); rendered 'a chain [series]'. Possibly a misprint."
-  },
-  "21": {
     "he": "ויש ממ\"ש שאל לרבך",
     "note": "Printed with gershayim, ממ\"ש; read as the word ממש, \"substance\" (ויש ממש, \"and if there is substance\"), which fits the rhymed sentence."
   },
-  "22": {
+  "21": {
     "he": "וערבב חבר",
     "note": "Read וערבב חבר (perhaps 'חבר ורע'); rendered 'mixed one up with the other'."
   },
-  "23": {
+  "22": {
     "he": "שאין ערה נגעלת בישראל על אדם כמותו",
-    "note": "Small type, first word unclear (ערה / עורה / פרה); the sense seems to be 'there is none like him in Israel'."
+    "note": "Printed ע.רה נגעלת (RSL; the second letter worn; Daat unreadable under the show-through). The words adapt Mishnah Eduyot 5:6, שאין עזרה ננעלת בפני כל אדם מישראל בחכמה וביראת חטא כעקביא בן מהללאל ((checked on the Sefaria text)): read עזרה ננעלת, \"the Temple court is not closed\", that is, no one in Israel equals him."
+  },
+  "23": {
+    "he": "ומגואלנו הוא המקים",
+    "note": "ומגואלנו in RSL (its מ is shaped like the מ of ומזכירו in the line above; Daat unreadable): \"and he is of our kinsmen\", after Ruth 2:20, מגאלנו הוא ((checked on the Sefaria text)). המקים is printed so; perhaps for המקום, \"may the Omnipresent prolong his days\"; not resolved."
   },
   "24": {
-    "he": "ומגואלנו הוא המקים",
-    "note": "Word unclear in RSL (ומגואלנו or וסגואלנו); quotation left close to the letters."
-  },
-  "25": {
     "he": "במכתב רש\"ל רפ\"פ",
     "note": "read as R. Solomon (Judah) Leib Rapoport, whose letter opens Cassel's Teshuvot Geonim Kadmonim (1848)."
   }
