@@ -1,11 +1,2 @@
 # Part 114: oversized pairs. Answer in part-114.refine.txt, one line per job:
 #   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
-
-======== J1  (u15, 4 E)
-Hebrew:
-מאחרוני בעלי התוספות היה רבנו מאיר ב"ר ברוך מרוטנבורג, והוא שמיחסים לו התוספות שלנו למסכת יומא אמנם גם הוא קבל רוב תורתו מרבותיו שבצרפת⟦32⟧ וחוץ מזה אם נתבונן באלה התוספות לעומת התוספות של ר"ת ור"י נמצא כי יש הבדל גדול ביניהם ובין תוספות הראשונים כאשר בכלל החל בסוף האלף החמישי זמן ירידה בלימוד ההלכה ועל כל פנים שנוי גדול בדרך פלפול התלמוד והלכות אלפסי והמיימוני עתה על פירושי רש"י וחדושי בעלי התוספות נטו קו פלפוליהם זה סותר וזה בונה זה נוטע וזה עוקר נטוע זה מקשה וזה מתרץ, וההשגה והסניגוריא עמדו ברומו של עולם לאין מספר נולדו עתה פירושים וחידושים על התלמוד אשר לרוב הם פלפולים בפירושי רש"י וחדושי בעלי התוספות והלכות הרי"ף והרמב"ם. 
-
-E1: One of the last of the Tosafists was Rabbenu Meir ben Barukh of Rothenburg, and it is to him that our tosafot on tractate Yoma are ascribed; yet he too received most of his Torah from his masters in France.{v4_14_17:32}
-E2: Apart from this, if we consider these tosafot against the tosafot of Rabbenu Tam and the Ri, we find that there is a great difference between them and the tosafot of the first ones, as in general at the end of the fifth millennium a time of decline in the study of halakhah began, and at any rate a great change in the way of pilpul.
-E3: On the Talmud and the halakhot of Alfasi and of Maimonides, and now on the commentaries of Rashi and the novellae of the Tosafists, they stretched the line of their pilpul: this one tears down and that one builds, this one plants and that one uproots what was planted, this one raises a difficulty and that one resolves it; and the stricture and the defence stood at the height of the world.
-E4: Without number were now born commentaries and novellae on the Talmud, which for the most part are pilpul on the commentaries of Rashi and the novellae of the Tosafists and the halakhot of Rif and Maimonides.

@@ -1,11 +1,2 @@
 # Part 96: oversized pairs. Answer in part-96.refine.txt, one line per job:
 #   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
-
-======== J1  (u12, 4 E)
-Hebrew:
-וכן הודיע דעתו באחת מתשובותיו (ח"ג סי' נ') אשר אמר שם: האומרים פיוטים באבות וגבורות ובכל תפלות ובכל רגל ורגל מענינו ומרבין בו דברי אגדה, ובט' באבובפורים אם אומרים בכל ברכה מעין אותה ברכה, ובראש השנה וביוה"כ דברי רצוי וסליחות.... הרשות בידו.... אבל בקבוץ גליות ובהקבץ בתולות.... אסור לאמרו. ונראה מזה ברור כי דבריו מכוונים על פיוטי הקליר והלא מזכיר הפיוט „ובהקבץ בתולות" והוא ידוע להקליר. ואם ישאלנו אדם מה נועם ויופי מצא הגאון הזה בפיוטי הקליר כי ישרו בעיניו? על זה נשוב בדברי עצמו: יען כי מרבין דברי אגדה אשר הם היו שנואי נפש הקראים על כן למרות פניהם ולעשות פרסום נגדם נבחרו אלה הפיוטים ואחרי שהוקדשו מסבה צודקת הוקדשו גם בדורות הבאים, ומי באשכנז וצרפת ימלאו לבו לפקפק בדבר אשר מצא את חן הגאונים על כן נשארו פיוטי הקליר לדורות⟦15⟧.
-
-E1: He made his opinion known in one of his responsa (*Ḥemdah Genuzah*⚠4 §50), where he said: "Those who say piyyutim in Avot and Gevurot, and in all the prayers, and on each festival [a piyyut] on its theme, and add in it words of aggadah; and on the Ninth of Av and on Purim, if one says in every blessing something on the theme of that blessing; and on Rosh ha-Shanah and Yom Kippur words of propitiation and selihot ... the choice is his ... but in [the blessing of] the ingathering of the exiles, and 'u-ve-hikkavetz betulot' ["and when the maidens gather"] ... it is forbidden to say it."
-E2: It appears clearly from this that his words are aimed at the piyyutim of Kallir; for he mentions the piyyut "u-ve-hikkavetz betulot", which is known to be Kallir's. And if someone asks us what charm and beauty this Gaon found in the piyyutim of Kallir that they were right in his eyes, we will answer this from his own words: because they abound in words of aggadah, and these were hated by the Karaites, therefore these piyyutim were chosen to spite them and to make a public declaration against them; and once they had been consecrated for a just reason, they remained consecrated in the following generations too.
-E3: And who in Germany and France would dare to doubt a thing that had found favor with the Geonim?
-E4: Therefore the piyyutim of Kallir remained for all generations.{v4_06_08:15}
