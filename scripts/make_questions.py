@@ -19,6 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 EN = ROOT / "data" / "en"
 SITE = "https://openseforim.org/weiss"
 DAAT = "https://www.daat.ac.il/daat/vl/dorvolume{v}/dorvolume{v}{f}.pdf#page={p}"
+# vol. 4 only: the Russian State Library copy (Vilna 1904, same pages and lines), clean where Daat has show-through
+RSL = "https://viewer.rsl.ru/ru/rsl01006639457?page={p}"
 OPEN = re.compile(r"unclear|uncertain|not certain|perhaps|probably|presumably|possibly|may be |might|not identified|"
                   r"unidentified|check|\?|not clear|could also|guess|not readable|faint|worn|either|not found|unknown|"
                   r"cannot", re.I)
@@ -52,11 +54,15 @@ def main():
     span = f"vols. 1–{last}" if last > 1 else "vol. 1"
     about = {1: "vol. 1 (from the Bible to the destruction of the Second Temple)",
              2: "vol. 2 (from the destruction to the close of the Mishnah and the Tannaitic midrashim)",
-             3: "vol. 3 (the Amoraim and the Talmud)"}
+             3: "vol. 3 (the Amoraim and the Talmud)",
+             4: "vol. 4 (the Saboraim, the Geonim and the Karaites, to the end of the fifth millennium)"}
     done = ", ".join(about[v] for v in sorted(vols) if v in about)
     qs = {k: [] for k, _, _ in KINDS}
+    only = int(sys.argv[sys.argv.index("--vol") + 1]) if "--vol" in sys.argv else None
     for part in parts:
         num, v = part["num"], part["vol"]
+        if only and v != only:
+            continue
         notes = json.loads((EN / f"part-{num:02d}.notes.json").read_text(encoding="utf-8"))
         rows = blocks(EN / f"part-{num:02d}.en.txt")
         fns = blocks(EN / f"part-{num:02d}.fn.en.txt")
@@ -131,7 +137,9 @@ For each question you take up (you need not take up all of them):
 5. If you do not know, write **"unknown"** and stop. A short honest "unknown" is more useful to us than a plausible
    guess. If two readings are possible, give both and say which you prefer.
 
-For a reading question, look at the page image (the **scan** link). Please quote the Hebrew of the question when you
+For a reading question, look at the page image (the **scan** link). For vol. 4 there is also a second scan (**RSL**,
+the Russian State Library copy of the Vilna 1904 printing, with the same pages and lines): it is clean where the Daat
+scan has show-through, but its resolution is lower, and where the two differ we follow Daat. Please quote the Hebrew of the question when you
 refer to it, and keep the question id (e.g. **P38-4**).
 
 ## Contents
@@ -149,9 +157,17 @@ refer to it, and keep the question id (e.g. **P38-4**).
                        f"- **Hebrew:** {q['he']}\n"
                        f"- **Our English:** {q['ctx']}\n"
                        f"- **Our note now:** {q['note']}\n"
-                       f"- **Page:** [scan]({q['scan']}) · [Daat PDF]({q['daat']}) · [reader]({q['url']})\n")
-    (ROOT / "QUESTIONS_FOR_MODELS.md").write_text("\n".join(out) + "\n", encoding="utf-8")
-    print({k: len(v) for k, v in qs.items()}, "->", ROOT / "QUESTIONS_FOR_MODELS.md")
+                       f"- **Page:** [scan]({q['scan']}) · [Daat PDF]({q['daat']}) · [reader]({q['url']})"
+                       + (f" · [RSL second scan]({RSL.format(p=int(q['page']) + 12)})" if q["vol"] == 4 and str(q["page"]).isdigit() else "")
+                       + "\n")
+    name = f"QUESTIONS_FOR_MODELS_V{only}.md" if only else "QUESTIONS_FOR_MODELS.md"
+    pre = ROOT / "data" / "work" / f"questions-v{only}-preface.md"
+    if only and pre.exists():  # the editor's own questions, put before the contents
+        out[0] = out[0].rstrip().removesuffix("## Contents").rstrip() + "\n"
+        i = next(j for j, x in enumerate(out) if x.startswith("- **A."))
+        out.insert(i, pre.read_text(encoding="utf-8").strip() + "\n\n## Contents of the questions from the notes\n")
+    (ROOT / name).write_text("\n".join(out) + "\n", encoding="utf-8")
+    print({k: len(v) for k, v in qs.items()}, "->", ROOT / name)
 
 
 if __name__ == "__main__":
