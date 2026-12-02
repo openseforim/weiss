@@ -41,13 +41,16 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ## The editor's own questions (vol. 4)
 
-These came up while the volume was done (1–2 Dec 2026). They are wider than one note. Ids E1–E9.
+These came up while the volume was done (1–2 Dec 2026). They are wider than one note. Answered on 02-Dec-2026 from
+GPT's answers and checked on the text: E3 (Elijah the Elder is Hai Gaon's brother-in-law in Weiss), E4 (Schorr;
+Halberstam), E5 (the responsum as quoted in *Kesef Mishneh*, Tefillin 3:5), E6 (Weiss dates Alcuin 780 himself),
+E7 (ibn Danan on Kallir's date), E9 (*Megillat Sedarim* is a misprint). Still open:
 
 **E1. Which printing is the Daat scan?** Vol. 4, p. 301, Weiss's note 9 (chapter 30): the RSL copy (Vilna 1904)
 clearly prints a year תרמ"ו (1886); in the Daat scan the second letter looks like ס, giving תרס"ו (1906), which
 cannot stand in the Vienna edition of 1887. We kept תרמ"ו. If the Daat scan really has תרס"ו, it is a printing after
-1906 (Vilna 1911? Berlin 1923/24?), and its text may have later changes. What printings of vol. 4 are there, and
-which one has this reading? ([Daat p. 301](https://openseforim.org/weiss/scans/v4_14_06.png) ·
+1906 (Vilna 1911? Berlin 1923/24?), and its text may have later changes. Which printings of vol. 4 exist, and can a
+title leaf, a colophon or another variant identify the Daat impression? ([Daat p. 301](https://openseforim.org/weiss/scans/v4_14_06.png) ·
 [RSL p. 301](https://viewer.rsl.ru/ru/rsl01006639457?page=313) · [reader](https://openseforim.org/weiss/part-114.html))
 
 **E2. A preface missing from the Daat scan.** The RSL copy (Vilna 1904, "fourth edition, corrected with many
@@ -55,39 +58,16 @@ additions") has a preface (הקדמה) on pp. V–VI, signed by Weiss in Vienna,
 ([RSL pp. 9–11](https://viewer.rsl.ru/ru/rsl01006639457?page=9)). Daat has only the half-title and the title page. Was this
 preface in the Vienna edition of 1887, or written for the 1904 printing? What does it say about the "additions"?
 
-**E3. "ר' אליהו הזקן גיסו של רב האי גאון"** (p. 281). Who is R. Elijah the Elder here, and can he be called the
-brother-in-law of Rav Hai Gaon, or does Weiss mean "R. Elijah the Elder, his [R. Gershom's?] brother-in-law, and [the
-teachers] of Rav Hai Gaon"? ([RSL p. 281](https://viewer.rsl.ru/ru/rsl01006639457?page=293) ·
-[reader](https://openseforim.org/weiss/part-113.html))
-
-**E4. The appendix "הערה על דבר ה"ג וה"פ"** (pp. 315–316, part 116): who is the writer signed or cited as יה"ש, and is
-"ש. ז. ח. ה." S. Z. Ḥ. Halberstam? Where was the debate on *Halakhot Gedolot* and *Halakhot Pesukot* printed?
-([reader](https://openseforim.org/weiss/part-116.html))
-
-**E5. "הרמב"ם מקורטבה"** (chapter 28, Italy, note 14, p. 268): printed so in both scans, in the same sentence as
-"our master" Maimonides. Is another R. Moses ben Maimon of Cordova meant, or is it a misprint (for רמב"ן, ראב"ד …)?
-([reader](https://openseforim.org/weiss/part-112.html))
-
-**E6. "בתחלת המאה השביעית"** (p. 199, chapter 22): Weiss dates by centuries of the fifth millennium (the seventh
-century = 840–940 CE), but the events he names here (the emperor Charles calling the Kalonymus family from Lucca to
-Mainz; Peter of Pisa and Alcuin, 780) are of the late 8th century CE. Is this a slip, a Christian-era century, or
-another reckoning? ([reader](https://openseforim.org/weiss/part-106.html))
-
-**E7. "רב סעדיה דנאן"** (p. 169, chapter 18): we read R. Saadia ibn Danan of Granada (15th century). Where does
-ibn Danan testify about the kabbalistic books ascribed to Rav Hai Gaon? ([reader](https://openseforim.org/weiss/part-102.html))
-
-**E8. "ובפסקי רבנו אשר (מ"ק פ"ה ה"ח)"** (p. 294): Mo'ed Katan has three chapters. Which passage of the Rosh on Mo'ed
-Katan cites "another version that Rashi explained"? ([reader](https://openseforim.org/weiss/part-113.html))
-
-**E9. מגלת סדרים / מגלת סתרים** (pp. 236 and 241, chapter 25): Weiss prints both forms for R. Nissim's book. Is one of
-them a misprint, or did Weiss know two titles? ([reader](https://openseforim.org/weiss/part-109.html))
+**E8. "ובפסקי רבנו אשר (מ"ק פ"ה ה"ח)"** (p. 294): the chapter and halakhah are probably repeated by mistake from the
+reference three lines below (*Hagahot Maimuniyyot*, Hilkhot Evel 5:8). Which passage of the Rosh on Mo'ed Katan cites
+"another version that Rashi explained" (לשון אחר שפירש רש"י)? ([reader](https://openseforim.org/weiss/part-113.html))
 
 ## Contents of the questions from the notes
 
 - **A. Readings: letters, words and figures that are unclear in the print** (151 questions)
 - **B. References: Weiss's citation does not fit the source as we find it** (3 questions)
-- **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (11 questions)
-- **D. Sense: phrases whose meaning or construction is uncertain** (31 questions)
+- **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (10 questions)
+- **D. Sense: phrases whose meaning or construction is uncertain** (27 questions)
 
 
 ## A. Readings: letters, words and figures that are unclear in the print
@@ -1021,7 +1001,7 @@ them a misprint, or did Weiss know two titles? ([reader](https://openseforim.org
 
 - **Hebrew:** הרמב"ם מקורטבה
 - **Our English:** …he sages of Spain and Provence who lived in his time and a little before him, such as R. Judah al-Bargeloni, Raavad the author of *ha-Eshkol*, R. Zeraḥiah ha-Levi, Raavad the author of the glosses, and others. In his time or near it there also lived: ha-RaMBaM⚠20 of Cordoba, whom our master cites in his Responsa §26, who co…
-- **Our note now:** As printed in both scans (spaced type, as a name). It cannot be Maimonides himself, who is 'our master' in the same sentence; perhaps another Cordoban scholar whose acronym was printed so. Check Maimonides' Responsa §26.
+- **Our note now:** Printed so in both scans. Weiss follows Maimonides' responsum to the sages of Lunel on the order of the passages in the tefillin, as quoted in *Kesef Mishneh* on Hilkhot Tefillin 3:5: there the author of the treatise on tefillin that misled Maimonides is called "R. Moses bar Maimon of Cordova" (checked on the Sefaria text); Karo already asks whether this is a namesake or an error in the responsum.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_12_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume412.pdf#page=12) · [reader](https://openseforim.org/weiss/part-111.html#n20) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=280)
 
 
@@ -1050,6 +1030,13 @@ them a misprint, or did Weiss know two titles? ([reader](https://openseforim.org
 - **Our English:** …an the greatness of their Torah, it was their piety that acquired them an everlasting memorial. The strengthening of the small customs together with the great ones was their work. They, all the great men of their land with them, they are the ones who hold fast⚠2 and maintain the rule that has prevailed through all the gene…
 - **Our note now:** The word after המחזיקים is printed יהם (so Daat and RSL); no clear sense. Perhaps יחד 'together'; rendered without it.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=7) · [reader](https://openseforim.org/weiss/part-113.html#n2) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=295)
+
+#### P113-4 (vol. 4, p. 294; row 20)
+
+- **Hebrew:** (מ"ק פ"ה ה"ח)
+- **Our English:** …commentaries in the name of the Kuntres that are neither in this one nor in that one. Whoever examines the Tosafot well will find by himself clear proofs of all this (see my *Toledot Rashi*, note 73). And in the *Pesakim* of our master Asher (Mo'ed Katan ch. 5⚠4, § 8) he cites "another version that Rashi explained," and in…
+- **Our note now:** Printed פ"ה (ch. 5); Mo'ed Katan has only three chapters. The pair פ"ה ה"ח is probably repeated by mistake from the reference three lines below (*Hagahot Maimuniyyot*, Hilkhot Evel 5:8); the passage of the Rosh meant is not identified.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_13_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume413.pdf#page=18) · [reader](https://openseforim.org/weiss/part-113.html#n4) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=306)
 
 #### P113-6 (vol. 4, p. 278; Weiss's note 1)
 
@@ -1205,45 +1192,35 @@ them a misprint, or did Weiss know two titles? ([reader](https://openseforim.org
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_14_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume414.pdf#page=18) · [reader](https://openseforim.org/weiss/part-115.html#n1) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=325)
 
 
-### Part 116: A note on the matter of Halakhot Gedolot and Halakhot Pesukot (vol. 4)
-
-#### P116-2 (vol. 4, p. 315; row 2)
-
-- **Hebrew:** החכם ש. ז. ח. ה.
-- **Our English:** …above, p. 207, note 1. The second is by the scholar Neubauer in the periodical *Letterbode*, vol. 4, p. 55, which was sent to me from Amsterdam; in it he speaks of the *Halakhot Pesukot* that are called *Halakhot Re'u*. The third is by the scholar S. Z. Ḥ. H.⚠2 in his letter to the publisher of *Halakhot Pesukot o Halakho…
-- **Our note now:** initials kept as printed; probably S. Z. Ḥ. Halberstam.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_14_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume414.pdf#page=20) · [reader](https://openseforim.org/weiss/part-116.html#n2) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=327)
-
-
 ### Part 117: Index of the Contents of the Work (vol. 4)
+
+#### P117-3 (vol. 4, p. 319; row 11)
+
+- **Hebrew:** יהודה הפסי
+- **Our English:** [Yod.] Josiah ben Saul, Karaite 61, 76; the *Yad ha-Ḥazakah* and the reason for its composition 262; Yehudai Gaon bar Rav Naḥman 28–36; Judah Hadassi, Karaite 57, 66, 89; Judah ha-Pasi⚠3, Karaite 57; Judah ben Isaac Sir Leon 308; Judah bar Rav Samu…
+- **Our note now:** Printed הפסי; perhaps Judah ha-Parsi (the Persian), the Karaite.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=3) · [reader](https://openseforim.org/weiss/part-117.html#n3) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=331)
 
 #### P117-4 (vol. 4, p. 319; row 11)
 
-- **Hebrew:** יהודה הפסי
-- **Our English:** [Yod.] Josiah ben Saul, Karaite 61, 76; the *Yad ha-Ḥazakah* and the reason for its composition 262; Yehudai Gaon bar Rav Naḥman 28–36; Judah Hadassi, Karaite 57, 66, 89; Judah ha-Pasi⚠4, Karaite 57; Judah ben Isaac Sir Leon 308; Judah bar Rav Samu…
-- **Our note now:** Printed הפסי; perhaps Judah ha-Parsi (the Persian), the Karaite.
+- **Hebrew:** יקר אבי רבו של רש"י 378
+- **Our English:** …to 276; Isaac bar Rav Avun 278; Isaac bar Rav Joseph 281; Isaac ben Mordecai (Rivam) 308; Isaac bar Rav Menaḥem 281, 310; Isaac ben Asher 298; Isaac ben Meir 299; *Yeẓirah*, the book, and its commentaries 19, 123, 132, 193; Yakar, father of Rashi's teacher 378⚠4; inheritance among those who have left the faith 105, 116; Je…
+- **Our note now:** The text of the volume ends before p. 317; 378 is probably a misprint for 278. Kept as printed.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=3) · [reader](https://openseforim.org/weiss/part-117.html#n4) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=331)
 
-#### P117-6 (vol. 4, p. 319; row 11)
-
-- **Hebrew:** יקר אבי רבו של רש"י 378
-- **Our English:** …to 276; Isaac bar Rav Avun 278; Isaac bar Rav Joseph 281; Isaac ben Mordecai (Rivam) 308; Isaac bar Rav Menaḥem 281, 310; Isaac ben Asher 298; Isaac ben Meir 299; *Yeẓirah*, the book, and its commentaries 19, 123, 132, 193; Yakar, father of Rashi's teacher 378⚠6; inheritance among those who have left the faith 105, 116; Je…
-- **Our note now:** The text of the volume ends before p. 317; 378 is probably a misprint for 278. Kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=3) · [reader](https://openseforim.org/weiss/part-117.html#n6) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=331)
-
-#### P117-9 (vol. 4, p. 320; row 14)
+#### P117-7 (vol. 4, p. 320; row 14)
 
 - **Hebrew:** מגלת סתרים מרש"ג
-- **Our English:** Mem. Meir ben Samuel, son-in-law of Rashi 298; Meir ha-Levi Abulafia 231, 258, 268; Meir ben Barukh of Rothenburg 312; Mevasser Gaon 123; *Megillat Setarim* of Rav Sherira Gaon⚠9 153; *Megillat Setarim* of R. Nissim 237; the rules by which…
+- **Our English:** Mem. Meir ben Samuel, son-in-law of Rashi 298; Meir ha-Levi Abulafia 231, 258, 268; Meir ben Barukh of Rothenburg 312; Mevasser Gaon 123; *Megillat Setarim* of Rav Sherira Gaon⚠7 153; *Megillat Setarim* of R. Nissim 237; the rules by which…
 - **Our note now:** As printed (Rav Sherira Gaon). *Megillat Setarim* is known as R. Nissim's (next entry); p. 153 is in the chapter on Rav Saadia, so מרס"ג may be meant.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=4) · [reader](https://openseforim.org/weiss/part-117.html#n9) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=332)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=4) · [reader](https://openseforim.org/weiss/part-117.html#n7) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=332)
 
-#### P117-19 (vol. 4, p. 323; row 23)
+#### P117-15 (vol. 4, p. 323; row 23)
 
 - **Hebrew:** תרשא מדרש
-- **Our English:** Tav. Midrash Tadshe⚠19 192; Tosafot 292–312; The Oral Law 2, 43, 99, 124, 231, 289,…
+- **Our English:** Tav. Midrash Tadshe⚠15 192; Tosafot 292–312; The Oral Law 2, 43, 99, 124, 231, 289,…
 - **Our note now:** Printed תרשא (RSL; Daat unclear), for תדשא, Midrash Tadshe.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=7) · [reader](https://openseforim.org/weiss/part-117.html#n19) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=335)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_07.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=7) · [reader](https://openseforim.org/weiss/part-117.html#n15) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=335)
 
 
 
@@ -1371,24 +1348,14 @@ them a misprint, or did Weiss know two titles? ([reader](https://openseforim.org
 - **Page:** [scan](https://openseforim.org/weiss/scans/v4_14_08.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume414.pdf#page=8) · [reader](https://openseforim.org/weiss/part-114.html#n17) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=315)
 
 
-### Part 116: A note on the matter of Halakhot Gedolot and Halakhot Pesukot (vol. 4)
-
-#### P116-1 (vol. 4, p. 315; row 2)
-
-- **Hebrew:** החכם יה"ש
-- **Our English:** …who came after Rav Yehudai nothing at all is mentioned in our *Halakhot Gedolot*. Now after this essay had already been printed, three essays on the matter of *Halakhot Gedolot* and *Halakhot Pesukot* came before our eyes. The first is by the scholar Y. H. Sh.⚠1 in the book *Tiferet Seivah*, which is a collection of essays…
-- **Our note now:** author of the Halakhot Gedolot essay in Tiferet Seivah (Zunz jubilee volume); the initials are kept, not identified.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_14_20.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume414.pdf#page=20) · [reader](https://openseforim.org/weiss/part-116.html#n1) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=327)
-
-
 ### Part 117: Index of the Contents of the Work (vol. 4)
 
-#### P117-17 (vol. 4, p. 322; row 22)
+#### P117-13 (vol. 4, p. 322; row 22)
 
 - **Hebrew:** שמואל מפרים
-- **Our English:** …lomon ibn Gabirol 249; Solomon Sporta⚠15 267; Shalom bar Ḥishael Gaon⚠16 116; Solomon the exilarch 8, 46, 55; Samuel bar Abbahu the Saborean 4; Samuel ben Ḥofni Gaon 16, 171, 211; Samuel bar Mari Gaon 24, 234; Samuel, of the line of Amemar 24; Samuel *mi-Prim*⚠17 308, 310; Samuel ha-Nagid 238, 245–248; Samuel ben Meir 254,…
+- **Our English:** …lomon ibn Gabirol 249; Solomon Sporta⚠11 267; Shalom bar Ḥishael Gaon⚠12 116; Solomon the exilarch 8, 46, 55; Samuel bar Abbahu the Saborean 4; Samuel ben Ḥofni Gaon 16, 171, 211; Samuel bar Mari Gaon 24, 234; Samuel, of the line of Amemar 24; Samuel *mi-Prim*⚠13 308, 310; Samuel ha-Nagid 238, 245–248; Samuel ben Meir 254,…
 - **Our note now:** Reading מפרים is clear in RSL (Daat could be מפדים); the place is not identified.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=6) · [reader](https://openseforim.org/weiss/part-117.html#n17) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=334)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=6) · [reader](https://openseforim.org/weiss/part-117.html#n13) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=334)
 
 
 
@@ -1613,52 +1580,24 @@ them a misprint, or did Weiss know two titles? ([reader](https://openseforim.org
 
 ### Part 117: Index of the Contents of the Work (vol. 4)
 
-#### P117-3 (vol. 4, p. 318; row 4)
-
-- **Hebrew:** גנאי ברוך
-- **Our English:** …Geonim disagree with one another 179; the Geonim of Sura in the seventh century [c. late 9th–early 10th century CE] 99; robbery of a gentile 103, 118; revelation of Elijah 45; the Gemara in the handwriting of Rabbenu Gershom Me'or ha-Golah 279; *genai barukh*⚠3 55; Gershom ben Judah Me'or ha-Golah 166, 278–282; Gershon of…
-- **Our note now:** The entry is clear in the image but its sense is not; perhaps 'disparagement [in the word] barukh'. Transliterated.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=2) · [reader](https://openseforim.org/weiss/part-117.html#n3) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=330)
-
-#### P117-5 (vol. 4, p. 319; row 11)
-
-- **Hebrew:** יצחק מר"ב הוא הריב"ם
-- **Our English:** …im of Kairouan 147, 234; Jacob Gaon, head of the academy in Rome 271; Jacob ben Yakar 281, 284, 294; Jacob ben Isaac Yaavez 308; Yefet ben Eli the Karaite 89, 126; Isaac ben Abraham (Riẓba) 301, 309; Isaac Gaon 7–8; Isaac bar Rav Ḥanina Gaon 8, 27; Isaac *MRB*⚠5, that is, the Rivam 308; Isaac ben Moses, [author of the] *Or…
-- **Our note now:** Abbreviation מר"ב not spelled out; perhaps 'son of R. Barukh'. Transliterated.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=3) · [reader](https://openseforim.org/weiss/part-117.html#n5) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=331)
-
-#### P117-8 (vol. 4, p. 320; row 12)
+#### P117-6 (vol. 4, p. 320; row 12)
 
 - **Hebrew:** 236, 89
-- **Our English:** …Caleb Afendopolo the Karaite 78; Kallah, head of the [*resh kallah*] 2; all the commandments are included in the Ten Commandments 126; Kol Nidrei 98, 138, 157; the Karaites forbade every doubtful case 66; the rules of the Talmud 18, 119, 139, 151, 172, 236, 89⚠8; the Hebrew script was changed 217; the Karaite sects 51–65;…
+- **Our English:** …Caleb Afendopolo the Karaite 78; Kallah, head of the [*resh kallah*] 2; all the commandments are included in the Ten Commandments 126; Kol Nidrei 98, 138, 157; the Karaites forbade every doubtful case 66; the rules of the Talmud 18, 119, 139, 151, 172, 236, 89⚠6; the Hebrew script was changed 217; the Karaite sects 51–65;…
 - **Our note now:** Daat shows ' 89' with a gap after 236, the RSL copy seems to show 289; probably 289.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=4) · [reader](https://openseforim.org/weiss/part-117.html#n8) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=332)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=4) · [reader](https://openseforim.org/weiss/part-117.html#n6) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=332)
 
-#### P117-10 (vol. 4, p. 320; row 14)
+#### P117-8 (vol. 4, p. 320; row 14)
 
 - **Hebrew:** סורגו
-- **Our English:** …riting of Rabbenu Gershom 279; the minor tractates, Soferim 184, 305; the *Sefer ha-Mitzvot* of Anan the Karaite 51; Maẓliaḥ ben al-Baṣaq 272; the sources of *Halakhot Gedolot* 35; Mar Zutra son of Mar Zutra 2, 270; Mari bar Rav Huna 5; Mari bar Rav Dimi Surgu⚠10 5; Mari ha-Levi Gaon 37; Moses ben Abraham of Pontoise 310; M…
+- **Our English:** …riting of Rabbenu Gershom 279; the minor tractates, Soferim 184, 305; the *Sefer ha-Mitzvot* of Anan the Karaite 51; Maẓliaḥ ben al-Baṣaq 272; the sources of *Halakhot Gedolot* 35; Mar Zutra son of Mar Zutra 2, 270; Mari bar Rav Huna 5; Mari bar Rav Dimi Surgu⚠8 5; Mari ha-Levi Gaon 37; Moses ben Abraham of Pontoise 310; M…
 - **Our note now:** Unclear epithet, transliterated.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=4) · [reader](https://openseforim.org/weiss/part-117.html#n10) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=332)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=4) · [reader](https://openseforim.org/weiss/part-117.html#n8) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=332)
 
-#### P117-11 (vol. 4, p. 321; row 16)
-
-- **Hebrew:** סבל הירושה
-- **Our English:** Samekh. The Saboraim added to the Talmud 3, 4; Causes of the rise of Karaism 43; The burden of inheritance⚠11 69; *Seder Tanna'im ve-Amora'im* 18, 119, 282; The prayer ord…
-- **Our note now:** Literally 'the burden of the inheritance'; perhaps the heir's liability (for debts) attached to an inheritance, p. 69.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=5) · [reader](https://openseforim.org/weiss/part-117.html#n11) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=333)
-
-#### P117-12 (vol. 4, p. 321; row 16)
-
-- **Hebrew:** ספר הישר בקבלה
-- **Our English:** …Jeroham 50, 57, 88, 100, 124; Saadia ben Joseph Gaon 16, 50, 123–142, 151, 193; Saadia Danan 169; Sa'id ben Japheth the Karaite 71; A book of vocalization by Rav Ashi 217; *Sefer ha-Mitzvot* of Maimonides and its translators 261; *Sefer ha-Yashar* on tradition⚠12 20; *Sefer he-Arukh* 272; Spain and Provence, the spread of t…
-- **Our note now:** Could also be read '*Sefer ha-Yashar* in Kabbalah'; בקבלה may mean 'by tradition' or 'in mysticism'.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=5) · [reader](https://openseforim.org/weiss/part-117.html#n12) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=333)
-
-#### P117-15 (vol. 4, p. 322; row 22)
+#### P117-11 (vol. 4, p. 322; row 22)
 
 - **Hebrew:** שלמה ספורטא
-- **Our English:** …esponsa of the Geonim 9, 14, 17, 29, 103, 106, 148; Shabbetai Donnolo 194, 201, 271; *Shimmusha Rabba* 19, 179; *Shi'ur Komah* 20, 44, 100, 152, 162, 194; Solomon the Babylonian 281; Solomon of Troki, *Appiryon Asah* 47; Solomon ibn Gabirol 249; Solomon Sporta⚠15 267; Shalom bar Ḥishael Gaon⚠16 116; Solomon the exilarch 8,…
+- **Our English:** …esponsa of the Geonim 9, 14, 17, 29, 103, 106, 148; Shabbetai Donnolo 194, 201, 271; *Shimmusha Rabba* 19, 179; *Shi'ur Komah* 20, 44, 100, 152, 162, 194; Solomon the Babylonian 281; Solomon of Troki, *Appiryon Asah* 47; Solomon ibn Gabirol 249; Solomon Sporta⚠11 267; Shalom bar Ḥishael Gaon⚠12 116; Solomon the exilarch 8,…
 - **Our note now:** Name form uncertain (Sporta / Esporta); kept as a transliteration.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=6) · [reader](https://openseforim.org/weiss/part-117.html#n15) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=334)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v4_15_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume4/dorvolume415.pdf#page=6) · [reader](https://openseforim.org/weiss/part-117.html#n11) · [RSL second scan](https://viewer.rsl.ru/ru/rsl01006639457?page=334)
 
