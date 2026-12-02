@@ -63,5 +63,5 @@ the last expulsion from Spain and the end of the sixteenth century):
   (grep it).
 - Footnote numbers: copy the numbers as printed (they may run through a chapter or restart on each page); a token
   for a call on the next unit's page uses the number printed there.
-- Names fixed on 02-Dec-2026, use them: Rivash (not Ribash); R. Isaac ben Sheshet Perfet; Rashbaẓ and *Tashbeẓ*; Canpanton; *Ner Miẓvah*; Solomon Petit; R. Isaac (Eisik) Tyrnau. A footnote printed "*6)" is written "6)" (the parser reads only "*)" or a number).
+- Names fixed on 02-Dec-2026, use them: Rivash (not Ribash); R. Isaac ben Sheshet Perfet; Rashbaẓ and *Tashbeẓ*; Canpanton; *Ner Miẓvah*; Solomon Petit; R. Isaac (Eisik) Tyrnau; Cordoba (not Cordova or Córdoba). A footnote printed "*6)" is written "6)" (the parser reads only "*)" or a number).
 - Do not run git and do not use the network. Write no other files than those the brief names.
