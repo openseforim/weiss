@@ -1787,8 +1787,8 @@
   "start": 0,
   "end": 39,
   "first_he": "דור דור ודורשיו",
-  "title": "Chapter One: The Saboraim and the first Geonim",
-  "subtitle": "Book Fifteen: The Saboraim and the first Geonim; the nature of the Geonim in general; R. Simeon Kayyara; R. Aḥai of Shabḥa; the academies of Pumbedita to the end of (4)600 [840 CE]; Rav Yehudai Gaon and the academy of Sura to the end of (4)600 [840 CE]",
+  "title": "*Dor Dor ve-Dorshav*",
+  "subtitle": "",
   "pages": [
    "v4_01_01",
    "v4_01_02",
@@ -1814,7 +1814,7 @@
   "end": 49,
   "first_he": "פרק שני",
   "title": "Chapter Two: The position of the Geonim in general",
-  "subtitle": "The position of the Geonim in general.",
+  "subtitle": "",
   "pages": [
    "v4_02_10",
    "v4_02_11",
@@ -1836,7 +1836,7 @@
   "end": 57,
   "first_he": "פרק שלישי",
   "title": "Chapter Three: R. Simeon Kayyara; R. Aḥai of Shabḥa; the academy of Pumbedita to the end of the sixth century [of the fifth millennium, 840 CE]",
-  "subtitle": "R. Simeon Kayyara; R. Aḥai of Shabḥa; the academy of Pumbedita to the end of the sixth century [of the fifth millennium, 840 CE].",
+  "subtitle": "",
   "pages": [
    "v4_02_20",
    "v4_03_02",
@@ -1855,7 +1855,7 @@
   "end": 71,
   "first_he": "פרק רביעי",
   "title": "Chapter Four: Mar Rav Yehudai bar Naḥman, to the end of the sixth century [to (4)600, 840 CE]",
-  "subtitle": "Mar Rav Yehudai bar Naḥman, to the end of the sixth century [to (4)600, 840 CE].",
+  "subtitle": "",
   "pages": [
    "v4_03_08",
    "v4_03_09",
@@ -1906,7 +1906,7 @@
   "end": 97,
   "first_he": "פרק ששי",
   "title": "Chapter Six: The Karaites to the end of the sixth century [of the fifth millennium, i.e. to c. 840 CE]",
-  "subtitle": "The Karaites to the end of the sixth century [of the fifth millennium, i.e. to c. 840 CE].",
+  "subtitle": "",
   "pages": [
    "v4_04_15",
    "v4_04_16",
@@ -1927,7 +1927,7 @@
   "end": 108,
   "first_he": "פרק שביעי",
   "title": "Chapter Seven: The Karaites' principles of learning",
-  "subtitle": "The Karaites' principles of learning.",
+  "subtitle": "",
   "pages": [
    "v4_04_25",
    "v4_04_26",
@@ -1948,7 +1948,7 @@
   "end": 117,
   "first_he": "פרק שמיני",
   "title": "Chapter Eight: The rules and principles by which the Karaites expounded, and their different interpretations",
-  "subtitle": "The rules and principles by which the Karaites expounded, and their different interpretations.",
+  "subtitle": "",
   "pages": [
    "v4_04_34",
    "v4_05_02",
@@ -1965,7 +1965,7 @@
   "end": 124,
   "first_he": "פרק תשיעי",
   "title": "Chapter Nine: The differences between the Rabbanites and the Karaites in their customs",
-  "subtitle": "The differences between the Rabbanites and the Karaites in their customs.",
+  "subtitle": "",
   "pages": [
    "v4_05_07",
    "v4_05_08",
@@ -1984,7 +1984,7 @@
   "end": 133,
   "first_he": "פרק עשירי",
   "title": "Chapter Ten: The stratagems of the Karaites to spread their religion",
-  "subtitle": "The stratagems of the Karaites to spread their religion",
+  "subtitle": "",
   "pages": [
    "v4_05_14",
    "v4_05_15",
@@ -2003,7 +2003,7 @@
   "end": 140,
   "first_he": "פרק אחד עשר",
   "title": "Chapter Eleven: What did the Karaites gain by their reform?",
-  "subtitle": "What did the Karaites gain by their reform?",
+  "subtitle": "",
   "pages": [
    "v4_05_21",
    "v4_05_22",
@@ -2048,7 +2048,7 @@
   "end": 167,
   "first_he": "פרק שלשה עשר",
   "title": "Chapter Thirteen: The Geonim of Pumbedita in most of the seventh century [(4)600s; 840–940 CE]",
-  "subtitle": "The Geonim of Pumbedita in most of the seventh century [(4)600s; 840–940 CE].",
+  "subtitle": "",
   "pages": [
    "v4_06_17",
    "v4_06_18",
@@ -2065,7 +2065,7 @@
   "end": 177,
   "first_he": "פרק ארבעה עשר",
   "title": "Chapter Fourteen: Rav Kohen Ẓedek in Pumbedita and Rav Saadia in Sura",
-  "subtitle": "Rav Kohen Ẓedek in Pumbedita and Rav Saadia in Sura.",
+  "subtitle": "",
   "pages": [
    "v4_06_22",
    "v4_06_23",
@@ -2084,7 +2084,7 @@
   "end": 188,
   "first_he": "פרק חמשה עשר",
   "title": "Chapter Fifteen: [R. Saadia's] commentary on Holy Scripture; *Emunot ve-De'ot* and the rest of his works",
-  "subtitle": "[R. Saadia's] commentary on Holy Scripture; *Emunot ve-De'ot* and the rest of his works.",
+  "subtitle": "",
   "pages": [
    "v4_06_29",
    "v4_07_02",
@@ -2106,7 +2106,7 @@
   "end": 194,
   "first_he": "פרק ששה עשר",
   "title": "Chapter Sixteen: His decisions and rulings in halakhah",
-  "subtitle": "His decisions and rulings in halakhah.",
+  "subtitle": "",
   "pages": [
    "v4_07_11",
    "v4_07_12",
@@ -2124,7 +2124,7 @@
   "end": 207,
   "first_he": "פרק שבעה עשר",
   "title": "Chapter Seventeen: The last Geonim of Pumbedita; Rav Sherira",
-  "subtitle": "The last Geonim of Pumbedita; Rav Sherira.",
+  "subtitle": "",
   "pages": [
    "v4_07_17",
    "v4_07_18",
@@ -2148,7 +2148,7 @@
   "end": 225,
   "first_he": "פרק שמונה עשר",
   "title": "Chapter Eighteen: Rav Hai Gaon son of Rav Sherira",
-  "subtitle": "Rav Hai Gaon son of Rav Sherira.",
+  "subtitle": "",
   "pages": [
    "v4_07_29",
    "v4_08_02",
@@ -2176,7 +2176,7 @@
   "end": 232,
   "first_he": "פרק תשעה עשר",
   "title": "Chapter Nineteen: Mar Rav Samuel bar Ḥofni",
-  "subtitle": "Mar Rav Samuel bar Ḥofni",
+  "subtitle": "",
   "pages": [
    "v4_08_17",
    "v4_08_18",
@@ -2213,7 +2213,7 @@
   "end": 255,
   "first_he": "פרק עשרים ואחד",
   "title": "Chapter Twenty-One: The literature of the aggadah and of the Kabbalah",
-  "subtitle": "The literature of the aggadah and of the Kabbalah.",
+  "subtitle": "",
   "pages": [
    "v4_09_08",
    "v4_09_09",
@@ -2237,7 +2237,7 @@
   "end": 272,
   "first_he": "פרק שנים ועשרים",
   "title": "Chapter Twenty-Two: The style of the holy tongue and its grammar in the time of the Geonim",
-  "subtitle": "The style of the holy tongue and its grammar in the time of the Geonim.",
+  "subtitle": "",
   "pages": [
    "v4_09_20",
    "v4_09_21",
@@ -2263,7 +2263,7 @@
   "end": 286,
   "first_he": "פרק שלשה ועשרים",
   "title": "Chapter Twenty-Three: The Masorah and the vocalization",
-  "subtitle": "The Masorah and the vocalization.",
+  "subtitle": "",
   "pages": [
    "v4_10_02",
    "v4_10_03",
@@ -2286,7 +2286,7 @@
   "end": 296,
   "first_he": "פרק ארבעה ועשרים",
   "title": "Chapter Twenty-Four: The Masorah, continued from the preceding [chapter]",
-  "subtitle": "The Masorah, continued from the preceding [chapter].",
+  "subtitle": "",
   "pages": [
    "v4_10_14",
    "v4_10_15",
@@ -2331,7 +2331,7 @@
   "end": 324,
   "first_he": "פרק ששה ועשרים",
   "title": "Chapter Twenty-Six: Spain and Provence",
-  "subtitle": "Spain and Provence.",
+  "subtitle": "",
   "pages": [
    "v4_11_12",
    "v4_11_13",
@@ -2356,7 +2356,7 @@
   "end": 339,
   "first_he": "פרק שבעה ועשרים",
   "title": "Chapter Twenty-Seven: Continuation of the preceding",
-  "subtitle": "Continuation of the preceding.",
+  "subtitle": "",
   "pages": [
    "v4_11_25",
    "v4_12_02",
@@ -2379,7 +2379,7 @@
   "end": 347,
   "first_he": "פרק שמונה ועשרים",
   "title": "Chapter Twenty-Eight: Italy",
-  "subtitle": "Italy.",
+  "subtitle": "",
   "pages": [
    "v4_12_12",
    "v4_12_13",
@@ -2400,7 +2400,7 @@
   "end": 369,
   "first_he": "פרק תשעה ועשרים",
   "title": "Chapter Twenty-Nine: France and Germany",
-  "subtitle": "France and Germany.",
+  "subtitle": "",
   "pages": [
    "v4_12_21",
    "v4_13_02",
@@ -2431,7 +2431,7 @@
   "end": 384,
   "first_he": "פרק שלשים",
   "title": "Chapter Thirty: Continuation of the preceding",
-  "subtitle": "Continuation of the preceding.",
+  "subtitle": "",
   "pages": [
    "v4_13_20",
    "v4_14_02",
@@ -2459,7 +2459,7 @@
   "end": 389,
   "first_he": "פרק שלשים ואחד",
   "title": "Chapter Thirty-One: The conclusion of the book",
-  "subtitle": "The conclusion of the book.",
+  "subtitle": "",
   "pages": [
    "v4_14_17",
    "v4_14_18",
