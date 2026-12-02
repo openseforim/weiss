@@ -210,7 +210,10 @@ def part_page(part):
     nxt = (f'<a href="part-{nums[i + 1]:02d}.html" rel="next" title="{e(PARTS[i + 1]["title"].replace("*", ""))}">'
            f'{e(short(PARTS[i + 1]))} →</a>') if i + 1 < len(nums) else ""
     pn = f'<span class="pn">{prev}{nxt}</span>' if prev or nxt else ""
-    page = HEAD.format(title=f"{e(title.replace('*', ''))} — Weiss, Dor Dor ve-Dorshav") + f"""<header class="chapter">
+    page_t = title.replace('*', '')
+    if sum(1 for q in PARTS if q["title"] == part["title"]) > 1:  # e.g. two "Index of the Contents": add the volume
+        page_t += f", vol. {part['vol']}"
+    page = HEAD.format(title=f"{e(page_t)} — Weiss, Dor Dor ve-Dorshav") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Vol. {part["vol"]}, part {num}</span>{pn}</nav>
 {he_head}
 <h1>{italics(e(title))}</h1>

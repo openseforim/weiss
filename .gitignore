@@ -17,3 +17,10 @@ data/he/v2_07_*.txt
 data/he/v2_06_23.txt
 # model tests (30-Nov-2026), summarized in the run notes
 data/work/test/
+# safety copies and page crops made during review passes (02-Dec-2026): reproducible, kept on disk only
+data/work/*-backup/
+data/work/*-crops/
+data/work/collate-v4/backup/
+data/work/collate-v4/crops/
+data/work/*.before*.json
+data/work/collate-v4/*.before*
