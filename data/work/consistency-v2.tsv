@@ -1,0 +1,435 @@
+﻿unit	row_or_footnote	rule	old	new_or_left
+u102	v2_02_01:20	6		*peritzim*
+u104	v2_02_11:3	6		*mazikin*
+u104	v2_02_11:34	6		*shor*; *mazikin*; *mazikin*; *mazikin*; *mazikin*; *mazikin*; *pega ra*; *pega ra*; *mazikin*; *pega'im*
+u104	v2_02_13:36	6		*min*; *min*; *min*
+u104	v2_02_15:28	6		*mazikin*; *mazikin*; *mazikin*; *mazikin*; *sekhvi*; *mazikin*
+u104	v2_02_11:fn1	6		*shedim*
+u105	v2_02_20:27	6		*kiddushin*; *yiḥud*; *mesolelot*
+u106	v2_02_22:14	6		*ḥaver*; *ḥaver*; *pisqa*
+u106	v2_02_24:39	6		*tzedakah*
+u107	v2_02_27:15	6		*pisqa*; *shtut*; *tisteh*; *tishteh*
+u107	v2_02_27:42	6		*tefillin*
+u107	v2_02_28:38	6		*nikhsei retushin*; *antichresis*; *antichresis*; *antichresis*; *antichresis*; *antichresis*
+u107	v2_02_29:fn2	6		*ḥazakah*; *ḥazakah*
+u108	v2_03_02:37	6		*piska*; *shofar*; *shofar*
+u109	v2_03_05:28	6		*kav*
+u109	v2_03_07:16	6		*et*; *et*; *gam*; *akh*; *rak*; *et*; *et*; *gam*; *akh*; *rak*; *et*; *et*
+u109	v2_03_05:fn1	6		*lulav*; *denar*
+u109	v2_03_06:fn9	5	of [the Laws of] Kilayim	of [Hilkhot] Kilayim (פ"ז ה"ג מכלאים)
+u109	v2_03_06:fn9	5	of [the Laws of] Shabbat	of [Hilkhot] Shabbat (פ"ו הכ"ד משבת)
+u109	v2_03_06:fn9	6		*kav*; *kav*
+u110	v2_03_09:12	6		*ḥallah*; *ḥallah*; *terumah*
+u110	v2_03_10:14	6		*terefah*; *terefah*; *terefah*; *terefah*; *terefah*; *terefah*; *terefah*; *terefah*; *terefot*; *terefah*; *terefah*; *terefah*; *terefah*; *terefah*; *terefot*; *parashah*
+u110	v2_03_13:26	6		*pilpul*; *terumah*; *ḥallah*; *orlah*
+u110	v2_03_09:fn3	6		*pilpul*
+u110	v2_03_11:fn1	6		*terefah*; *terefah*; *terefot*; *terefah*; *ḥayyah*; *terefah*; *terefah*; *pilpul*
+u110	v2_03_11:fn2	6		*olelot*; *olelot*; *olelot*
+u110	v2_03_12:fn1	6		*parashah*; *piska*; *piska*
+u110	v2_03_13:fn1	6		*mishrat anavim*; *mishrat anavim*; *piska*; *mishrat*
+u111	v2_03_16:7	6		*sotah*; *sotah*; *orlah*; *piska*
+u111	v2_03_17:30	6		*piska*
+u111	v2_03_18:22	6		*piska*; *ḥalitzah*; *eruv*; *eruv*; *agunot*
+u111	v2_03_16:fn1	6		*sotah*; *sotah*
+u112	v2_03_20:10	6		*prozbul*; *agunah*
+u112	v2_03_23:4	6		*litra*; *litra*
+u113	v2_03_24:7	6		*terumah*; *terumah*; *terumah*
+u113	v2_03_25:3	6		*pilpul*; *prozbul*
+u113	v2_03_27:fn2	6		*prozbul*; *prozbul*; *prozbul*
+u114	v2_03_29:18	6		*terumah*; *terumah*; *terumah*; *terumah*; *terumah*; *terumah*; *terumah*; *terumah*; *terumah*; *terumah*
+u114	v2_03_29:35	6		*karet*; *terumah*
+u114	v2_03_30:15	6		*lulav*; *lulav*; *ḥalitzah*; *ḥalitzah*; *ḥalitzah*; *ḥalitzot*; *ḥalitzah*; *ḥalitzah*; *ḥalitzah*
+u114	v2_03_30:fn1	6		*karet*; *karet*; *pilpul*
+u114	v2_03_31:fn2	6		*ḥallah*; *ḥallah*; *ḥallah*; *ḥallah*
+u114	v2_03_32:fn1	6		*ḥalitzah*; *ḥalitzah*; *ḥalitzah*
+u115	v2_04_03:37	6		*demai*; *am ha-aretz*
+u116	v2_04_07:41	6		*terumah*
+u116	v2_04_09:17	6		*am ha-aretz*; *ki ha-oshek*
+u116	v2_04_08:fn1	6		*kal va-ḥomer*
+u116	v2_04_11:fn1	6		*mi-divrei*
+u116	v2_04_11:fn2	6		*sela*; *afilu*; *eḥad zeh ve-eḥad zeh*; *bein ba-zeh bein ba-zeh*; *ke-shem*
+u117	v2_04_12:fn2	6		*eruv*
+u117	v2_04_13:fn2	6		*pisqa*; *gezerah shavah*; *pisqa*; *kal va-ḥomer*; *binyan av*; *parashah*; *hekesh*; *pisqa*; *pisqa*; *pisqa*
+u118	v2_04_17:11	6		*se'ah*; *eruvin*; *prozbul*
+u118	v2_04_18:14	6		*notarikon*
+u118	v2_04_18:fn4	6		*mi'un*
+u118	v2_04_18:fn5	6		*parashat*
+u118	v2_04_19:fn3	6		*binyan av*; *Kal va-ḥomer*; *gezerah shavah*
+u118	v2_04_19:fn4	6		*piska*
+u118	v2_04_21:fn1	6		*piska*; *piska*; *piska*; *parashah*; *piska*; *piska*; *piska*; *semukhim*
+u119	v2_04_26:2	6		*terumah*
+u119	v2_04_23:fn1	6		*piska*
+u119	v2_04_25:fn1	6		*he'etiku*
+u120	v2_04_27:35	6		*piska*
+u120	v2_05_02:23	6		*piska*
+u120	v2_05_03:13	6		*notarikon*
+u120	v2_05_04:9	6		*kal va-ḥomer*; *gezerah shavah*; *binyan av*; *binyan av*
+u120	v2_05_03:fn2	6		*hena*; *et-hen*; *piska*; *millu'im*
+u120	v2_05_04:fn1	6		*notarikon*; *ba-elim*; *ba-illemim*
+u120	v2_05_04:fn3	6		*piska*; *piska*; *piska*; *piska*; *piska*; *piska*; *piska*; *piska*
+u120	v2_05_04:fn4	6		*piska*; *piska*; *piska*; *piska*
+u120	v2_05_05:fn1	6		*Kal va-ḥomer*; *kal va-ḥomer*; *kal va-ḥomer*; *kal va-ḥomer*; *piska*; *piska*; *piska*; *piska*; *piska*; *Gezerah shavah*; *gezerah shavah*; *hena*; *et-hen*; *piska*; *binyan av*; *kal va-ḥomer*; *kal va-ḥomer*; *piska*; *piska*
+u120	v2_05_05:fn2	6		*piska*; *perat*; *perash*; *perash*; *perat*; *shofar*
+u120	v2_05_05:fn3	6		*piska*; *piska*
+u121	v2_05_06:12	6		*piska*; *gezerah shavah*; *gezerah shavah*; *kal va-ḥomer*
+u121	v2_05_07:19	6		*piska*
+u121	v2_05_08:16	6		*kal va-ḥomer*
+u121	v2_05_06:fn1	6		*hekkesh*; *le-totafot*; *le-totafot*; *le-totafot*; *tefillin*; *tefillin*; *totafot*; *totafot*; *le-totafot*; *le-totafot*; *totafot*; *ve-hayu*
+u121	v2_05_06:fn2	6		*piska*
+u121	v2_05_06:fn3	6		*piska*
+u121	v2_05_09:fn1	6		*parashah*
+u121	v2_05_09:fn2	6		*parashah*
+u121	v2_05_10:fn1	6		*parashah*
+u121	v2_05_10:fn2	6		*le-akel*; *le-akalkalot*
+u121	v2_05_10:fn4	6		*kilayim*; *eruvin*; *eruvin*; *ḥalitzah*; *kilayim*
+u122	v2_05_11:20	6		*hekkesh*; *gezerah shavah*; *terumah*; *terumah*; *semukhim*; *lemor*; *parashah*; *ervat davar*
+u122	v2_05_13:25	6		*notarikon*; *kulhu*; *kal va-ḥomer*; *asmakhta*; *matzinu*; *gezerah shavah*; *gezerah shavah*; *parashah*
+u122	v2_05_15:12	6		*parashah*; *parashah*
+u122	v2_05_15:26	6		*gezerah shavah*; *pardes*
+u122	v2_05_11:fn3	6		*gezerah shavah*; *hekkesh*; *parashah*
+u122	v2_05_12:fn1	6		*kal va-ḥomer*; *kal va-ḥomer*; *kal va-ḥomer*; *gezerah shavah*; *hekkesh*; *binyan av*; *parashah*
+u122	v2_05_12:fn2	6		*parashah*
+u122	v2_05_12:fn3	6		*sefiḥin*; *sefiaḥ*
+u122	v2_05_12:fn4	6		*gezerah shavah*; *gezerah shavah*; *gezerah shavah*; *hekkesh*; *bikkurim*; *hekkesh*; *parashah*; *hekkeshim*
+u122	v2_05_12:fn5	6		*matzot*; *matzot*; *golel*; *dofek*; *parashah*
+u122	v2_05_12:fn6	6		*be-vigdo*; *talit*
+u122	v2_05_13:fn3	6		*eino inyan*; *ve-khol*
+u122	v2_05_13:fn4	6		*mikveh*
+u122	v2_05_14:fn1	6		*kal va-ḥomer*; *kal va-ḥomer*; *kal va-ḥomer*; *kal va-ḥomer*
+u122	v2_05_14:fn2	6		*parashah*; *bikkurim*; *bikkurim*; *terumah*; *hekkesh*; *hekkesh*
+u123	v2_05_16:29	6		*mamzer*; *ḥalitzah*; *orlah*; *orlah*; *orlah*; *pilpul*; *parashah*; *parashah*
+u123	v2_05_17:30	6		*pilpul*; *pilpul*; *pilpul*; *parashah*; *akh*
+u123	v2_05_18:26	6		*gematriot*; *pilpul*
+u123	v2_05_18:fn1	6		*ve-adun*; *ve-adun*; *ovin*; *ovin*; *adun*; *ovin*; *adun*; *ani ehyeh ovin*; *hayah*
+u123	v2_05_18:fn3	6		*gezerah shavah*; *hekkesh*; *hekkesh*; *parashah*; *parashah*; *leḥem oni*; *parashah*
+u123	v2_05_19:fn1	6		*kafosin*
+u124	v2_05_23:34	6		*notarikon*
+u124	v2_06_01:6	6		*polemos*; *trapezin*
+u124	v2_05_22:fn2	6		*hekesh*; *le'mor*
+u124	v2_05_22:fn3	6		*notarikon*
+u124	v2_05_23:fn1	6		*kol*; *gezerah shavah*
+u125	v2_06_02:19	6		*maneh*
+u125	v2_06_03:21	6		*kozbiyot*
+u125	v2_06_04:6	6		*tefillin*; *matzah*
+u125	v2_06_05:26	6		*piska*; *piska*
+u125	v2_06_02:fn1	6		*et ha-tzaddik*
+u125	v2_06_04:fn1	6		*tefillin*; *mezuzah*
+u125	v2_06_06:fn1	6		*ketubbah*; *prosbul*
+u126	v2_06_07:28	6		*burgani*
+u126	v2_06_11:3	6		*piska*
+u126	v2_06_09:fn1	6		*le-aʿbara be-aramyuta*
+u126	v2_06_10:fn1	6		*pilpul*; *yathon*; *et*; *yat*; *et*
+u127	v2_06_12:8	6		*mitzvah*
+u127	v2_06_13:4	6		*sifrei to'in*; *minim*; *to'im*; *yode'im*
+u127	v2_06_13:39	6		*epikorsut*; *minim*; *zevul*; *minim*; *epikorsim*
+u127	v2_06_15:18	6		*stratiotai*; *piska*; *piska*
+u127	v2_06_16:21	6		*mitzvah*; *terumah*; *melog*; *melog*; *etrog*
+u127	v2_06_12:fn1	6		*mitzvah*
+u127	v2_06_15:fn1	6		*ḥatnenu*; *ḥatnenu*; *parashah*; *piska*
+u128	v2_06_17:fn1	6		*etrog*; *etrog*
+u128	v2_06_19:fn2	6		*se'ur*; *siduk*; *ketubbah*
+u128	v2_06_20:fn1	6		*mezuzah*
+u128	v2_06_20:fn5	6		*parashah*; *gezerah shavah*; *kal va-ḥomer*; *hekkesh*; *gezerah shavah*; *parashah*; *parashah*
+u128	v2_06_21:fn2	5	*Halakhot Gedolot*, Laws of Mi'un	*Halakhot Gedolot*, Hilkhot Mi'un (בה"ג הל' מאון)
+u128	v2_06_21:fn2	6		*mi*; *mamzer*; *kansu*; *konsin*
+u129	v2_06_22:fn1	6		*pe'ah*
+u129	v2_06_22:fn2	6		*piska*; *minim*
+u129	v2_06_23:fn2	6		*aḥerim*; *davar aḥer*; *min*; *aḥer*; *min*
+u129	v2_06_23:fn3	6		*Yesh omerim*
+u131	v2_07_102:fn1	6		*parashah*
+u131	v2_07_102:fn2	6		*parashah*
+u132	v2_07_104:20	6		*gezerah shavah*; *terumah*; *terumah*; *pisqa*; *pisqa*; *parashah*
+u132	v2_07_106:25	6		*notarikon*; *asmakhta*; *gezerah shavah*; *pisqa*; *gezerah shavah*; *pisqa*; *parashah*
+u132	v2_07_103:fn1	6		*parashah*
+u132	v2_07_103:fn2	6		*ʿaqalin*; *ʿaqal*; *ʿaqalqalot*
+u132	v2_07_103:fn4	6		*kilayim*; *eruvin*; *eruvin*; *mitzvah*; *ḥalitzah*; *kilayim*
+u132	v2_07_104:fn2	6		*pisqa*
+u132	v2_07_104:fn3	6		*gezerah shavah*; *pisqa*; *parashah*; *pisqa*
+u132	v2_07_105:fn1	6		*gezerah shavah*; *pisqa*; *pisqa*; *binyan av*; *parashah*; *pisqa*
+u132	v2_07_105:fn2	6		*parashah*; *pisqa*
+u132	v2_07_105:fn3	6		*sefiḥim*
+u132	v2_07_105:fn4	6		*gezerah shavah*; *gezerah shavah*; *gezerah shavah*; *matzah*; *parashah*; *pisqa*
+u132	v2_07_105:fn5	6		*matzot*; *matzot*; *pisqa*; *parashah*
+u132	v2_07_105:fn6	6		*pisqa*; *be-vigdo vah*
+u132	v2_07_106:fn1	6		*pisqa*
+u132	v2_07_106:fn4	6		*mikveh*; *pisqa*
+u132	v2_07_107:fn1	6		*pisqa*; *ḥayyot*; *pisqa*
+u132	v2_07_107:fn2	6		*parashah*; *pisqa*; *terumah*
+u133	v2_07_108:12	6		*parashah*; *parashah*
+u133	v2_07_108:26	6		*gezerah shavah*; *pardes*
+u133	v2_07_109:29	6		*mamzer*; *ḥalitzah*; *orlah*; *orlah*; *orlah*; *pilpul*; *parashah*; *parashah*
+u133	v2_07_110:30	6		*pilpul*; *pilpul*; *pilpul*; *kal va-ḥomer*; *parashah*; *akh*
+u133	v2_07_111:26	6		*gematriot*; *pilpul*
+u133	v2_07_109:fn1	6		*parashah*
+u133	v2_07_111:fn1	6		*ve-adon*; *ve-adon*; *ovin*; *ovin*; *adon*; *ovin*; *adon*; *ani ehyeh ovin*; *hayah*
+u133	v2_07_111:fn3	6		*kal va-ḥomer*; *ba-meh matzinu*; *gezerah shavah*; *hekkesh*; *hekkesh*; *parashah*; *parashah*; *leḥem oni*; *leḥem oni*; *parashah*
+u134	v2_07_116:34	6		*notarikon*
+u134	v2_07_112:fn1	6		*kefusin*
+u134	v2_07_115:fn2	6		*hekesh*; *ribbui*; *mi'ut*
+u134	v2_07_115:fn3	6		*semukhin*; *notarikon*
+u134	v2_07_116:fn1	6		*gezerah shavah*
+u135	v2_07_118:6	6		*polemos*; *trapezin*
+u135	v2_07_119:19	6		*maneh*
+u135	v2_07_117:fn1	6		*piska*; *piska*
+u136	v2_07_121:6	6		*tefillin*; *matzah*
+u136	v2_07_121:fn1	5	to the Laws of Mezuzah	to Hilkhot Mezuzah (להל' מזוזה)
+u136	v2_07_121:fn1	6		*tefillin*; *mezuzah*
+u136	v2_07_123:fn1	6		*ketubbah*; *prosbul*
+u137	v2_07_128:2	6		*piska*
+u137	v2_07_127:fn1	6		*pilpul*; *yathon*; *et*; *et*
+u140	v2_07_14:34	6		*shor*; *pega ra*; *pega ra*; *pega'im*
+u140	v2_07_140:18	6		*notarikon*; *pisqa*; *pisqa*; *pisqa*; *lemor*; *lemor*; *lemor*; *notarikon*; *middot*
+u140	v2_07_143:3	6		*lulav*; *lulavim*
+u140	v2_07_143:20	6		*am ha-aretz*
+u140	v2_07_143:29	6		*pisqa*; *muktzeh*; *mamzer*; *mamzer*; *pisqa*; *pisqa*
+u140	v2_07_14:fn1	6		*shedim*
+u140	v2_07_140:fn2	6		*davar aḥer*; *min*; *aḥer*; *min*
+u140	v2_07_140:fn3	6		*yesh omerim*
+u140	v2_07_141:fn2	6		*ba-meh*
+u140	v2_07_142:fn1	6		*parashah*; *parashah*; *pisqa*; *pisqa*
+u140	v2_07_142:fn2	6		*be-aḥad*
+u140	v2_07_142:fn3	6		*gezerah shavah*; *gezerah shavah ḥalal*; *ḥalal*; *parashah*; *gezerah shavah*; *gezerah shavah*; *gezerah shavah*; *pisqa*; *pisqa*; *pisqa*; *gezerah shavah*; *kal va-ḥomer*; *kal va-ḥomer*; *kal va-ḥomer*
+u141	v2_07_145:7	6		*kelalin u-feratin*
+u141	v2_07_147:33	6		*amei ha-arets*
+u141	v2_07_144:fn1	7	Sifra Metsora	Sifra Metzora (ts -> house form tz (as Metzora elsewhere in vol. 2))
+u141	v2_07_144:fn1	6		*pe'ah*; *piska*
+u141	v2_07_144:fn2	6		*ketubah*; *nosh*
+u141	v2_07_145:fn1	6		*et*; *et ha-minḥah*; *piska*
+u141	v2_07_145:fn3	7	Sifra Tsav	Sifra Tzav (ts -> house form tz)
+u141	v2_07_145:fn3	6		*tumtum*; *androgynos*; *ba-ḥova*; *shevut*; *tzivui*
+u141	v2_07_146:fn1	6		*sotah*; *piska*
+u142	v2_07_150:3	6		*pisqa*; *middot*; *middot*; *middot*; *middot*
+u142	v2_07_151:12	6		*pisqa*; *rabbanan de-aggadta*; *pisqa*; *pisqa*
+u142	v2_07_149:fn1	6		*kerazim*
+u142	v2_07_150:fn3	6		*pisqa*; *parashah*; *pisqa*; *pisqa*
+u142	v2_07_151:fn3	6		*pisqa*; *Motzi leḥem min ha-aretz*; *ha-motzi*; *taḥash*
+u143	v2_07_153:24	6		*pisqa*; *gezerah shavah*; *pisqa*; *binyan av*; *pisqa*; *pisqa*; *heqqesh*; *pisqa*; *remez*; *pisqa*; *pisqa*; *remez*
+u143	v2_07_156:11	6		*am ha-aretz*; *parashah*
+u143	v2_07_153:fn2	6		*heqqesh*; *heqqesh*; *gezerah shavah*; *heqqesh*
+u143	v2_07_154:fn2	6		*pisqa*
+u143	v2_07_154:fn3	6		*pisqa*
+u143	v2_07_154:fn6	6		*pisqa*
+u143	v2_07_154:fn7	6		*pisqa*; *maneh*; *pisqa*
+u143	v2_07_155:fn1	6		*shevut*
+u143	v2_07_156:fn2	6		*yarod*; *aylonit*
+u143	v2_07_156:fn3	6		*revi'ah*; *bnot kikim*
+u143	v2_07_157:fn2	6		*terumah*; *ḥullin*
+u143	v2_07_157:fn3	6		*pisqa*; *am ha-aretz*
+u143	v2_07_157:fn4	6		*yemim*; *parashah*; *pisqa*; *pisqa*
+u143	v2_07_157:fn5	6		*vivaria*; *parashah*
+u147	v2_07_171:16	6		*havayah*
+u147	v2_07_175:33	6		*havayot*; *havayot*; *havayot*; *havayot*; *erelim*; *metzukim*; *erelim*; *metzukim*
+u147	v2_07_172:fn2	6		*terumah*; *minḥah*
+u147	v2_07_172:fn3	6		*ḥallah*; *kelusin*
+u149	v2_07_181:32	6		*negad*; *mashakh*; *nagad*; *higgid*; *derekh eretz*
+u149	v2_07_182:20	6		*derekh eretz*; *derekh eretz*; *minut*
+u149	v2_07_184:32	6		*sifrei kosmin*
+u155	v2_07_210:3	6		*parashah*
+u155	v2_07_210:21	6		*middah*
+u155	v2_07_211:30	6		*middot*; *arayot*
+u155	v2_07_209:fn1	6		*sugya*
+u155	v2_07_210:fn1	6		*parashah*; *parashah*; *zimmah*
+u155	v2_07_211:fn1	6		*parashah*; *parashah*
+u159	v2_07_227:27	6		*nevelot*; *terefot*; *nevelah*; *terefah*
+u159	v2_07_228:12	6		*ketu'ot*
+u159	v2_07_229:27	6		*ketubbah*
+u159	v2_07_23:27	6		*kiddushin*
+u160	v2_07_231:6	5	(Laws of Fasts)	(Hilkhot Ta'aniyyot) (הל' תעניות)
+u160	v2_07_233:28	3	the new messianic community	the new Christian community (העדה החדשה המשיחית)
+u160	v2_07_233:28	6		*eruv*; *eruv*; *eruvin*; *shevutim*; *shevutim*; *minut*
+u160	v2_07_230:fn2	6		*piska*; *piska*
+u160	v2_07_232:fn1	6		*terumah*
+u161	v2_07_236:11	6		*havayot*; *pilpul*; *pilpul*
+u161	v2_07_237:9	6		*pilpul*; *pilpul*
+u161	v2_07_238:4	6		*Akh ḥalak*; *Akhin*; *rakin*; *Al tikrei*; *Em la-mikra*; *la-masoret*; *Etin*; *gamin*
+u162	v2_07_241:21	6		*semukhim*
+u162	v2_07_242:27	7	Tsadi.	Ẓadi. (index letter heading; ts -> ẓ)
+u162	v2_07_243:5	6		*rabbanan*; *tanya*; *Tikkun soferim*
+u163	v2_07_25:14	6		*poryon*; *lektika*; *ḥaver*; *ḥaver*; *piska*; *pilpul*
+u163	v2_07_27:39	6		*tzedakah*
+u163	v2_07_29:19	6		*diatheke*; *hypotheke*
+u164	v2_07_30:15	6		*piska*; *shtut*; *tisteh*; *tishteh*
+u164	v2_07_30:42	6		*tefillin*; *harnirk*; *tianus*
+u164	v2_07_31:38	7	[peirot tsevurin]	[peirot ẓevurin] (ts -> ẓ)
+u164	v2_07_31:38	6		*peirot meḥubarin*; *fructus pendentes*; *peirot telushin*; *fructus separati*; *peirot ẓevurin*; *fructus percepti*; *res nullius*; *res dereticatae*; *nikhsei retushin*; *antichresis*; *antichresis*; *antichresis*; *antichresis*; *antichresis*
+u164	v2_07_33:fn1	6		*meshikhah*
+u165	v2_07_37:37	6		*pisqa*; *shofar*
+u166	v2_07_40:28	6		*kav*
+u166	v2_07_42:16	6		*et*; *et*; *gam*; *akh*; *rak*; *et*; *et*; *gam*; *akh*; *rak*; *middot*; *et*; *etin*; *middot*
+u166	v2_07_44:12	6		*ḥallah*; *ḥallah*; *terumah*
+u166	v2_07_40:fn1	6		*lulav*; *denar*
+u166	v2_07_41:fn9	6		*kav*; *kav*
+u167	v2_07_45:14	6		*terefah*; *terefah*; *terefah*; *terefah*; *terefah*; *terefah*; *terefah*; *terefah*; *terefot*; *terefah*; *terefah*; *terefah*; *nevelah*; *nevelah*; *terefah*; *terefot*; *middot*; *parashah*; *middot*
+u167	v2_07_46:26	6		*kal va-ḥomer*; *kal va-ḥomer*
+u167	v2_07_47:26	6		*ha-davah be-niddatah*
+u167	v2_07_48:26	6		*revi'it*; *revi'it*; *tirosh*; *ta'am ke-ikkar*; *revi'it*; *pilpul*; *ḥullin*; *ḥullin*; *terumah*; *ḥallah*; *orlah*; *ḥullin*
+u167	v2_07_49:25	6		*nevelah*; *nevelah*; *middah*
+u167	v2_07_46:fn1	6		*terefah*; *terefah*; *terefot*; *terefah*; *terefah*; *derashah*; *terefah*; *pilpul*
+u167	v2_07_47:fn1	6		*parashah*; *pisqa*; *pisqa*
+u167	v2_07_48:fn1	6		*pisqa*
+u167	v2_07_49:fn1	6		*revi'it*; *pilpulim*
+u168	v2_07_51:7	6		*sotah*; *sotah*; *ḥazakah*; *sedeh ha-ba'al*; *semadar*; *orlah*; *piska*; *semadar*
+u168	v2_07_52:30	6		*piska*
+u168	v2_07_53:22	7	at ḥalitsah	at ḥalitzah (ts -> house form tz)
+u168	v2_07_53:22	6		*piska*; *ḥalitzah*; *eruv*; *eruv*; *agunot*
+u168	v2_07_51:fn1	6		*sotah*; *sotah*
+u169	v2_07_55:10	6		*prosbul*; *agunah*
+u169	v2_07_58:4	6		*litra*; *litra*
+u169	v2_07_59:7	6		*havdalah*; *terumah*; *terumah*; *terumah*
+u170	v2_07_60:3	6		*pilpul*; *ḥakham*; *prozbul*
+u170	v2_07_64:18	6		*terumah*; *terumah*; *terumah*; *terumah*; *terumah*; *terumah*; *terumah*; *terumah*; *terumah*; *terumah*; *terumah*
+u170	v2_07_64:35	6		*karet*; *terumah*
+u170	v2_07_62:fn2	6		*prozbul*; *prozbul*; *prozbul*
+u171	v2_07_65:15	6		*lulav*; *lulav*; *ḥalitzah*; *ḥalitzah*; *ḥalitzot*; *ḥalitzah*; *ḥalitzah*; *ḥalitzah*
+u171	v2_07_65:fn1	6		*karet*; *karet*; *muries*; *pilpul*
+u171	v2_07_66:fn2	6		*ḥallah*; *ḥallah*; *ḥallah*; *ḥallah*
+u171	v2_07_67:fn1	6		*ḥalitzah*; *ḥalitzah*; *ḥalitzah*
+u172	v2_07_70:37	6		*matzah*; *maror*; *demai*; *am ha-aretz*
+u172	v2_07_74:41	6		*terumah*
+u172	v2_07_70:fn1	6		*derashot*
+u172	v2_07_71:fn1	6		*matzah*; *maror*
+u172	v2_07_72:fn4	6		*parashah*
+u173	v2_07_76:17	7	Sifra Metsora	Sifra Metzora (ts -> house form tz)
+u173	v2_07_76:17	6		*am ha-arets*; *ki ha-'osheq*
+u173	v2_07_75:fn2	7	Bava Metsi'a	Bava Metzi'a (ts -> house form tz)
+u173	v2_07_76:fn1	7	Tosefta Beitsah	Tosefta Beitzah (ts -> house form tz)
+u173	v2_07_78:fn1	6		*mi-divrei*
+u173	v2_07_78:fn2	6		*afilu*
+u173	v2_07_79:fn1	7	Yerushalmi Beitsah	Yerushalmi Beitzah (ts -> house form tz)
+u173	v2_07_79:fn2	7	Beitsah 33a	Beitzah 33a (ts -> house form tz)
+u173	v2_07_79:fn2	6		*eruv*
+u174	v2_07_84:11	6		*se'ah*; *eruvin*; *prosbul*
+u174	v2_07_80:fn2	6		*piska*; *gezerah shavah*; *piska*; *kal va-ḥomer*; *binyan av*; *parashah*; *hekesh*; *piska*; *piska*; *piska*
+u175	v2_07_85:14	6		*notarikon*; *minim*; *middot*
+u175	v2_07_87:13	6		*ba'alei terisin*
+u175	v2_07_85:fn4	6		*mi'un*
+u175	v2_07_85:fn5	6		*parashat*
+u175	v2_07_86:fn2	6		*middot*
+u175	v2_07_86:fn3	6		*parashat*; *binyan av*; *qal va-ḥomer*; *gezerah shavah*
+u175	v2_07_88:fn1	6		*parashah*; *parashat*; *middot*; *semukhin*
+u176	v2_07_93:2	6		*terumah*
+u176	v2_07_94:35	6		*pisqa*
+u176	v2_07_90:fn1	6		*pisqa*
+u177	v2_07_96:13	6		*notarikon*
+u177	v2_07_97:9	6		*middot*; *middot*; *middot*; *middot*; *middot*; *middot*; *middot*; *middot*; *middot*; *middot*; *middot*; *kal va-ḥomer*; *gezerah shavah*; *binyan av*; *binyan av*; *middot*
+u177	v2_07_98:14	6		*middot*
+u177	v2_07_96:fn2	6		*otahen*; *otahen*
+u177	v2_07_97:fn1	6		*notarikon*; *elim*; *illemim*
+u177	v2_07_98:fn1	6		*middot*; *Kal va-ḥomer*; *kal va-ḥomer*; *kal va-ḥomer*; *kal va-ḥomer*; *Gezerah shavah*; *gezerah shavah*; *hennah*; *me-otahen*; *binyan av*; *kal va-ḥomer*; *kal va-ḥomer*
+u177	v2_07_98:fn2	6		*middot*; *middot*; *perat*; *perash*; *perash*; *perat*; *shofar*
+u177	v2_07_99:fn1	6		*hekkesh*; *le-totafot*; *le-totafot*; *le-totafot*; *tefillin*; *tefillin*; *totafot*; *totafot*; *le-totafot*; *le-totafot*; *totafot*
+u178	v2_08_03:13	6		*eruvin*; *muktzeh*; *muktzeh*
+u178	v2_08_04:10	6		*pilpul*; *kal va-ḥomer*; *kal va-ḥomer*; *hadar*; *hadar*; *ha-dir*; *etrog*; *hadar*; *idor*; *ha-dar*; *hadar*; *ha-dir*
+u178	v2_08_05:12	6		*tereisar apei hilkheta*
+u178	v2_08_04:fn3	6		*gezerah shavah*; *hekkesh*; *kal va-ḥomer*; *kal va-ḥomer*; *binyan av*; *ribbui*; *mi'ut*; *u-ferat*; *ribbui u-mi'ut*
+u178	v2_08_04:fn4	6		*tzitzit*
+u178	v2_08_04:fn6	6		*ḥavarburotav*; *temimah*; *le-olam*; *ve-ha'avartem*
+u178	v2_08_05:fn6	6		*shevut*
+u179	v2_08_08:10	6		*kal va-ḥomer*; *kal va-ḥomer*; *kal va-ḥomer*; *kal va-ḥomer*; *piska*; *ḥaver*
+u179	v2_08_08:fn1	6		*muktzeh*
+u179	v2_08_10:fn4	6		*piska*
+u180	v2_08_11:16	6		*havayot*; *havayot*; *havayah*; *havayot*; *havayot*; *havayot*
+u180	v2_08_15:33	6		*havayot*; *havayot*; *havayot*; *havayot*
+u180	v2_08_12:fn1	6		*kanasti*
+u180	v2_08_12:fn2	6		*terumah*; *minḥah*
+u180	v2_08_12:fn3	6		*ḥallot*; *kloskin*
+u180	v2_08_13:fn1	6		*tzova*
+u181	v2_08_16:15	6		*mishpat*
+u181	v2_08_18:18	6		*mikhsat*; *mikhsat*; *naḥam*; *naḥam*; *ḥamushim*; *ḥamushim*; *nevukhim*; *nevukhim*
+u181	v2_08_19:23	6		*yesh em la-mikra*; *yesh em la-masoret*; *masoret*; *masoret*; *masoret*; *masoret*; *masoret*; *masoret*; *masoret*; *masoret*; *matzot*; *mitzvot*; *masoret*; *otam*; *atem*; *yitma*; *yetamme*; *yetamme*; *mish'arotam*; *matzah*; *mish'iritam*; *itti*; *itti*; *oti*; *ve-im*; *ye'akhel*; *ye'akhel*; *ya'akhil*; *ve-alehem*; *ve-alehem*; *rakkot*; *arukhot*; *rakkot*; *arukhot*; *ashekh*; *ashekh*; *masoret*
+u181	v2_08_19:fn1	6		*yesh em la-masoret*; *yesh em la-mikra*; *shevu'ayim*; *shiv'im*; *yesh em la-mikra*; *yesh em la-mikra*; *masoret*; *yesh*; *masoret*; *masoret*; *masoret*; *yesh em la-mikra*; *em la-mikra*; *yesh em la-mikra*; *yesh em la-masoret*; *yesh em la-mikra*; *masoret*
+u182	v2_08_21:32	6		*ngd*; *mshkh*; *ngd*; *ngd*
+u182	v2_08_25:fn1	6		*remez*
+u183	v2_08_26:13	6		*pisqa*; *pisqa*; *pisqa*
+u183	v2_08_26:27	6		*pilpul*
+u183	v2_08_27:15	6		*massekhet*; *mattirin*; *terumah*; *pe'ah*
+u183	v2_09_02:15	6		*pereq*; *qodshekha*
+u183	v2_09_03:40	6		*havayot*; *pilpul*; *pilpul*; *lelammedkha*; *melammed*; *mai talmuda*
+u183	v2_08_26:fn1	6		*middot*; *middot*; *middot*; *middot*; *middot*; *mi-ma'al*; *mi-ma'al*; *mi-neged*; *mi-ma'al*; *mi-neged*; *mi-ma'al*; *mi-ma'al*; *mi-ma'al*; *ke-neged*; *parashat*; *remez*; *middah ke-neged*; *doreshei ḥamurot*; *ke-neged*
+u183	v2_09_02:fn2	6		*parashat*; *parashat*
+u183	v2_09_04:fn1	6		*pilpulim*
+u184	v2_09_07:4	6		*kini matnita*
+u184	v2_09_09:32	6		*matnita*
+u184	v2_09_06:fn1	6		*kil'ayim*; *kil'ayim*; *kil'ayim*; *kil'ayim*; *kil'ayim*
+u184	v2_09_08:fn1	6		*nemushot*; *meshushot*; *eruv*; *eruv*
+u184	v2_09_08:fn2	6		*reva'i*; *reva'i*
+u184	v2_09_08:fn4	6		*amarkalim*; *Ani ve-hu*; *hoshi'ah na*; *Ani ve-hu*; *hoshi'ah na*; *ani va-ho*; *matzah*; *ḥaroset*
+u185	v2_09_10:26	6		*yeteret*
+u185	v2_09_11:23	6		*sadran*
+u185	v2_09_14:5	6		*sugyot*
+u185	v2_09_11:fn1	6		*revi'ah*
+u185	v2_09_12:fn1	6		*pe'ah*; *se'ah*; *terumah*; *ḥallah*; *gavlul*
+u185	v2_09_12:fn2	6		*dema*
+u185	v2_09_12:fn3	6		*shidra*
+u185	v2_09_12:fn4	6		*pe'ah*; *sela*; *ḥazakah*
+u185	v2_09_13:fn1	6		*maneh*
+u185	v2_09_13:fn3	6		*beit se'ah*; *beit se'ah*; *ṭevel*
+u186	v2_09_17:fn2	6		*havei*; *u-khetiv batreih*; *Bavla'ei tipsha'ei*; *ve-ka ḥaif reisheih*
+u186	v2_09_18:fn1	6		*halakhta*; *megilta*
+u186	v2_09_19:fn3	6		*le-etano*; *piska*; *piska*; *piska*
+u187	v2_09_20:9	6		*mai de-khetiv*; *u-khetiv hakha*; *mai de-khetiv*; *davar aḥer*
+u187	v2_09_21:41	6		*parashiyyot*; *petiḥot*
+u187	v2_09_24:3	6		*derashah*
+u187	v2_09_24:21	6		*middah*
+u187	v2_09_20:fn3	6		*derashah*
+u187	v2_09_20:fn4	6		*piska*
+u187	v2_09_24:fn1	6		*derashah*; *zimmah*; *zimmah*
+u188	v2_09_25:30	6		*setamot*; *middot*; *middot*; *middot*; *arayot*
+u188	v2_09_27:6	6		*parashiyyot*
+u188	v2_09_27:17	6		*pisqa*; *pisqa*; *pisqa*; *pisqa*; *bardas*; *ranak*; *sotah*
+u188	v2_09_29:27	6		*ḥitzonah*; *tanu rabbanan*; *tanya*; *tana*; *tanu rabbanan*; *tanu rabbanan*; *tanya*; *ve-tana tuna*; *tana*; *tanu rabbanan*; *tanu rabbanan*; *tanu rabbanan*; *tani*; *tanu rabbanan*; *tanu rabbanan*; *tanu rabbanan*; *tanu rabbanan*; *tanu rabbanan*; *tanya*; *tanu rabbanan*; *tanu rabbanan*; *derekh eretz*; *tanya*; *tanya*; *tanya*; *tanya*; *tanu rabbanan*; *tana*; *tanu rabbanan*; *tanu rabbanan*; *tanya*; *tanu rabbanan*; *tanya*; *tanu rabbanan*
+u188	v2_09_27:fn1	6		*pisqa*; *pisqa*; *pisqa*; *pisqa*; *pisqa*; *pisqa*; *pisqa*
+u188	v2_09_27:fn2	6		*pisqa*; *pisqa*; *pisqa*; *pisqa*
+u188	v2_09_27:fn3	6		*pisqa*; *pisqa*; *pisqa*; *pisqa*; *pisqa*
+u188	v2_09_27:fn4	6		*pisqa*; *pisqa*; *pisqa*; *sotah*; *pisqa*
+u188	v2_09_28:fn1	6		*pisqa*
+u189	v2_10_03:4	6		*veha tanya*; *ve-tanya*; *tanya*; *kedetanya*; *lekhedetanya*; *tanu rabbanan*; *tanya*; *tanu rabbanan*; *tanu rabbanan*; *kedetanu rabbanan*; *lekhedetanu rabbanan*; *ve-tanu rabbanan*; *veha tanu rabbanan*; *tanu rabbanan*; *tanu rabbanan*; *tanya*; *tanya*; *tanya*; *tanya*; *tanu rabbanan*; *tanu rabbanan*; *tanya*; *tana*; *tanya*; *tana*; *tanu rabbanan*; *tana*; *tana*
+u189	v2_10_04:4	6		*tanu rabbanan*; *tanya*; *tana*; *be-matnita tana*; *tana mi-shmeh di-fulani*; *tanya kevateh di-fulani*; *tanya nami hakhi*; *ve-ramineh*; *mativ*; *meitivei*; *aitiveh*; *ta shema*; *mesayya leh*; *lema mesayya leh*
+u189	v2_10_05:18	6		*tanya nami hakhi*; *tanya kevateh*; *ve-tani*; *tani mesayya li-fulani*; *matnita mesayya*; *mesayya*
+u189	v2_10_02:fn1	6		*kodesh hillulim*; *eruv*
+u189	v2_10_02:fn3	6		*derekh eretz*; *am ha-aretz*
+u189	v2_10_02:fn4	6		*tanya*; *tanu rabbanan*
+u189	v2_10_03:fn1	6		*tanu rabbanan*; *tanu rabbanan*
+u189	v2_10_03:fn3	6		*tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*; *tanya*
+u189	v2_10_04:fn1	6		*tanya*; *meturgeman*; *tanina*
+u189	v2_10_04:fn2	6		*tana*; *tanya*; *tanu rabbanan*; *tanu rabbanan*
+u189	v2_10_05:fn1	6		*tanya nami hakhi*; *tanya kevateh*
+u189	v2_10_06:fn2	5	in the Laws of the Torah Scroll of Alfasi	in Hilkhot Sefer Torah of Alfasi (בהלכות ס"ת של הרי"ף)
+u189	v2_10_06:fn2	6		*haftarah*; *maftir*
+u190	v2_10_09:17	6		*kallah*
+u190	v2_10_11:1	6		*derekh eretz*; *qeṭi'ot*
+u190	v2_10_11:27	6		*qeṭu'ot*; *tefillin*; *mezuzah*; *tzitzit*; *tzitzit*; *afael*; *le-maḥar*; *mezuzah*; *tefillin*
+u190	v2_10_07:fn1	6		*aval*; *aval*; *shavin*; *modim*; *ḥazzanim*; *ḥazzan*; *ḥazzan*; *ḥazzan*; *ḥazzana*; *ḥazzan*
+u190	v2_10_08:fn1	6		*lo sof davar*; *lo sof davar*
+u191	v2_10_13:27	6		*nevelot*; *terefot*; *nevelah*; *terefah*
+u191	v2_10_14:12	6		*ketu'ot*
+u191	v2_10_15:27	6		*ketubbah*
+u191	v2_10_16:fn2	6		*parashat*; *piska*; *piska*
+u192	v2_10_17:6	5	(Laws of Fasts)	(Hilkhot Ta'aniyyot) (הל' תעניות)
+u192	v2_10_18:1	6		*tanya*; *tana*; *remez*
+u192	v2_10_19:28	6		*eruv*; *eruv*; *eruvin*; *shevutim*; *shevutim*
+u192	v2_10_18:fn1	6		*terumah*
+u192	v2_10_19:fn1	6		*remez*
+u193	v2_10_22:11	6		*havayot*; *pilpul*; *havayot*; *pilpul*
+u193	v2_10_23:9	6		*pilpul*; *pilpul*
+u194	v2_11_01:4	6		*akh*; *akhin*; *rakin*; *al tiqrei*; *yesh em la-miqra*; *yesh em la-masoret*; *asmakhta*; *apotiqi*; *ishut*; *etin*; *gamin*
+u194	v2_11_02:19	6		*gilui arayot*
+u194	v2_11_02:31	6		*diyatiqi*
+u194	v2_11_02:9	6		*havayot*
+u194	v2_11_02:31	6		*ḥazakah*
+u194	v2_11_03:13	6		*terefah*
+u194	v2_11_04:6	6		*matzinu*
+u194	v2_11_04:5	6		*notarikon*
+u194	v2_11_04:21	6		*semukhin*
+u194	v2_11_04:39	6		*eruvin*; *orlah*
+u194	v2_11_05:14	6		*pilpul*
+u194	v2_11_05:27	7	Tsadi.	Ẓadi. (index letter heading; ts -> ẓ)
+u194	v2_11_05:12	6		*shevut*
+u194	v2_11_06:5	6		*tikkun ha-olam*; *tikkun soferim*
+u149 v2_07_182:fn3; u182 v2_08_22:fn3		1	land of Edom / chiefs of Edom	left: biblical Edom (Genesis 36)
+u160 v2_07_230:fn2; u191 v2_10_16:fn2		1	Caesarea, daughter of Edom	left: quotation of Megillah 6a (Edom = Rome there); owner may want 'daughter of Edom [i.e., Rome]'
+u149 v2_07_182:20; u182 v2_08_22:20		5	Laws of the Physicians	left: Yerushalmi's name of a collection, not a code section (u181 has Hilkhot ha-Rof'im)
+u190 v2_10_11:1		5	the laws of Derekh Eretz	left: collection of baraitot, not a code section
+vol. 2		7	tz (Metzia, Beitzah, Tzav, He-Ḥalutz ...)	left: tz is the house form of vols. 1-3 (vol. 3 has Metzia 128x); only ts was changed. A few ẓ forms (He-Ḥaluẓ, Ẓevi, Beẓah, Meẓora) exist beside tz forms; owner to decide one form
+vol. 2		2	Ishmael	none: only R. Ishmael (the Tanna) and the persons Simeon and Ishmael in a quotation (Sanhedrin) occur
+vol. 2		4	holy tongue	none found

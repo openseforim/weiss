@@ -184,7 +184,7 @@ def part_page(part):
     if marks - set(warn):
         sys.exit(f"part {num}: notes missing for ⚠{sorted(marks - set(warn))}")
     warn_rows = "\n".join(f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
-                          f' — {e(v["note"], quote=False)}</li>' for k, v in warn.items())
+                          f' — {cite.link(italics(e(v["note"], quote=False)))}</li>' for k, v in warn.items())  # notes: italics and Sefaria links too (03-Dec-2026)
     labs = [page_label(s) for s in stems]
     # the Hebrew chapter title above the English one: the chapter heading and the summary line after it (as in the
     # Taḥkemoni reader); parts without a chapter heading take their first heading

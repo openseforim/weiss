@@ -1,0 +1,656 @@
+﻿unit	row_or_footnote	rule	old	new_or_left
+u001	v1_01_03:36	6	tikkunei soferim	*tikkunei soferim*
+u001	v1_01_03:36	6	mikra soferim	*mikra soferim*
+u001	v1_01_03:36	6	ittur soferim	*ittur soferim*
+u001	v1_01_04:4	6	hilkheta gemiri	*hilkheta gemiri*
+u001	v1_01_04:4	6	gemara gemiri	*gemara gemiri*
+u001	v1_01_04:22	6	semikhah	*semikhah*
+u001	v1_01_04:23	6	ḥasidim ha-rishonim	*ḥasidim ha-rishonim*
+u001	v1_01_04:23	6	middot	*middot*
+u001	v1_01_04:30	6	tovelei shaḥarit	*tovelei shaḥarit*
+u001	v1_01_04:42	6	zaken mamre	*zaken mamre*
+u001	v1_01_05:7	6	av beit din	*av beit din*
+u001	v1_01_05:10	6	middot	*middot*
+u001	v1_01_05:10	6	hekkesh	*hekkesh*
+u001	v1_01_05:10	6	ribbui	*ribbui*
+u001	v1_01_05:10	6	mi'ut	*mi'ut*
+u001	v1_01_05:10	6	semukhim	*semukhim*
+u001	v1_01_05:10	6	asmakhta	*asmakhta*
+u001	v1_01_05:12	6	darshanim	*darshanim*
+u001	v1_01_05:14	6	semikhah	*semikhah*
+u001	v1_01_05:21	6	mi'un	*mi'un*
+u001	v1_01_05:31	6	minim	*minim*
+u001	v1_01_05:38	6	parnasim	*parnasim*
+u001	v1_01_05:38	6	semikhah	*semikhah*
+u001	v1_01_05:45	6	ḥazakah	*ḥazakah*
+u001	v1_01_05:45	6	miggo	*miggo*
+u001	v1_01_06:4	6	genizah	*genizah*
+u001	v1_01_06:5	6	reshumot	*reshumot*
+u001	v1_01_06:5	6	ḥamurot	*ḥamurot*
+u001	v1_01_06:8	6	ma'aseh merkavah	*ma'aseh merkavah*
+u001	v1_01_06:8	6	ma'aseh bereshit	*ma'aseh bereshit*
+u001	v1_01_06:20	6	minim	*minim*
+u002	v1_02_05:37	6	sefer keritut	*sefer keritut*
+u002	v1_02_06:37	6	tzitzit	*tzitzit* x4
+u002	v1_02_06:37	6	gedilim	*gedilim*
+u003	v1_02_11:6	6	pisqa	*pisqa*
+u003	v1_02_12:4	6	pisqa	*pisqa*
+u003	fn v1_02_09:1	6	pisqa	*pisqa* x2
+u003	fn v1_02_13:1	6	pisqa	*pisqa*
+u004	v1_02_17:32	6	piska	*piska*
+u004	fn v1_02_15:1	7	timtse'in	timẓe'in
+u004	fn v1_02_15:1	6	timẓe'in	*timẓe'in*
+u004	fn v1_02_15:1	6	tidbakin	*tidbakin*
+u004	fn v1_02_15:1	6	teda'in	*teda'in*
+u004	fn v1_02_15:1	6	ta'asin	*ta'asin*
+u004	fn v1_02_15:1	6	kayyem	*kayyem*
+u004	fn v1_02_16:1	7	kezatsah	kezaẓah
+u004	fn v1_02_16:1	6	kezaẓah	*kezaẓah*
+u005	v1_02_19:33	6	the word [davar] of the Lord	the word [*davar*] of the Lord
+u005	v1_02_19:33	6	devir	*devir*
+u005	v1_02_21:35	6	For the word anah is	For the word *anah* is
+u005	v1_02_21:35	6	aniyah	*aniyah* x2
+u005	v1_02_21:35	6	ta'aneh	*ta'aneh*
+u005	v1_02_21:35	6	la'anot bo	*la'anot bo*
+u005	fn v1_02_19:1	6	once "al ha-dam" [upon the blood] and once "el ha-dam" [to the blood]	once "*al ha-dam*" [upon the blood] and once "*el ha-dam*" [to the blood]
+u005	fn v1_02_19:1	6	written "et ha-dam" [the blood]	written "*et ha-dam*" [the blood]
+u005	fn v1_02_19:1	6	emend to "et ha-dam,"	emend to "*et ha-dam*,"
+u005	fn v1_02_19:1	6	written "al he-harim" [upon	written "*al he-harim*" [upon
+u005	fn v1_02_20:3	6	s.v. shanan	s.v. *shanan*
+u005	fn v1_02_20:3	6	devir	*devir* x5
+u005	fn v1_02_20:3	6	arkhei	*arkhei*
+u005	fn v1_02_20:3	6	shinnen	*shinnen*
+u005	fn v1_03_02:2	6	wrongdoing [sarah]	wrongdoing [*sarah*]
+u005	fn v1_03_02:2	6	the word sarah describes	the word *sarah* describes
+u005	fn v1_03_02:2	6	his words are sarah,	his words are *sarah*,
+u005	fn v1_03_02:2	6	the sense of sarah is	the sense of *sarah* is
+u005	fn v1_03_02:2	6	Hence sarah is	Hence *sarah* is
+u005	fn v1_03_02:2	6	the root anah is a fixed	the root *anah* is a fixed
+u005	fn v1_03_02:2	6	the root anah necessarily	the root *anah* necessarily
+u005	fn v1_03_02:2	6	the root anah in itself	the root *anah* in itself
+u005	fn v1_03_02:2	6	ta'aneh	*ta'aneh* x2
+u005	fn v1_03_02:2	6	la'anot bo	*la'anot bo*
+u006	v1_03_06:24	6	a gift [shai lo]	a gift [*shai lo*]
+u006	v1_03_06:24	6	remez	*remez*
+u006	v1_03_06:24	6	she'on	*she'on*
+u007	v1_03_12:26	6	nagid	*nagid*
+u007	fn v1_03_10:1	6	"Mighty God" (El gibbor)	"Mighty God" (*El gibbor*)
+u008	v1_03_16:33	6	teḥumin	*teḥumin*
+u009	fn v1_03_19:1	6	yirḥak-ḥok	*yirḥak-ḥok* x2
+u010	v1_04_02:4	6	the name ḥakham ("sage") and the name sofer ("scribe")	the name *ḥakham* ("sage") and the name *sofer* ("scribe")
+u010	v1_04_02:4	6	contrast to talmid ("pupil")	contrast to *talmid* ("pupil")
+u010	v1_04_02:4	6	piska	*piska*
+u010	v1_04_02:4	6	sofer	*sofer* x3
+u010	v1_04_02:4	6	sofrim	*sofrim*
+u010	v1_04_02:4	6	sefurot sefurot	*sefurot sefurot*
+u010	v1_04_02:4	6	mevin	*mevin* x2
+u010	v1_04_02:4	6	haftarah	*haftarah*
+u010	fn v1_03_24:1	6	aninut	*aninut*
+u010	fn v1_03_24:1	6	pe'er	*pe'er*
+u010	fn v1_03_24:2	6	she'ero	*she'ero* x5
+u010	fn v1_04_02:1	6	sofer	*sofer*
+u010	fn v1_04_03:1	6	sofer	*sofer* x2
+u011	v1_04_05:2	6	takkanah	*takkanah* x2
+u011	v1_04_05:2	6	tiknu	*tiknu*
+u011	v1_04_08:23	7	ayil kamtsa	ayil kamẓa
+u011	v1_04_08:23	6	ayil kamẓa	*ayil kamẓa*
+u011	fn v1_04_05:2	5	Maimonides, Laws of Forbidden Relations 12:1	Maimonides, Hilkhot Issurei Bi'ah 12:1 (הלכות איסורי ביאה)
+u012	v1_04_11:2	6	Mishnah is “a kav, but clean,”	Mishnah is “a *kav*, but clean,”
+u012	v1_04_11:2	6	hedyotot	*hedyotot*
+u012	v1_04_11:2	6	hedyotim	*hedyotim* x2
+u012	v1_04_12:3	6	s.v. ʿ-ṭ-r)	s.v. *ʿ-ṭ-r*)
+u012	v1_04_12:3	6	tikkunei soferim	*tikkunei soferim* x2
+u012	v1_04_12:3	6	miqra soferim	*miqra soferim* x4
+u012	v1_04_12:3	6	ittur soferim	*ittur soferim* x4
+u012	v1_04_12:3	6	ittur	*ittur* x4
+u012	v1_04_12:3	6	soferim	*soferim* x3
+u012	v1_04_12:3	6	mevinim	*mevinim*
+u012	v1_04_13:29	6	to say et penei Elohim, but el penei Elohim.	to say *et penei Elohim*, but *el penei Elohim*.
+u012	v1_04_13:29	6	tikkunei soferim	*tikkunei soferim* x2
+u012	v1_04_13:29	6	miqra soferim	*miqra soferim* x7
+u012	v1_04_13:29	6	ittur soferim	*ittur soferim* x7
+u012	v1_04_13:29	6	Miqra soferim	*Miqra soferim*
+u012	v1_04_13:29	6	yir'eh	*yir'eh*
+u012	v1_04_13:29	6	yera'eh	*yera'eh*
+u012	v1_04_13:29	6	ketiv	*ketiv* x2
+u012	v1_04_13:29	6	qeri	*qeri*
+u012	fn v1_04_11:1	7	ṣade	ẓade
+u012	fn v1_04_11:1	6	about mem, nun, ẓade, pe, kaf,	about *mem*, *nun*, *ẓade*, *pe*, *kaf*,
+u012	fn v1_04_13:1	6	soferim	*soferim* x4
+u012	fn v1_04_13:1	6	ittur soferim	*ittur soferim* x2
+u012	fn v1_04_13:1	6	miqra soferim	*miqra soferim*
+u013	v1_04_15:17	6	ba'alei asufot	*ba'alei asufot*
+u013	v1_04_16:13	6	this council [sod] is the secret [sod] of	this council [*sod*] is the secret [*sod*] of
+u013	v1_04_16:13	6	divrei soferim	*divrei soferim* x2
+u013	v1_04_16:13	6	kiddushot	*kiddushot*
+u013	v1_04_16:13	6	havdalot	*havdalot*
+u013	fn v1_04_14:1	6	tishgalenah	*tishgalenah*
+u013	fn v1_04_14:1	6	tishkavenah	*tishkavenah*
+u013	fn v1_04_14:1	6	sheneihem	*sheneihem*
+u013	fn v1_04_14:1	6	mei ragleihem	*mei ragleihem*
+u013	fn v1_04_14:1	6	ḥoreihem	*ḥoreihem*
+u013	fn v1_04_14:1	6	tzo'atam	*tzo'atam*
+u013	fn v1_04_14:1	6	maḥara'ot	*maḥara'ot*
+u013	fn v1_04_14:1	6	motza'ot	*motza'ot*
+u013	fn v1_04_14:2	6	with el, al or le-.	with *el*, *al* or *le-*.
+u013	fn v1_04_14:2	6	used with et ha-Shem or et Elohim,	used with *et ha-Shem* or *et Elohim*,
+u013	fn v1_04_14:2	6	God [penei Elohim]	God [*penei Elohim*]
+u013	fn v1_04_14:2	6	God [el Elohim]	God [*el Elohim*]
+u013	fn v1_04_14:2	6	ra'ah	*ra'ah* x2
+u013	fn v1_04_14:2	6	yera'eh	*yera'eh*
+u013	fn v1_04_15:1	6	qeri	*qeri*
+u013	fn v1_04_15:1	6	ketiv	*ketiv*
+u013	fn v1_04_15:2	6	omitted the alef and yod out	omitted the *alef* and *yod* out
+u013	fn v1_04_15:2	6	lo [him] was written in place of lahem	*lo* [him] was written in place of *lahem*
+u013	fn v1_04_15:2	6	lahem	*lahem*
+u013	fn v1_04_15:4	6	the letter nun is missing	the letter *nun* is missing
+u013	fn v1_04_15:4	6	the verse with the letter nun was	the verse with the letter *nun* was
+u013	fn v1_04_15:4	6	the letter pe in the psalm	the letter *pe* in the psalm
+u013	fn v1_04_15:4	6	The psalm Tehillah le-David [Psalm 145]	The psalm *Tehillah le-David* [Psalm 145]
+u013	fn v1_04_16:1	6	divrei soferim	*divrei soferim* x2
+u013	fn v1_04_16:1	6	zavim	*zavim*
+u013	fn v1_04_16:1	6	parashat	*parashat*
+u013	fn v1_04_18:1	6	havdalot	*havdalot*
+u013	fn v1_04_18:3	6	s.v. mi-yemot	s.v. *mi-yemot*
+u014	v1_04_19:36	6	matzot	*matzot* x2
+u014	v1_04_19:36	6	etrog	*etrog*
+u014	v1_04_19:36	6	pe'ah	*pe'ah*
+u014	v1_04_19:36	6	re'ayon	*re'ayon* x2
+u014	v1_04_19:36	6	re'iyah	*re'iyah*
+u014	v1_04_19:36	6	paḥot	*paḥot*
+u014	v1_04_19:36	6	bnei berit	*bnei berit*
+u014	v1_04_19:36	6	toladot	*toladot*
+u014	v1_04_19:36	6	terumah	*terumah*
+u014	v1_04_22:3	6	the Hebrew says mishpat in the sense	the Hebrew says *mishpat* in the sense
+u014	v1_04_22:3	6	hilkheta	*hilkheta*
+u014	v1_04_22:3	6	hilkheta di-medinah	*hilkheta di-medinah*
+u014	fn v1_04_19:1	6	zomalistron	*zomalistron* x2
+u014	fn v1_04_22:1	6	the written form hilkhot would	the written form *hilkhot* would
+u014	fn v1_04_22:1	6	halakh	*halakh*
+u014	fn v1_04_22:1	6	halikhot	*halikhot*
+u015	v1_05_03:3	7	am ha-arets	am ha-areẓ x2
+u015	v1_05_03:3	6	tefillin	*tefillin* x16
+u015	v1_05_03:3	6	am ha-areẓ	*am ha-areẓ* x2
+u015	v1_05_03:3	6	hilkheta gemiri	*hilkheta gemiri*
+u015	v1_05_03:3	6	gemara gemiri	*gemara gemiri*
+u015	v1_05_03:3	6	gemiri	*gemiri*
+u015	v1_05_07:16	6	derashot	*derashot* x4
+u015	v1_05_07:16	6	piska	*piska*
+u015	fn v1_05_03:1	6	pe'ah	*pe'ah*
+u015	fn v1_05_03:1	6	pe'ot	*pe'ot*
+u015	fn v1_05_03:2	6	s.v. gefen	s.v. *gefen*
+u015	fn v1_05_03:2	6	s.v. nazir	s.v. *nazir*
+u015	fn v1_05_03:3	7	tsadi	ẓadi
+u015	fn v1_05_03:3	6	mem, nun, ẓadi, pe, kaf, the Seers	*mem*, *nun*, *ẓadi*, *pe*, *kaf*, the Seers
+u015	fn v1_05_03:3	6	ḥallah	*ḥallah*
+u015	fn v1_05_03:3	6	terefot	*terefot*
+u015	fn v1_05_03:3	6	tefillin	*tefillin* x4
+u015	fn v1_05_03:3	6	kelaf	*kelaf*
+u015	fn v1_05_03:3	6	mezuzah	*mezuzah*
+u015	fn v1_05_03:3	6	dukhsustos	*dukhsustos*
+u015	fn v1_05_03:4	6	piska	*piska* x2
+u015	fn v1_05_03:4	6	titura	*titura*
+u015	fn v1_05_03:4	6	tefillin	*tefillin* x5
+u015	fn v1_05_03:4	6	ma'abarta	*ma'abarta*
+u015	fn v1_05_03:4	6	orlah	*orlah*
+u015	fn v1_05_03:4	6	mezuzah	*mezuzah*
+u015	fn v1_05_05:2	6	Hilkheta gemiri	*Hilkheta gemiri*
+u015	fn v1_05_05:2	6	gemiri	*gemiri* x2
+u016	v1_05_08:24	6	piska	*piska* x3
+u016	v1_05_10:17	5	Maimonides, Laws of Rebels, chapter 2	Maimonides, Hilkhot Mamrim, chapter 2 (הל' ממרים)
+u016	v1_05_10:17	6	parashah	*parashah*
+u017	v1_05_16:1	6	s.v. harei	s.v. *harei*
+u017	v1_05_16:1	6	piska	*piska*
+u017	fn v1_05_15:1	6	the root ḥeṭ here	the root *ḥeṭ* here
+u018	v1_05_22:12	6	minim	*minim*
+u019	v1_06_03:3	6	(entry eitan)	(entry *eitan*)
+u019	v1_06_03:30	6	zamam	*zamam*
+u019	v1_06_03:30	6	zimmah	*zimmah*
+u020	v1_06_10:21	6	shevut	*shevut* x4
+u020	fn v1_06_06:1	5	*Halakhot Gedolot*, Laws of Gittin	*Halakhot Gedolot*, Hilkhot Gittin (הל' גטין)
+u021	v1_06_11:33	7	ayil kamtza	ayil kamẓa (one spelling with u011)
+u021	v1_06_11:33	6	dikrav be-mita mistaav	*dikrav be-mita mistaav*
+u021	v1_06_11:33	6	the stress is on dikrav,	the stress is on *dikrav*,
+u021	v1_06_11:33	6	ayil kamẓa	*ayil kamẓa*
+u021	v1_06_11:33	6	masav	*masav*
+u021	v1_06_11:33	6	mistaav	*mistaav* x2
+u021	v1_06_12:25	6	called ish kol ["a man	called *ish kol* ["a man
+u021	v1_06_12:25	6	midras	*midras*
+u021	v1_06_12:25	6	terumah	*terumah*
+u021	v1_06_12:25	6	eshkolot	*eshkolot* x2
+u021	v1_06_12:25	6	aliyot	*aliyot* x2
+u021	v1_06_14:28	6	begins with hodu ["give thanks"] and ends with hodu,	begins with *hodu* ["give thanks"] and ends with *hodu*,
+u021	v1_06_14:28	6	ḥanukkat	*ḥanukkat*
+u021	v1_06_14:28	6	hallel	*hallel* x4
+u021	v1_06_14:28	6	halleluyah	*halleluyah* x2
+u021	v1_06_14:28	6	hoda'ah	*hoda'ah*
+u021	v1_06_15:26	6	tzitzit	*tzitzit*
+u021	fn v1_06_12:1	6	dikrav be-mita mistaav	*dikrav be-mita mistaav*
+u021	fn v1_06_12:1	6	"They decreed dikrav be-dikrav,"	"They decreed *dikrav be-dikrav*,"
+u021	fn v1_06_12:1	6	said: dikrav is impure, but dikrav be-dikrav is not impure"	said: *dikrav* is impure, but *dikrav be-dikrav* is not impure"
+u021	fn v1_06_12:1	6	the reading "mistaav" is	the reading "*mistaav*" is
+u021	fn v1_06_12:1	6	masav	*masav* x7
+u021	fn v1_06_12:1	6	zav	*zav*
+u021	fn v1_06_12:1	6	mistaav	*mistaav* x3
+u021	fn v1_06_13:1	6	of ish kol, as Rav	of *ish kol*, as Rav
+u021	fn v1_06_13:1	6	eshkol	*eshkol*
+u021	fn v1_06_13:1	6	katholikos	*katholikos*
+u021	fn v1_06_13:1	6	eshkolot	*eshkolot* x4
+u021	fn v1_06_13:1	6	katholikin	*katholikin*
+u021	fn v1_06_15:1	6	hallel	*hallel* x7
+u021	fn v1_06_15:1	6	halleluyah	*halleluyah*
+u021	fn v1_06_15:1	6	hodu	*hodu*
+u022	v1_06_16:25	6	even a quarter-kav and	even a quarter-*kav* and
+u022	v1_06_16:25	6	a quarter[-kav] of bones	a quarter[-*kav*] of bones
+u022	v1_06_16:25	6	kav	*kav*
+u022	v1_06_16:25	6	revi'it	*revi'it* x2
+u022	v1_06_16:25	6	terumah	*terumah* x2
+u022	v1_06_16:25	6	katafras	*katafras*
+u022	v1_06_16:25	6	ribbui	*ribbui*
+u022	v1_06_19:12	6	"Lykos, lykos [wolf, wolf]	"*Lykos, lykos* [wolf, wolf]
+u022	fn v1_06_18:1	6	maḥoh timḥeh⚠1	*maḥoh timḥeh*⚠1
+u022	fn v1_06_18:1	6	im bo yavo	*im bo yavo*
+u022	fn v1_06_18:1	6	im shamo'a tishma	*im shamo'a tishma*
+u022	fn v1_06_18:1	6	im ha'lem ya'limu	*im ha'lem ya'limu*
+u022	fn v1_06_18:1	6	im paro'aḥ tifraḥ	*im paro'aḥ tifraḥ*
+u022	fn v1_06_18:1	6	im amor yomar	*im amor yomar*
+u022	fn v1_06_18:1	6	im anneh te'anneh	*im anneh te'anneh* x2
+u022	fn v1_06_18:1	6	hamer yamir	*hamer yamir*
+u022	fn v1_06_18:1	6	darosh darash	*darosh darash*
+u022	fn v1_06_18:1	6	s.v. Mai.	s.v. *Mai*.
+u022	fn v1_06_18:1	6	hikkaret tikkaret	*hikkaret tikkaret*
+u022	fn v1_06_18:1	6	pakod tifkod	*pakod tifkod*
+u022	fn v1_06_18:1	6	ra'oh tir'eh	*ra'oh tir'eh*
+u022	fn v1_06_18:1	6	ga'oh ga'ah	*ga'oh ga'ah*
+u022	fn v1_06_18:1	6	pasoh tifseh	*pasoh tifseh*
+u022	fn v1_06_18:1	6	hokhe'aḥ tokhi'aḥ	*hokhe'aḥ tokhi'aḥ*
+u022	fn v1_06_18:1	6	ve-rappo yerappe	*ve-rappo yerappe*
+u022	fn v1_06_18:1	6	abbed te'abbedun	*abbed te'abbedun*
+u022	fn v1_06_18:1	6	shalle'aḥ teshallaḥ	*shalle'aḥ teshallaḥ*
+u022	fn v1_06_18:1	6	hakkeh takkeh	*hakkeh takkeh*
+u022	fn v1_06_18:1	6	ḥavol taḥbol	*ḥavol taḥbol*
+u022	fn v1_06_18:1	6	hashev tashiv	*hashev tashiv*
+u022	fn v1_06_18:1	6	naton titten	*naton titten*
+u022	fn v1_06_18:1	6	patoaḥ tiftaḥ	*patoaḥ tiftaḥ*
+u022	fn v1_06_18:1	6	ha'anek ta'anik	*ha'anek ta'anik*
+u022	fn v1_06_18:1	6	ha'avet ta'avitennu	*ha'avet ta'avitennu*
+u022	fn v1_06_18:1	6	asham asham	*asham asham*
+u022	fn v1_06_18:1	6	ma'en yema'en	*ma'en yema'en*
+u022	fn v1_06_18:1	6	akhol ye'akhel	*akhol ye'akhel*
+u022	fn v1_06_18:1	6	shakhav yishkav	*shakhav yishkav*
+u022	fn v1_06_18:1	6	ganov yigganev	*ganov yigganev*
+u022	fn v1_06_18:1	6	ga'ol yig'alennah	*ga'ol yig'alennah*
+u022	fn v1_06_19:1	7	qamaṣ	qamaẓ
+u022	fn v1_06_19:1	6	yofi lekha	*yofi lekha*
+u022	fn v1_06_19:1	6	Yah ve-lakh	*Yah ve-lakh*
+u022	fn v1_06_19:1	6	"Anna Adonai hoshi'ah na, etc.,"	"*Anna Adonai hoshi'ah na*, etc.,"
+u022	fn v1_06_19:1	6	"Ani va-ho hoshi'ah na."	"*Ani va-ho hoshi'ah na*."
+u022	fn v1_06_19:1	6	the words ani va-ho	the words *ani va-ho*
+u022	fn v1_06_19:1	6	then ani va-ho would	then *ani va-ho* would
+u022	fn v1_06_19:1	6	the words anna H' as written	the words *anna H'* as written
+u022	fn v1_06_19:1	6	to anna H' as written	to *anna H'* as written
+u022	fn v1_06_19:1	6	the yod with a sheva	the *yod* with a *sheva*
+u022	fn v1_06_19:1	6	read the yod with a ḥiriq	read the *yod* with a *ḥiriq*
+u022	fn v1_06_19:1	6	ḥolam	*ḥolam*
+u022	fn v1_06_19:1	6	qamaẓ	*qamaẓ*
+u023	v1_07_02:8	7	ammei ha-aretz	ammei ha-areẓ (one spelling of the term in the volume)
+u023	v1_07_02:8	7	an am ha-aretz	an am ha-areẓ (one spelling of the term in the volume)
+u023	v1_07_02:8	6	nivdalim	*nivdalim* x2
+u023	v1_07_02:8	6	perushim	*perushim* x2
+u023	v1_07_02:8	6	perishut	*perishut*
+u023	v1_07_02:8	6	ḥullin	*ḥullin*
+u023	v1_07_02:8	6	ammei ha-areẓ	*ammei ha-areẓ*
+u023	v1_07_02:8	6	ḥaver	*ḥaver*
+u023	v1_07_02:8	6	am ha-areẓ	*am ha-areẓ*
+u023	v1_07_02:8	6	kenafayim	*kenafayim*
+u023	v1_07_02:8	6	terumah	*terumah*
+u023	v1_07_02:8	6	ḥaverim	*ḥaverim* x3
+u023	v1_07_02:8	6	ḥasidut	*ḥasidut*
+u023	v1_07_02:8	6	tzevu'im	*tzevu'im*
+u023	v1_07_03:14	6	zil kerei bei rav	*zil kerei bei rav*
+u023	v1_07_04:9	6	zamam	*zamam*
+u023	v1_07_04:9	6	zimmah	*zimmah*
+u023	v1_07_04:9	6	nitzok	*nitzok*
+u023	v1_07_04:9	6	tefillin	*tefillin* x2
+u023	v1_07_04:9	6	yakhol	*yakhol*
+u023	v1_07_04:9	6	o eino	*o eino*
+u023	v1_07_05:30	6	eruv	*eruv*
+u023	v1_07_06:28	6	ḥasidut	*ḥasidut*
+u023	v1_07_06:28	6	ḥasid shoteh	*ḥasid shoteh*
+u023	v1_07_06:28	6	tovelei shaḥarit	*tovelei shaḥarit*
+u023	v1_07_06:28	6	ḥasidim ha-rishonim	*ḥasidim ha-rishonim*
+u023	v1_07_06:28	6	ḥasidim	*ḥasidim* x2
+u023	v1_07_06:28	6	perushim	*perushim*
+u023	v1_07_06:28	6	ḥaver	*ḥaver* x2
+u023	v1_07_06:28	6	vatikin	*vatikin* x2
+u023	fn v1_07_04:2	6	ḥalitzah	*ḥalitzah* x2
+u024	v1_07_10:23	6	demai	*demai* x6
+u024	v1_07_10:23	6	terumah	*terumah* x5
+u024	v1_07_10:23	6	ḥaverim	*ḥaverim* x2
+u024	v1_07_10:23	6	pisqa	*pisqa*
+u025	v1_07_13:8	6	terefah	*terefah*
+u025	v1_07_15:30	6	karet	*karet*
+u025	v1_07_15:30	6	eshkolot	*eshkolot*
+u025	fn v1_07_12:1	6	piska	*piska* x4
+u025	fn v1_07_12:1	6	ṭevel	*ṭevel*
+u025	fn v1_07_12:1	6	terumah	*terumah*
+u025	fn v1_07_15:2	6	s.v. matzat Kuti	s.v. *matzat Kuti*
+u025	fn v1_07_15:2	6	"his bread (of a min) is	"his bread (of a *min*) is
+u026	v1_07_18:10	6	eshkolot	*eshkolot*
+u026	v1_07_18:10	6	antlia	*antlia* x2
+u026	v1_07_19:11	6	yevamah	*yevamah* x2
+u026	fn v1_07_17:1	6	karet	*karet* x11
+u026	fn v1_07_18:1	6	antlia	*antlia*
+u026	fn v1_07_19:1	6	the meaning of the word din.	the meaning of the word *din*.
+u026	fn v1_07_19:1	6	gezerah shavah	*gezerah shavah* x2
+u027	v1_08_03:1	6	etrogim	*etrogim*
+u027	v1_08_04:5	6	zaken mamre	*zaken mamre*
+u027	v1_08_04:5	6	karet	*karet*
+u027	v1_08_04:5	6	totafot	*totafot*
+u027	v1_08_04:5	6	tefillin	*tefillin*
+u027	v1_08_04:5	6	ed zomem	*ed zomem*
+u027	v1_08_04:5	6	hazamah	*hazamah* x7
+u027	v1_08_05:29	6	binyan av	*binyan av*
+u027	v1_08_06:26	6	ḥalitzah	*ḥalitzah*
+u027	v1_08_06:26	6	tamid	*tamid*
+u027	v1_08_06:26	6	tevul yom	*tevul yom* x2
+u027	fn v1_08_06:1	6	umdana	*umdana*
+u027	fn v1_08_07:1	6	the word panim is joined with the letter bet the	the word *panim* is joined with the letter *bet* the
+u027	fn v1_08_07:1	6	amad be-fanekha	*amad be-fanekha*
+u027	fn v1_08_07:1	6	hityatzev be-fanekha	*hityatzev be-fanekha*
+u027	fn v1_08_07:1	6	be-fanav	*be-fanav*
+u027	fn v1_08_07:1	6	gezerah shavah	*gezerah shavah*
+u027	fn v1_08_07:1	6	middot	*middot*
+u028	v1_08_08:31	6	binyan av	*binyan av*
+u028	v1_08_08:31	6	gezerah shavah	*gezerah shavah*
+u028	v1_08_08:31	6	derash	*derash*
+u028	v1_08_09:39	6	ketubbah	*ketubbah* x11
+u028	v1_08_11:14	2	with an Ishmaelite. Simeon bought a donkey from an Ishmaelite	with an Arab. Simeon bought a donkey from an Arab (ישמעאלי = an Arab)
+u028	v1_08_11:14	2	returned it to the Ishmaelite, and that Ishmaelite proclaimed	returned it to the Arab, and that Arab proclaimed (ישמעאלי = an Arab)
+u028	fn v1_08_10:2	6	salka da'ta	*salka da'ta* x2
+u028	fn v1_08_11:1	6	ketubbah	*ketubbah* x13
+u029	v1_08_14:25	6	tropaik	*tropaik*
+u029	v1_08_14:25	6	ma'ah	*ma'ah*
+u029	v1_08_15:38	6	gezerah shavah	*gezerah shavah* x2
+u029	v1_08_17:31	6	muktzeh	*muktzeh* x2
+u029	v1_08_17:31	6	terumah	*terumah* x3
+u029	v1_08_17:31	6	mikveh	*mikveh* x2
+u029	fn v1_08_13:1	6	la'az	*la'az*
+u029	fn v1_08_14:1	6	*Arukh*, entry dgm	*Arukh*, entry *dgm*
+u029	fn v1_08_14:1	6	s.v. dugma	s.v. *dugma*
+u029	fn v1_08_14:1	6	dugma	*dugma* x2
+u029	fn v1_08_14:1	6	dekhavatah	*dekhavatah* x3
+u029	fn v1_08_14:1	6	dekhavatehon	*dekhavatehon* x2
+u030	v1_08_18:22	6	ḥagigah	*ḥagigah*
+u030	v1_08_18:22	6	middot	*middot*
+u030	v1_08_19:30	6	middot	*middot*
+u030	v1_08_19:30	6	eshkolot	*eshkolot*
+u030	v1_09_03:16	6	tropaic	*tropaic*
+u030	v1_09_03:16	6	matzah	*matzah*
+u030	v1_09_03:16	6	terumah	*terumah* x4
+u030	v1_09_03:16	6	kal va-ḥomer	*kal va-ḥomer* x3
+u031	v1_09_04:30	6	hekesh	*hekesh*
+u031	v1_09_04:30	6	kal va-ḥomer	*kal va-ḥomer*
+u031	v1_09_04:30	6	gezerah shavah	*gezerah shavah*
+u031	v1_09_04:30	6	middot	*middot*
+u031	v1_09_07:25	7	an am ha-aretz	an am ha-areẓ (one spelling of the term in the volume)
+u031	v1_09_07:25	6	am ha-areẓ	*am ha-areẓ*
+u031	v1_09_08:42	6	sukkah	*sukkah*
+u031	fn v1_09_04:1	6	terumah	*terumah* x6
+u032	v1_09_10:10	6	middot	*middot*
+u032	v1_09_10:31	6	such as the words rak, akh and	such as the words *rak*, *akh* and
+u032	v1_09_10:31	6	middot	*middot* x12
+u032	v1_09_10:31	6	kal va-ḥomer	*kal va-ḥomer*
+u032	v1_09_10:31	6	gezerah shavah	*gezerah shavah* x7
+u032	v1_09_10:31	6	binyan av	*binyan av*
+u032	v1_09_10:31	6	kelal u-ferat	*kelal u-ferat*
+u032	v1_09_10:31	6	ka-yotze bo be-makom aḥer	*ka-yotze bo be-makom aḥer*
+u032	v1_09_10:31	6	davar ha-lamed me-inyano	*davar ha-lamed me-inyano* x2
+u032	v1_09_10:31	6	middah	*middah* x13
+u032	v1_09_10:31	6	ribbui	*ribbui* x4
+u032	v1_09_10:31	6	mi'ut	*mi'ut* x4
+u032	v1_09_10:31	6	hekkesh	*hekkesh* x3
+u032	v1_09_10:31	6	semukhim	*semukhim*
+u032	v1_09_10:31	6	parashah	*parashah*
+u032	v1_09_13:7	6	asmakhtot	*asmakhtot*
+u032	v1_09_13:7	6	asmakhta	*asmakhta* x4
+u032	v1_09_13:7	6	gezerah shavah	*gezerah shavah*
+u032	v1_09_13:7	6	middot	*middot* x2
+u032	fn v1_09_10:1	6	middot	*middot* x3
+u032	fn v1_09_10:2	6	middot	*middot* x3
+u032	fn v1_09_10:2	6	kal va-ḥomer	*kal va-ḥomer* x2
+u032	fn v1_09_10:2	6	gezerah shavah	*gezerah shavah* x2
+u032	fn v1_09_10:2	6	kelal u-ferat	*kelal u-ferat* x3
+u032	fn v1_09_10:2	6	ka-yotze bo be-makom aḥer	*ka-yotze bo be-makom aḥer* x2
+u032	fn v1_09_10:2	6	davar ha-lamed me-inyano	*davar ha-lamed me-inyano* x2
+u032	fn v1_09_10:2	6	binyan av	*binyan av* x3
+u032	fn v1_09_10:2	6	perat u-khelal	*perat u-khelal* x2
+u032	fn v1_09_10:2	6	kelal u-ferat u-khelal	*kelal u-ferat u-khelal*
+u032	fn v1_09_11:1	6	s.v. Gezerah shavah	s.v. *Gezerah shavah*
+u032	fn v1_09_11:1	6	kal va-ḥomer	*kal va-ḥomer*
+u032	fn v1_09_11:3	6	middah	*middah*
+u032	fn v1_09_11:3	6	ribbui	*ribbui*
+u032	fn v1_09_12:1	6	the kaf of comparison	the *kaf* of comparison
+u032	fn v1_09_12:1	6	letter resh.	letter *resh*.
+u032	fn v1_09_12:1	6	parashat	*parashat*
+u032	fn v1_09_12:2	6	middah	*middah*
+u032	fn v1_09_12:2	6	hekkesh	*hekkesh*
+u032	fn v1_09_12:3	6	letter lamed;	letter *lamed*;
+u032	fn v1_09_12:3	6	middah	*middah* x4
+u032	fn v1_09_12:3	6	semukhim	*semukhim* x3
+u032	fn v1_09_12:3	6	hekkesh	*hekkesh* x2
+u032	fn v1_09_12:4	6	“kol, gam, af, akh, rak, et, o, hu, hi”	“*kol*, *gam*, *af*, *akh*, *rak*, *et*, *o*, *hu*, *hi*”
+u032	fn v1_09_12:4	6	exposition of “kol” to include	exposition of “*kol*” to include
+u032	fn v1_09_12:4	6	single letters, such as he, vav, mem;	single letters, such as *he*, *vav*, *mem*;
+u032	fn v1_09_12:4	6	the letter mem has	the letter *mem* has
+u032	fn v1_09_12:4	6	many mems whose	many *mems* whose
+u032	fn v1_09_12:4	6	every serving mem that stands for min.	every serving *mem* that stands for *min*.
+u032	fn v1_09_12:4	6	excludes by the mem of	excludes by the *mem* of
+u032	fn v1_09_12:4	6	s.v. ve-R. Shimon	s.v. *ve-R. Shimon*
+u032	fn v1_09_12:4	6	middot	*middot*
+u032	fn v1_09_12:4	6	ribbui	*ribbui* x2
+u032	fn v1_09_12:4	6	mi'ut	*mi'ut* x3
+u032	fn v1_09_12:4	6	vav	*vav*
+u032	fn v1_09_12:4	6	terefah	*terefah*
+u032	fn v1_09_12:4	6	parashah	*parashah*
+u032	fn v1_09_13:1	6	s.v. Peshitei	s.v. *Peshitei*
+u032	fn v1_09_13:1	6	asmakhta	*asmakhta*
+u033	v1_09_14:17	6	the word aḥat, "one."	the word *aḥat*, "one."
+u033	v1_09_14:17	6	darash	*darash*
+u033	v1_09_14:17	6	darshanim	*darshanim*
+u033	v1_09_14:17	6	zekenim	*zekenim*
+u033	v1_09_14:17	6	zaken	*zaken* x2
+u033	v1_09_14:17	6	dikdukei soferim	*dikdukei soferim*
+u033	v1_09_14:17	6	dikdukei Torah	*dikdukei Torah*
+u033	v1_09_14:17	6	kal va-ḥomer	*kal va-ḥomer*
+u033	v1_09_15:16	6	a quarter[-kav of bones]	a quarter[-*kav* of bones]
+u033	v1_09_15:16	6	darshanim	*darshanim*
+u033	v1_09_15:16	6	sukkah	*sukkah*
+u033	v1_09_18:1	6	prosbul	*prosbul* x3
+u033	fn v1_09_15:1	6	the hint is from the word aḥat,	the hint is from the word *aḥat*,
+u033	fn v1_09_15:1	6	hint in the word aḥat,	hint in the word *aḥat*,
+u033	fn v1_09_15:1	6	only from the word aḥat.	only from the word *aḥat*.
+u033	fn v1_09_15:1	6	be-asotah	*be-asotah* x3
+u033	fn v1_09_15:1	6	be-voakhem	*be-voakhem* x2
+u033	fn v1_09_15:1	6	ḥallah	*ḥallah*
+u033	fn v1_09_15:1	6	tavo'u	*tavo'u*
+u033	fn v1_09_15:1	6	ve-asetah	*ve-asetah*
+u033	fn v1_09_15:1	6	ta'aseh	*ta'aseh*
+u033	fn v1_09_15:2	6	kal va-ḥomer	*kal va-ḥomer* x7
+u033	fn v1_09_15:2	6	gezerah shavah	*gezerah shavah* x2
+u033	fn v1_09_16:5	6	a sela of second tithe	a *sela* of second tithe
+u033	fn v1_09_16:5	6	a quarter[-kav] from	a quarter[-*kav*] from
+u033	fn v1_09_16:5	6	terumah	*terumah*
+u033	fn v1_09_16:5	6	kav	*kav*
+u033	fn v1_09_16:5	6	ḥallah	*ḥallah*
+u033	fn v1_09_16:5	6	kavs	*kavs* x2
+u033	fn v1_09_18:1	6	prosbul	*prosbul* x12
+u034	v1_09_22:14	6	sukkah	*sukkah* x2
+u034	fn v1_09_19:1	6	s.v. mi-she-rabbu	s.v. *mi-she-rabbu*
+u034	fn v1_09_19:1	6	prosbul	*prosbul*
+u034	fn v1_09_20:2	6	piska	*piska*
+u034	fn v1_09_22:2	6	s.v. amar.	s.v. *amar*.
+u034	fn v1_10_02:1	6	karet	*karet*
+u035	v1_10_05:1	6	mi'un	*mi'un*
+u035	v1_10_07:3	6	av beit din	*av beit din*
+u035	v1_10_07:3	6	marḥeshet	*marḥeshet* x9
+u035	v1_10_07:3	6	ketubbah	*ketubbah* x5
+u035	v1_10_07:3	6	sotah	*sotah*
+u035	fn v1_10_03:5	6	demai	*demai*
+u035	fn v1_10_03:6	6	tzitzit	*tzitzit*
+u035	fn v1_10_04:4	6	tzitzit	*tzitzit*
+u035	fn v1_10_04:5	6	pisqa	*pisqa* x2
+u035	fn v1_10_05:2	6	demai	*demai* x2
+u035	fn v1_10_06:3	6	aylonit	*aylonit*
+u035	fn v1_10_06:3	6	ḥalitzah	*ḥalitzah*
+u035	fn v1_10_06:4	6	terumah	*terumah*
+u035	fn v1_10_06:6	6	pe'ah	*pe'ah*
+u036	v1_10_11:30	6	ketubbah	*ketubbah* x2
+u036	v1_10_11:30	6	tikkun ha-olam	*tikkun ha-olam*
+u037	v1_10_13:7	6	prozbul	*prozbul*
+u037	v1_10_15:14	6	between resh and lamed is	between *resh* and *lamed* is
+u037	v1_10_15:14	6	the Babylonians said ashlei in place of ishrei,	the Babylonians said *ashlei* in place of *ishrei*,
+u037	v1_10_15:14	6	dayyanei gezelot	*dayyanei gezelot* x2
+u037	v1_10_15:14	6	dayyanei gezerot	*dayyanei gezerot* x2
+u037	v1_10_15:14	6	ma'aseh beit din	*ma'aseh beit din*
+u037	v1_10_15:14	6	gezilei ha-dayyanim	*gezilei ha-dayyanim* x2
+u037	v1_10_15:14	6	ashlei ha-dayyanim	*ashlei ha-dayyanim*
+u037	v1_10_15:14	6	ishrei ha-dayyanim	*ishrei ha-dayyanim*
+u037	v1_10_15:14	6	gezirei ha-dayyanim	*gezirei ha-dayyanim*
+u037	v1_10_15:14	6	gezirei dinim	*gezirei dinim*
+u037	v1_10_15:14	6	gezilei dinim	*gezilei dinim*
+u037	v1_10_15:14	6	ketubbah	*ketubbah* x2
+u037	v1_10_16:23	7	ben ha-Katzav	ben ha-Kaẓav (one spelling of the name in the volume)
+u037	v1_10_16:23	6	gave a tarkav of denarii	gave a *tarkav* of denarii
+u037	fn v1_10_13:1	6	av beit din	*av beit din*
+u038	v1_10_18:11	6	beit din	*beit din* x2
+u038	v1_10_18:11	6	pisqa	*pisqa*
+u038	v1_10_18:11	6	mamzer	*mamzer*
+u038	v1_10_18:11	6	semikhah	*semikhah*
+u038	v1_10_18:11	6	minnui	*minnui*
+u038	v1_11_02:34	6	ḥodesh	*ḥodesh*
+u038	v1_11_02:34	6	yom ha-ḥodesh	*yom ha-ḥodesh*
+u038	v1_11_02:34	6	tekufah	*tekufah*
+u038	v1_11_04:18	6	zimmun	*zimmun*
+u038	v1_11_04:18	6	kiddush	*kiddush*
+u038	v1_11_04:18	6	havdalah	*havdalah*
+u038	v1_11_04:18	6	pe'ah	*pe'ah* x7
+u038	v1_11_04:18	6	karet	*karet*
+u038	fn v1_11_04:2	6	terumah	*terumah*
+u039	v1_11_06:9	7	ben ha-Katsav	ben ha-Kaẓav
+u039	v1_11_06:9	7	amei ha-arets	amei ha-areẓ
+u039	v1_11_06:9	6	ḥazakah	*ḥazakah* x2
+u039	v1_11_06:9	6	amei ha-areẓ	*amei ha-areẓ*
+u039	v1_11_06:9	6	ketubbah	*ketubbah* x9
+u039	v1_11_06:9	6	edim zomemin	*edim zomemin*
+u039	v1_11_06:9	6	ketubbot	*ketubbot* x2
+u039	v1_11_06:9	6	prozbul	*prozbul*
+u039	v1_11_06:9	6	mi'un	*mi'un*
+u039	v1_11_06:9	6	me-aḥar	*me-aḥar*
+u039	v1_11_06:9	6	miggo	*miggo* x2
+u039	v1_11_06:9	6	mi-tokh	*mi-tokh*
+u039	v1_11_10:30	6	midrashei aggadah	*midrashei aggadah*
+u039	v1_11_10:30	6	peshat	*peshat* x2
+u039	v1_11_10:30	6	derash	*derash*
+u040	v1_11_11:33	6	pisqa	*pisqa*
+u040	v1_11_13:36	6	vatikin	*vatikin*
+u040	v1_11_13:36	6	remez	*remez*
+u041	v1_11_16:2	6	minim	*minim* x2
+u041	v1_11_16:2	6	gilyonim	*gilyonim*
+u041	v1_11_16:2	6	terumah	*terumah* x2
+u041	v1_11_17:22	6	a princess [sarati]	a princess [*sarati*]
+u041	v1_11_17:22	6	'as a kind of ḥomer'	'as a kind of *ḥomer*'
+u041	v1_11_17:22	6	dorshei reshumot	*dorshei reshumot*
+u041	v1_11_17:22	6	dorshei ḥamurot	*dorshei ḥamurot*
+u041	fn v1_11_16:1	6	minim	*minim*
+u041	fn v1_11_18:3	6	sotah	*sotah*
+u042	v1_12_02:16	6	by the name Ma'aseh Merkavah [the Work	by the name *Ma'aseh Merkavah* [the Work
+u042	v1_12_02:16	6	the midrash of Ma'aseh Merkavah we	the midrash of *Ma'aseh Merkavah* we
+u042	v1_12_03:9	6	the Shem ha-Meforash [the Explicit Name]	the *Shem ha-Meforash* [the Explicit Name]
+u042	v1_12_03:9	6	in common speech Ribbono shel Olam.	in common speech *Ribbono shel Olam*.
+u042	v1_12_03:33	6	is called Ma'aseh Bereshit [the Work	is called *Ma'aseh Bereshit* [the Work
+u042	v1_12_03:33	6	namely tohu and bohu,	namely *tohu* and *bohu*,
+u042	v1_12_03:33	6	logos	*logos* x3
+u042	v1_12_03:33	6	pisqa	*pisqa*
+u042	v1_12_05:23	6	pisqa	*pisqa*
+u042	v1_12_06:11	6	pisqa	*pisqa* x7
+u042	fn v1_12_03:1	6	Shem ha-meforash is like	*Shem ha-meforash* is like
+u042	fn v1_12_03:1	6	possible that shem ha-meforash means the same as shem ha-meforat,	possible that *shem ha-meforash* means the same as *shem ha-meforat*,
+u042	fn v1_12_03:1	6	Parash and parat sometimes	*Parash* and *parat* sometimes
+u042	fn v1_12_03:1	6	shem perati	*shem perati*
+u042	fn v1_12_03:1	6	perat	*perat* x2
+u042	fn v1_12_03:1	6	she-yifrot	*she-yifrot*
+u042	fn v1_12_03:1	6	she-yifrosh	*she-yifrosh*
+u044	v1_12_12:23	6	for nafle in Aramaic	for *nafle* in Aramaic
+u044	v1_12_12:23	6	piska	*piska* x2
+u044	fn v1_12_12:1	7	ha-nimtsa	ha-nimẓa
+u044	fn v1_12_12:1	6	a kaf has dropped out of the word kol because two kafs stand next to each other in the words ʿammekha kol, and one should read ke-khol ha-nimẓa katuv ba-sefer,	a *kaf* has dropped out of the word *kol* because two *kafs* stand next to each other in the words *ʿammekha kol*, and one should read *ke-khol ha-nimẓa katuv ba-sefer*,
+u044	fn v1_12_13:1	6	piska	*piska*
+u044	fn v1_12_13:1	6	remez	*remez*
+u045	v1_12_19:17	6	lest he be a min (	lest he be a *min* (
+u045	v1_12_19:17	6	written by a min is	written by a *min* is
+u045	v1_12_19:17	6	minim	*minim* x7
+u045	v1_12_19:17	6	gilyonim	*gilyonim*
+u045	v1_12_19:17	6	tefillin	*tefillin*
+u045	v1_12_19:17	6	sha'atnez	*sha'atnez*
+u045	v1_12_21:27	6	minim	*minim* x5
+u045	fn v1_12_19:1	6	*Musaf he-Arukh*, s.v. min)	*Musaf he-Arukh*, s.v. *min*)
+u045	fn v1_12_19:1	6	minim	*minim* x2
+u045	fn v1_12_19:1	6	ma'aminim	*ma'aminim*
+u045	fn v1_12_20:1	6	minim	*minim* x7
+u046	v1_12_23:11	6	on "Eikhah yashvah"	on "*Eikhah yashvah*"
+u047	v1_13_01:7	6	Av beit din (head of the court)	*Av beit din* (head of the court)
+u047	v1_13_01:7	6	Eshkolot ("clusters")	*Eshkolot* ("clusters")
+u047	v1_13_01:7	6	asmakhta	*asmakhta*
+u047	v1_13_01:32	6	Binyan av 132	*Binyan av* 132
+u047	v1_13_01:17	6	Gezerah shavah 126	*Gezerah shavah* 126
+u047	v1_13_01:17	6	Gevurah (the Power)	*Gevurah* (the Power)
+u047	v1_13_01:17	6	"Gemiri", Gemara, "halakhta gemiri"	"*Gemiri*", Gemara, "*halakhta gemiri*"
+u047	v1_13_01:17	6	genizah	*genizah*
+u047	v1_13_01:33	6	Dibbur, memra (the Word)	*Dibbur*, *memra* (the Word)
+u047	v1_13_01:33	6	Doreshei reshumot, ḥamurot (expounders	*Doreshei reshumot*, *ḥamurot* (expounders
+u047	v1_13_01:33	6	Demai 118	*Demai* 118
+u047	v1_13_02:14	7	derekh erets	derekh ereẓ
+u047	v1_13_02:14	6	Hazamah (refuted witnesses)	*Hazamah* (refuted witnesses)
+u047	v1_13_02:14	6	Halakhot of derekh ereẓ,	Halakhot of *derekh ereẓ*,
+u047	v1_13_02:14	6	Hallel 62	*Hallel* 62
+u047	v1_13_02:14	6	Hekesh (analogy)	*Hekesh* (analogy)
+u047	v1_13_02:14	6	hatra'ah	*hatra'ah*
+u047	v1_13_02:40	6	vatikin	*vatikin*
+u047	v1_13_02:4	6	zugot	*zugot*
+u047	v1_13_02:11	6	Ḥaver 109	*Ḥaver* 109
+u047	v1_13_02:11	6	ḥukkah	*ḥukkah*
+u047	v1_13_03:13	6	kelal u-ferat	*kelal u-ferat*
+u047	v1_13_03:13	6	ketubbah	*ketubbah*
+u047	v1_13_03:39	6	Miggo 191	*Miggo* 191
+u047	v1_13_03:39	6	Minim 88	*Minim* 88
+u047	v1_13_03:39	6	Makom (the Place)	*Makom* (the Place)
+u047	v1_13_03:39	6	melakhah	*melakhah*
+u047	v1_13_03:39	6	terumah	*terumah*
+u047	v1_13_03:39	6	pe'ah	*pe'ah*
+u047	v1_13_03:39	6	tefillin	*tefillin*
+u047	v1_13_04:29	6	Soferot⚠1 66	*Soferot*⚠1 66
+u047	v1_13_04:29	6	sevara	*sevara*
+u047	v1_13_04:29	6	semukhim	*semukhim*
+u047	v1_13_04:29	6	minim	*minim*
+u047	v1_13_04:30	7	Am ha-arets	Am ha-areẓ
+u047	v1_13_04:30	6	Am ha-areẓ 71	*Am ha-areẓ* 71
+u047	v1_13_05:31	6	Kal va-ḥomer 7	*Kal va-ḥomer* 7
+u047	v1_13_05:31	6	Qeri and ketiv 59	*Qeri* and *ketiv* 59
+u047	v1_13_07:23	7	ben ha-Katsav	ben ha-Kaẓav
+u047	v1_13_09:24	7	Simeon of Mitspah	Simeon of Mizpah (as in u037)
+u001	v1_01_04:33	1	Edomites	left: האדומיים forced to convert by John Hyrcanus = the Idumeans (Second Temple); biblical/Idumean Edom stays
+u001	v1_01_04:46	1	Antipater the Edomite	left: Antipater האדומי = Idumean
+u006	v1_03_06:24	1	Edom	left: biblical Edom (Numbers 24, 2 Samuel 8)
+u007	v1_03_09:33	1	the remnant of Edom	left: biblical Edom (Amos 9:12)
+u008	fn v1_03_14:2	1	the Edomites	left: biblical Edomites (time of Ahaz)
+u015	fn v1_05_05:1	1	Egyptian and Edomite females	left: biblical Edomite (Deut. 23:8; Yevamot 76a)
+u024	v1_07_09:30 / v1_07_10:23	1	the Edomites	left: האדומים of John Hyrcanus = Idumeans
+u028	v1_08_12:26	1	Antipater the Idumean	left: Idumean, Second Temple
+u036	v1_10_10:7	1	of Edomite descent	left: Agrippa's Idumean descent (Antiquities 19)
+u003	v1_02_09:26	5	the [laws of] penance	left: Hebrew יסוד התשובה שחבר (Roqeaḥ), not a הלכות citation
+all		5	the laws of X (lower case)	left: generic 'the laws of impurity / testimony / sacrifices' etc., not code sections
+all		7	tz (Bava Metzia, Beitzah, tzitzit, ḥalitzah, matzah, Tzav, Metzora, Atzeret ...)	left: rule 7 forbids ts and ṣ; the tz forms are the reader's established forms and were not changed
+all		6	Sifra, Sifre, Mekhilta, Tosefta, Genesis Rabbah ...	left in roman, as in the vol. 3 model
+all		6	Ḥasidim, Kutim, Essenes, Pharisees	left in roman: names of groups
+all		3/4	messianic / holy tongue	none found (u001 'the messianic hope' is the hope of the Messiah)

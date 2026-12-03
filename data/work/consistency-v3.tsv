@@ -1,0 +1,42 @@
+﻿unit	row_or_footnote	rule	old	new
+u249	row v3_11_15:35	1 Edom	the second the decree of Edom;	the second the decree of Rome [lit. Edom];
+u249	row v3_11_15:35	1 Edom	Hadrian, king of Edom,	Hadrian, king of Rome [lit. Edom],
+u229	fn v3_07_12:20	2 Ishmael	under an Ishmaelite than	under an Ishmaelite [Arab] than
+u248	fn v3_11_10:17	2 Ishmael	the kingdom of the Mohammedans	the kingdom of the Muslims
+u253	row v3_11_36:1	2 Ishmael	a Mohammedan house of prayer	a Muslim house of prayer
+u253	row v3_11_36:1	2 Ishmael	under the rule of Ishmael,	under the rule of the Muslims [lit. Ishmael],
+u253	fn v3_11_37:24	2 Ishmael	the kingdom of Ishmael.	the kingdom of the Muslims [lit. Ishmael].
+u241	row v3_09_16:3	5 Hilkhot	end of Laws of Niddah	end of Hilkhot Niddah
+u242	row v3_09_19:1	5 Hilkhot	(Laws of Keri'at Shema 3:6)	(Hilkhot Keri'at Shema 3:6)
+u242	row v3_09_19:1	5 Hilkhot	(Laws of Nedarim 7:5;	(Hilkhot Nedarim 7:5;
+u242	row v3_09_19:1	5 Hilkhot	(Laws of Me'ilah 6:4)	(Hilkhot Me'ilah 6:4)
+u242	row v3_09_19:1	5 Hilkhot	(Laws of Yom Tov 8:16)	(Hilkhot Yom Tov 8:16)
+u242	row v3_09_20:37	5 Hilkhot	(Laws of Mamrim 2:1,	(Hilkhot Mamrim 2:1,
+u242	fn v3_10_03:2	5 Hilkhot	ch. 27 of Laws of Mekhirah	ch. 27 of Hilkhot Mekhirah
+u241	row v3_09_16:3	5 Hilkhot roman	*Hilkhot Issurei Bi'ah*	Hilkhot Issurei Bi'ah
+u241	row v3_09_17:37	5 Hilkhot roman	*Hilkhot Yibbum*	Hilkhot Yibbum
+u241	row v3_09_17:37	5 Hilkhot roman + name (Hebrew נזירות)	*Hilkhot Nezirot*	Hilkhot Nezirut
+u241	row v3_09_17:37	5 Hilkhot roman	*Hilkhot Terumot*	Hilkhot Terumot
+u241	row v3_09_17:37	5 Hilkhot roman	*Hilkhot Korban Pesaḥ*	Hilkhot Korban Pesaḥ
+u241	row v3_09_17:37	5 Hilkhot roman	*Hilkhot Parah*	Hilkhot Parah
+u241	row v3_09_17:37	5 Hilkhot roman	*Hilkhot Shekhenim*	Hilkhot Shekhenim
+u241	row v3_09_17:37	5 Hilkhot roman	*Hilkhot Sheluḥin*	Hilkhot Sheluḥin
+u241	row v3_09_17:37	5 Hilkhot roman	*Hilkhot Mekhirah*	Hilkhot Mekhirah
+u241	row v3_09_17:37	5 Hilkhot roman	*Hilkhot Genevah*	Hilkhot Genevah
+u241	fn v3_09_18:9	5 Hilkhot roman	*Hilkhot Yesodei ha-Torah*	Hilkhot Yesodei ha-Torah
+u241	fn v3_09_18:9	5 Hilkhot roman	*Hilkhot Tzitzit*	Hilkhot Tzitzit
+u241	fn v3_09_18:9	5 Hilkhot roman	*Hilkhot Avodah Zarah*	Hilkhot Avodah Zarah
+u241	fn v3_09_18:9	5 Hilkhot roman	*Hilkhot Na'arah Betulah*	Hilkhot Na'arah Betulah
+u241	fn v3_09_18:9	5 Hilkhot roman	*Hilkhot Arakhin va-Ḥaramin*	Hilkhot Arakhin va-Ḥaramin
+u249	fn v3_11_18:36	5 Hilkhot roman	*Hilkhot Teshuvah*	Hilkhot Teshuvah
+u212	row v3_03_26:27	1 Edom	Caesarea daughter of Edom	left: the sages' place-name קסרין בת אדום, quoted
+u212	row v3_03_26:27	1 Edom	Herod the Idumean	left: Idumean (rule 1)
+u226	fn v3_06_17:26	1 Edom	so Edom with blood	left: quotation of the midrash (eschatological Edom)
+u248	fn v3_11_10:17	1/2	mentions Edom and Ishmael	left: names the words of the midrash Zunz cites
+u249	row v3_11_15:35	1 Edom	neither Greece nor Edom ruled ... neither Edom nor Greece	left: quotation of the Tanḥuma
+u249	row v3_11_15:35	1 Edom	Edom precedes Greece	left: about the word order in the quotation
+u253	row v3_11_36:1	2 Ishmael	the children of Ishmael are destined	left: quotation of Pirkei de-R. Eliezer
+u224	row v3_06_10:13 / u255 v3_12_04:24	2 Ishmael	Abraham does not save Ishmael	left: biblical Ishmael
+u250	row v3_11_19:31	5 Hilkhot	*Hilkhot Gerim ve-Avadim*, *Hilkhot Tzitzit, Tefillin u-Mezuzot*	left: titles of Minor Tractates, not code sections
+u241	fn v3_09_18:9	5 Hilkhot	*Halakhot Ketanot*	left: title of a part of the Mordekhai
+	vol. 3	7 ẓ	tz (435 cases: Metzia, Beitzah, mitzvah, Tzedek ...)	left: vol. 3 has no ts or ṣ; tz is used all through it and in vols. 4-5; owner to decide

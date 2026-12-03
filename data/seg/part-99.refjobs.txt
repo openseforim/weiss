@@ -1,11 +1,2 @@
 # Part 99: oversized pairs. Answer in part-99.refine.txt, one line per job:
 #   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
-
-======== J1  (u10, 4 E)
-Hebrew:
-ואמנם לפי הנראה מספר הקבלה ענינו מקורותיו ומן הטובות אשר עשה לישראל, מן הספר הזה ראינו העתקה מקצת הקדמתו (צופה למגיד תרל"ג 203), הספר כתוב ערבית, ומודיע בהקדמה שכראותו את דברי החרם שכתב עליו דוד בן זכאי וסיעתו וגנוהו על כתבו מגילה להדמות לנביאים כאחד מנביאי השקר מפוסקת לפסיקים ומנוקדת בנקודות ומוטעמת בטעמים, כתב נגדם בזה הלשון ובראות הרשעים שחברתי ספר בלשון הקדש בפסוקים ונקודות וטעמים התחילו להתלוצץ ואמרו כי זה ספר נבואיי וזה מסכלותם כי הם חשבו, שגדרי הספרים הנבואיים היותם בפסוקים ונקודות וטעמים ואינם כן גדריה וכו' ומוסיף לרמז על ספר בן סירא ועל ספרי חשמונאים ועוד אחרים שכלם בפסוקים ונקודות וטעמים ואין אחד מהם נביא. 
-
-E1: But in fact, as it appears from *Sefer ha-Kabbalah*, its subject was his origins and the good things he did for Israel.
-E2: Of this book we have seen a translation of part of its introduction (*Ha-Tzofeh le-Maggid* 633 [1873 CE], 203).
-E3: The book is written in Arabic, and he relates in the introduction that when he saw the words of the ban that David ben Zakkai and his faction wrote against him, and [saw] that they reproached him for writing a scroll, like one of the false prophets, so as to liken himself to the prophets, divided into verses, pointed with vowel points and marked with accents, he wrote against them in these words: "And when the wicked saw that I had composed a book in Hebrew, in verses, with vowel points and accents, they began to scoff and said that this is a prophetic book.
-E4: This is of their folly, for they thought that the mark of the prophetic books is that they are in verses, vowel points and accents; but their mark is not so," etc. And he goes on to allude to the book of Ben Sira, to the books of the Hasmoneans and to others besides, all of which are in verses, vowel points and accents, and not one of them is a prophet.

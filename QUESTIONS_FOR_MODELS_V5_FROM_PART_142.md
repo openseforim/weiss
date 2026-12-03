@@ -145,7 +145,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P145-23 (vol. 5, p. 293; row 14)
 
 - **Hebrew:** ספר המצות להרמב"ם
-- **Our English:** …206; Menaḥem Kara 263; Menaḥem Klausner 168; Menaḥem of Merseburg 172; informing [*mesirot*] 52, 149, 251, 253; *Ma'aseh Nissim* 95, 139; the condition of the Jews in the Maghreb 176; the condition of the Torah in Spain 2, 3, 128; Maimonides' *Sefer ha-Miẓvot*⚠23 190; the commentators on the *Turim* 118; the Work of the Cha…
+- **Our English:** …06; Menaḥem Kara 263; Menaḥem Klausner 168; Menaḥem of Merseburg 172; informing [*mesirot*] 52, 149, 251, 253; *Ma'aseh Nissim* 95, 139; the condition of the Jews in the Maghreb 176; the condition of the Torah in Spain 2, 3, 128; Maimonides' *Sefer ha-Mitzvot*⚠23 190; the commentators on the *Turim* 118; the Work of the Cha…
 - **Our note now:** Printed ספר המצות (first letter faint). Filed under Mem by its key word מצות, between the other מ entries.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=5) · [reader](https://openseforim.org/weiss/part-145.html#n23)
 

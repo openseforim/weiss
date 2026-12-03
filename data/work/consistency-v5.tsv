@@ -1,0 +1,299 @@
+﻿unit	where	rule	old	new
+u402	fn v5_02_03:2	7	Katsar	Kaẓar
+u403	fn v5_02_10:9	7	Tzarfat	Ẓarfat
+u404	v5_02_13:3	7	Yetsirah	Yeẓirah
+u404	v5_02_13:3	7	Yetsirah	Yeẓirah
+u404	v5_02_14:4	7	Matsref	Maẓref
+u404	v5_02_15:17	7	Tetse	Teẓe
+u404	v5_02_15:17	7	Matsref	Maẓref
+u404	fn v5_02_11:12	7	Kevutsat	Kevuẓat
+u404	fn v5_02_13:14	7	Yetsirah	Yeẓirah
+u404	fn v5_02_13:14	7	Yetsirah	Yeẓirah
+u404	fn v5_02_13:14	7	Yetsirah	Yeẓirah
+u404	fn v5_02_13:14	7	Yetsirah	Yeẓirah
+u404	fn v5_02_13:14	7	Yetsirah	Yeẓirah
+u404	fn v5_02_15:16	7	Matsref	Maẓref
+u405	v5_02_16:38	7	Yetsirah	Yeẓirah
+u405	v5_02_16:38	7	Yetsirah	Yeẓirah
+u405	v5_02_16:38	7	Yetsirah	Yeẓirah
+u405	v5_02_16:38	7	Otsar	Oẓar
+u405	v5_02_16:38	7	Tseni'uta	Ẓeni'uta
+u405	v5_02_18:10	7	sherets	shereẓ
+u405	v5_02_18:10	7	Yetse	Yeẓe
+u405	v5_02_18:10	7	Tetse	Teẓe
+u405	v5_02_18:10	7	Kets	Keẓ
+u405	v5_02_18:10	7	erets	ereẓ
+u405	v5_02_18:10	7	*she-rats*	*she-raẓ*
+u405	v5_02_19:32 note 1	7	Kovetz	Koveẓ
+u405	v5_02_20:32 note 1	7	Kovetz	Koveẓ
+u405	v5_02_20:32 note 2	7	Kovetz	Koveẓ
+u405	fn v5_02_16:19	7	Metsaref	Meẓaref
+u405	fn v5_02_16:20	7	Metsaref	Meẓaref
+u405	fn v5_02_17:21	5	[his] laws of Niddah	[his] *Hilkhot Niddah*
+u405	fn v5_02_17:22	7	Mitsvot	Miẓvot
+u405	fn v5_02_17:22	7	Mitsvot	Miẓvot
+u405	fn v5_02_17:22	7	Mitsvot	Miẓvot
+u405	fn v5_02_17:23	7	tsillam	ẓillam
+u405	fn v5_02_18:24	7	Yetse	Yeẓe
+u405	fn v5_02_18:24	7	Kets	Keẓ
+u405	fn v5_02_18:25	7	Tetsavveh	Teẓavveh
+u405	fn v5_02_18:25	7	Tetse	Teẓe
+u405	fn v5_02_19:26	7	Kets	Keẓ
+u405	fn v5_02_19:26	7	tsenumot	ẓenumot
+u405	fn v5_02_19:26	7	kematsim	kemaẓim
+u406	v5_03_04:22	7	Otsar	Oẓar
+u406	v5_03_05:19	7	Yitsḥaki	Yiẓḥaki
+u406	fn v5_03_03:2	7	Otsar	Oẓar
+u407	v5_03_07:26	7	partsufin	parẓufin
+u407	v5_03_09:19	7	Mitsvot	Miẓvot
+u407	v5_03_09:19	7	Mitsvot	Miẓvot
+u407	fn v5_03_09:4	7	Mitsvot	Miẓvot
+u408	v5_03_14:10	7	Katzer	Kaẓer
+u408	v5_03_15:14	7	Katzer	Kaẓer
+u408	v5_03_15:14	7	Katzer	Kaẓer
+u408	fn v5_03_16:3	5	[the Laws of] Shabbat	[Hilkhot] Shabbat
+u408	fn v5_03_16:3	7	Beitzah	Beiẓah
+u408	fn v5_03_16:3	7	Mekubbetzet	Mekubbeẓet
+u408	fn v5_03_16:3	7	Beitzah	Beiẓah
+u408	fn v5_03_16:3	7	Mekubbetzet	Mekubbeẓet
+u410	v5_04_02:9	7	Ḥalutz	Ḥaluẓ
+u410	fn v5_04_02:1	7	Ḥalutz	Ḥaluẓ
+u410	fn v5_04_02:1	7	Ḥalutz	Ḥaluẓ
+u412	v5_04_12:36	7	Yetsirah	Yeẓirah
+u412	v5_04_14:34	5	Laws of Mezuzah	Hilkhot Mezuzah
+u412	v5_04_14:34	5	Laws of Tsitsit (x2)	Hilkhot Ẓiẓit
+u412	v5_04_14:34	5	Laws of Berakhot (x2)	Hilkhot Berakhot
+u412	v5_04_14:34	5	Laws of Shabbat (x2)	Hilkhot Shabbat
+u412	v5_04_15:35	5	Laws of Shabbat (x2)	Hilkhot Shabbat
+u412	v5_04_15:35	5	Laws of Sales (x2)	Hilkhot Mekhirah
+u412	v5_04_15:35	5	Laws of Marriage	Hilkhot Ishut
+u412	fn v5_04_12:1	7	Tseror	Ẓeror
+u412	fn v5_04_12:1	7	Tseror	Ẓeror
+u412	fn v5_04_12:1	7	Otsar	Oẓar
+u412	fn v5_04_12:1	7	Tseror	Ẓeror
+u412	fn v5_04_14:5	7	tsa'akatah	ẓa'akatah
+u413	v5_04_16:36	7	Metsaref	Meẓaref
+u413	v5_04_17:23	7	tsuro	ẓuro
+u413	v5_04_17:23	7	Metsi'a	Meẓi'a
+u413	v5_04_17:23	7	Metsi'a	Meẓi'a
+u413	fn v5_04_18:8	7	Beitsah	Beiẓah
+u413	fn v5_04_18:8	7	Metsi'a	Meẓi'a
+u413	fn v5_04_19:9	7	Metsi'a	Meẓi'a
+u413	fn v5_04_19:9	7	Mekubbetset	Mekubbeẓet
+u413	fn v5_04_19:9	7	Metsi'a	Meẓi'a
+u413	fn v5_04_19:9	7	Metsi'a	Meẓi'a
+u413	fn v5_04_19:9	7	Metsi'a	Meẓi'a
+u413	fn v5_04_19:9	7	Metsi'a	Meẓi'a
+u413	fn v5_04_19:9	7	Metsi'a	Meẓi'a
+u413	fn v5_04_19:11	7	Otsar	Oẓar
+u413	fn v5_04_19:12	7	Tsiyyon	Ẓiyyon
+u414	v5_04_23:12	7	Matsliaḥ	Maẓliaḥ
+u414	v5_04_25:12	7	Perets	Pereẓ
+u414	fn v5_04_21:4	7	pilḥats	pilḥaẓ
+u414	fn v5_04_24:7	7	Beitsah	Beiẓah
+u415	v5_04_26:10	7	Matsliaḥ	Maẓliaḥ
+u415	v5_04_30:8	7	Mitsvot	Miẓvot
+u416	v5_05_03:24	7	Mitsvot	Miẓvot
+u416	v5_05_03:24	7	Mitsvot	Miẓvot
+u416	v5_05_03:24	7	tsitsit	ẓiẓit
+u416	v5_05_06:14	5	Laws of Tsitsit	Hilkhot Ẓiẓit
+u416	v5_05_06:14	5	Laws of Shabbat (x2)	Hilkhot Shabbat
+u416	v5_05_06:14	5	Laws of Yom Tov	Hilkhot Yom Tov
+u416	v5_05_06:14	7	Ritsba	Riẓba
+u416	v5_05_06:14	7	Otsar	Oẓar
+u416	fn v5_05_02:1	7	ḥamets	ḥameẓ
+u416	fn v5_05_05:6	5	Laws of Mezuzah	Hilkhot Mezuzah
+u416	fn v5_05_05:6	7	Ets	Eẓ
+u416	fn v5_05_05:6	7	Otsar	Oẓar
+u416	fn v5_05_06:7	5	the laws of Ishut	Hilkhot Ishut
+u416	fn v5_05_06:7	5	the Laws of Keri'at Shema	Hilkhot Keri'at Shema
+u416	fn v5_05_06:7	5	the Laws of Teshuvah	Hilkhot Teshuvah
+u416	fn v5_05_06:8	5	the Laws of Prayer	Hilkhot Tefillah
+u417	v5_05_07:20	7	Ḥametz	Ḥameẓ
+u417	v5_05_07:20	7	Matzah	Maẓẓah
+u417	v5_05_07:20	7	Tzitzit	Ẓiẓit
+u417	v5_05_07:20	7	Tziyyon	Ẓiyyon
+u417	v5_05_08:11	5	Hilkhot Ma'akhalot Assurot	Hilkhot Ma'akhalot Asurot
+u417	v5_05_10:13	7	Mitzvot	Miẓvot
+u417	v5_05_11:24	7	Metzi'a	Meẓi'a
+u417	fn v5_05_10:2	7	Mitzvat	Miẓvat
+u417	fn v5_05_10:2	7	Ḥalitzah	Ḥaliẓah
+u417	fn v5_05_11:3	7	Betzah	Beiẓah
+u417	fn v5_05_11:3	7	Metzi'a	Meẓi'a
+u417	fn v5_05_11:4	7	Tzitzit	Ẓiẓit
+u418	v5_05_12:35	7	Ketsat	Keẓat
+u418	v5_05_12:35	7	Erets	Ereẓ
+u418	v5_05_13:30	7	Peretz	Pereẓ
+u418	v5_05_13:30	7	Mitsvot	Miẓvot
+u418	v5_05_14:27	7	Mitsvot	Miẓvot
+u418	v5_05_14:27	7	Mitsvot	Miẓvot
+u418	v5_05_15:6	7	Peretz	Pereẓ
+u418	fn v5_05_13:6	7	Tsiyyon	Ẓiyyon
+u418	fn v5_05_15:9	7	Peretz	Pereẓ
+u418	fn v5_05_15:9	7	Peretz	Pereẓ
+u418	fn v5_05_15:9	7	Ritsba	Riẓba
+u418	fn v5_05_15:9	7	Ritsba	Riẓba
+u418	fn v5_05_15:11	7	Peretz	Pereẓ
+u418	fn v5_05_16:1	7	Otsar	Oẓar
+u418	fn v5_05_16:1	7	Mekitsei	Mekiẓei
+u419	fn v5_06_03:3	7	Tsofeh	Ẓofeh
+u419	fn v5_06_05:7	7	Beitsah	Beiẓah
+u419	fn v5_06_05:7	7	Beitsah	Beiẓah
+u421	v5_06_15:1	7	Mitsvot	Miẓvot
+u421	v5_06_15:1	7	Mitsvot	Miẓvot
+u421	v5_06_16:7	7	Mitsvot	Miẓvot
+u421	v5_06_16:33	7	Yetsirah	Yeẓirah
+u421	v5_06_16:33	7	Mitsvot	Miẓvot
+u421	v5_06_16:33	7	Mitsvot	Miẓvot
+u421	v5_06_16:33	7	Yetse	Yeẓe
+u421	v5_06_16:33	7	Mitsvot	Miẓvot
+u421	v5_06_16:33	7	Tetse	Teẓe
+u421	fn v5_06_12:7	7	tsibbur	ẓibbur
+u421	fn v5_06_15:12	7	Mitsvot	Miẓvot
+u422	v5_06_18:11	7	Otsar	Oẓar
+u422	v5_06_18:11	7	Otsar	Oẓar
+u422	v5_06_20:34	7	Otsar	Oẓar
+u422	fn v5_06_17:19	7	Tetse	Teẓe
+u422	fn v5_06_18:21	7	Otsar	Oẓar
+u422	fn v5_06_18:21	7	Otsar	Oẓar
+u422	fn v5_06_18:21	7	Otsar	Oẓar
+u422	fn v5_06_21:23	7	Mekitsei	Mekiẓei
+u423	v5_07_04:20	7	Mitsvot	Miẓvot
+u423	v5_07_06:18	7	Yetse	Yeẓe
+u423	v5_07_06:18	7	Nitsuaḥ	Niẓuaḥ
+u423	fn v5_07_02:1 note 4	7	Kovetz	Koveẓ
+u423	fn v5_07_02:2	7	Tsiyyon	Ẓiyyon
+u423	fn v5_07_05:6	7	Yitshari	Yiẓhari
+u423	fn v5_07_05:6	7	Ḥaluts	Ḥaluẓ
+u424	v5_07_07:19	5	the Laws of the Sanctification of the New Moon	Hilkhot Kiddush ha-Ḥodesh
+u424	v5_07_07:19	5	Laws of the Foundations of the Torah	Hilkhot Yesodei ha-Torah
+u424	fn v5_07_07:9	5	the Laws of the Sanctification of the New Moon	Hilkhot Kiddush ha-Ḥodesh
+u427	v5_08_02:22	5	the Laws of Sale	Hilkhot Mekhirah
+u427	v5_08_02:22	5	the Laws of Shekalim	Hilkhot Shekalim
+u427	v5_08_02:22	5	the Laws of the Sanctification of the New Moon	Hilkhot Kiddush ha-Ḥodesh
+u427	v5_08_02:22	5	the Laws of Levirate Marriage	Hilkhot Yibbum
+u427	v5_08_02:22	5	the Laws of the Virgin Maiden	Hilkhot Na'arah Betulah
+u427	v5_08_02:22	5	the Laws of the Sotah	Hilkhot Sotah
+u427	v5_08_02:22	5	the Laws of Forbidden Relations	Hilkhot Issurei Bi'ah
+u427	v5_08_02:22	5	Laws of Forbidden Relations	Hilkhot Issurei Bi'ah
+u427	v5_08_02:22	5	the Laws of Forbidden Foods (x2)	Hilkhot Ma'akhalot Asurot
+u427	v5_08_02:22	5	the Laws of Slaughter	Hilkhot Sheḥitah
+u427	v5_08_02:22	5	the Laws of the Murderer	Hilkhot Roẓe'aḥ
+u427	v5_08_02:22	5	the Laws of Agents and Partners (x2)	Hilkhot Sheluḥin ve-Shutafin
+u427	v5_08_02:22	5	the Laws of Slaves	Hilkhot Avadim
+u427	v5_08_02:22	5	Laws of Leaven and Unleavened Bread	Hilkhot Ḥameẓ u-Maẓẓah
+u427	v5_08_02:22	5	the Laws of Testimony	Hilkhot Edut
+u427	v5_08_02:22	5	the Laws of Mourning	Hilkhot Evel
+u427	v5_08_02:22	5	Laws of Marriage	Hilkhot Ishut
+u427	v5_08_03:12	5	Laws of Yom Tov (x3)	Hilkhot Yom Tov
+u427	v5_08_03:12	5	Laws of Leaven and Unleavened Bread	Hilkhot Ḥameẓ u-Maẓẓah
+u427	v5_08_03:12	5	Laws of Shabbat	Hilkhot Shabbat
+u427	v5_08_03:12	5	Laws of Robbery	Hilkhot Gezelah
+u427	v5_08_04:12	5	Laws of Leaven and Unleavened Bread	Hilkhot Ḥameẓ u-Maẓẓah
+u427	v5_08_04:12	5	Laws of Sukkah	Hilkhot Sukkah
+u427	v5_08_04:12	7	Peretz	Pereẓ
+u427	v5_08_04:12	7	Peretz	Pereẓ
+u427	fn v5_08_04:3	5	[the Laws of] Shabbat	[Hilkhot] Shabbat
+u427	fn v5_08_04:4	5	[the Laws of] Divorce	[Hilkhot] Gerushin
+u427	fn v5_08_04:4	5	the Laws of Divorce (x2)	Hilkhot Gerushin
+u427	fn v5_08_04:4	5	the Laws of Marriage	Hilkhot Ishut
+u427	fn v5_08_04:4	5	Laws of Marriage	Hilkhot Ishut
+u427	fn v5_08_04:5	7	Peretz	Pereẓ
+u427	fn v5_08_04:5	7	Peretz	Pereẓ
+u427	fn v5_08_04:5	7	Peretz	Pereẓ
+u427	fn v5_08_04:5	7	Peretz	Pereẓ
+u427	fn v5_08_04:5	7	Peretz	Pereẓ
+u427	fn v5_08_04:5	7	Peretz	Pereẓ
+u427	fn v5_08_04:5	7	Peretz	Pereẓ
+u428	v5_08_09:19	7	Peretz	Pereẓ
+u428	v5_08_09:19	7	Peretz	Pereẓ
+u428	v5_08_09:19	7	Peretz	Pereẓ
+u428	fn v5_08_07:8	5	the laws of *tefillin*	Hilkhot Tefillin
+u429	v5_08_14:18	7	Yaavetz	Ya'beẓ
+u430	v5_08_18:34	7	Beitzah	Beiẓah
+u433	v5_09_11:6	7	Metzia	Meẓi'a
+u433	v5_09_11:6	7	Metzia	Meẓi'a
+u433	v5_09_11:6	7	Metzia	Meẓi'a
+u434	fn v5_09_13:15	7	Alkabetz	Alkabeẓ
+u435	v5_09_19:2	5	Laws of Divorce	Hilkhot Gittin
+u435	v5_09_19:2	7	Mitzvot	Miẓvot
+u435	v5_09_20:22	5	Laws of the Order of Passover	Hilkhot Seder Pesaḥ
+u435	v5_09_20:22	5	Laws of the Sabbath	Hilkhot Shabbat
+u435	v5_09_20:22	5	Laws of Passover	Hilkhot Pesaḥ
+u435	v5_09_20:22	7	Mitzvot	Miẓvot
+u435	v5_09_22:21	7	Metzia	Meẓi'a
+u435	fn v5_09_18:3	7	Otzar	Oẓar
+u435	fn v5_09_18:3 note 2	7	Otzar	Oẓar
+u435	fn v5_09_20:6	5	Laws of Festivals	Hilkhot Yom Tov
+u435	fn v5_09_21:8	5	Laws of *Tikkun ha-Mitzvot* (x2)	Hilkhot Tikkun ha-Miẓvot
+u435	fn v5_09_21:8	5	Laws of Mourning (x2)	Hilkhot Semaḥot
+u435	fn v5_09_21:8	5	Laws of Purim	Hilkhot Purim
+u435	fn v5_09_22:9	5	Laws of Prohibition and Permission	Hilkhot Issur ve-Hetter
+u436	v5_09_23:25	5	Laws of Ḥanukkah	Hilkhot Ḥanukkah
+u436	v5_09_25:4	7	Kitzur	Kiẓẓur
+u436	v5_09_25:4	7	Kitzur	Kiẓẓur
+u436	v5_09_25:4	7	Metzi'a	Meẓi'a
+u436	fn v5_09_24:12	7	Beitzah	Beiẓah
+u436	fn v5_09_24:12 note 4	7	Beitzah	Beiẓah
+u436	fn v5_09_25:13	5	Laws of Sukkah	Hilkhot Sukkah
+u436	fn v5_09_25:13	7	hitzrikhu	hiẓrikhu
+u436	fn v5_09_26:15	7	Metzi'a	Meẓi'a
+u437	v5_10_05:29	7	Rashbeẓ	Rashbaẓ
+u437	v5_10_05:29	7	Rashbeẓ	Rashbaẓ
+u437	v5_10_05:29	7	Rashbeẓ	Rashbaẓ
+u437	v5_10_06:3	7	Rashbeẓ	Rashbaẓ
+u437	v5_10_06:3	7	Rashbeẓ	Rashbaẓ
+u437	v5_10_06:3	7	Rashbeẓ	Rashbaẓ
+u437	v5_10_06:3	7	Rashbeẓ	Rashbaẓ
+u437	v5_10_06:3	7	Rashbeẓ	Rashbaẓ
+u437	v5_10_06:3	7	Rashbeẓ's	Rashbaẓ's
+u437	v5_10_06:3	7	Rashbeẓ	Rashbaẓ
+u437	v5_10_06:31	7	Rashbeẓ	Rashbaẓ
+u437	v5_10_06:31	7	Rashbeẓ	Rashbaẓ
+u437	fn v5_10_02:1	7	Rashbeẓ	Rashbaẓ
+u437	fn v5_10_03:3	7	Rashbeẓ	Rashbaẓ
+u437	fn v5_10_05:4	7	Rashbeẓ	Rashbaẓ
+u439	v5_10_13:4	5	the Laws of the Sanctification of the New Moon	Hilkhot Kiddush ha-Ḥodesh
+u439	v5_10_15:32	7	Mitzvot	Miẓvot
+u445	v5_11_23:6	7	Yaʿbeẓ	Ya'beẓ
+u446	v5_12_07:17	7	Yitsḥak	Yiẓḥak
+u446	v5_12_07:17	7	Yitsḥak	Yiẓḥak
+u446	fn v5_12_07:5	7	Otsar	Oẓar
+u446	fn v5_12_07:5	7	Yaavetz	Ya'beẓ
+u446	fn v5_12_07:5	7	Ḥaluts	Ḥaluẓ
+u447	v5_12_09:28	5	Laws of Kings	Hilkhot Melakhim
+u447	v5_12_10:32	7	Yaavetz	Ya'beẓ
+u448	v5_12_15:19	7	Beitzah	Beiẓah
+u448	v5_12_17:2	7	Rashbetz	Rashbaẓ
+u448	v5_12_17:28	7	Yabetz	Ya'beẓ
+u448	fn v5_12_16:3	7	Taitatzak	Taitaẓak
+u448	fn v5_12_16:3 note 1	7	Taitatzak	Taitaẓak
+u448	fn v5_12_17:5	7	Yabetz	Ya'beẓ
+u449	v5_13_02:11	7	matzot	maẓẓot
+u449	v5_13_02:11 note 1	7	matzot	maẓẓot
+u449	v5_13_02:11 note 1	7	matzot	maẓẓot
+u449	v5_13_03:15	5	the laws of Rosh ha-Shanah	Hilkhot Rosh ha-Shanah
+u449	v5_13_03:15	5	laws of Rosh ha-Shanah	Hilkhot Rosh ha-Shanah
+u450	v5_13_04:16	5	Laws of Divorce	Hilkhot Gittin
+u450	v5_13_05:33	7	ḥalitzah	ḥaliẓah
+u450	v5_13_05:33	7	ḥalitzah	ḥaliẓah
+u450	v5_13_05:33	7	ḥalitzot	ḥaliẓot
+u450	v5_13_05:33	7	ḥalitzot	ḥaliẓot
+u450	v5_13_07:18	7	Metzia	Meẓi'a
+u450	v5_13_08:33	7	kerovetz	keroveẓ
+u450	fn v5_13_04:5	5	Laws of Slaughtering	Hilkhot Sheḥitah
+u450	fn v5_13_04:5	5	the Laws of the Sabbath	Hilkhot Shabbat
+u450	fn v5_13_04:5	5	the Laws of the Eve of the Day of Atonement	Hilkhot Leil Yom Kippur
+u450	fn v5_13_04:5	5	the Laws of Rosh Hashanah	Hilkhot Rosh ha-Shanah
+u450	fn v5_13_06:7	7	Peretz	Pereẓ
+u451	v5_13_13:32	7	Tzarfati	Ẓarfati
+u452	v5_13_15:24	7	Peretz	Pereẓ
+u452	v5_13_15:24	7	Peretz	Pereẓ
+u452	v5_13_16:23	7	timtsa	timẓa
+u452	fn v5_13_14:4	5	the Laws of Idolatry	Hilkhot Avodah Zarah
+u454	fn v5_13_28:8	5	the Laws of De'ot	Hilkhot De'ot
+u460	v5_15_03:5	7	Yaavetz	Ya'beẓ
+u460	v5_15_04:12	7	Alkabetz	Alkabeẓ
+u418	v5_05_12:35	5	[Laws of Slaughtering and Inspection ...] / [Laws of the Land of Israel]	left: English gloss in brackets after the transliterated title *Hilkhot ...*
+u436	fn v5_09_24:11	5	(Laws of Taxes) / (Laws of Shame)	left: Hebrew is דיני מסים / דיני בשת (sections of Maharam's rulings), not הלכות
+u439	fn v5_10_16:5	5	an abridgment of the laws of Rosh ha-Shanah	left: a book (קצור הלכות ראש השנה), not a code section cited

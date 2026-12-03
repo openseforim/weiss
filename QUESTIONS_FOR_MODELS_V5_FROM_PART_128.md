@@ -63,7 +63,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** הנדפס בליפסיא תרכ"א
 - **Our English:** …ther with the rabbis of Acre laid on the aforementioned Solomon, who had returned to the Land of Israel and began to multiply controversies; and this was in the year (5)046 [1286 CE]. See all this in the book *Iggerot Kena'ot*, printed in Leipzig (5)621 [1861]⚠10.…
-- **Our note now:** Printed תרכ"א (scan; the page file had תרל"א), the year Weiss gives this book also on p. 21 (לפסיא תרכ"א) and p. 103 (ליפסיא תרכ"א). The Iggerot Kena'ot on disk (Sefaria, Iggerot HaRambam) are from Kovetz Teshuvot ha-Rambam, Leipzig 1859 (תרי"ט), so (5)621 [1861] is not its title year. GPT reports (from T. R. Marvin's dissertation) that the letters on Solomon Petit are at fol. 23a ff. of that edition; not checked.
+- **Our note now:** Printed תרכ"א (scan; the page file had תרל"א), the year Weiss gives this book also on p. 21 (לפסיא תרכ"א) and p. 103 (ליפסיא תרכ"א). The Iggerot Kena'ot on disk (Sefaria, Iggerot HaRambam) are from Koveẓ Teshuvot ha-Rambam, Leipzig 1859 (תרי"ט), so (5)621 [1861] is not its title year. GPT reports (from T. R. Marvin's dissertation) that the letters on Solomon Petit are at fol. 23a ff. of that edition; not checked.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_07_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume507.pdf#page=2) · [reader](https://openseforim.org/weiss/part-128.html#n10)
 
 
@@ -301,21 +301,21 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P133-14 (vol. 5, p. 167; Weiss's note 3)
 
 - **Hebrew:** הרמש"ש
-- **Our English:** v5_09_18:3) This R. Israel was the great-grandfather of the author of *T[erumat ha-]D[eshen]*: that is, his father's father was R. Ḥayyim, called Hänschel⚠13, of Hainburg, the son of R. Israel, the author of *Hagahot Asheri*; so wrote Rameshash⚠14 in *Otzar ha-Sefarim*, under *Hagahot*. And the author of *T.…
-- **Our note now:** Print unclear; probably Steinschneider's additions to Benjacob's Otzar ha-Sefarim (marked רמש"ש there).
+- **Our English:** v5_09_18:3) This R. Israel was the great-grandfather of the author of *T[erumat ha-]D[eshen]*: that is, his father's father was R. Ḥayyim, called Hänschel⚠13, of Hainburg, the son of R. Israel, the author of *Hagahot Asheri*; so wrote Rameshash⚠14 in *Oẓar ha-Sefarim*, under *Hagahot*. And the author of *T.…
+- **Our note now:** Print unclear; probably Steinschneider's additions to Benjacob's Oẓar ha-Sefarim (marked רמש"ש there).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_09_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume509.pdf#page=18) · [reader](https://openseforim.org/weiss/part-133.html#n14)
 
 #### P133-18 (vol. 5, p. 170; Weiss's note 8)
 
 - **Hebrew:** בווירונא
-- **Our English:** …rovinces that are in its environs. R. Anshel of Vienna, in the days of R. Shalom, discussed with him and asked him questions (Maharil, Laws of *Tikkun ha-Mitzvot* and Laws of Mourning). R. Moses Neumark, the father-in-law of Maharil, and his seat was in Verona⚠18. R. Shlumiel, in the days of Maharash, and they discussed tog…
+- **Our English:** …e provinces that are in its environs. R. Anshel of Vienna, in the days of R. Shalom, discussed with him and asked him questions (Maharil, Hilkhot Tikkun ha-Mitzvot and Hilkhot Semaḥot). R. Moses Neumark, the father-in-law of Maharil, and his seat was in Verona⚠18. R. Shlumiel, in the days of Maharash, and they discussed tog…
 - **Our note now:** Printed so; Verona is a guess, the place is uncertain.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_09_21.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume509.pdf#page=21) · [reader](https://openseforim.org/weiss/part-133.html#n18)
 
 #### P133-19 (vol. 5, p. 170; Weiss's note 8)
 
 - **Hebrew:** מארבארק
-- **Our English:** …of Mourning). R. Moses Neumark, the father-in-law of Maharil, and his seat was in Verona⚠18. R. Shlumiel, in the days of Maharash, and they discussed together (*Minhagei Maharil*, Laws of Purim). R. Moshil of Znaim (ibid., Laws of Mourning). R. Meir of Marburg⚠19, of whom Maharil said that he did not rule well (ibid., Laws…
+- **Our English:** …khot Semaḥot). R. Moses Neumark, the father-in-law of Maharil, and his seat was in Verona⚠18. R. Shlumiel, in the days of Maharash, and they discussed together (*Minhagei Maharil*, Hilkhot Purim). R. Moshil of Znaim (ibid., Hilkhot Semaḥot). R. Meir of Marburg⚠19, of whom Maharil said that he did not rule well (ibid., Hilkh…
 - **Our note now:** Printed so (spaced type); read as Marburg, uncertain.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_09_21.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume509.pdf#page=21) · [reader](https://openseforim.org/weiss/part-133.html#n19)
 
@@ -581,7 +581,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P140-20 (vol. 5, p. 242; Weiss's note 5)
 
 - **Hebrew:** משוטינווערא
-- **Our English:** …man of Erfurt seems to have been his student, and there are questions from him in the *Minhagim*; see the Laws of Rosh Hashanah; and he copied glosses on some words in the prayers of Rosh Ḥodesh and the Day of Atonement and handed them to R. Zalman of St. Goar⚠20, who was the arranger of the *Minhagim* and also a student of…
+- **Our English:** …Zalman of Erfurt seems to have been his student, and there are questions from him in the *Minhagim*; see Hilkhot Rosh ha-Shanah; and he copied glosses on some words in the prayers of Rosh Ḥodesh and the Day of Atonement and handed them to R. Zalman of St. Goar⚠20, who was the arranger of the *Minhagim* and also a student of…
 - **Our note now:** Printed so; the compiler of *Minhagei Maharil* is known as R. Zalman of St. Goar; the print is unclear.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=4) · [reader](https://openseforim.org/weiss/part-140.html#n20)
 
@@ -616,7 +616,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P140-27 (vol. 5, p. 244; Weiss's note 7)
 
 - **Hebrew:** סי' רע"ז
-- **Our English:** …v brings without further detail. One of the greatest of the questioners was R. Peretz (in many places), and he is without doubt the same R. P. who imposed the punishment of a ban on R. A. Passa for having protested against R. Elijah of Prague; see Mahariv §277⚠27. And many more like these in all the communities of Ashkenaz,…
+- **Our English:** …iv brings without further detail. One of the greatest of the questioners was R. Pereẓ (in many places), and he is without doubt the same R. P. who imposed the punishment of a ban on R. A. Passa for having protested against R. Elijah of Prague; see Mahariv §277⚠27. And many more like these in all the communities of Ashkenaz,…
 - **Our note now:** Printed so; above the 193 items of Mahariv's responsa; perhaps another collection or a misprint.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=6) · [reader](https://openseforim.org/weiss/part-140.html#n27)
 
@@ -782,7 +782,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P145-23 (vol. 5, p. 293; row 14)
 
 - **Hebrew:** ספר המצות להרמב"ם
-- **Our English:** …206; Menaḥem Kara 263; Menaḥem Klausner 168; Menaḥem of Merseburg 172; informing [*mesirot*] 52, 149, 251, 253; *Ma'aseh Nissim* 95, 139; the condition of the Jews in the Maghreb 176; the condition of the Torah in Spain 2, 3, 128; Maimonides' *Sefer ha-Miẓvot*⚠23 190; the commentators on the *Turim* 118; the Work of the Cha…
+- **Our English:** …06; Menaḥem Kara 263; Menaḥem Klausner 168; Menaḥem of Merseburg 172; informing [*mesirot*] 52, 149, 251, 253; *Ma'aseh Nissim* 95, 139; the condition of the Jews in the Maghreb 176; the condition of the Torah in Spain 2, 3, 128; Maimonides' *Sefer ha-Mitzvot*⚠23 190; the commentators on the *Turim* 118; the Work of the Cha…
 - **Our note now:** Printed ספר המצות (first letter faint). Filed under Mem by its key word מצות, between the other מ entries.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=5) · [reader](https://openseforim.org/weiss/part-145.html#n23)
 
