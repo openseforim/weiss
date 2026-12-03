@@ -1,0 +1,19 @@
+﻿id	hebrew	status	evidence	what_changed
+P142-1	בהיידלסבערג	in part	Barzen (academia.edu 403) and Mintz I §1 not checked; scan: בהיידלסבערג	u452: note only (Heidingsfeld still a conjecture, Barzen cited as not checked); English keeps Heidelsberg
+P143-13	"סי' צ""ר"	in part	"Maharik on disk §93 אברהם זכ""ש; §94 opens אגב גררא; §101 ראש ישיבה מהר""ר אברהם + כי רוב ענותך ... כי כל רז לא אנס לך"	u457: '(§290 [§101?])'; note; Hebrew kept
+P145-3	"אברהם ב""ר יצחק מרמון ספרד"	applied	JE 'Abraham ben Isaac of Granada': Sefer ha-Berit, Berit Menuḥah, Botarel; v5_11_10 same works and Botarel; Sotheby's not checked	u459: note only (English already Rimmon [Granada])
+P140-21 / P145-18	אורווילא / יצחק אוראיילא	applied	"scan p. 242: ר' יצחק אורווילא (no מ); Maharil on disk §106 נאום הצעיר יצחק אורווייל""א, §108 ועל הבליטה (no name)"	u450: 'R. Isaac Orvila' (was 'of Oberweil'); u460: 'Isaac Orvila' (was Oraila); notes
+P143-11	צד 12	not applied	GPT agrees with the current 'p. 2[?]'	no change
+P131-8	"ומלאים מצות כרמון (נ""ז שם)"	applied	Rivash §394 (to Ḥayyim ben Galipapa, Pamplona): עוד ראיתיך אומר ... ומלאים מצות כרמון; Berakhot 57a on disk מלאים מצות כרמון; scan: Weiss gives Galipapa's view	u431: note only
+P132-11	וכי יחשוב חומת ברזל לבצר בכבוד לומדיה	applied	scan: ברזל; Rivash §377: וכי אחשוב חומת התורה לבצר בכבוד לומדיה	u432: 'its [the Torah's] students'; note (source wording)
+P132-27	משה משבראן	applied	Rivash §400 heading: אושקה. לרבי משה משבראן	u431: note only
+P132-28	יהודה אסקירה בבלשיט	in part	Rivash §§416, 424, 427, 436 headings: בלשיט. לרבי יהודה אסקירה; Belchite not checked in a source	u431: 'Balshit [Belchite?]'; note
+P132-33 / P136-18	באוקליש / מקומו אוקליש	applied	"Rivash §275 heading: אוקליש לחכם ה""ר משה בן מוסי; scan p. 207: second form באיקליש"	u434: note; u443: 'in Iklish' (second place), note; v5_11_10 Hebrew באוקליש -> באיקליש
+P134-11	"קלוד""ה"	applied	"scan: כ""ה, קלוד""ה clear; Tashbeẓ I §25 = bill of divorce; §28 (ענין כח): בנתר הנקרא קליד""א בלע""ז טפ""ל בערבי ... ולינסיאה"	u437: note only (printed §25 and kloda kept)
+P134-12	ר' משה במרטישה	applied	scan: במרטישה; Rivash §399 heading טורטשה, החכם והזקן שבעיר הרב רבי משה; body p. 181 (u434) Moses Ha-Lawi in Tortosa	u438: 'Mortesha [Tortosa]'; note
+P134-14	חיום קצר	applied	"scan: חיום ק צ ר; Avot 2:15 היום קצר; Tashbeẓ I §92 בקריאתך היום קצר ... קמץ קטן הצד""י"	u438: 'the reading of *qaẓar* in “the day is short” [*ha-yom qaẓar*]' (was *ḥiyum*); note
+P134-17	רבי אברהם שפרוט	applied	scan: שפרוט; index scan: משפרוט; Rivash §20 heading: הניין לנכבד לאנברהם ששפורטש	u438: 'R. Abraham Sasportas' (was Shaprut); u459 index: 'Abraham Sasportas' + new note
+P134-18 / P145-14	אב יהודה הכהן	applied	"Rivash §16 heading: חוניין לאב יהודה כהן י""א לשלחם לקהל תואת; §101 לאב יהודה כהן"	u438: note (the רבי conjecture removed); u460 note already right
+P135-1	שבק לחסידותי ועניתנותי	applied	Tashbeẓ I §160: דשבקה לחסידותיה ולענותנותיה באמרו על עצמו מומח' אנא	u438: note only
+P135-2	בתורה שלמה של דיין טורח להוציא דינו מכח ההלכה	applied	Tashbeẓ I §174 word for word: עושין בשיחתם הבטלה הוי' ופירכא. בתורה שלמה של דיין טורח	u438: 'against the complete teaching of a judge' (was 'in the perfect Torah of a judge'); note
+P135-10 / P136-10	אנבלשום אפרים / אנבשלום אפרים	applied	scan p. 195 אנבלשום, p. 206 אנבשלום; Tashbeẓ I §163 heading (end of Sefaria §162), §164, §172 heading: אנבלשום; index: אפרים אנבלשום 194, 206	u440: 'En Belshom' (was Bellshom); u442: 'R. En Belshom Ephraim' (was Anbashlom); u459 index 'Ephraim En Belshom'; notes; GPT's 'keep אנבשלום in English' not followed (one form per name)

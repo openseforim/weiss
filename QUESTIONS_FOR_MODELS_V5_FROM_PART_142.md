@@ -41,10 +41,10 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ## Contents
 
-- **A. Readings: letters, words and figures that are unclear in the print** (16 questions)
+- **A. Readings: letters, words and figures that are unclear in the print** (15 questions)
 - **B. References: Weiss's citation does not fit the source as we find it** (0 questions)
 - **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (0 questions)
-- **D. Sense: phrases whose meaning or construction is uncertain** (1 questions)
+- **D. Sense: phrases whose meaning or construction is uncertain** (0 questions)
 
 
 ## A. Readings: letters, words and figures that are unclear in the print
@@ -56,7 +56,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** בהיידלסבערג
 - **Our English:** …hem; and they strove to collect much money to annul the decree, or at any rate to obtain an extension of time by means of a bribe; and for this reason there were quarrels between the community of Würzburg and the society of the Jewish settlement in Heidelsberg⚠1, which refused to give its share. Now Maharam Segal would hav…
-- **Our note now:** Printed so; perhaps Heidingsfeld near Würzburg; kept as printed.
+- **Our note now:** Printed so (clear). Perhaps Heidingsfeld near Würzburg: GPT cites R. J. Barzen ('Ländliche jüdische Siedlungen und Niederlassungen', pp. 27-28, n. 96), who names Heidingsfeld and Mergentheim as the communities that refused, and Mintz's responsa I §1 (both not checked: academia.edu refused). Kept as printed.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_18.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=18) · [reader](https://openseforim.org/weiss/part-142.html#n1)
 
 #### P142-5 (vol. 5, p. 263; row 9)
@@ -111,13 +111,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Page file (צד 12). The scan (6x) shows the digit 2 first and, after it, a broken slanting stroke: the second digit cannot be read (perhaps 21). It is not 12. On the page before Weiss places Delmedigo's words against the author of the Ikkarim at pp. 22-28 and 28-29 of Beḥinat ha-Dat. The Hebrew page line is kept.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=12) · [reader](https://openseforim.org/weiss/part-143.html#n11)
 
-#### P143-13 (vol. 5, p. 278; row 14)
-
-- **Hebrew:** (סי' צ"ר)
-- **Our English:** …m, which Maharik copied in his responsa (ibid.). But these words are not fit to justify the multitude of extravagant praises and commendations with which Maharik described him, so that we would think that the R. Abraham to whom he wrote all these praises (§290⚠13) is another man. Nor did he call him by the surname “Zaks”. A…
-- **Our note now:** Printed צ"ר (clear in the scan); Maharik's responsa do not reach §290. GPT reads צ"ד, §94: in the Sefaria Maharik (Sefaria text on disk) §93 (the numbering may differ by one) is to 'האלוף מהר"ר אברהם זכ"ש' with the titles 'אוצר בלום בור סיד', and §94 goes on to the same man; §101 is to 'מהר"ר אברהם' with no surname and begins 'כי רוב ענותך הביאותך עד הלום כי כל רז לא אנס לך'. But Weiss's argument (the Abraham praised so much is not called Zaks) points to §101 (ק"א). Kept as printed; the intended number is not certain.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=13) · [reader](https://openseforim.org/weiss/part-143.html#n13)
-
 #### P143-14 (vol. 5, p. 279; row 15)
 
 - **Hebrew:** מהר"ר יעקב ברוך לנדאו
@@ -135,40 +128,40 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ### Part 145: Index of the Contents of the Work (vol. 5)
 
-#### P145-14 (vol. 5, p. 291; row 11)
+#### P145-15 (vol. 5, p. 291; row 11)
 
 - **Hebrew:** אב יהודה הכהן
-- **Our English:** …nah ben R. Isserlein 256; Judah Ḥayyat 28, 29, 207; Judah son of Rosh 68, 84, 121; Judah ben Benjamin 90; Judah ben Ḥasdai 131; Judah ben Asher the Second⚠13 142, 161; Judah Mintz Segal 273; Judah Messer Leon 265, 273; Judah ibn Verga 237; Judah ha-Kohen, *av*⚠14 183; the Jews in the Maghreb 149; Joshua ben Shuaib 126; Joḥa…
+- **Our English:** …nah ben R. Isserlein 256; Judah Ḥayyat 28, 29, 207; Judah son of Rosh 68, 84, 121; Judah ben Benjamin 90; Judah ben Ḥasdai 131; Judah ben Asher the Second⚠14 142, 161; Judah Mintz Segal 273; Judah Messer Leon 265, 273; Judah ibn Verga 237; Judah ha-Kohen, *av*⚠15 183; the Jews in the Maghreb 149; Joshua ben Shuaib 126; Joḥa…
 - **Our note now:** Printed so. Rivash (Sefaria text on disk) writes to him 'לאב יהודה כהן' (§16) and 'לאב יהודה כהן ששאלני ... מתלמסאן' (§101): Av is part of his name (perhaps Arabic Abū; not certain), not av beit din.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=3) · [reader](https://openseforim.org/weiss/part-145.html#n14)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=3) · [reader](https://openseforim.org/weiss/part-145.html#n15)
 
-#### P145-18 (vol. 5, p. 292; row 11)
+#### P145-19 (vol. 5, p. 292; row 11)
 
 - **Hebrew:** יצחק אוראיילא
-- **Our English:** …2, 67, 112; Isaac the Elder, the Tosafist 62, 65; Isaac, *Or Zarua* 72; Isaac ben Jacob de Lattes 39, 43, 91, 138; Isaac Arama, *Akedah* 226–232; Isaac Albalag 226; Isaac Abravanel 232, 234; Isaac Gikatilla 234; Isaac de Leon 234; Isaac Aboab 234; Isaac Oraila⚠18 242; Isaac Canpanton 91, 232, 234; Isaac of Corbeil, the auth…
-- **Our note now:** Name transliterated as printed in the index. The body (p. 242 note) has 'ר' יצחק אורווילא עי' סי' ק"ח' (rendered there 'of Oberweil'), and the question in Maharil's responsa (Sefaria text on disk) is signed 'נאום הצעיר יצחק אורווייל"א' (Sefaria numbering §§106-107; Weiss: §108). Not identified further.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=4) · [reader](https://openseforim.org/weiss/part-145.html#n18)
+- **Our English:** …2, 67, 112; Isaac the Elder, the Tosafist 62, 65; Isaac, *Or Zarua* 72; Isaac ben Jacob de Lattes 39, 43, 91, 138; Isaac Arama, *Akedah* 226–232; Isaac Albalag 226; Isaac Abravanel 232, 234; Isaac Gikatilla 234; Isaac de Leon 234; Isaac Aboab 234; Isaac Orvila⚠19 242; Isaac Canpanton 91, 232, 234; Isaac of Corbeil, the auth…
+- **Our note now:** Printed 'יצחק אוראיילא 242'. The body (p. 242 note) has 'ר' יצחק אורווילא עי' סי' ק"ח', and the question in Maharil's responsa (Sefaria text on disk) is signed 'נאום הצעיר יצחק אורווייל"א' (Sefaria §106; §108 goes on with the answer). One form, Orvila; place unknown.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=4) · [reader](https://openseforim.org/weiss/part-145.html#n19)
 
-#### P145-22 (vol. 5, p. 293; row 14)
+#### P145-23 (vol. 5, p. 293; row 14)
 
 - **Hebrew:** ספר המצות להרמב"ם
-- **Our English:** …206; Menaḥem Kara 263; Menaḥem Klausner 168; Menaḥem of Merseburg 172; informing [*mesirot*] 52, 149, 251, 253; *Ma'aseh Nissim* 95, 139; the condition of the Jews in the Maghreb 176; the condition of the Torah in Spain 2, 3, 128; Maimonides' *Sefer ha-Miẓvot*⚠22 190; the commentators on the *Turim* 118; the Work of the Cha…
+- **Our English:** …206; Menaḥem Kara 263; Menaḥem Klausner 168; Menaḥem of Merseburg 172; informing [*mesirot*] 52, 149, 251, 253; *Ma'aseh Nissim* 95, 139; the condition of the Jews in the Maghreb 176; the condition of the Torah in Spain 2, 3, 128; Maimonides' *Sefer ha-Miẓvot*⚠23 190; the commentators on the *Turim* 118; the Work of the Cha…
 - **Our note now:** Printed ספר המצות (first letter faint). Filed under Mem by its key word מצות, between the other מ entries.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=5) · [reader](https://openseforim.org/weiss/part-145.html#n22)
-
-#### P145-23 (vol. 5, p. 293; row 16)
-
-- **Hebrew:** סמיכת רבנים
-- **Our English:** Samekh. *Seder ha-Dorot* 89, 192; the order of the *get* 244; the causes of the expulsion from Spain 208, 209; the ordination of rabbis⚠23 165; the *sefirot* 28, 50, 127, 131, 196, 218, 265; books of…
-- **Our note now:** First word faint in the print; read סמיכת.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=5) · [reader](https://openseforim.org/weiss/part-145.html#n23)
 
-#### P145-27 (vol. 5, p. 294; row 18)
+#### P145-24 (vol. 5, p. 293; row 16)
+
+- **Hebrew:** סמיכת רבנים
+- **Our English:** Samekh. *Seder ha-Dorot* 89, 192; the order of the *get* 244; the causes of the expulsion from Spain 208, 209; the ordination of rabbis⚠24 165; the *sefirot* 28, 50, 127, 131, 196, 218, 265; books of…
+- **Our note now:** First word faint in the print; read סמיכת.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=5) · [reader](https://openseforim.org/weiss/part-145.html#n24)
+
+#### P145-28 (vol. 5, p. 294; row 18)
 
 - **Hebrew:** פירושי מורה נבוכים
-- **Our English:** Pe. Philosophy 10, 20, 21, 22, 30, 39, 41, 54, 56, 66, 95, 100, 104, 137, 141, 150, 192, 230, 232⚠26; Poland 282, 283; Feibush of Vienna 174; piyyutim 97, 264; the commentaries on the *Moreh Nevukhim*⚠27 111, 201, 222; pilpul 2, 4, 9, 11, 30, 33, 34, 35, 59, 120, 1…
+- **Our English:** Pe. Philosophy 10, 20, 21, 22, 30, 39, 41, 54, 56, 66, 95, 100, 104, 137, 141, 150, 192, 230, 232⚠27; Poland 282, 283; Feibush of Vienna 174; piyyutim 97, 264; the commentaries on the *Moreh Nevukhim*⚠28 111, 201, 222; pilpul 2, 4, 9, 11, 30, 33, 34, 35, 59, 120, 1…
 - **Our note now:** The כ is not clear in the print (looks like ג/ב); read נבוכים.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=6) · [reader](https://openseforim.org/weiss/part-145.html#n27)
+- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=6) · [reader](https://openseforim.org/weiss/part-145.html#n28)
 
 
 
@@ -181,14 +174,4 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 
 ## D. Sense: phrases whose meaning or construction is uncertain
-
-
-### Part 145: Index of the Contents of the Work (vol. 5)
-
-#### P145-3 (vol. 5, p. 289; row 2)
-
-- **Hebrew:** אברהם ב"ר יצחק מרמון ספרד
-- **Our English:** …l, *Yuḥasin* 91, 232, 234; Abraham Sachs 278; Abraham ben Naḥmias⚠2 267; Abraham Kara 262; Abraham Valensi 235; Abraham ben Isaac ha-Levi 200; Abraham Alkahali 162; Abraham Shaprut 183; Abraham Klausner 166, 246; Abraham ben R. Isaac of Rimmon [Granada], Spain⚠3 207; Abraham Benveniste 212, 224; Abraham ibn Ezra 6; Abraham…
-- **Our note now:** The body on p. 207 (v5_11_10) has 'בן יצחק מרמון ספרד' and the English there 'of Rimmon [Granada] in Spain' (רמון 'pomegranate', Spanish granada); the index now has the same form. The Granada gloss is from the body translation; not checked against a source here.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=24) · [reader](https://openseforim.org/weiss/part-145.html#n3)
 

@@ -8,118 +8,122 @@
     "note": "Small type in the index. The body on p. 267 has 'רבי אברהם בן נחמיאש בן רבי יוסף בן נחמיאש' (v5_14_02): Naḥmias."
   },
   "3": {
-    "he": "אברהם ב\"ר יצחק מרמון ספרד",
-    "note": "The body on p. 207 (v5_11_10) has 'בן יצחק מרמון ספרד' and the English there 'of Rimmon [Granada] in Spain' (רמון 'pomegranate', Spanish granada); the index now has the same form. The Granada gloss is from the body translation; not checked against a source here."
+    "he": "אברהם משפרוט",
+    "note": "Printed 'אברהם משפרוט 183' (scan); the body on p. 183 has שפרוט. Rivash §20 (Sefaria text on disk), cited there, has 'ששפורטש': Sasportas, as in the body translation."
   },
   "4": {
+    "he": "אברהם ב\"ר יצחק מרמון ספרד",
+    "note": "The body on p. 207 (v5_11_10) has 'בן יצחק מרמון ספרד (מובא בפי' ס\"י להר\"ם בוטריל בהקדמה) שחבר ספר הברית המכונה גם ברית מנוחה'. The Jewish Encyclopedia ('Abraham ben Isaac of Granada', read 03-Dec-2026) gives the same man: Sefer ha-Berit, Berit Menuḥah, cited by Moses Botarel in the introduction to his Sefer Yeẓirah commentary. So רמון = Granada (Spanish granada, 'pomegranate')."
+  },
+  "5": {
     "he": "אליעזר בן שמואל טריווש",
     "note": "First letter ט or מ (the OCR read מריווש); read טריווש = Treves."
   },
-  "5": {
+  "6": {
     "he": "אנדרואן היצהרי (מתתיה)",
     "note": "On v5_15_02 (unit 460's page); the bracket looks like מחתיה/מתתיה; read Mattathias ha-Yiẓhari, the form used elsewhere."
   },
-  "6": {
-    "he": "אפרים אנבלשום",
-    "note": "On v5_15_02; name transliterated as printed."
-  },
   "7": {
+    "he": "אפרים אנבלשום",
+    "note": "Printed 'אפרים אנבלשום 194, 206' (on v5_15_02). En Belshom, as in Tashbeẓ I §§163-164 (Sefaria text on disk); on p. 206 the body prints אנבשלום for the same man."
+  },
+  "8": {
     "he": "דור קמחי",
     "note": "Printed דור (a misprint); read David Kimḥi (Radak)."
   },
-  "8": {
+  "9": {
     "he": "דוד ורנה",
     "note": "Printed ורנה (clear). On p. 245 the body has 'מהר\"ר דוד ורנק בנירנבערג' (scan 6x: ורנק; the page file had ודנק, corrected) with R. David Sprintz; on p. 259 n. 4 'ר' דוד שפרינץ ור' דוד פרנק ור' זלמן ס\"ל רבני נירנבערג'. So ורנה / ורנק = Frank (German F/V)."
   },
-  "9": {
+  "10": {
     "he": "דוד הלאיו ב\"ש",
     "note": "Abbreviation ב\"ש not expanded; on p. 183 David Ḥalaio is the learned son of a rabbi of Barbastro."
   },
-  "10": {
+  "11": {
     "he": "הגהות לספרים 163, 168",
     "note": "The last figure is broken in the print (163 or 168); read 168."
   },
-  "11": {
+  "12": {
     "he": "זלמן שטן מאופנהיים",
     "note": "שטן read as Stein."
   },
-  "12": {
+  "13": {
     "he": "זלמן שוטיגווערא",
     "note": "Read as St. Goar (the compiler of Maharil's customs); the text (p. 242) has משוטיגווערא."
   },
-  "13": {
+  "14": {
     "he": "יהודה בן אשר ב 142, 161,",
     "note": "Printed 'יהודה בן אשר ב' (the ב clear, without geresh). Read ב' = 'the Second', as 'יצחק הישראלי ב'' (Isaac Israeli the Second) in this index; the index lists Judah son of Rosh separately, and p. 161 has 'רבי יהודה בן אשר מצאצאי הרא\"ש'."
   },
-  "14": {
+  "15": {
     "he": "אב יהודה הכהן",
     "note": "Printed so. Rivash (Sefaria text on disk) writes to him 'לאב יהודה כהן' (§16) and 'לאב יהודה כהן ששאלני ... מתלמסאן' (§101): Av is part of his name (perhaps Arabic Abū; not certain), not av beit din."
   },
-  "15": {
+  "16": {
     "he": "יוזמן במרפוק",
     "note": "Printed במרפוק; read מרפורק (Marburg), as in the text of p. 249."
   },
-  "16": {
+  "17": {
     "he": "יוסף ב\"א גיקטליא",
     "note": "First letter read ג (looks like נ in the print); Gikatilla."
   },
-  "17": {
+  "18": {
     "he": "יעקב מולין ... 81",
     "note": "First digit broken in the print; read 81 (Moellin is named on pp. 80–81)."
   },
-  "18": {
-    "he": "יצחק אוראיילא",
-    "note": "Name transliterated as printed in the index. The body (p. 242 note) has 'ר' יצחק אורווילא עי' סי' ק\"ח' (rendered there 'of Oberweil'), and the question in Maharil's responsa (Sefaria text on disk) is signed 'נאום הצעיר יצחק אורווייל\"א' (Sefaria numbering §§106-107; Weiss: §108). Not identified further."
-  },
   "19": {
+    "he": "יצחק אוראיילא",
+    "note": "Printed 'יצחק אוראיילא 242'. The body (p. 242 note) has 'ר' יצחק אורווילא עי' סי' ק\"ח', and the question in Maharil's responsa (Sefaria text on disk) is signed 'נאום הצעיר יצחק אורווייל\"א' (Sefaria §106; §108 goes on with the answer). One form, Orvila; place unknown."
+  },
+  "20": {
     "he": "כתובות טפם",
     "note": "Printed טפם; read טופס (form), with final mem for samekh."
   },
-  "20": {
+  "21": {
     "he": "מאיר ציר נאמן ש\"צ",
     "note": "Printed 'מאיר ציר נאמן ש\"צ'. In the body (p. 137 n. 7, v5_06_13) Weiss reports Kaufmann's identification: 'ר' מאיר ציר נאמן הוא הפייטן ר\"מ ש\"ץ בן יצחק ... המכונה נהוראי', with Zunz 'על הכנוי: ציר נאמן': so Ẓir Ne'eman is an epithet, ש\"צ the cantor; as R. Meir Ẓir Ne'eman in the body."
   },
-  "21": {
+  "22": {
     "he": "מאן בועד בינגא",
     "note": "Printed so. A personal name: the body has 'ומהם מהר\"ר מאן' (p. 251) and 'בעיר בינגא נתועדו מהר\"ר זעליקמאן ומהר\"ר מאן' (p. 283)."
   },
-  "22": {
+  "23": {
     "he": "ספר המצות להרמב\"ם",
     "note": "Printed ספר המצות (first letter faint). Filed under Mem by its key word מצות, between the other מ entries."
   },
-  "23": {
+  "24": {
     "he": "סמיכת רבנים",
     "note": "First word faint in the print; read סמיכת."
   },
-  "24": {
+  "25": {
     "he": "עונשי ב\"ד ... 138",
     "note": "Last digit broken in the print; read 138 (p. 138 deals with punishment by the court)."
   },
-  "25": {
+  "26": {
     "he": "ענשבין מרעגנשפורק",
     "note": "Name transliterated as printed."
   },
-  "26": {
+  "27": {
     "he": "פהילוסופיא ... 230, 232,",
     "note": "The entry ends at 232 at the foot of p. 293; the catchword there is פולין, and p. 294 begins 'פולין 282, 283' (scan): no figure is lost."
   },
-  "27": {
+  "28": {
     "he": "פירושי מורה נבוכים",
     "note": "The כ is not clear in the print (looks like ג/ב); read נבוכים."
   },
-  "28": {
+  "29": {
     "he": "שלמה שליט",
     "note": "Printed שליט; Solomon Petit (the anti-Maimonist of Acre), as the brief's name form."
   },
-  "29": {
+  "30": {
     "he": "שמעון בן צרוק",
     "note": "Printed שמעון בן צרוק; the text of p. 78 has רבי שמשון בן צדוק, author of the Tashbeẓ."
   },
-  "30": {
+  "31": {
     "he": "ס' תניא",
     "note": "The print looks like ס' הניא; read תניא (filed under Tav; p. 98 discusses the book Tanya)."
   },
-  "31": {
+  "32": {
     "he": "תקנות טולטילה, שו\"ם אלגיר",
     "note": "Printed 'תקנות טולטילה, שו\"ם אלגיר'. P. 283 names 'תקנות טולטילה ותקנות הריב\"ש והתשב\"ץ ... באלגיר' and 'תקנות שו\"ם שהם תקנות קהלות שפירא וירמייזא מגנצה' (v5_14_18): the enactments of Toledo, of ShUM and of Algiers."
   }
