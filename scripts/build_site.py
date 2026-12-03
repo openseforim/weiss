@@ -270,8 +270,7 @@ def toc_html():
             sections[-1]["items"].append({"href": f'part-{p["num"]:02d}.html', "n": n,
                                           "title": italics(e(re.sub(r"^Chapter [A-Za-z-]+: ", "", p["title"])))})
         groups.append({"title": f"Volume {v}", "desc": VOL_DESC.get(v, ""), "open": v == 1, "sections": sections})
-    return toc.render(groups, note="Volume 5: Books Twenty and Twenty-One (chapters 1–10) so far; the rest is not yet translated.",
-                      extras=("Title pages, Weiss's tables of contents, corrections and indexes", extras))
+    return toc.render(groups, extras=("Title pages, Weiss's tables of contents, corrections and indexes", extras))
 
 
 def index_page(counts):
