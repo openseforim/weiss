@@ -1,15 +1,15 @@
 {
   "1": {
     "he": "אבטליוסי",
-    "note": "Name as printed; probably the Arab philosopher al-Baṭalyawsī (Ibn al-Sīd); not checked."
+    "note": "Name as printed. Weiss on p. 59 (v5_03_19) names 'החכם הערבי אבטליוסי', whose book [Iggulot ha-Ra'yonot] R. Moses ibn Tibbon translated: the Arab author Ibn al-Sīd al-Baṭalyawsī (al-Baṭalyawsī in the English there)."
   },
   "2": {
     "he": "אברהם בן נחמיאש",
-    "note": "Small type, second letter unclear (נהמיאש / נחמיאש); read Naḥmias."
+    "note": "Small type in the index. The body on p. 267 has 'רבי אברהם בן נחמיאש בן רבי יוסף בן נחמיאש' (v5_14_02): Naḥmias."
   },
   "3": {
     "he": "אברהם ב\"ר יצחק מרמון ספרד",
-    "note": "מרמון read as 'of Ramon'; the place is not clear to me."
+    "note": "The body on p. 207 (v5_11_10) has 'בן יצחק מרמון ספרד' and the English there 'of Rimmon [Granada] in Spain' (רמון 'pomegranate', Spanish granada); the index now has the same form. The Granada gloss is from the body translation; not checked against a source here."
   },
   "4": {
     "he": "אליעזר בן שמואל טריווש",
@@ -29,7 +29,7 @@
   },
   "8": {
     "he": "דוד ורנה",
-    "note": "Name transliterated as printed; not identified."
+    "note": "Printed ורנה (clear). On p. 245 the body has 'מהר\"ר דוד ורנק בנירנבערג' (scan 6x: ורנק; the page file had ודנק, corrected) with R. David Sprintz; on p. 259 n. 4 'ר' דוד שפרינץ ור' דוד פרנק ור' זלמן ס\"ל רבני נירנבערג'. So ורנה / ורנק = Frank (German F/V)."
   },
   "9": {
     "he": "דוד הלאיו ב\"ש",
@@ -49,11 +49,11 @@
   },
   "13": {
     "he": "יהודה בן אשר ב 142, 161,",
-    "note": "Printed with a stray ב after the name and a comma at the end; perhaps a word is lost."
+    "note": "Printed 'יהודה בן אשר ב' (the ב clear, without geresh). Read ב' = 'the Second', as 'יצחק הישראלי ב'' (Isaac Israeli the Second) in this index; the index lists Judah son of Rosh separately, and p. 161 has 'רבי יהודה בן אשר מצאצאי הרא\"ש'."
   },
   "14": {
     "he": "אב יהודה הכהן",
-    "note": "אב printed before the name (filed under Yod); perhaps av beit din."
+    "note": "Printed so. Rivash (Sefaria text on disk) writes to him 'לאב יהודה כהן' (§16) and 'לאב יהודה כהן ששאלני ... מתלמסאן' (§101): Av is part of his name (perhaps Arabic Abū; not certain), not av beit din."
   },
   "15": {
     "he": "יוזמן במרפוק",
@@ -69,7 +69,7 @@
   },
   "18": {
     "he": "יצחק אוראיילא",
-    "note": "Name transliterated as printed; not identified."
+    "note": "Name transliterated as printed in the index. The body (p. 242 note) has 'ר' יצחק אורווילא עי' סי' ק\"ח' (rendered there 'of Oberweil'), and the question in Maharil's responsa (Sefaria text on disk) is signed 'נאום הצעיר יצחק אורווייל\"א' (Sefaria numbering §§106-107; Weiss: §108). Not identified further."
   },
   "19": {
     "he": "כתובות טפם",
@@ -77,15 +77,15 @@
   },
   "20": {
     "he": "מאיר ציר נאמן ש\"צ",
-    "note": "ציר נאמן (\"a faithful envoy\", Proverbs 13:17) may be an epithet or a book title; ש\"צ read as sheliaḥ ẓibbur."
+    "note": "Printed 'מאיר ציר נאמן ש\"צ'. In the body (p. 137 n. 7, v5_06_13) Weiss reports Kaufmann's identification: 'ר' מאיר ציר נאמן הוא הפייטן ר\"מ ש\"ץ בן יצחק ... המכונה נהוראי', with Zunz 'על הכנוי: ציר נאמן': so Ẓir Ne'eman is an epithet, ש\"צ the cantor; as R. Meir Ẓir Ne'eman in the body."
   },
   "21": {
     "he": "מאן בועד בינגא",
-    "note": "מאן as printed; not clear (perhaps a name, or a remnant); בועד בינגא = at the assembly of Bingen."
+    "note": "Printed so. A personal name: the body has 'ומהם מהר\"ר מאן' (p. 251) and 'בעיר בינגא נתועדו מהר\"ר זעליקמאן ומהר\"ר מאן' (p. 283)."
   },
   "22": {
     "he": "ספר המצות להרמב\"ם",
-    "note": "Filed under Mem though it begins with ס; first letter faint in the print."
+    "note": "Printed ספר המצות (first letter faint). Filed under Mem by its key word מצות, between the other מ entries."
   },
   "23": {
     "he": "סמיכת רבנים",
@@ -101,7 +101,7 @@
   },
   "26": {
     "he": "פהילוסופיא ... 230, 232,",
-    "note": "The entry ends with a comma at the foot of p. 293, and p. 294 begins with the next entry; a figure may be lost."
+    "note": "The entry ends at 232 at the foot of p. 293; the catchword there is פולין, and p. 294 begins 'פולין 282, 283' (scan): no figure is lost."
   },
   "27": {
     "he": "פירושי מורה נבוכים",
@@ -121,6 +121,6 @@
   },
   "31": {
     "he": "תקנות טולטילה, שו\"ם אלגיר",
-    "note": "שו\"ם not clear (perhaps שו\"ת, responsa, or ושם); rendered loosely."
+    "note": "Printed 'תקנות טולטילה, שו\"ם אלגיר'. P. 283 names 'תקנות טולטילה ותקנות הריב\"ש והתשב\"ץ ... באלגיר' and 'תקנות שו\"ם שהם תקנות קהלות שפירא וירמייזא מגנצה' (v5_14_18): the enactments of Toledo, of ShUM and of Algiers."
   }
 }

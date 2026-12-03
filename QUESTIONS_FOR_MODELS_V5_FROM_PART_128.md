@@ -41,10 +41,10 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ## Contents
 
-- **A. Readings: letters, words and figures that are unclear in the print** (123 questions)
+- **A. Readings: letters, words and figures that are unclear in the print** (108 questions)
 - **B. References: Weiss's citation does not fit the source as we find it** (1 questions)
 - **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (0 questions)
-- **D. Sense: phrases whose meaning or construction is uncertain** (6 questions)
+- **D. Sense: phrases whose meaning or construction is uncertain** (5 questions)
 
 
 ## A. Readings: letters, words and figures that are unclear in the print
@@ -650,15 +650,15 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 #### P140-25 (vol. 5, p. 244; Weiss's note 7)
 
-- **Hebrew:** מהר"ר דוד ודנק
-- **Our English:** …pears that his residence was in Schweidnitz, and it seems that this is the well-known R. David Schweidnitz, one of the great men of Silesia, whom Mahari Bruna (Responsa §§73, 281) called “my teacher and master.” And at that time there was also R. David Wardeck⚠25 in Nuremberg, and of the circle of his friends [cf. Genesis 2…
-- **Our note now:** Name printed so (letter-spaced); the form is uncertain.
+- **Hebrew:** מהר"ר דוד ורנק
+- **Our English:** …appears that his residence was in Schweidnitz, and it seems that this is the well-known R. David Schweidnitz, one of the great men of Silesia, whom Mahari Bruna (Responsa §§73, 281) called “my teacher and master.” And at that time there was also R. David Vrank⚠25 in Nuremberg, and of the circle of his friends [cf. Genesis 2…
+- **Our note now:** Name printed letter-spaced; the scan (6x) has ורנק (page file had ודנק; corrected). Probably R. David Frank of Nuremberg: p. 259 n. 4 has 'ר' דוד שפרינץ ור' דוד פרנק ור' זלמן ס"ל רבני נירנבערג'; the index has 'דוד ורנה 245, 260'.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=6) · [reader](https://openseforim.org/weiss/part-140.html#n25)
 
 #### P140-26 (vol. 5, p. 244; Weiss's note 7)
 
 - **Hebrew:** ואחות מרעהו
-- **Our English:** …the well-known R. David Schweidnitz, one of the great men of Silesia, whom Mahari Bruna (Responsa §§73, 281) called “my teacher and master.” And at that time there was also R. David Wardeck⚠25 in Nuremberg, and of the circle of his friends [cf. Genesis 26:26]⚠26 R. David Sprintz, and in the year (5)229 [1469 CE] they were…
+- **Our English:** …is the well-known R. David Schweidnitz, one of the great men of Silesia, whom Mahari Bruna (Responsa §§73, 281) called “my teacher and master.” And at that time there was also R. David Vrank⚠25 in Nuremberg, and of the circle of his friends [cf. Genesis 26:26]⚠26 R. David Sprintz, and in the year (5)229 [1469 CE] they were…
 - **Our note now:** Printed ואחות (clear in the scan; no ז). Probably for ואחזת מרעהו, Genesis 26:26 (Sefaria text on disk), which Onkelos renders וסיעת מרחמוהי and Rashi 'סיעת מאוהביו', 'a company of his friends' (Rashi also gives Ahuzzath as a personal name). The Hebrew page keeps ואחות.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=6) · [reader](https://openseforim.org/weiss/part-140.html#n26)
 
@@ -748,43 +748,22 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P142-5 (vol. 5, p. 263; row 9)
 
 - **Hebrew:** צונץ ג. א. ל.
-- **Our English:** …hey ascribe to him the book *Even Sappir*, containing inquiries on the wisdom of the Kabbalah in the form of questions and answers (*Oẓar ha-Sefarim*, s.v. *Even*); likewise they ascribed to him a commentary on the books of Genesis and Exodus (Zunz, *G. u. L.*⚠5, p. 105), and also a commentary on Psalm 103 in the book of P…
-- **Our note now:** Printed so; probably Zunz, Zur Geschichte und Literatur (G. u. L.); the same work is cited as גא"ל in note 5 of this page.
+- **Our English:** …Sappir*, containing inquiries on the wisdom of the Kabbalah in the form of questions and answers (*Oẓar ha-Sefarim*, s.v. *Even*); likewise they ascribed to him a commentary on the books of Genesis and Exodus (Zunz, *G. u. L.* [*Zur Geschichte und Literatur*]⚠5, p. 105), and also a commentary on Psalm 103 in the book of P…
+- **Our note now:** Printed ג. א. ל.: Zunz, Zur Geschichte und Literatur (Berlin 1845); the footnote on this page has the same work as גא"ל. Page 105 not checked.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_25.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=25) · [reader](https://openseforim.org/weiss/part-142.html#n5)
 
 #### P142-6 (vol. 5, p. 263; row 9)
 
 - **Hebrew:** צונץ ג. פ.
-- **Our English:** …[Please, God of Abraham]; more than this is not known. But his brother R. Menaḥem Kara had already tasted the taste of the sciences; he explained aggadot by way of inquiry and wrote a commentary on some difficult passages of the *Moreh Nevukhim* (Zunz, *G. P.*⚠6, p. 401).…
-- **Our note now:** Printed so; the abbreviation of this Zunz work is not certain (perhaps Gesammelte Schriften or Synagogale Poesie).
+- **Our English:** …than this is not known. But his brother R. Menaḥem Kara had already tasted the taste of the sciences; he explained aggadot by way of inquiry and wrote a commentary on some difficult passages of the *Moreh Nevukhim* (Zunz, *G. V.* [*Gottesdienstliche Vorträge*]⚠6, p. 401).…
+- **Our note now:** Printed ג. פ.: Zunz, Die gottesdienstlichen Vorträge der Juden (Berlin 1832). Weiss uses ג. פ. so in vol. 4 (pp. 'צונץ ג. פ. צד 167', 'ג. פ. 176'; also 'ג. ד. פ.'), where the English has G. V.; פ stands for the German V. Page 401 not checked.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_25.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=25) · [reader](https://openseforim.org/weiss/part-142.html#n6)
-
-#### P142-10 (vol. 5, p. 259; Weiss's note 4)
-
-- **Hebrew:** מהר"ר קנולט
-- **Our English:** …eady advanced in years (in many places). R. Israel Isserlein, the author of *Terumat ha-Deshen* (in many places). R. Judah Mintz, his cousin (§13 and elsewhere). R. Zalman Bing in Oppenheim (§§14, 21). R. Aaron Luria (§§47, 19, 23); see above, note 2. R. Knolt⚠10 (§§18, 39), whose residence was in Halberstadt. R. Nathan Seg…
-- **Our note now:** Name as printed (spaced type); not identified.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_21.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=21) · [reader](https://openseforim.org/weiss/part-142.html#n10)
-
-#### P142-11 (vol. 5, p. 259; Weiss's note 4)
-
-- **Hebrew:** מהר"י אולנבורג
-- **Our English:** …, 23); see above, note 2. R. Knolt⚠10 (§§18, 39), whose residence was in Halberstadt. R. Nathan Segal, R. Anshel and R. Zanwil (§21), the rabbis of Frankfurt. R. Solomon Spira (§25), whose residence was formerly Heilbronn and afterward Landau. Mahari Ollenburg⚠11 (§30), whose residence was in Aschersleben. R. Eliezer ben R.…
-- **Our note now:** Name as printed (spaced type); not identified.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_21.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=21) · [reader](https://openseforim.org/weiss/part-142.html#n11)
-
-#### P142-12 (vol. 5, p. 259; Weiss's note 4)
-
-- **Hebrew:** (סי' ס"ג)
-- **Our English:** …idence was in Aschersleben. R. Eliezer ben R. Samuel (§46) of Treviso; he was a great sage, as appears from his questions, and Maharam paid him honour. R. Zelikman of Oppenheim (§49), who has already been mentioned for praise. R. Zalman Kitzing of Coburg (§63)⚠12, whose residence was in Ulm. R. Teblin of Nuremberg (§82), wh…
-- **Our note now:** The second letter of the section number is unclear (ג or צ); read ס"ג.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_21.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=21) · [reader](https://openseforim.org/weiss/part-142.html#n12)
 
 #### P142-13 (vol. 5, p. 263; Weiss's note 5)
 
 - **Hebrew:** צונץ גא"ל
 - **Our English:** …*Gal-Ed*, a collection of 170 tombstone inscriptions from the old cemetery in Prague, published by R. Kalman Lieben; appended to it is an essay containing remarks on the men recorded on the tombstones, by R. S. Hock, there p. 1, no. 2; and see Zunz, *G. u. L.*⚠13, p. 374, on the piyyutim of R. Avigdor Kara.…
-- **Our note now:** Printed so; probably Zunz, Zur Geschichte und Literatur, as ג. א. ל. in the body of this page.
+- **Our note now:** Printed גא"ל: Zunz, Zur Geschichte und Literatur (Berlin 1845), as ג. א. ל. in the body of this page. Page 374 not checked.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_13_25.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume513.pdf#page=25) · [reader](https://openseforim.org/weiss/part-142.html#n13)
 
 #### P142-14 (vol. 5, p. 265; Weiss's note 6)
@@ -797,68 +776,40 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ### Part 143: Chapter Twenty-Seven: Italy (vol. 5)
 
-#### P143-3 (vol. 5, p. 269; row 5)
-
-- **Hebrew:** לא נפונה
-- **Our English:** …ike these. And likewise he was insolent in his words against Rabbenu Tam and Naḥmanides. Now even if all the words of his dispute were correct, his mockery of the words of great sages who were the glory of Israel is a vile deed; and therefore we shall not hide⚠3 that this man did not a little to make the spirit of the men…
-- **Our note now:** Printed so (clear); the verb is unusual; perhaps 'we shall not turn aside [from saying]' or a misprint; rendered by sense.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=4) · [reader](https://openseforim.org/weiss/part-143.html#n3)
-
-#### P143-4 (vol. 5, p. 269; row 6)
-
-- **Hebrew:** רמז על בן מאם שעתיד להסית
-- **Our English:** …6:5], but he was not among its lovers; that nothing might be lacking in him [cf. Deuteronomy 8:9], he also made hints in the Torah, and they are vanity; such as “If your brother, the son of your mother, entices you” [Deuteronomy 13:7], a hint at the son of מאם⚠4 who was destined to entice (Re'eh). Now we have presented thi…
-- **Our note now:** Printed מאם; the person meant is not stated (perhaps a name hidden in the letters, or 'the son of a mother'); left as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=4) · [reader](https://openseforim.org/weiss/part-143.html#n4)
-
 #### P143-6 (vol. 5, p. 274; row 11)
 
 - **Hebrew:** בשנת ר"מ (ש"ה)
 - **Our English:** …bbi and teacher in the community of the Ashkenazim in Padua, and he was highly honoured in the land, and his rulings were accepted (Maharik §160). He reached a very great age and lived long after Maharik, who died in Pavia in the year (5)240 [1480 CE] (Sh. H.)⚠6; he was still alive many years after him, and one of the exil…
-- **Our note now:** Printed so (clear). The abbreviation ש"ה in brackets is not explained; perhaps a source (Shem ha-Gedolim?) or a variant date. Kept as printed.
+- **Our note now:** Printed so (clear), after a full notice of the death in Pavia in (5)240. Not explained; perhaps a source abbreviation, but Weiss elsewhere writes Shem ha-Gedolim as שה"ג (e.g. p. 'בס' שה"ג', v5_03_17), so 'Shem ha-Gedolim' is not sure. Kept as printed.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_09.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=9) · [reader](https://openseforim.org/weiss/part-143.html#n6)
-
-#### P143-7 (vol. 5, p. 275; row 12)
-
-- **Hebrew:** אשר כתב מהרי"ק לרבו אליה
-- **Our English:** …, a faithful one and the friend of my soul” (Maharik §54). And whoever knows Maharik knows that he would not write such phrases to a man in whom there was even a trace of levity in matters of religion. From the content of the responsum that Maharik wrote to R.⚠7 Elijah it appears that the case on which he was deciding was…
-- **Our note now:** Printed לרבו (clear, 'to his master'); Delmedigo was not Maharik's teacher, so probably for לרבי, 'to R.'; rendered so.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_10.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=10) · [reader](https://openseforim.org/weiss/part-143.html#n7)
 
 #### P143-9 (vol. 5, p. 276; row 12)
 
 - **Hebrew:** לבעל דת בשלוח
-- **Our English:** …uestion of the study of wisdom, whether it is permitted or not, and decides that it is permitted: that it is good and useful for our perfection, but that it is necessary only for the adherent of religion who is a sage, not for the adherent of religion at large⚠9; and that the sage too verifies the roots of religion not fro…
-- **Our note now:** Printed בשלוח (clear); sense unclear, perhaps 'at large, without qualification'; best rendering.
+- **Our English:** …question of the study of wisdom, whether it is permitted or not, and decides that it is permitted: that it is good and useful for our perfection, but that it is necessary only for the adherent of religion who is a sage, not for the adherent of religion as such⚠9; and that the sage too verifies the roots of religion not fro…
+- **Our note now:** Printed בשלוח (clear): 'absolutely, as such' (the term of the Hebrew philosophers), set against 'the adherent of religion who is a sage'. Weiss's source: Beḥinat ha-Dat, Vienna 1833, pp. 5-7 (not checked).
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_11.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=11) · [reader](https://openseforim.org/weiss/part-143.html#n9)
 
 #### P143-11 (vol. 5, p. 277; row 13)
 
 - **Hebrew:** (צד 12)
-- **Our English:** …ulness and care he was not saved from crooked speech [cf. Proverbs 4:24]. So it appears in some places in his book. Thus, when he speaks against the author of the *Ikkarim* [R. Joseph Albo], who disputes with Maimonides over the number of the principles (p. 12⚠11), he says in the bitterness of his soul: “The deed of this cr…
-- **Our note now:** The first digit is faint and broken in the print; it may be (צד 2). Read 12.
+- **Our English:** …ness and care he was not saved from crooked speech [cf. Proverbs 4:24]. So it appears in some places in his book. Thus, when he speaks against the author of the *Ikkarim* [R. Joseph Albo], who disputes with Maimonides over the number of the principles (p. 2[?]⚠11), he says in the bitterness of his soul: “The deed of this cr…
+- **Our note now:** Page file (צד 12). The scan (6x) shows the digit 2 first and, after it, a broken slanting stroke: the second digit cannot be read (perhaps 21). It is not 12. On the page before Weiss places Delmedigo's words against the author of the Ikkarim at pp. 22-28 and 28-29 of Beḥinat ha-Dat. The Hebrew page line is kept.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_12.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=12) · [reader](https://openseforim.org/weiss/part-143.html#n11)
 
 #### P143-13 (vol. 5, p. 278; row 14)
 
 - **Hebrew:** (סי' צ"ר)
 - **Our English:** …m, which Maharik copied in his responsa (ibid.). But these words are not fit to justify the multitude of extravagant praises and commendations with which Maharik described him, so that we would think that the R. Abraham to whom he wrote all these praises (§290⚠13) is another man. Nor did he call him by the surname “Zaks”. A…
-- **Our note now:** Printed צ"ר (clear). Maharik's responsa do not reach §290, and the praises Weiss means are in §101 (ק"א), as the next sentence shows; probably a misprint. Kept.
+- **Our note now:** Printed צ"ר (clear in the scan); Maharik's responsa do not reach §290. GPT reads צ"ד, §94: in the Sefaria Maharik (Sefaria text on disk) §93 (the numbering may differ by one) is to 'האלוף מהר"ר אברהם זכ"ש' with the titles 'אוצר בלום בור סיד', and §94 goes on to the same man; §101 is to 'מהר"ר אברהם' with no surname and begins 'כי רוב ענותך הביאותך עד הלום כי כל רז לא אנס לך'. But Weiss's argument (the Abraham praised so much is not called Zaks) points to §101 (ק"א). Kept as printed; the intended number is not certain.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=13) · [reader](https://openseforim.org/weiss/part-143.html#n13)
 
 #### P143-14 (vol. 5, p. 279; row 15)
 
 - **Hebrew:** מהר"ר יעקב ברוך לנדאו
 - **Our English:** This son of his, R. Jacob Barukh⚠14 Landau, was born in Ashkenaz and grew up in Ashkenaz, and wit…
-- **Our note now:** Printed so, in spaced type (clear). The *Agur* itself (Sefaria text on disk) calls the author's father "my teacher, my father, R. Judah Landau" (§§43, 433, 519, 704 and more), so the author is R. Jacob ben Judah Landau; ברוך may be a misprint for ב"ר. Kept as printed.
+- **Our note now:** Printed so, in spaced type (clear). The Agur itself (Sefaria text on disk) calls the author's father 'אדוני אבי מהר"ר יהודה לנדא' (§§43, 704, 1111 and more): Jacob was the son of R. Judah Landau. Bibliographies also give the form 'Jacob Baruch Landau' (Google Books snippets: British Library incunabula catalogue BMC XIII, Hebraica, 2021, 'Jacob Baruch Landau, Divrê Agur'; J. Bloch, Hebrew Printing in Naples, 1942; 'JACOB (Baruch) LANDAU ben JUDAH'). So Weiss's form is kept, and the earlier guess (ברוך for ב"ר) is withdrawn.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=14) · [reader](https://openseforim.org/weiss/part-143.html#n14)
-
-#### P143-17 (vol. 5, p. 267; Weiss's note 2)
-
-- **Hebrew:** מדידיה
-- **Our English:** v5_14_02:2) His book *Nofet Tsufim* was printed in Mantua in his lifetime, and R. A. Jellinek published it anew and appended to it at its end eighteen rules on aggadah from Jedidiah⚠17. In the book *Or ha-Ḥayyim* all his books and treatises are l…
-- **Our note now:** Printed so (clear); the author of the eighteen rules is not named further; perhaps a proper name (Jedidiah) or a misprint.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=2) · [reader](https://openseforim.org/weiss/part-143.html#n17)
 
 #### P143-21 (vol. 5, p. 278; Weiss's note 16)
 
@@ -867,84 +818,28 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our note now:** Printed על יותר (clear); probably for עוד יותר. Rendered 'Even more'. The footnote number is broken in the print (only 6 is clear); the call in the body is 16.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=13) · [reader](https://openseforim.org/weiss/part-143.html#n21)
 
-#### P143-23 (vol. 5, p. 281; Weiss's note 20)
-
-- **Hebrew:** ושהם מעוינים ספרי הרמב"ם
-- **Our English:** …xcept in part: it is very possible that the author was a Sephardi, but it is also likely that his residence was in Italy; for in Spain he would have had no reason to complain so much about the Talmudists who understand nothing of any wisdom and who are hostile⚠23 to the books of Maimonides; all this was not so in Spain, as…
-- **Our note now:** Printed מעוינים (clear); rendered 'hostile to' (from איבה?); perhaps for מעיינים 'study'. Best reading from the context.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_16.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=16) · [reader](https://openseforim.org/weiss/part-143.html#n23)
-
 
 ### Part 145: Index of the Contents of the Work (vol. 5)
-
-#### P145-1 (vol. 5, p. 289; row 2)
-
-- **Hebrew:** אבטליוסי
-- **Our English:** Alef. Abba Mari ben Moses 26, 41, 43, 67, 68; Avigdor Kara ben Rabbi Isaac 263; Abṭalyosi⚠1 38, 59; Abner, the student of Naḥmanides 20; Abraham Abulafia…
-- **Our note now:** Name as printed; probably the Arab philosopher al-Baṭalyawsī (Ibn al-Sīd); not checked.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=24) · [reader](https://openseforim.org/weiss/part-145.html#n1)
-
-#### P145-2 (vol. 5, p. 289; row 2)
-
-- **Hebrew:** אברהם בן נחמיאש
-- **Our English:** …43, 67, 68; Avigdor Kara ben Rabbi Isaac 263; Abṭalyosi⚠1 38, 59; Abner, the student of Naḥmanides 20; Abraham Abulafia 50, 102; Abraham of Pesaro 96; Abraham Alfual 162; Abraham Zacut ben Samuel, *Yuḥasin* 91, 232, 234; Abraham Sachs 278; Abraham ben Naḥmias⚠2 267; Abraham Kara 262; Abraham Valensi 235; Abraham ben Isaac…
-- **Our note now:** Small type, second letter unclear (נהמיאש / נחמיאש); read Naḥmias.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=24) · [reader](https://openseforim.org/weiss/part-145.html#n2)
-
-#### P145-3 (vol. 5, p. 289; row 2)
-
-- **Hebrew:** אברהם ב"ר יצחק מרמון ספרד
-- **Our English:** …t ben Samuel, *Yuḥasin* 91, 232, 234; Abraham Sachs 278; Abraham ben Naḥmias⚠2 267; Abraham Kara 262; Abraham Valensi 235; Abraham ben Isaac ha-Levi 200; Abraham Alkahali 162; Abraham Shaprut 183; Abraham Klausner 166, 246; Abraham ben R. Isaac of Ramon, Spain⚠3 207; Abraham Benveniste 212, 224; Abraham ibn Ezra 6; Abraham…
-- **Our note now:** מרמון read as 'of Ramon'; the place is not clear to me.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=24) · [reader](https://openseforim.org/weiss/part-145.html#n3)
-
-#### P145-8 (vol. 5, p. 290; row 5)
-
-- **Hebrew:** דוד ורנה
-- **Our English:** Dalet. David⚠7 Kimḥi 26; David Bonfir, the student of Naḥmanides 59, 133; David Werne⚠8 245, 260; David ibn Yaḥya 211; David Schweidnitz 245; David S…
-- **Our note now:** Name transliterated as printed; not identified.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_02.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=2) · [reader](https://openseforim.org/weiss/part-145.html#n8)
-
-#### P145-13 (vol. 5, p. 291; row 11)
-
-- **Hebrew:** יהודה בן אשר ב 142, 161,
-- **Our English:** Yod. Jedaiah ben Abraham Bedersi 44, 45, 46; Jonah Gerondi 21, 33, 193; Jonah ben R. Isserlein 256; Judah Ḥayyat 28, 29, 207; Judah son of Rosh 68, 84, 121; Judah ben Benjamin 90; Judah ben Ḥasdai 131; Judah ben Asher⚠13 142, 161; Judah Mintz Segal 273; Judah Messer Leon 265, 273;…
-- **Our note now:** Printed with a stray ב after the name and a comma at the end; perhaps a word is lost.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=3) · [reader](https://openseforim.org/weiss/part-145.html#n13)
 
 #### P145-14 (vol. 5, p. 291; row 11)
 
 - **Hebrew:** אב יהודה הכהן
-- **Our English:** …33, 193; Jonah ben R. Isserlein 256; Judah Ḥayyat 28, 29, 207; Judah son of Rosh 68, 84, 121; Judah ben Benjamin 90; Judah ben Ḥasdai 131; Judah ben Asher⚠13 142, 161; Judah Mintz Segal 273; Judah Messer Leon 265, 273; Judah ibn Verga 237; Judah ha-Kohen, *av*⚠14 183; the Jews in the Maghreb 149; Joshua ben Shuaib 126; Joḥa…
-- **Our note now:** אב printed before the name (filed under Yod); perhaps av beit din.
+- **Our English:** …nah ben R. Isserlein 256; Judah Ḥayyat 28, 29, 207; Judah son of Rosh 68, 84, 121; Judah ben Benjamin 90; Judah ben Ḥasdai 131; Judah ben Asher the Second⚠13 142, 161; Judah Mintz Segal 273; Judah Messer Leon 265, 273; Judah ibn Verga 237; Judah ha-Kohen, *av*⚠14 183; the Jews in the Maghreb 149; Joshua ben Shuaib 126; Joḥa…
+- **Our note now:** Printed so. Rivash (Sefaria text on disk) writes to him 'לאב יהודה כהן' (§16) and 'לאב יהודה כהן ששאלני ... מתלמסאן' (§101): Av is part of his name (perhaps Arabic Abū; not certain), not av beit din.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_03.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=3) · [reader](https://openseforim.org/weiss/part-145.html#n14)
 
 #### P145-18 (vol. 5, p. 292; row 11)
 
 - **Hebrew:** יצחק אוראיילא
 - **Our English:** …2, 67, 112; Isaac the Elder, the Tosafist 62, 65; Isaac, *Or Zarua* 72; Isaac ben Jacob de Lattes 39, 43, 91, 138; Isaac Arama, *Akedah* 226–232; Isaac Albalag 226; Isaac Abravanel 232, 234; Isaac Gikatilla 234; Isaac de Leon 234; Isaac Aboab 234; Isaac Oraila⚠18 242; Isaac Canpanton 91, 232, 234; Isaac of Corbeil, the auth…
-- **Our note now:** Name transliterated as printed; not identified.
+- **Our note now:** Name transliterated as printed in the index. The body (p. 242 note) has 'ר' יצחק אורווילא עי' סי' ק"ח' (rendered there 'of Oberweil'), and the question in Maharil's responsa (Sefaria text on disk) is signed 'נאום הצעיר יצחק אורווייל"א' (Sefaria numbering §§106-107; Weiss: §108). Not identified further.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=4) · [reader](https://openseforim.org/weiss/part-145.html#n18)
-
-#### P145-20 (vol. 5, p. 292; row 14)
-
-- **Hebrew:** מאיר ציר נאמן ש"צ
-- **Our English:** Mem. Meir ha-Levi Abulafia 10, 25, 61; Meir of Rothenburg 60, 61, 74–76, 122, 162; Meir Arama 231; Meir ha-Kohen (*Hagahot Maimuniyyot*) 77; Meir ben Moses 95; Meir, a faithful envoy, the cantor⚠20 96, 137; Meir ben R. Isaac Aldabi 114, 209; Meir ben Barukh h…
-- **Our note now:** ציר נאמן ("a faithful envoy", Proverbs 13:17) may be an epithet or a book title; ש"צ read as sheliaḥ ẓibbur.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=4) · [reader](https://openseforim.org/weiss/part-145.html#n20)
-
-#### P145-21 (vol. 5, p. 292; row 14)
-
-- **Hebrew:** מאן בועד בינגא
-- **Our English:** …; Meir Arama 231; Meir ha-Kohen (*Hagahot Maimuniyyot*) 77; Meir ben Moses 95; Meir, a faithful envoy, the cantor⚠20 96, 137; Meir ben R. Isaac Aldabi 114, 209; Meir ben Barukh ha-Levi 165, 168, 249; Meir Alguadez 161; Meir of Marburg 169; Meir Halgua 207; Man⚠21 at the assembly of Bingen 251; the plague in the year (5)108…
-- **Our note now:** מאן as printed; not clear (perhaps a name, or a remnant); בועד בינגא = at the assembly of Bingen.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_04.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=4) · [reader](https://openseforim.org/weiss/part-145.html#n21)
 
 #### P145-22 (vol. 5, p. 293; row 14)
 
 - **Hebrew:** ספר המצות להרמב"ם
 - **Our English:** …206; Menaḥem Kara 263; Menaḥem Klausner 168; Menaḥem of Merseburg 172; informing [*mesirot*] 52, 149, 251, 253; *Ma'aseh Nissim* 95, 139; the condition of the Jews in the Maghreb 176; the condition of the Torah in Spain 2, 3, 128; Maimonides' *Sefer ha-Miẓvot*⚠22 190; the commentators on the *Turim* 118; the Work of the Cha…
-- **Our note now:** Filed under Mem though it begins with ס; first letter faint in the print.
+- **Our note now:** Printed ספר המצות (first letter faint). Filed under Mem by its key word מצות, between the other מ entries.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=5) · [reader](https://openseforim.org/weiss/part-145.html#n22)
 
 #### P145-23 (vol. 5, p. 293; row 16)
@@ -1020,17 +915,10 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ### Part 145: Index of the Contents of the Work (vol. 5)
 
-#### P145-26 (vol. 5, p. 293; row 18)
+#### P145-3 (vol. 5, p. 289; row 2)
 
-- **Hebrew:** פהילוסופיא ... 230, 232,
-- **Our English:** Pe. Philosophy 10, 20, 21, 22, 30, 39, 41, 54, 56, 66, 95, 100, 104, 137, 141, 150, 192, 230, 232⚠26; Poland 282, 283; Feibush of Vienna 174; piyyutim 97, 264; th…
-- **Our note now:** The entry ends with a comma at the foot of p. 293, and p. 294 begins with the next entry; a figure may be lost.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_05.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=5) · [reader](https://openseforim.org/weiss/part-145.html#n26)
-
-#### P145-31 (vol. 5, p. 294; row 23)
-
-- **Hebrew:** תקנות טולטילה, שו"ם אלגיר
-- **Our English:** …9, 35, 61, 62, 70, 71, 236; *Torat ha-Bayit* by Rashba 34; students from Russia and Bohemia in Spain 63; *Sefer ha-Tanya*⚠30 98; Talmudists [who study] not for its own sake 203; enactments 64, 174, 186, 243, 282, 283; the enactments of Toledo, [and] of Algiers⚠31 283; the enactment that minor girls should not perform *mi'un…
-- **Our note now:** שו"ם not clear (perhaps שו"ת, responsa, or ושם); rendered loosely.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_15_06.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume515.pdf#page=6) · [reader](https://openseforim.org/weiss/part-145.html#n31)
+- **Hebrew:** אברהם ב"ר יצחק מרמון ספרד
+- **Our English:** …l, *Yuḥasin* 91, 232, 234; Abraham Sachs 278; Abraham ben Naḥmias⚠2 267; Abraham Kara 262; Abraham Valensi 235; Abraham ben Isaac ha-Levi 200; Abraham Alkahali 162; Abraham Shaprut 183; Abraham Klausner 166, 246; Abraham ben R. Isaac of Rimmon [Granada], Spain⚠3 207; Abraham Benveniste 212, 224; Abraham ibn Ezra 6; Abraham…
+- **Our note now:** The body on p. 207 (v5_11_10) has 'בן יצחק מרמון ספרד' and the English there 'of Rimmon [Granada] in Spain' (רמון 'pomegranate', Spanish granada); the index now has the same form. The Granada gloss is from the body translation; not checked against a source here.
+- **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_24.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=24) · [reader](https://openseforim.org/weiss/part-145.html#n3)
 

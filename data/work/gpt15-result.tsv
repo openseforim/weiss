@@ -1,0 +1,34 @@
+﻿id	hebrew	status	evidence	what_changed
+P142-1	בהיידלסבערג	not applied	GPT agrees with the print and the note (Heidingsfeld a conjecture); nothing new to check	no change
+P142-5	צונץ ג. א. ל.	applied	"same page n. 5 גא""ל; vol. 5 English uses *Zur Geschichte*; p. 105 not checked"	u454: '*G. u. L.* [*Zur Geschichte und Literatur*]'; note
+P142-6	צונץ ג. פ.	applied	Weiss vol. 4: צונץ ג. פ. צד 167 (v4_03_08), ג. פ. 176 (v4_09_09), ג. ד. פ. (v4_09_07); vol. 4 English *G. V.*; p. 401 not checked	u454: '*G. V.* [*Gottesdienstliche Vorträge*]' (was *G. P.*); note
+P142-10	"מהר""ר קנולט"	applied	"Mintz §30 (or-breslev): ומהר' קנולט ומהר""ר הלל ש""י היו דרים בהלברשטט"	u453: note only (Mintz §30: Knolt in Halberstadt)
+P142-11	"מהר""י אולנבורג"	in part	"Mintz §30 (or-breslev): מהרר""י אולבורג היה דר באשקרזלערן"	u453: note only (Mintz has אולבורג, in Aschersleben); English keeps 'Ollenburg'
+P142-12	"(סי' ס""ג)"	applied	"scan 4x: ס""ג; Mintz §63 (or-breslev): התקנות ... רבותי' שבאולם ... בבינגא"	u453: note (scan ג; §63 = Bingen, Ulm; Kitzing not named)
+P142-13	"צונץ גא""ל"	applied	same page body ג. א. ל.; p. 374 not checked	u454: note only
+P142-14	קצובות והלומות	not applied	scan 3x: second word still unclear (ט or מ); GPT low confidence	no change
+P143-3	לא נפונה	applied	Weiss vol. 4 v4_10_06 לא נפונה כי קשתה עליהם המלאכה; v4_08_14 ולא נפונה כי	u455: 'we have no doubt' (was 'we shall not hide'); note
+P143-4	רמז על בן מאם שעתיד להסית	applied	letters as printed; sense from the verse (Deut 13:7); no person named	u455: 'a son born of a mother' (was 'the son of מאם'); note
+P143-6	"בשנת ר""מ (ש""ה)"	in part	"v5_03_17: בשה""ג, בס' שה""ג; ש""ה unexplained"	"u456: note only (שה""ג is Weiss's form elsewhere)"
+P143-7	"אשר כתב מהרי""ק לרבו אליה"	applied	"Weiss n. 13 same page: בתשובות מהרי""ק הכתובה לרבי אליה"	u456: note only (English already 'to R.')
+P143-9	לבעל דת בשלוח	applied	page v5_14_11: הכרחי רק לבעל דת החכם לא לבעל דת בשלוח	u456: 'as such' (was 'at large'); note
+P143-11	(צד 12)	in part	scan 6x: 2 first, then a broken slanting stroke (second digit), not 12; v5_14_11: (צד 22—28) against the author of the Ikkarim; GPT's 'p. [12?]' not followed	u457: 'p. 2[?]' (was 'p. 12'); note; Hebrew page kept
+P143-13	"(סי' צ""ר)"	not applied	"scan: צ""ר clear; Maharik on disk §93-94 to אברהם זכ""ש, §101 to אברהם (no surname, praises); Weiss's argument points to §101, not §94"	u457: note rewritten; English keeps §290
+P143-14	"מהר""ר יעקב ברוך לנדאו"	applied	"Agur on disk §§43, 704, 1111 מהר""ר יהודה לנדא; Google Books snippets: BMC XIII Hebraica 2021, Bloch 1942, Karslake 'JACOB (Baruch) LANDAU ben JUDAH'; Brill PDF 403"	"u457: note: father Judah Landau (Agur) + 'Jacob Baruch Landau' in bibliographies; ב""ר conjecture withdrawn; English kept"
+P143-17	מדידיה	applied	"v5_14_02 n. 2: וצרף לו בסופו מדידיה י""ח כללים באגדה (Aramaic מדידיה)"	u455: 'eighteen rules of his own on aggadah' (was 'from Jedidiah'); note
+P143-21	על יותר למה שהרבנים	not applied	GPT low confidence; current note and English already 'Even more'	no change
+P143-23	"ושהם מעוינים ספרי הרמב""ם"	applied	1 Samuel 18:9 on disk: ויהי שאול (עון) [עוין] את דוד	u457: 'who look askance at' (was 'who are hostile to'); note
+P145-1	אבטליוסי	applied	v5_03_19: החכם הערבי אבטליוסי ... העתקת רבי משה אבן תבון	u459: 'Abṭalyosi [al-Baṭalyawsī]'; note
+P145-2	אברהם בן נחמיאש	applied	v5_14_02: רבי אברהם בן נחמיאש בן רבי יוסף בן נחמיאש	u459: note only
+P145-3	"אברהם ב""ר יצחק מרמון ספרד"	in part	v5_11_10: בן יצחק מרמון ספרד; body English 'of Rimmon [Granada] in Spain'; GPT's 'unknown' not followed	u459: 'of Rimmon [Granada], Spain' (was 'of Ramon, Spain'), as the body; note
+P145-8	דוד ורנה	applied	scan 6x p. 245: ורנק; v5_13_21: ר' דוד פרנק ... רבני נירנבערג	u460: 'David Werne [probably David Frank of Nuremberg]'; u450: 'R. David Vrank' (was Wardeck); v5_13_06 Hebrew ודנק -> ורנק
+P145-13	יהודה בן אשר ב 142, 161,	applied	"scan: ב after the name; index יצחק הישראלי ב' = 'the Second'; v5_09_12: רבי יהודה בן אשר מצאצאי הרא""ש"	u460: 'Judah ben Asher the Second'; note
+P145-14	אב יהודה הכהן	applied	Rivash on disk §16 לאב יהודה כהן; §101 לאב יהודה כהן ששאלני ... מתלמסאן	u460: note only (Av is part of the name)
+P145-18	יצחק אוראיילא	applied	"v5_13_05: ור' יצחק אורווילא עי' סי' ק""ח; Maharil on disk: נאום הצעיר יצחק אורווייל""א (Sefaria §§106-107)"	u460: note only
+P145-20	"מאיר ציר נאמן ש""צ"	applied	"v5_06_13: ר' מאיר ציר נאמן הוא הפייטן ר""מ ש""ץ ... על הכנוי: ציר נאמן"	u460: 'Meir Tsir Ne'eman [Faithful Envoy], the cantor'; note
+P145-21	מאן בועד בינגא	applied	"v5_13_13: ומהם מהר""ר מאן; v5_14_18: נתועדו מהר""ר זעליקמאן ומהר""ר מאן"	u460: note only
+P145-22	"ספר המצות להרמב""ם"	applied	index order: filed by the key word מצות	u460: note only
+P145-23	סמיכת רבנים	not applied	GPT agrees with the current reading	no change
+P145-26	פהילוסופיא ... 230, 232,	applied	scan: catchword פולין at the foot of p. 293; p. 294 begins פולין 282, 283	u460: note (no figure lost)
+P145-27	פירושי מורה נבוכים	not applied	GPT agrees with the current reading	no change
+P145-31	"תקנות טולטילה, שו""ם אלגיר"	applied	"v5_14_18: תקנות טולטילה ותקנות הריב""ש והתשב""ץ ... באלגיר; תקנות שו""ם שהם תקנות קהלות שפירא וירמייזא מגנצה"	u460: 'the enactments of Toledo, ShUM [Speyer, Worms and Mainz], [and] Algiers'; note

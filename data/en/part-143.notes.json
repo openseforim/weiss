@@ -9,11 +9,11 @@
   },
   "3": {
     "he": "לא נפונה",
-    "note": "Printed so (clear); the verb is unusual; perhaps 'we shall not turn aside [from saying]' or a misprint; rendered by sense."
+    "note": "Printed so (clear). A phrase Weiss uses elsewhere: vol. 4, 'לא נפונה כי קשתה עליהם המלאכה מאד לבעלי המסורה' (v4_10_06) and 'ולא נפונה כי גם קים רצונו' (v4_08_14): 'we have no doubt that' (lit. 'we shall not turn [from it]'). Not a misprint."
   },
   "4": {
     "he": "רמז על בן מאם שעתיד להסית",
-    "note": "Printed מאם; the person meant is not stated (perhaps a name hidden in the letters, or 'the son of a mother'); left as printed."
+    "note": "Printed מאם, read מֵאֵם, 'from a mother': the 'son of your mother' of the verse taken as a son of a mother only. Weiss names no one; an allusion to Jesus is possible but not stated."
   },
   "5": {
     "he": "כללו של דבר הרי\"ק",
@@ -21,11 +21,11 @@
   },
   "6": {
     "he": "בשנת ר\"מ (ש\"ה)",
-    "note": "Printed so (clear). The abbreviation ש\"ה in brackets is not explained; perhaps a source (Shem ha-Gedolim?) or a variant date. Kept as printed."
+    "note": "Printed so (clear), after a full notice of the death in Pavia in (5)240. Not explained; perhaps a source abbreviation, but Weiss elsewhere writes Shem ha-Gedolim as שה\"ג (e.g. p. 'בס' שה\"ג', v5_03_17), so 'Shem ha-Gedolim' is not sure. Kept as printed."
   },
   "7": {
     "he": "אשר כתב מהרי\"ק לרבו אליה",
-    "note": "Printed לרבו (clear, 'to his master'); Delmedigo was not Maharik's teacher, so probably for לרבי, 'to R.'; rendered so."
+    "note": "Printed לרבו ('to his master', clear). Weiss himself in note 13 on this page has 'בתשובות מהרי\"ק הכתובה לרבי אליה', and the next lines 'והיה רבי אליה': so לרבי, 'to R.'; rendered so."
   },
   "8": {
     "he": "ויהי מצריה",
@@ -33,7 +33,7 @@
   },
   "9": {
     "he": "לבעל דת בשלוח",
-    "note": "Printed בשלוח (clear); sense unclear, perhaps 'at large, without qualification'; best rendering."
+    "note": "Printed בשלוח (clear): 'absolutely, as such' (the term of the Hebrew philosophers), set against 'the adherent of religion who is a sage'. Weiss's source: Beḥinat ha-Dat, Vienna 1833, pp. 5-7 (not checked)."
   },
   "10": {
     "he": "ומהכרח הדת הזאת האלהית אליהם",
@@ -41,7 +41,7 @@
   },
   "11": {
     "he": "(צד 12)",
-    "note": "The first digit is faint and broken in the print; it may be (צד 2). Read 12."
+    "note": "Page file (צד 12). The scan (6x) shows the digit 2 first and, after it, a broken slanting stroke: the second digit cannot be read (perhaps 21). It is not 12. On the page before Weiss places Delmedigo's words against the author of the Ikkarim at pp. 22-28 and 28-29 of Beḥinat ha-Dat. The Hebrew page line is kept."
   },
   "12": {
     "he": "עם האנשים בשתוף",
@@ -49,11 +49,11 @@
   },
   "13": {
     "he": "(סי' צ\"ר)",
-    "note": "Printed צ\"ר (clear). Maharik's responsa do not reach §290, and the praises Weiss means are in §101 (ק\"א), as the next sentence shows; probably a misprint. Kept."
+    "note": "Printed צ\"ר (clear in the scan); Maharik's responsa do not reach §290. GPT reads צ\"ד, §94: in the Sefaria Maharik (Sefaria text on disk) §93 (the numbering may differ by one) is to 'האלוף מהר\"ר אברהם זכ\"ש' with the titles 'אוצר בלום בור סיד', and §94 goes on to the same man; §101 is to 'מהר\"ר אברהם' with no surname and begins 'כי רוב ענותך הביאותך עד הלום כי כל רז לא אנס לך'. But Weiss's argument (the Abraham praised so much is not called Zaks) points to §101 (ק\"א). Kept as printed; the intended number is not certain."
   },
   "14": {
     "he": "מהר\"ר יעקב ברוך לנדאו",
-    "note": "Printed so, in spaced type (clear). The *Agur* itself (Sefaria text on disk) calls the author's father \"my teacher, my father, R. Judah Landau\" (§§43, 433, 519, 704 and more), so the author is R. Jacob ben Judah Landau; ברוך may be a misprint for ב\"ר. Kept as printed."
+    "note": "Printed so, in spaced type (clear). The Agur itself (Sefaria text on disk) calls the author's father 'אדוני אבי מהר\"ר יהודה לנדא' (§§43, 704, 1111 and more): Jacob was the son of R. Judah Landau. Bibliographies also give the form 'Jacob Baruch Landau' (Google Books snippets: British Library incunabula catalogue BMC XIII, Hebraica, 2021, 'Jacob Baruch Landau, Divrê Agur'; J. Bloch, Hebrew Printing in Naples, 1942; 'JACOB (Baruch) LANDAU ben JUDAH'). So Weiss's form is kept, and the earlier guess (ברוך for ב\"ר) is withdrawn."
   },
   "15": {
     "he": "אכתוב לו רובי תורה שבעל פה",
@@ -65,7 +65,7 @@
   },
   "17": {
     "he": "מדידיה",
-    "note": "Printed so (clear); the author of the eighteen rules is not named further; perhaps a proper name (Jedidiah) or a misprint."
+    "note": "Printed מדידיה (clear): Aramaic, 'of his own' (Jellinek's own eighteen rules); not a name. Earlier rendered 'from Jedidiah'."
   },
   "18": {
     "he": "אפילו ככלא נימא",
@@ -89,6 +89,6 @@
   },
   "23": {
     "he": "ושהם מעוינים ספרי הרמב\"ם",
-    "note": "Printed מעוינים (clear); rendered 'hostile to' (from איבה?); perhaps for מעיינים 'study'. Best reading from the context."
+    "note": "Printed מעוינים (clear): 'who eye with hostility', from עוין, 1 Samuel 18:9 'ויהי שאול עון [qere: עוין] את דוד' (Sefaria text on disk). Not for מעיינים."
   }
 }
