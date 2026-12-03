@@ -41,7 +41,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 ## Contents
 
-- **A. Readings: letters, words and figures that are unclear in the print** (32 questions)
+- **A. Readings: letters, words and figures that are unclear in the print** (31 questions)
 - **B. References: Weiss's citation does not fit the source as we find it** (0 questions)
 - **C. Identifications and history: people, books, places, events, and Weiss's historical claims** (0 questions)
 - **D. Sense: phrases whose meaning or construction is uncertain** (2 questions)
@@ -164,7 +164,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 
 - **Hebrew:** מהר"ר יעקב ברוך לנדאו
 - **Our English:** This son of his, R. Jacob Barukh⚠14 Landau, was born in Ashkenaz and grew up in Ashkenaz, and wit…
-- **Our note now:** Printed so, in spaced type (clear). The author of the *Agur* is usually called R. Jacob ben Judah Landau; ברוך may be a misprint for ב"ר. Kept as printed.
+- **Our note now:** Printed so, in spaced type (clear). The *Agur* itself (Sefaria text on disk) calls the author's father "my teacher, my father, R. Judah Landau" (§§43, 433, 519, 704 and more), so the author is R. Jacob ben Judah Landau; ברוך may be a misprint for ב"ר. Kept as printed.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=14) · [reader](https://openseforim.org/weiss/part-143.html#n14)
 
 #### P143-17 (vol. 5, p. 267; Weiss's note 2)
@@ -180,13 +180,6 @@ refer to it, and keep the question id (e.g. **P38-4**).
 - **Our English:** v5_14_13:16) Even more⚠21 than the rabbis showed favour to those occupied with the scie…
 - **Our note now:** Printed על יותר (clear); probably for עוד יותר. Rendered 'Even more'. The footnote number is broken in the print (only 6 is clear); the call in the body is 16.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_13.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=13) · [reader](https://openseforim.org/weiss/part-143.html#n21)
-
-#### P143-22 (vol. 5, p. 279; Weiss's note 17)
-
-- **Hebrew:** תת"ת
-- **Our English:** v5_14_14:17) He brings his father's customs in §§1, 4, 43, 164, 199, 232, 234, 313, 360, 517, 768, 1200⚠22, 840, 844, 1092, 1151, 1201, 1310.…
-- **Our note now:** Printed so (= 1200 by letter value), but it stands between 768 and 840 in an ascending list; perhaps a misprint (תת"ל = 830?). Kept as printed.
-- **Page:** [scan](https://openseforim.org/weiss/scans/v5_14_14.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume514.pdf#page=14) · [reader](https://openseforim.org/weiss/part-143.html#n22)
 
 #### P143-23 (vol. 5, p. 281; Weiss's note 20)
 
