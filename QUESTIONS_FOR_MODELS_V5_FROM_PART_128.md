@@ -402,7 +402,7 @@ refer to it, and keep the question id (e.g. **P38-4**).
 #### P134-17 (vol. 5, p. 183; Weiss's note 10)
 
 - **Hebrew:** רבי אברהם שפרוט
-- **Our English:** v5_10_08:10) And let us mention here a few of the distinguished sages who were among the exiles of Spain. With R. Amram Efrati and R. Moses Gabbai in Honein there were several important sages, among them: R. Abraham Shaprut⚠17; from the Responsa of Rivash §20 it appears that he was not o…
+- **Our English:** v5_10_08:10) And let us mention here a few of the distinguished sages who were among the exiles of Spain. With R. Amram Efrati and R. Moses Gabbai in Honaine there were several important sages, among them: R. Abraham Shaprut⚠17; from the Responsa of Rivash §20 it appears that he was not o…
 - **Our note now:** Letter-spaced and blurred; the last letter may be ם or ט.
 - **Page:** [scan](https://openseforim.org/weiss/scans/v5_10_08.png) · [Daat PDF](https://www.daat.ac.il/daat/vl/dorvolume5/dorvolume510.pdf#page=8) · [reader](https://openseforim.org/weiss/part-134.html#n17)
 

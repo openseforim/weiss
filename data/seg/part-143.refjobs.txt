@@ -1,19 +1,2 @@
 # Part 143: oversized pairs. Answer in part-143.refine.txt, one line per job:
 #   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
-
-======== J1  (u14, 3 E)
-Hebrew:
-ואחרי כן התחרט אבי הבת וגמר בדעתו לחזור מדבריו ולתתה לאיש אחר והיה אבי החתן קובל על אבי הכלה על אשר ביישו ואת בנו, ומהר"י מינץ ובית דינו ראו שהדין והצדק היו על צד אבי החתן, וכנגד זה אבי הכלה וגם אותו האיש שרצה להשתדך עמו עתה ולהסיג גבול הראשון עושים נבלה בישראל ומעוותים המנהג ותקנת ר"ג מ"ה, על כן גזרו על שניהם שלא יפרצו הגדר שגדרו הראשונים והנה ר' יהודה לנדאו (הנקרא שם בתשובת מהר"ם מינץ סי' צ"ז צ"ט בשם ליווא לנדאו) הכניס עצמו בריב הזה ובטל גזרת מהר"י מינץ, ולא עוד אלא שגזר בחרם על כל מי שיפצה פה לתת דופי באנשים ההם וגזר על רבני פאדואה שחייבים לפייס אותם על אשר זלזלום בגזרתם⟦18⟧. 
-
-E1: Afterwards the father of the girl regretted it and resolved to go back on his word and to give her to another man; and the father of the groom complained against the father of the bride that he had shamed him and his son.
-E2: Mahari Mintz and his court saw that law and justice were on the side of the groom's father, and that, against this, the father of the bride, and also the man with whom he now wished to make the match, encroaching on the boundary of the first, were committing an outrage in Israel and perverting the custom and the ordinance of Rabbenu Gershom Me'or ha-Golah; therefore they decreed against both of them that they should not breach the fence that the early authorities had set.
-E3: And then R. Judah Landau (who is called there, in the responsa of Maharam Mintz §§97, 99, by the name Liva Landau) thrust himself into this quarrel and annulled the decree of Mahari Mintz; and not only that, but he decreed under ban against anyone who would open his mouth to cast blame on those men, and decreed that the rabbis of Padua were obliged to appease them for having disgraced them by their decree{v5_14_14:18}.
-
-======== J2  (u16, 4 E)
-Hebrew:
-והנה המחבר הזה העלים שמו והמבין יבין כי העלים גם דברים שבלבו כי הוא נושא תלונה על המשא ומתן הפלפולי ורע בעיניו מעשה בעלי התוספות. הלא נכר מבין שורותיו כי בלבו ישים ארבו גם על המשא ומתן של האמוראים אבל לא נרצה לדבר משפטים על משפטיו וגם אין זה תכלית דברינו על הספר הזה כי לפי דרכנו לא רצינו רק ללמוד ממנו כי זה החכם אשר היה מושבו באיטאליא היה אחד מאלה אשר נפשו מרה על התלמודים הגסים אשר כל ישעם וכל חפצם הפלפול ובוזים החכמות ומחזיקים בכל מנהג של הבל ובלי ספק היתה עינו ראשונה על רבני אשכנז היושבים באיטאליא, ולמדנו עוד כי כמחשבותיו כן היו גם מחשבות חכמים אחרים, ואמנם בבחינה על המעמדים האלה נשפוט כי לא חדלו מריבות החכמים בקרב הארץ ואם טוב להם אם רע היה דגלם — המחלקת.
-
-E1: Now this author concealed his name, and the discerning will understand that he also concealed things that were in his heart; for he complains of the pilpulistic discussion, and the work of the Tosafists is evil in his eyes: is it not evident between his lines that in his heart he lies in wait [cf. Jeremiah 9:7] also against the discussion of the Amoraim?
-E2: But we do not wish to dispute his judgments, nor is that the purpose of our words on this book; for according to our way we wished only to learn from it that this sage, whose residence was in Italy, was one of those whose soul was bitter against the coarse Talmudists whose whole salvation and whole desire [cf. 2 Samuel 23:5] was pilpul, who despised the sciences and held fast to every custom of vanity; and without doubt his eye was first of all on the rabbis of Ashkenaz who lived in Italy.
-E3: We learn further that as his thoughts were, so too were the thoughts of other sages.
-E4: And indeed, considering these circumstances, we judge that the quarrels of the sages within the land did not cease; and whether it was good for them or evil, their banner was controversy.
