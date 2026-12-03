@@ -1,0 +1,126 @@
+{
+  "1": {
+    "he": "אבטליוסי",
+    "note": "Name as printed; probably the Arab philosopher al-Baṭalyawsī (Ibn al-Sīd); not checked."
+  },
+  "2": {
+    "he": "אברהם בן נחמיאש",
+    "note": "Small type, second letter unclear (נהמיאש / נחמיאש); read Naḥmias."
+  },
+  "3": {
+    "he": "אברהם ב\"ר יצחק מרמון ספרד",
+    "note": "מרמון read as 'of Ramon'; the place is not clear to me."
+  },
+  "4": {
+    "he": "אליעזר בן שמואל טריווש",
+    "note": "First letter ט or מ (the OCR read מריווש); read טריווש = Treves."
+  },
+  "5": {
+    "he": "אנדרואן היצהרי (מתתיה)",
+    "note": "On v5_15_02 (unit 460's page); the bracket looks like מחתיה/מתתיה; read Mattathias ha-Yiẓhari, the form used elsewhere."
+  },
+  "6": {
+    "he": "אפרים אנבלשום",
+    "note": "On v5_15_02; name transliterated as printed."
+  },
+  "7": {
+    "he": "דור קמחי",
+    "note": "Printed דור (a misprint); read David Kimḥi (Radak)."
+  },
+  "8": {
+    "he": "דוד ורנה",
+    "note": "Name transliterated as printed; not identified."
+  },
+  "9": {
+    "he": "דוד הלאיו ב\"ש",
+    "note": "Abbreviation ב\"ש not expanded; on p. 183 David Ḥalaio is the learned son of a rabbi of Barbastro."
+  },
+  "10": {
+    "he": "הגהות לספרים 163, 168",
+    "note": "The last figure is broken in the print (163 or 168); read 168."
+  },
+  "11": {
+    "he": "זלמן שטן מאופנהיים",
+    "note": "שטן read as Stein."
+  },
+  "12": {
+    "he": "זלמן שוטיגווערא",
+    "note": "Read as St. Goar (the compiler of Maharil's customs); the text (p. 242) has משוטיגווערא."
+  },
+  "13": {
+    "he": "יהודה בן אשר ב 142, 161,",
+    "note": "Printed with a stray ב after the name and a comma at the end; perhaps a word is lost."
+  },
+  "14": {
+    "he": "אב יהודה הכהן",
+    "note": "אב printed before the name (filed under Yod); perhaps av beit din."
+  },
+  "15": {
+    "he": "יוזמן במרפוק",
+    "note": "Printed במרפוק; read מרפורק (Marburg), as in the text of p. 249."
+  },
+  "16": {
+    "he": "יוסף ב\"א גיקטליא",
+    "note": "First letter read ג (looks like נ in the print); Gikatilla."
+  },
+  "17": {
+    "he": "יעקב מולין ... 81",
+    "note": "First digit broken in the print; read 81 (Moellin is named on pp. 80–81)."
+  },
+  "18": {
+    "he": "יצחק אוראיילא",
+    "note": "Name transliterated as printed; not identified."
+  },
+  "19": {
+    "he": "כתובות טפם",
+    "note": "Printed טפם; read טופס (form), with final mem for samekh."
+  },
+  "20": {
+    "he": "מאיר ציר נאמן ש\"צ",
+    "note": "ציר נאמן (\"a faithful envoy\", Proverbs 13:17) may be an epithet or a book title; ש\"צ read as sheliaḥ ẓibbur."
+  },
+  "21": {
+    "he": "מאן בועד בינגא",
+    "note": "מאן as printed; not clear (perhaps a name, or a remnant); בועד בינגא = at the assembly of Bingen."
+  },
+  "22": {
+    "he": "ספר המצות להרמב\"ם",
+    "note": "Filed under Mem though it begins with ס; first letter faint in the print."
+  },
+  "23": {
+    "he": "סמיכת רבנים",
+    "note": "First word faint in the print; read סמיכת."
+  },
+  "24": {
+    "he": "עונשי ב\"ד ... 138",
+    "note": "Last digit broken in the print; read 138 (p. 138 deals with punishment by the court)."
+  },
+  "25": {
+    "he": "ענשבין מרעגנשפורק",
+    "note": "Name transliterated as printed."
+  },
+  "26": {
+    "he": "פהילוסופיא ... 230, 232,",
+    "note": "The entry ends with a comma at the foot of p. 293, and p. 294 begins with the next entry; a figure may be lost."
+  },
+  "27": {
+    "he": "פירושי מורה נבוכים",
+    "note": "The כ is not clear in the print (looks like ג/ב); read נבוכים."
+  },
+  "28": {
+    "he": "שלמה שליט",
+    "note": "Printed שליט; Solomon Petit (the anti-Maimonist of Acre), as the brief's name form."
+  },
+  "29": {
+    "he": "שמעון בן צרוק",
+    "note": "Printed שמעון בן צרוק; the text of p. 78 has רבי שמשון בן צדוק, author of the Tashbeẓ."
+  },
+  "30": {
+    "he": "ס' תניא",
+    "note": "The print looks like ס' הניא; read תניא (filed under Tav; p. 98 discusses the book Tanya)."
+  },
+  "31": {
+    "he": "תקנות טולטילה, שו\"ם אלגיר",
+    "note": "שו\"ם not clear (perhaps שו\"ת, responsa, or ושם); rendered loosely."
+  }
+}

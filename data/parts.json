@@ -3039,5 +3039,91 @@
    "v5_13_17",
    "v5_13_18"
   ]
+ },
+ {
+  "num": 142,
+  "vol": 5,
+  "start": 319,
+  "end": 331,
+  "first_he": "פרק עשרים וששה",
+  "title": "Chapter Twenty-Six: R. Moses Mintz and his whole generation in Ashkenaz [Germany]",
+  "subtitle": "",
+  "pages": [
+   "v5_13_18",
+   "v5_13_19",
+   "v5_13_20",
+   "v5_13_21",
+   "v5_13_22",
+   "v5_13_23",
+   "v5_13_24",
+   "v5_13_25",
+   "v5_13_26",
+   "v5_13_27",
+   "v5_13_28"
+  ]
+ },
+ {
+  "num": 143,
+  "vol": 5,
+  "start": 331,
+  "end": 347,
+  "first_he": "פרק שבעה ועשרים",
+  "title": "Chapter Twenty-Seven: Italy",
+  "subtitle": "",
+  "pages": [
+   "v5_13_28",
+   "v5_14_02",
+   "v5_14_03",
+   "v5_14_04",
+   "v5_14_05",
+   "v5_14_06",
+   "v5_14_07",
+   "v5_14_08",
+   "v5_14_09",
+   "v5_14_10",
+   "v5_14_11",
+   "v5_14_12",
+   "v5_14_13",
+   "v5_14_14",
+   "v5_14_15",
+   "v5_14_16",
+   "v5_14_17"
+  ]
+ },
+ {
+  "num": 144,
+  "vol": 5,
+  "start": 347,
+  "end": 358,
+  "first_he": "פרק שמונה ועשרים",
+  "title": "Chapter Twenty-Eight: The conclusion of the book",
+  "subtitle": "",
+  "pages": [
+   "v5_14_17",
+   "v5_14_18",
+   "v5_14_19",
+   "v5_14_20",
+   "v5_14_21",
+   "v5_14_22",
+   "v5_14_23",
+   "v5_14_24"
+  ]
+ },
+ {
+  "num": 145,
+  "vol": 5,
+  "start": 358,
+  "end": 381,
+  "first_he": "רשימת תכן החבור",
+  "title": "Index of the Contents of the Work",
+  "subtitle": "",
+  "pages": [
+   "v5_14_24",
+   "v5_15_02",
+   "v5_15_03",
+   "v5_15_04",
+   "v5_15_05",
+   "v5_15_06"
+  ]
  }
 ]
