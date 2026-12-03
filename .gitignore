@@ -24,3 +24,4 @@ data/work/collate-v4/backup/
 data/work/collate-v4/crops/
 data/work/*.before*.json
 data/work/collate-v4/*.before*
+blog/
