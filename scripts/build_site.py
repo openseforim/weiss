@@ -46,49 +46,15 @@ def volume(v):
     return VOLS[v]
 
 
-HEAD = """<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/reader.css">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="/assets/os.css">
-<script src="/assets/os.js" defer></script>
-</head>
-<body>
-"""
-
-
-def read_blocks(path):
-    blocks, cur = [], []
-    for raw in path.read_text(encoding="utf-8").split("\n"):
-        line = raw.strip()
-        if line:
-            cur.append(line)
-        elif cur:
-            blocks.append(" ".join(cur)); cur = []
-    if cur:
-        blocks.append(" ".join(cur))
-    return blocks
-
-
-def seg_hash(s):
-    return hashlib.sha1(s.encode("utf-8")).hexdigest()[:12]
+sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
+import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+HEAD = oslib.HEAD_OWN_CSS
+read_blocks = oslib.read_blocks
+seg_hash, seg_split = oslib.seg_hash, oslib.seg_split
 
 
 def seg_rows(num):
-    """Sentence alignment of a part (data/seg/part-NN.seg.json, made by scripts/seg_align.py); {} if none."""
-    f = ROOT / "data" / "seg" / f"part-{num:02d}.seg.json"
-    return json.loads(f.read_text(encoding="utf-8"))["rows"] if f.exists() else {}
-
-
-def seg_split(text, cs):
-    b = [0] + cs + [len(text)]
-    return [text[b[k]:b[k + 1]].strip() for k in range(len(b) - 1)]
+    return oslib.seg_rows(ROOT, num)
 
 
 def page_label(stem):
@@ -361,8 +327,4 @@ def main():
 
 if __name__ == "__main__":
     main()
-    import subprocess
-    tool = ROOT.parent / "openseforim-site" / "tools" / "postbuild.py"
-    if not tool.exists():
-        sys.exit(f"Open Seforim postbuild not found: {tool} (clone openseforim-site beside this repo)")
-    subprocess.run([sys.executable, str(tool), "weiss", str(DOCS)], check=True)
+    oslib.postbuild("weiss", DOCS)
