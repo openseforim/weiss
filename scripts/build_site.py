@@ -280,7 +280,7 @@ def index_page(counts):
 <p class="sub">The history of the Oral Law, in Hebrew with an English translation · <span lang="he" dir="rtl">דור דור ודורשיו</span></p>
 </header>
 <article>
-<p class="about-link"><a href="introduction.html">About the book →</a></p>
+<p class="about-link"><a href="introduction.html">Introduction →</a></p>
 {toc_html()}
 
 <details class="os-edition"><summary>About this edition: the Hebrew text, the method, other translations</summary>
