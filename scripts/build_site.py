@@ -31,7 +31,7 @@ TOKEN = re.compile(r"\{(v\d_\d\d_\d{2,3}):(\d{1,2}|\*)\}")  # footnote token in 
 
 sys.path.insert(0, str(Path(__file__).parent))
 import wtext  # noqa: E402
-import cite  # noqa: E402
+from oskit import cite  # noqa: E402  (citations -> Sefaria links: openseforim/kit, module oskit.cite)
 
 PARTS = json.loads((ROOT / "data" / "parts.json").read_text(encoding="utf-8"))  # written by scripts/w_assemble.py
 PRINTED = {}  # page file -> printed page number (from the checked pages' first line '@ N')
@@ -46,8 +46,7 @@ def volume(v):
     return VOLS[v]
 
 
-sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+from oskit import oslib  # noqa: E402  # the shared build kit (openseforim/kit, module oskit.oslib)
 HEAD = oslib.HEAD_OWN_CSS
 read_blocks = oslib.read_blocks
 seg_hash, seg_split = oslib.seg_hash, oslib.seg_split
@@ -221,9 +220,8 @@ VOL_DESC = {1: "From the beginnings of the Oral Law to the destruction of the Se
 
 
 def toc_html():
-    """The contents, in the shared layout (openseforim-site/tools/toc.py): a group per volume, Books as labels."""
-    sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-    import toc
+    """The contents, in the shared layout (oskit.toc, the build kit): a group per volume, Books as labels."""
+    from oskit import toc  # the shared build kit (openseforim/kit, module oskit.toc)
     groups, extras = [], []
     for v in sorted({p["vol"] for p in PARTS}):
         sections, n = [], 0
