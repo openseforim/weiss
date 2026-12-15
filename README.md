@@ -1,16 +1,17 @@
 # I. H. Weiss, *Dor Dor ve-Dorshav*: Hebrew and English
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
-build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
-committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
-`py -3.13 -m pip install -e ../openseforim-kit`).
-
-Site: <https://openseforim.org/weiss/>
-
 Isaac Hirsch Weiss (1815–1905), teacher of Talmud at the Vienna Bet ha-Midrash, wrote the first full history of the
 Oral Law in Hebrew, from the Bible to the end of the sixteenth century, in five volumes (Vienna 1871–91). It has no
 English translation. This repository holds a Hebrew text checked against the scan, an English translation paragraph
 by paragraph, and the scripts that build the reader.
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/weiss](https://openseforim.org/weiss/)**
+
+- **Status:** Complete · 5 volumes, 146 parts
+- **Cite:** Isaac Hirsch Weiss, *Dor Dor ve-Dorshav*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/weiss/>. DOI: [10.5281/zenodo.24506038](https://doi.org/10.5281/zenodo.24506038)
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/weiss/issues) on this repository.
+<!-- end of top block -->
 
 ## Status
 
@@ -131,3 +132,10 @@ unit, and each footnote call has one note.
 
 Text and translation: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The Hebrew original is in the
 public domain.
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
+build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
+committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
+`py -3.13 -m pip install -e ../openseforim-kit`).
