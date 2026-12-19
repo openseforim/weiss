@@ -9,10 +9,18 @@ abstract: "The classic history of the Oral Law, from the Bible to the sixteenth 
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/weiss/"
 repository-code: "https://github.com/openseforim/weiss"
+languages:
+  - eng
+  - heb
 keywords:
   - "Judaica"
   - "Hebrew"
   - "digital humanities"
   - "translation"
   - "digital edition"
+  - "Isaac Hirsch Weiss"
+  - "Oral Law"
+  - "history of halakhah"
+  - "Talmud"
+  - "rabbinic history"
 doi: "10.5281/zenodo.24506038"
